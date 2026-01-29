@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Race Weekend</Setting>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1766172204</DateTime>
+<TimeString>2025/12/19 20:23:24</TimeString>
+<TrackVenue>Circuit de la Sarthe</TrackVenue>
+<TrackCourse>Circuit de la Sarthe</TrackCourse>
+<TrackEvent>24 Heures du Mans</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\LeMans_2023\1.21\layoutLeMans.mas</TrackData>
+<TrackLength>13624.0</TrackLength>
+<GameVersion>1.2000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>15</RaceTime>
+<MechFailRate>1</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>Ford_Mustang_LMGT3,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>11</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Practice1>
+<DateTime>1766172209</DateTime>
+<TimeString>2025/12/19 20:23:29</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>360</Minutes>
+<Stream>
+<Incident et="41.6">Kacper Sidor#8239(0) reported contact (11892.87) with Immovable</Incident>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="41.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="42.0">No Further Action</TrackLimits>
+<Score et="44.8">Kacper Sidor#8239(0) lap=0 point=1 t=-1.000 et=44.837</Score>
+<Score et="44.8">Kacper Sidor#8239(0) lap=0 point=2 t=-1.000 et=44.837</Score>
+<Score et="44.8">Kacper Sidor#8239(0) lap=1 point=0 t=-1.000 et=44.837</Score>
+<Score et="98.6">Kacper Sidor#8239(0) lap=1 point=1 t=-1.000 et=98.590</Score>
+<Score et="197.2">Kacper Sidor#8239(0) lap=1 point=2 t=-1.000 et=197.158</Score>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="257.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="284.4">No Further Action</TrackLimits>
+<Incident et="291.1">Kacper Sidor#8239(0) reported contact (121.20) with Post</Incident>
+<Score et="315.0">Kacper Sidor#8239(0) lap=2 point=0 t=-1.000 et=315.011</Score>
+<Score et="353.9">Kacper Sidor#8239(0) lap=2 point=1 t=38.906 et=353.917</Score>
+<Sector Driver="Kacper Sidor#8239" ID="0" Sector="1" Class="GT3" et="353.9">Kacper Sidor#8239(0) set new best for sector 1</Sector>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="387.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="2" WarningPoints="1.75" CurrentPoints="1.75" Resolution="5" et="393.3">Invalid Lap Cut Track</TrackLimits>
+<Score et="448.6">Kacper Sidor#8239(0) lap=2 point=2 t=-1.000 et=448.634</Score>
+<Sector et="525.7">Kacper Sidor#8239(0) reports new suspension damage</Sector>
+<Incident et="525.7">Kacper Sidor#8239(0) reported contact (334.56) with Immovable</Incident>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="2" WarningPoints="0" CurrentPoints="1.75" Resolution="7" et="528.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="2" WarningPoints="0" CurrentPoints="1.75" Resolution="7" et="542.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="2" WarningPoints="0" CurrentPoints="1.75" Resolution="7" et="559.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="2" WarningPoints="0" CurrentPoints="1.75" Resolution="7" et="567.9">No Further Action</TrackLimits>
+<Score et="573.0">Kacper Sidor#8239(0) lap=3 point=0 t=-1.000 et=572.942</Score>
+<Score et="660.0">Kacper Sidor#8239(0) lap=3 point=1 t=-1.000 et=659.997</Score>
+<Score et="759.9">Kacper Sidor#8239(0) lap=3 point=2 t=-1.000 et=759.888</Score>
+<Score et="875.5">Kacper Sidor#8239(0) lap=4 point=0 t=-1.000 et=875.461</Score>
+<Score et="914.7">Kacper Sidor#8239(0) lap=4 point=1 t=39.263 et=914.724</Score>
+<Score et="1011.4">Kacper Sidor#8239(0) lap=4 point=2 t=135.929 et=1011.389</Score>
+<Sector Driver="Kacper Sidor#8239" ID="0" Sector="2" Class="GT3" et="1011.4">Kacper Sidor#8239(0) set new best for sector 2</Sector>
+<Score et="1126.2">Kacper Sidor#8239(0) lap=5 point=0 t=250.712 et=1126.173</Score>
+<Sector Driver="Kacper Sidor#8239" ID="0" Sector="3" Class="GT3" et="1126.2">Kacper Sidor#8239(0) set new best for sector 3</Sector>
+<Score et="1164.7">Kacper Sidor#8239(0) lap=5 point=1 t=38.538 et=1164.711</Score>
+<Sector Driver="Kacper Sidor#8239" ID="0" Sector="1" Class="GT3" et="1164.7">Kacper Sidor#8239(0) set new best for sector 1</Sector>
+<Incident et="1166.4">Kacper Sidor#8239(0) reported contact (112.28) with Post</Incident>
+<Incident et="1167.4">Kacper Sidor#8239(0) reported contact (6.42) with Post</Incident>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1168.6">No Further Action</TrackLimits>
+<Score et="1261.7">Kacper Sidor#8239(0) lap=5 point=2 t=135.471 et=1261.644</Score>
+<Incident et="1362.4">Kacper Sidor#8239(0) reported contact (50.06) with Post</Incident>
+<Score et="1373.9">Kacper Sidor#8239(0) lap=6 point=0 t=247.711 et=1373.885</Score>
+<Sector Driver="Kacper Sidor#8239" ID="0" Sector="3" Class="GT3" et="1373.9">Kacper Sidor#8239(0) set new best for sector 3</Sector>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1392.7">No Further Action</TrackLimits>
+<Score et="1414.4">Kacper Sidor#8239(0) lap=6 point=1 t=40.542 et=1414.426</Score>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1454.3">No Further Action</TrackLimits>
+<Score et="1515.5">Kacper Sidor#8239(0) lap=6 point=2 t=141.594 et=1515.479</Score>
+<Score et="1634.2">Kacper Sidor#8239(0) lap=7 point=0 t=-1.000 et=1634.142</Score>
+<Score et="1721.8">Kacper Sidor#8239(0) lap=7 point=1 t=-1.000 et=1721.802</Score>
+<Sector et="1771.8">Kacper Sidor#8239(0) reports new suspension damage</Sector>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1773.7">No Further Action</TrackLimits>
+<Score et="1820.7">Kacper Sidor#8239(0) lap=7 point=2 t=-1.000 et=1820.728</Score>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1893.0">No Further Action</TrackLimits>
+<Score et="1936.2">Kacper Sidor#8239(0) lap=8 point=0 t=-1.000 et=1936.144</Score>
+<Score et="1975.0">Kacper Sidor#8239(0) lap=8 point=1 t=38.883 et=1975.027</Score>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1979.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="2010.7">No Further Action</TrackLimits>
+<Score et="2073.5">Kacper Sidor#8239(0) lap=8 point=2 t=137.393 et=2073.537</Score>
+<Incident et="2148.0">Kacper Sidor#8239(0) reported contact (71.28) with Post</Incident>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="2158.3">No Further Action</TrackLimits>
+<Score et="2198.4">Kacper Sidor#8239(0) lap=9 point=0 t=-1.000 et=2198.508</Score>
+<Score et="2264.4">Kacper Sidor#8239(0) lap=9 point=1 t=-1.000 et=2264.366</Score>
+<Score et="2360.8">Kacper Sidor#8239(0) lap=9 point=2 t=-1.000 et=2360.796</Score>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="9" WarningPoints="0" CurrentPoints="0" Resolution="7" et="2364.1">No Further Action</TrackLimits>
+<Score et="2478.1">Kacper Sidor#8239(0) lap=10 point=0 t=-1.000 et=2478.071</Score>
+<Score et="2517.3">Kacper Sidor#8239(0) lap=10 point=1 t=39.220 et=2517.291</Score>
+<Score et="2614.4">Kacper Sidor#8239(0) lap=10 point=2 t=136.299 et=2614.370</Score>
+<Score et="2727.6">Kacper Sidor#8239(0) lap=11 point=0 t=249.520 et=2727.591</Score>
+<Score et="2748.0">Kacper Sidor#8239(0) lap=11 point=1 t=-1.000 et=2748.118</Score>
+<Score et="2748.0">Kacper Sidor#8239(0) lap=11 point=2 t=-1.000 et=2748.118</Score>
+<Score et="2748.0">Kacper Sidor#8239(0) lap=12 point=0 t=-1.000 et=2748.118</Score>
+<Score et="2807.1">Kacper Sidor#8239(0) lap=12 point=1 t=-1.000 et=2807.052</Score>
+<Score et="2904.8">Kacper Sidor#8239(0) lap=12 point=2 t=-1.000 et=2904.746</Score>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="12" WarningPoints="0" CurrentPoints="0" Resolution="7" et="2952.5">No Further Action</TrackLimits>
+<Score et="3018.1">Kacper Sidor#8239(0) lap=13 point=0 t=-1.000 et=3018.133</Score>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="13" WarningPoints="0" CurrentPoints="0" Resolution="7" et="3040.8">No Further Action</TrackLimits>
+<Score et="3058.7">Kacper Sidor#8239(0) lap=13 point=1 t=40.521 et=3058.654</Score>
+<Score et="3061.9">Kacper Sidor#8239(0) lap=13 point=2 t=-1.000 et=3061.997</Score>
+<Score et="3061.9">Kacper Sidor#8239(0) lap=14 point=0 t=-1.000 et=3061.997</Score>
+<Incident et="3186.1">Kacper Sidor#8239(0) reported contact (41.95) with Post</Incident>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="14" WarningPoints="0" CurrentPoints="0" Resolution="7" et="3186.8">No Further Action</TrackLimits>
+<Score et="3206.0">Kacper Sidor#8239(0) lap=14 point=1 t=-1.000 et=3206.016</Score>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="14" WarningPoints="0" CurrentPoints="0" Resolution="7" et="3242.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="14" WarningPoints="0" CurrentPoints="0" Resolution="7" et="3275.1">No Further Action</TrackLimits>
+<Score et="3302.9">Kacper Sidor#8239(0) lap=14 point=2 t=-1.000 et=3302.858</Score>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="14" WarningPoints="0" CurrentPoints="0" Resolution="7" et="3407.2">No Further Action</TrackLimits>
+<Score et="3416.4">Kacper Sidor#8239(0) lap=15 point=0 t=-1.000 et=3416.439</Score>
+<Score et="3455.7">Kacper Sidor#8239(0) lap=15 point=1 t=39.260 et=3455.699</Score>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="15" WarningPoints="0" CurrentPoints="0" Resolution="7" et="3490.7">No Further Action</TrackLimits>
+<Score et="3552.7">Kacper Sidor#8239(0) lap=15 point=2 t=136.288 et=3552.727</Score>
+<Score et="3665.3">Kacper Sidor#8239(0) lap=16 point=0 t=248.839 et=3665.278</Score>
+<Incident et="3692.5">Kacper Sidor#8239(0) reported contact (158.18) with Post</Incident>
+<Score et="3704.6">Kacper Sidor#8239(0) lap=16 point=1 t=39.348 et=3704.626</Score>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="16" WarningPoints="0" CurrentPoints="0" Resolution="7" et="3709.1">No Further Action</TrackLimits>
+<Score et="3801.8">Kacper Sidor#8239(0) lap=16 point=2 t=136.531 et=3801.809</Score>
+<Score et="3916.1">Kacper Sidor#8239(0) lap=17 point=0 t=250.789 et=3916.067</Score>
+<Score et="3955.2">Kacper Sidor#8239(0) lap=17 point=1 t=39.146 et=3955.213</Score>
+<Score et="4052.2">Kacper Sidor#8239(0) lap=17 point=2 t=136.091 et=4052.159</Score>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="17" WarningPoints="0" CurrentPoints="0" Resolution="7" et="4139.3">No Further Action</TrackLimits>
+<Score et="4170.8">Kacper Sidor#8239(0) lap=18 point=0 t=254.739 et=4170.806</Score>
+<Score et="4210.1">Kacper Sidor#8239(0) lap=18 point=1 t=39.242 et=4210.048</Score>
+<Score et="4307.3">Kacper Sidor#8239(0) lap=18 point=2 t=136.446 et=4307.252</Score>
+<Score et="4420.4">Kacper Sidor#8239(0) lap=19 point=0 t=249.562 et=4420.368</Score>
+<Score et="4459.3">Kacper Sidor#8239(0) lap=19 point=1 t=38.942 et=4459.310</Score>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="19" WarningPoints="0" CurrentPoints="0" Resolution="7" et="4461.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="19" WarningPoints="0" CurrentPoints="0" Resolution="7" et="4463.6">No Further Action</TrackLimits>
+<Score et="4555.8">Kacper Sidor#8239(0) lap=19 point=2 t=135.447 et=4555.815</Score>
+<Sector Driver="Kacper Sidor#8239" ID="0" Sector="2" Class="GT3" et="4555.8">Kacper Sidor#8239(0) set new best for sector 2</Sector>
+<TrackLimits Driver="Kacper Sidor#8239" ID="0" Lap="19" WarningPoints="0" CurrentPoints="0" Resolution="7" et="4646.7">No Further Action</TrackLimits>
+<Score et="4674.5">Kacper Sidor#8239(0) lap=20 point=0 t=-1.000 et=4674.508</Score>
+</Stream>
+<MostLapsCompleted>20</MostLapsCompleted>
+<Driver>
+<Name>Kacper Sidor#8239</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>84900400 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>77</CarNumber>
+<TeamName>Proton Competition</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>1</Position>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>2</LapRankIncludingDiscos>
+<Lap num="1" p="1" et="--.---" topspeed="179.28" fuel="0.773" fuelUsed="0.001" ve="1.000" veUsed="0.000" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="1" et="44.8371" topspeed="281.64" fuel="0.714" fuelUsed="0.060" ve="0.906" veUsed="0.094" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="3" p="1" et="315.0110" s1="38.9060" topspeed="282.88" fuel="0.655" fuelUsed="0.059" ve="0.816" veUsed="0.090" twfl="0.980" twfr="0.980" twrl="0.984" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<Lap num="4" p="1" et="572.9417" topspeed="279.49" fuel="0.718" fuelUsed="0.056" ve="0.918" veUsed="0.082" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="5" p="1" et="875.4608" s1="39.2628" s2="96.6658" s3="114.7839" topspeed="281.98" fuel="0.659" fuelUsed="0.059" ve="0.824" veUsed="0.094" twfl="0.984" twfr="0.984" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">250.7125</Lap>
+<Lap num="6" p="1" et="1126.1732" s1="38.5376" s2="96.9335" s3="112.2402" topspeed="281.52" fuel="0.600" fuelUsed="0.059" ve="0.729" veUsed="0.094" twfl="0.973" twfr="0.976" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">247.7113</Lap>
+<Lap num="7" p="1" et="1373.8845" s1="40.5419" s2="101.0526" topspeed="282.17" fuel="0.541" fuelUsed="0.059" ve="0.639" veUsed="0.090" twfl="0.961" twfr="0.961" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<Lap num="8" p="1" et="1634.1422" topspeed="281.98" fuel="0.714" fuelUsed="-0.173" ve="0.906" veUsed="-0.267" twfl="0.988" twfr="0.988" twrl="0.984" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="9" p="1" et="1936.1440" s1="38.8826" s2="98.5100" topspeed="280.74" fuel="0.773" fuelUsed="-0.059" ve="1.000" veUsed="-0.094" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<Lap num="10" p="1" et="2198.5078" topspeed="281.07" fuel="0.714" fuelUsed="0.060" ve="0.910" veUsed="0.090" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="11" p="1" et="2478.0708" s1="39.2197" s2="97.0793" s3="113.2209" topspeed="280.79" fuel="0.655" fuelUsed="0.059" ve="0.816" veUsed="0.094" twfl="0.984" twfr="0.984" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">249.5200</Lap>
+<Lap num="12" p="1" et="2727.5908" topspeed="227.02" fuel="0.773" fuelUsed="-0.118" ve="1.000" veUsed="-0.184" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="13" p="1" et="2748.1182" topspeed="278.08" fuel="0.714" fuelUsed="0.060" ve="0.910" veUsed="0.090" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="14" p="1" et="3018.1328" s1="40.5208" topspeed="237.16" fuel="0.773" fuelUsed="-0.059" ve="1.000" veUsed="-0.090" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="15" p="1" et="3061.9973" topspeed="282.43" fuel="0.380" fuelUsed="0.394" ve="0.478" veUsed="0.092" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="16" p="1" et="3416.4387" s1="39.2600" s2="97.0281" s3="112.5513" topspeed="282.16" fuel="0.322" fuelUsed="0.059" ve="0.384" veUsed="0.094" twfl="0.984" twfr="0.984" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">248.8394</Lap>
+<Lap num="17" p="1" et="3665.2781" s1="39.3479" s2="97.1833" s3="114.2581" topspeed="282.43" fuel="0.263" fuelUsed="0.059" ve="0.290" veUsed="0.094" twfl="0.973" twfr="0.976" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">250.7893</Lap>
+<Lap num="18" p="1" et="3916.0674" s1="39.1458" s2="96.9456" s3="118.6475" topspeed="282.43" fuel="0.200" fuelUsed="0.063" ve="0.196" veUsed="0.094" twfl="0.965" twfr="0.969" twrl="0.969" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">254.7388</Lap>
+<Lap num="19" p="1" et="4170.8062" s1="39.2422" s2="97.2041" s3="113.1157" topspeed="282.06" fuel="0.141" fuelUsed="0.059" ve="0.106" veUsed="0.090" twfl="0.957" twfr="0.961" twrl="0.961" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">249.5620</Lap>
+<Lap num="20" p="1" et="4420.3682" s1="38.9419" s2="96.5054" topspeed="282.56" fuel="0.082" fuelUsed="0.059" ve="0.016" veUsed="0.090" twfl="0.949" twfr="0.953" twrl="0.957" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<BestLapTime>247.7113</BestLapTime>
+<Laps>20</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="20">PlayerControl,TC=2,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+</Practice1>
+</RaceResults>
+</rFactorXML>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Race Weekend</Setting>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1766330312</DateTime>
+<TimeString>2025/12/21 16:18:32</TimeString>
+<TrackVenue>Circuit de Spa-Francorchamps</TrackVenue>
+<TrackCourse>Circuit de Spa-Francorchamps</TrackCourse>
+<TrackEvent>6 Hours of Spa-Francorchamps</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\Spa_2023\1.21\layoutSpa.mas</TrackData>
+<TrackLength>6981.6</TrackLength>
+<GameVersion>1.2000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>15</RaceTime>
+<MechFailRate>1</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>Ford_Mustang_LMGT3,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>11</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Practice1>
+<DateTime>1766330317</DateTime>
+<TimeString>2025/12/21 16:18:37</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>360</Minutes>
+<Stream>
+<TrackLimits Driver="Kacper Sidor" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="54.5">No Further Action</TrackLimits>
+<Score et="67.9">Kacper Sidor(0) lap=0 point=1 t=-1.000 et=67.883</Score>
+<Score et="134.1">Kacper Sidor(0) lap=0 point=2 t=-1.000 et=134.048</Score>
+<Score et="175.3">Kacper Sidor(0) lap=1 point=0 t=-1.000 et=175.267</Score>
+<Score et="215.0">Kacper Sidor(0) lap=1 point=1 t=39.747 et=215.014</Score>
+<Sector Driver="Kacper Sidor" ID="0" Sector="1" Class="GT3" et="215.0">Kacper Sidor(0) set new best for sector 1</Sector>
+<TrackLimits Driver="Kacper Sidor" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="228.6">No Further Action</TrackLimits>
+<Score et="280.8">Kacper Sidor(0) lap=1 point=2 t=105.514 et=280.782</Score>
+<Sector Driver="Kacper Sidor" ID="0" Sector="2" Class="GT3" et="280.8">Kacper Sidor(0) set new best for sector 2</Sector>
+<Score et="322.2">Kacper Sidor(0) lap=2 point=0 t=146.896 et=322.164</Score>
+<Sector Driver="Kacper Sidor" ID="0" Sector="3" Class="GT3" et="322.2">Kacper Sidor(0) set new best for sector 3</Sector>
+<Score et="361.4">Kacper Sidor(0) lap=2 point=1 t=39.255 et=361.419</Score>
+<Sector Driver="Kacper Sidor" ID="0" Sector="1" Class="GT3" et="361.4">Kacper Sidor(0) set new best for sector 1</Sector>
+<Score et="426.7">Kacper Sidor(0) lap=2 point=2 t=104.487 et=426.651</Score>
+<Sector Driver="Kacper Sidor" ID="0" Sector="2" Class="GT3" et="426.7">Kacper Sidor(0) set new best for sector 2</Sector>
+<Score et="467.5">Kacper Sidor(0) lap=3 point=0 t=145.346 et=467.510</Score>
+<Sector Driver="Kacper Sidor" ID="0" Sector="3" Class="GT3" et="467.5">Kacper Sidor(0) set new best for sector 3</Sector>
+<Score et="506.6">Kacper Sidor(0) lap=3 point=1 t=39.116 et=506.626</Score>
+<Sector Driver="Kacper Sidor" ID="0" Sector="1" Class="GT3" et="506.6">Kacper Sidor(0) set new best for sector 1</Sector>
+<Score et="571.8">Kacper Sidor(0) lap=3 point=2 t=104.254 et=571.764</Score>
+<Sector Driver="Kacper Sidor" ID="0" Sector="2" Class="GT3" et="571.8">Kacper Sidor(0) set new best for sector 2</Sector>
+<Score et="612.4">Kacper Sidor(0) lap=4 point=0 t=144.904 et=612.414</Score>
+<Sector Driver="Kacper Sidor" ID="0" Sector="3" Class="GT3" et="612.4">Kacper Sidor(0) set new best for sector 3</Sector>
+<Score et="623.6">Kacper Sidor(0) lap=4 point=1 t=-1.000 et=623.661</Score>
+<Score et="623.6">Kacper Sidor(0) lap=4 point=2 t=-1.000 et=623.661</Score>
+<Score et="623.6">Kacper Sidor(0) lap=5 point=0 t=-1.000 et=623.661</Score>
+</Stream>
+<MostLapsCompleted>5</MostLapsCompleted>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>77</CarNumber>
+<TeamName>Proton Competition</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>1</Position>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>2</LapRankIncludingDiscos>
+<Lap num="1" p="1" et="--.---" topspeed="251.80" fuel="0.741" fuelUsed="0.033" ve="0.957" veUsed="0.043" twfl="0.992" twfr="0.988" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="1" et="175.2675" s1="39.7466" s2="65.7677" s3="41.3821" topspeed="252.70" fuel="0.710" fuelUsed="0.031" ve="0.910" veUsed="0.047" twfl="0.980" twfr="0.980" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">146.8964</Lap>
+<Lap num="3" p="1" et="322.1639" s1="39.2547" s2="65.2324" s3="40.8586" topspeed="253.60" fuel="0.678" fuelUsed="0.031" ve="0.863" veUsed="0.047" twfl="0.969" twfr="0.969" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">145.3457</Lap>
+<Lap num="4" p="1" et="467.5096" s1="39.1163" s2="65.1381" s3="40.6498" topspeed="252.81" fuel="0.647" fuelUsed="0.031" ve="0.816" veUsed="0.047" twfl="0.957" twfr="0.957" twrl="0.969" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">144.9042</Lap>
+<Lap num="5" p="1" et="612.4138" topspeed="209.12" fuel="0.773" fuelUsed="-0.125" ve="1.000" veUsed="-0.184" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>144.9042</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,TC=2,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+</Practice1>
+</RaceResults>
+</rFactorXML>

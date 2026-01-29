@@ -1,0 +1,1102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Multiplayer</Setting>
+<ServerName></ServerName>
+<ClientFuelVisible>3</ClientFuelVisible>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1765924839</DateTime>
+<TimeString>2025/12/16 23:40:39</TimeString>
+<TrackVenue>Circuit de Spa-Francorchamps</TrackVenue>
+<TrackCourse>Circuit de Spa-Francorchamps</TrackCourse>
+<TrackEvent>6 Hours of Spa-Francorchamps</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\Spa_2023\1.21\layoutSpa.mas</TrackData>
+<TrackLength>6981.6</TrackLength>
+<GameVersion>1.2000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>20</RaceTime>
+<MechFailRate>0</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>Ford_Mustang_LMGT3,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>63</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Race>
+<DateTime>1765925437</DateTime>
+<TimeString>2025/12/16 23:50:37</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>20</Minutes>
+<Stream>
+<ChatMessage et="60.7">M Beast: im not backing off t1</ChatMessage>
+<Score et="69.4">julien PROG4IMEUR(17) lap=1 point=0 t=-1.000 et=69.300</Score>
+<ChatMessage et="71.7">M Beast: no risk full push</ChatMessage>
+<Penalty Driver="Kacper Sidor" ID="16" Penalty="Drive Thru" Time="0" Laps="0" Reason="Driving Too Slow" et="99.4">Kacper Sidor received Drive Thru penalty, 0s, 0laps for Driving Too Slow. Result: penalties=1, 1st=Drive Thru,0s</Penalty>
+<Penalty Driver="Ciro Ascione" ID="18" Penalty="Time" Time="10" Laps="0" Reason="Erratic driving" et="99.4">Ciro Ascione received Time penalty, 10s, 0laps for Erratic driving. Result: penalties=1, 1st=Time,10s</Penalty>
+<Incident et="107.1">Maks Beast(1) reported contact (821.37) with another vehicle eli hugh(6)</Incident>
+<Incident et="107.2">eli hugh(6) reported contact (641.47) with another vehicle Maks Beast(1)</Incident>
+<Incident et="111.8">Kacper Sidor(16) reported contact (773.14) with another vehicle Cristiano Carloni(8)</Incident>
+<Incident et="111.8">Cristiano Carloni(8) reported contact (500.95) with another vehicle Kacper Sidor(16)</Incident>
+<Incident et="113.9">Cristiano Carloni(8) reported contact (26.36) with Immovable</Incident>
+<Incident et="117.6">Maks Beast(1) reported contact (240.38) with another vehicle eli hugh(6)</Incident>
+<Incident et="117.7">eli hugh(6) reported contact (284.29) with another vehicle Maks Beast(1)</Incident>
+<Incident et="118.4">Maks Beast(1) reported contact (8.91) with another vehicle eli hugh(6)</Incident>
+<Incident et="123.8">eli hugh(6) reported contact (270.92) with another vehicle Maks Beast(1)</Incident>
+<Incident et="124.6">Maks Beast(1) reported contact (515.12) with Immovable</Incident>
+<Incident et="125.8">Ciro Ascione(18) reported contact (127.60) with Immovable</Incident>
+<TrackLimits Driver="Maks Beast" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="126.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Murilo Pereira" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="127.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Ciro Ascione" ID="18" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="127.6">No Further Action</TrackLimits>
+<TrackLimits Driver="eli hugh" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="128.3">No Further Action</TrackLimits>
+<Incident et="129.3">Kacper Sidor(16) reported contact (359.28) with another vehicle Jacek Stanisz(2)</Incident>
+<Incident et="129.3">Jacek Stanisz(2) reported contact (316.22) with another vehicle Kacper Sidor(16)</Incident>
+<TrackLimits Driver="Patrick Giloi" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="130.3">No Further Action</TrackLimits>
+<TrackLimits Driver="jeufeu06 r" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="132.0">No Further Action</TrackLimits>
+<Sector et="132.4">Jacek Stanisz(2) reports new suspension damage</Sector>
+<Incident et="132.5">Jacek Stanisz(2) reported contact (2123.10) with Immovable</Incident>
+<TrackLimits Driver="Ciro Ascione" ID="18" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="133.7">No Further Action</TrackLimits>
+<Incident et="134.7">Pepo Dumont(9) reported contact (838.27) with another vehicle Maks Beast(1)</Incident>
+<Incident et="134.7">Maks Beast(1) reported contact (1036.85) with another vehicle Pepo Dumont(9)</Incident>
+<TrackLimits Driver="Mattias Boyer" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="134.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Jacek Stanisz" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="137.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Pepo Dumont" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="140.9">No Further Action</TrackLimits>
+<Sector Driver="eli hugh" ID="6" Sector="1" Class="GT3" et="142.2">eli hugh(6) set new best for sector 1</Sector>
+<Score et="142.3">eli hugh(6) lap=0 point=1 t=42.712 et=142.140</Score>
+<Score et="143.0">Bruno Fernandez#9286(7) lap=0 point=1 t=43.254 et=142.680</Score>
+<Score et="143.1">Maks Beast(1) lap=0 point=1 t=43.640 et=143.080</Score>
+<Score et="143.6">Pepo Dumont(9) lap=0 point=1 t=44.078 et=143.520</Score>
+<Score et="144.0">Patrick Giloi(5) lap=0 point=1 t=44.417 et=143.840</Score>
+<TrackLimits Driver="Kacper Sidor" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="144.2">No Further Action</TrackLimits>
+<Score et="145.8">Joel Wilbrink(15) lap=0 point=1 t=46.306 et=145.740</Score>
+<Score et="146.8">jeufeu06 r(19) lap=0 point=1 t=47.357 et=146.780</Score>
+<Score et="147.5">Ciro Ascione(18) lap=0 point=1 t=-1.000 et=147.400</Score>
+<Score et="149.1">Mattias Boyer(0) lap=0 point=1 t=49.586 et=149.020</Score>
+<Incident et="149.4">Maks Beast(1) reported contact (545.04) with another vehicle Bruno Fernandez#9286(7)</Incident>
+<Incident et="149.5">Bruno Fernandez#9286(7) reported contact (738.60) with another vehicle Maks Beast(1)</Incident>
+<TrackLimits Driver="Thomas Guzner" ID="4" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="149.5">No Further Action</TrackLimits>
+<Incident et="150.1">Bruno Fernandez#9286(7) reported contact (582.97) with another vehicle Maks Beast(1)</Incident>
+<Score et="150.1">Lourenco Conrado(12) lap=0 point=1 t=50.439 et=149.880</Score>
+<Incident et="150.2">Maks Beast(1) reported contact (1036.47) with another vehicle Bruno Fernandez#9286(7)</Incident>
+<TrackLimits Driver="Maks Beast" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="150.5">No Further Action</TrackLimits>
+<Score et="152.8">camionero 85(20) lap=0 point=1 t=53.283 et=152.720</Score>
+<TrackLimits Driver="Pepo Dumont" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="153.7">No Further Action</TrackLimits>
+<Score et="153.8">Murilo Pereira(10) lap=0 point=1 t=54.083 et=153.520</Score>
+<TrackLimits Driver="Patrick Giloi" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="154.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Maks Beast" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="155.7">No Further Action</TrackLimits>
+<Score et="156.2">Jacek Stanisz(2) lap=0 point=1 t=56.679 et=156.120</Score>
+<Score et="156.8">Cristiano Carloni(8) lap=0 point=1 t=57.319 et=156.760</Score>
+<Score et="157.4">Eduardo Arocas(14) lap=0 point=1 t=57.839 et=157.280</Score>
+<Score et="157.6">Nikko Guss(3) lap=0 point=1 t=58.088 et=157.520</Score>
+<Score et="157.9">Kacper Sidor(16) lap=0 point=1 t=-1.000 et=157.853</Score>
+<Incident et="158.2">Mattias Boyer(0) reported contact (617.95) with another vehicle Maks Beast(1)</Incident>
+<Incident et="158.2">Maks Beast(1) reported contact (938.35) with another vehicle Mattias Boyer(0)</Incident>
+<TrackLimits Driver="Mattias Boyer" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="160.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Bruno Fernandez#9286" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="161.1">No Further Action</TrackLimits>
+<Score et="163.2">Thomas Guzner(4) lap=0 point=1 t=63.625 et=163.060</Score>
+<Score et="163.7">julien PROG4IMEUR(17) lap=1 point=1 t=64.217 et=163.640</Score>
+<TrackLimits Driver="Murilo Pereira" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="164.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Eduardo Arocas" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="166.7">No Further Action</TrackLimits>
+<TrackLimits Driver="jeufeu06 r" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="190.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Ciro Ascione" ID="18" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="190.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Mattias Boyer" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="195.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Maks Beast" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="201.0">No Further Action</TrackLimits>
+<Sector Driver="eli hugh" ID="6" Sector="2" Class="GT3" et="205.7">eli hugh(6) set new best for sector 2</Sector>
+<Score et="205.7">eli hugh(6) lap=0 point=2 t=106.078 et=205.520</Score>
+<Score et="210.6">Pepo Dumont(9) lap=0 point=2 t=111.049 et=210.480</Score>
+<Score et="211.4">Patrick Giloi(5) lap=0 point=2 t=111.755 et=211.180</Score>
+<TrackLimits Driver="Mattias Boyer" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="212.9">No Further Action</TrackLimits>
+<Score et="214.8">Joel Wilbrink(15) lap=0 point=2 t=115.353 et=214.780</Score>
+<Score et="215.2">jeufeu06 r(19) lap=0 point=2 t=115.755 et=215.180</Score>
+<Score et="215.6">Ciro Ascione(18) lap=0 point=2 t=-1.000 et=215.520</Score>
+<TrackLimits Driver="Pepo Dumont" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="217.1">No Further Action</TrackLimits>
+<Score et="217.2">Maks Beast(1) lap=0 point=2 t=117.709 et=217.140</Score>
+<Score et="217.5">camionero 85(20) lap=0 point=2 t=117.961 et=217.400</Score>
+<Score et="219.0">Mattias Boyer(0) lap=0 point=2 t=119.489 et=218.920</Score>
+<Score et="219.4">Lourenco Conrado(12) lap=0 point=2 t=119.712 et=219.140</Score>
+<Score et="219.8">Murilo Pereira(10) lap=0 point=2 t=120.181 et=219.620</Score>
+<Score et="220.2">Bruno Fernandez#9286(7) lap=0 point=2 t=120.426 et=219.860</Score>
+<Score et="223.6">Cristiano Carloni(8) lap=0 point=2 t=124.114 et=223.540</Score>
+<Score et="224.4">Jacek Stanisz(2) lap=0 point=2 t=124.867 et=224.300</Score>
+<Score et="224.6">Eduardo Arocas(14) lap=0 point=2 t=125.039 et=224.480</Score>
+<Score et="226.0">Kacper Sidor(16) lap=0 point=2 t=-1.000 et=226.031</Score>
+<Score et="227.5">Nikko Guss(3) lap=0 point=2 t=127.921 et=227.360</Score>
+<Score et="228.8">Thomas Guzner(4) lap=0 point=2 t=129.357 et=228.780</Score>
+<Score et="229.3">julien PROG4IMEUR(17) lap=1 point=2 t=129.760 et=229.200</Score>
+<TrackLimits Driver="Ciro Ascione" ID="18" Lap="0" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="240.7">Warning</TrackLimits>
+<TrackLimits Driver="Lourenco Conrado" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="242.0">No Further Action</TrackLimits>
+<Sector Driver="eli hugh" ID="6" Sector="3" Class="GT3" et="245.3">eli hugh(6) set new best for sector 3</Sector>
+<Score et="245.3">eli hugh(6) lap=1 point=0 t=145.738 et=245.180</Score>
+<Incident et="246.7">jeufeu06 r(19) reported contact (191.98) with another vehicle Maks Beast(1)</Incident>
+<Incident et="246.7">Maks Beast(1) reported contact (227.20) with another vehicle jeufeu06 r(19)</Incident>
+<Incident et="249.2">jeufeu06 r(19) reported contact (66.11) with another vehicle Maks Beast(1)</Incident>
+<Incident et="249.2">Maks Beast(1) reported contact (64.89) with another vehicle jeufeu06 r(19)</Incident>
+<Incident et="249.5">Murilo Pereira(10) reported contact (333.13) with another vehicle Bruno Fernandez#9286(7)</Incident>
+<Incident et="249.8">Maks Beast(1) reported contact (136.10) with another vehicle jeufeu06 r(19)</Incident>
+<Incident et="250.2">jeufeu06 r(19) reported contact (76.34) with another vehicle Maks Beast(1)</Incident>
+<Score et="250.6">Pepo Dumont(9) lap=1 point=0 t=150.982 et=250.420</Score>
+<TrackLimits Driver="Thomas Guzner" ID="4" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="251.9">No Further Action</TrackLimits>
+<TrackLimits Driver="julien PROG4IMEUR" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="252.2">No Further Action</TrackLimits>
+<Score et="252.3">Patrick Giloi(5) lap=1 point=0 t=152.756 et=252.180</Score>
+<TrackLimits Driver="Maks Beast" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="254.7">No Further Action</TrackLimits>
+<Score et="257.2">Ciro Ascione(18) lap=1 point=0 t=-1.000 et=257.060</Score>
+<Score et="257.4">Joel Wilbrink(15) lap=1 point=0 t=157.957 et=257.380</Score>
+<Score et="258.1">camionero 85(20) lap=1 point=0 t=158.576 et=258.000</Score>
+<Score et="258.6">Maks Beast(1) lap=1 point=0 t=159.024 et=258.460</Score>
+<Score et="259.2">jeufeu06 r(19) lap=1 point=0 t=159.690 et=259.120</Score>
+<Score et="260.8">Lourenco Conrado(12) lap=1 point=0 t=161.197 et=260.620</Score>
+<Score et="261.4">Mattias Boyer(0) lap=1 point=0 t=161.878 et=261.320</Score>
+<TrackLimits Driver="Kacper Sidor" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="261.5">No Further Action</TrackLimits>
+<Score et="262.4">Bruno Fernandez#9286(7) lap=1 point=0 t=162.659 et=262.100</Score>
+<Score et="263.1">Murilo Pereira(10) lap=1 point=0 t=163.444 et=262.880</Score>
+<Score et="264.9">Cristiano Carloni(8) lap=1 point=0 t=165.403 et=264.840</Score>
+<Score et="265.2">Eduardo Arocas(14) lap=1 point=0 t=165.657 et=265.080</Score>
+<Score et="266.8">Jacek Stanisz(2) lap=1 point=0 t=167.207 et=266.640</Score>
+<TrackLimits Driver="Thomas Guzner" ID="4" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="266.9">No Further Action</TrackLimits>
+<TrackLimits Driver="julien PROG4IMEUR" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="266.9">No Further Action</TrackLimits>
+<Score et="269.9">Nikko Guss(3) lap=1 point=0 t=170.334 et=269.760</Score>
+<Score et="270.8">Thomas Guzner(4) lap=1 point=0 t=171.145 et=270.580</Score>
+<Score et="271.4">julien PROG4IMEUR(17) lap=1 point=0 t=171.828 et=271.260</Score>
+<Score et="278.1">Kacper Sidor(16) lap=1 point=0 t=-1.000 et=278.065</Score>
+<TrackLimits Driver="Maks Beast" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="280.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Ciro Ascione" ID="18" Lap="1" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="283.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="283.5">No Further Action</TrackLimits>
+<Sector Driver="eli hugh" ID="6" Sector="1" Class="GT3" et="283.5">eli hugh(6) set new best for sector 1</Sector>
+<Score et="283.5">eli hugh(6) lap=1 point=1 t=38.198 et=283.360</Score>
+<TrackLimits Driver="camionero 85" ID="20" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="283.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Maks Beast" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="284.1">No Further Action</TrackLimits>
+<Incident et="285.5">Jacek Stanisz(2) reported contact (105.18) with Immovable</Incident>
+<TrackLimits Driver="Lourenco Conrado" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="287.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Mattias Boyer" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="287.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Jacek Stanisz" ID="2" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="287.5">No Further Action</TrackLimits>
+<Penalty et="288.8">Kacper Sidor served 1st Drive Thru penalty, result: penalties=0, 1st=Drive Thru,0s</Penalty>
+<TrackLimits Driver="eli hugh" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="289.0">No Further Action</TrackLimits>
+<Score et="289.3">Pepo Dumont(9) lap=1 point=1 t=38.816 et=289.240</Score>
+<Score et="292.8">Patrick Giloi(5) lap=1 point=1 t=40.454 et=292.640</Score>
+<Incident et="295.7">Jacek Stanisz(2) reported contact (2522.53) with Immovable</Incident>
+<Score et="296.3">Ciro Ascione(18) lap=1 point=1 t=39.213 et=296.280</Score>
+<TrackLimits Driver="Jacek Stanisz" ID="2" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="296.4">No Further Action</TrackLimits>
+<Score et="297.2">camionero 85(20) lap=1 point=1 t=39.039 et=297.040</Score>
+<Score et="297.2">Joel Wilbrink(15) lap=1 point=1 t=39.621 et=297.020</Score>
+<Score et="297.6">Maks Beast(1) lap=1 point=1 t=38.957 et=297.420</Score>
+<Score et="298.9">jeufeu06 r(19) lap=1 point=1 t=39.715 et=298.840</Score>
+<Score et="300.2">Lourenco Conrado(12) lap=1 point=1 t=39.376 et=300.000</Score>
+<TrackLimits Driver="Bruno Fernandez#9286" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="300.8">No Further Action</TrackLimits>
+<Score et="301.3">Mattias Boyer(0) lap=1 point=1 t=39.968 et=301.280</Score>
+<TrackLimits Driver="Thomas Guzner" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="301.8">No Further Action</TrackLimits>
+<Score et="302.0">Bruno Fernandez#9286(7) lap=1 point=1 t=39.695 et=301.780</Score>
+<TrackLimits Driver="Maks Beast" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="302.4">No Further Action</TrackLimits>
+<Score et="302.4">Murilo Pereira(10) lap=1 point=1 t=39.372 et=302.240</Score>
+<Score et="305.8">Cristiano Carloni(8) lap=1 point=1 t=40.961 et=305.800</Score>
+<Score et="305.9">Eduardo Arocas(14) lap=1 point=1 t=40.685 et=305.780</Score>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="307.2">No Further Action</TrackLimits>
+<Score et="309.6">Nikko Guss(3) lap=1 point=1 t=39.735 et=309.500</Score>
+<Score et="310.5">Thomas Guzner(4) lap=1 point=1 t=39.896 et=310.480</Score>
+<Score et="310.8">julien PROG4IMEUR(17) lap=1 point=1 t=39.446 et=310.700</Score>
+<TrackLimits Driver="Lourenco Conrado" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="311.3">No Further Action</TrackLimits>
+<Score et="318.2">Jacek Stanisz(2) lap=1 point=1 t=51.394 et=318.040</Score>
+<Score et="324.6">Kacper Sidor(16) lap=1 point=1 t=46.499 et=324.564</Score>
+<TrackLimits Driver="Thomas Guzner" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="341.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Ciro Ascione" ID="18" Lap="1" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="344.1">No Further Action</TrackLimits>
+<TrackLimits Driver="jeufeu06 r" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="349.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Ciro Ascione" ID="18" Lap="1" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="351.1">No Further Action</TrackLimits>
+<Score et="351.9">eli hugh(6) lap=1 point=2 t=106.648 et=351.820</Score>
+<TrackLimits Driver="Cristiano Carloni" ID="8" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="352.4">No Further Action</TrackLimits>
+<Incident et="352.8">Lourenco Conrado(12) reported contact (898.27) with another vehicle Bruno Fernandez#9286(7)</Incident>
+<Incident et="352.8">Bruno Fernandez#9286(7) reported contact (1051.93) with another vehicle Lourenco Conrado(12)</Incident>
+<TrackLimits Driver="Thomas Guzner" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="353.4">No Further Action</TrackLimits>
+<TrackLimits Driver="julien PROG4IMEUR" ID="17" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="353.5">No Further Action</TrackLimits>
+<Score et="353.9">Pepo Dumont(9) lap=1 point=2 t=103.426 et=353.840</Score>
+<Score et="357.9">Patrick Giloi(5) lap=1 point=2 t=105.601 et=357.780</Score>
+<Score et="362.3">Maks Beast(1) lap=1 point=2 t=103.716 et=362.180</Score>
+<TrackLimits Driver="Murilo Pereira" ID="10" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="363.0">No Further Action</TrackLimits>
+<Score et="363.0">camionero 85(20) lap=1 point=2 t=104.904 et=362.920</Score>
+<Score et="364.2">Joel Wilbrink(15) lap=1 point=2 t=106.702 et=364.100</Score>
+<Incident et="364.6">Lourenco Conrado(12) reported contact (524.22) with another vehicle Bruno Fernandez#9286(7)</Incident>
+<Score et="367.0">Lourenco Conrado(12) lap=1 point=2 t=106.049 et=366.680</Score>
+<Score et="367.2">Bruno Fernandez#9286(7) lap=1 point=2 t=104.810 et=366.900</Score>
+<Score et="367.8">Mattias Boyer(0) lap=1 point=2 t=106.464 et=367.780</Score>
+<Score et="368.8">Murilo Pereira(10) lap=1 point=2 t=105.730 et=368.600</Score>
+<Score et="370.6">Eduardo Arocas(14) lap=1 point=2 t=105.395 et=370.480</Score>
+<Score et="371.6">Cristiano Carloni(8) lap=1 point=2 t=106.730 et=371.560</Score>
+<Score et="376.0">Ciro Ascione(18) lap=1 point=2 t=118.878 et=375.940</Score>
+<Score et="377.3">jeufeu06 r(19) lap=1 point=2 t=118.150 et=377.280</Score>
+<Score et="378.1">Nikko Guss(3) lap=1 point=2 t=108.095 et=377.860</Score>
+<Score et="378.2">julien PROG4IMEUR(17) lap=1 point=2 t=106.869 et=378.120</Score>
+<Score et="378.8">Thomas Guzner(4) lap=1 point=2 t=108.231 et=378.800</Score>
+<TrackLimits Driver="Ciro Ascione" ID="18" Lap="1" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="382.8">No Further Action</TrackLimits>
+<Score et="385.7">Jacek Stanisz(2) lap=1 point=2 t=118.949 et=385.580</Score>
+<TrackLimits Driver="Maks Beast" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="386.4">No Further Action</TrackLimits>
+<Score et="390.2">Kacper Sidor(16) lap=1 point=2 t=112.168 et=390.233</Score>
+<Score et="391.8">eli hugh(6) lap=2 point=0 t=146.528 et=391.700</Score>
+<Score et="394.0">Pepo Dumont(9) lap=2 point=0 t=143.469 et=393.880</Score>
+<TrackLimits Driver="Patrick Giloi" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="398.7">No Further Action</TrackLimits>
+<TrackLimits Driver="jeufeu06 r" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="401.4">No Further Action</TrackLimits>
+<Score et="403.1">Maks Beast(1) lap=2 point=0 t=144.539 et=403.000</Score>
+<Score et="403.3">camionero 85(20) lap=2 point=0 t=145.214 et=403.220</Score>
+<TrackLimits Driver="Thomas Guzner" ID="4" Lap="1" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="404.0">Warning</TrackLimits>
+<Score et="406.4">Joel Wilbrink(15) lap=2 point=0 t=148.968 et=406.360</Score>
+<Score et="407.4">Lourenco Conrado(12) lap=2 point=0 t=146.540 et=407.160</Score>
+<Score et="408.0">Bruno Fernandez#9286(7) lap=2 point=0 t=145.641 et=407.740</Score>
+<Score et="408.8">Patrick Giloi(5) lap=2 point=0 t=156.403 et=408.600</Score>
+<Score et="409.3">Mattias Boyer(0) lap=2 point=0 t=147.917 et=409.220</Score>
+<Score et="410.0">Murilo Pereira(10) lap=2 point=0 t=146.957 et=409.840</Score>
+<Incident et="410.2">eli hugh(6) reported contact (143.14) with Immovable</Incident>
+<Score et="410.9">Eduardo Arocas(14) lap=2 point=0 t=145.667 et=410.760</Score>
+<TrackLimits Driver="eli hugh" ID="6" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="412.1">No Further Action</TrackLimits>
+<Score et="413.0">Cristiano Carloni(8) lap=2 point=0 t=148.095 et=412.940</Score>
+<TrackLimits Driver="julien PROG4IMEUR" ID="17" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="415.7">No Further Action</TrackLimits>
+<Score et="416.5">Ciro Ascione(18) lap=2 point=0 t=159.366 et=416.440</Score>
+<TrackLimits Driver="Thomas Guzner" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="416.6">No Further Action</TrackLimits>
+<Score et="418.2">jeufeu06 r(19) lap=2 point=0 t=158.982 et=418.100</Score>
+<Score et="419.4">Nikko Guss(3) lap=2 point=0 t=149.525 et=419.300</Score>
+<Score et="419.8">julien PROG4IMEUR(17) lap=2 point=0 t=148.532 et=419.800</Score>
+<Score et="420.8">Thomas Guzner(4) lap=2 point=0 t=-1.000 et=420.700</Score>
+<Score et="428.3">Jacek Stanisz(2) lap=2 point=0 t=161.610 et=428.240</Score>
+<Score et="430.2">eli hugh(6) lap=2 point=1 t=38.316 et=430.020</Score>
+<Score et="431.3">Kacper Sidor(16) lap=2 point=0 t=153.206 et=431.271</Score>
+<Score et="432.8">Pepo Dumont(9) lap=2 point=1 t=38.809 et=432.700</Score>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="432.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Murilo Pereira" ID="10" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="437.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Pepo Dumont" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="438.4">No Further Action</TrackLimits>
+<TrackLimits Driver="eli hugh" ID="6" Lap="2" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="439.1">Warning</TrackLimits>
+<Score et="441.4">Maks Beast(1) lap=2 point=1 t=38.329 et=441.320</Score>
+<Score et="442.2">camionero 85(20) lap=2 point=1 t=38.868 et=442.100</Score>
+<TrackLimits Driver="jeufeu06 r" ID="19" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="444.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Nikko Guss" ID="3" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="446.6">No Further Action</TrackLimits>
+<Score et="446.6">Lourenco Conrado(12) lap=2 point=1 t=39.278 et=446.440</Score>
+<Score et="447.0">Joel Wilbrink(15) lap=2 point=1 t=40.636 et=447.000</Score>
+<Score et="447.3">Bruno Fernandez#9286(7) lap=2 point=1 t=39.299 et=447.040</Score>
+<Score et="448.9">Patrick Giloi(5) lap=2 point=1 t=40.038 et=448.620</Score>
+<Score et="449.2">Mattias Boyer(0) lap=2 point=1 t=39.949 et=449.180</Score>
+<TrackLimits Driver="Thomas Guzner" ID="4" Lap="2" WarningPoints="0.5" CurrentPoints="0.75" Resolution="4" et="449.7">Warning</TrackLimits>
+<Score et="449.8">Murilo Pereira(10) lap=2 point=1 t=39.772 et=449.600</Score>
+<Score et="449.8">Eduardo Arocas(14) lap=2 point=1 t=39.031 et=449.780</Score>
+<Score et="454.2">Cristiano Carloni(8) lap=2 point=1 t=41.116 et=454.040</Score>
+<TrackLimits Driver="Kacper Sidor" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="457.4">No Further Action</TrackLimits>
+<Score et="458.7">jeufeu06 r(19) lap=2 point=1 t=40.582 et=458.680</Score>
+<Score et="460.8">Nikko Guss(3) lap=2 point=1 t=41.318 et=460.600</Score>
+<Score et="460.8">julien PROG4IMEUR(17) lap=2 point=1 t=40.970 et=460.760</Score>
+<Score et="461.0">Thomas Guzner(4) lap=2 point=1 t=-1.000 et=460.860</Score>
+<Incident et="464.8">julien PROG4IMEUR(17) reported contact (528.35) with another vehicle Nikko Guss(3)</Incident>
+<Sector et="464.8">julien PROG4IMEUR(17) reports new suspension damage</Sector>
+<Incident et="464.8">Nikko Guss(3) reported contact (918.78) with another vehicle julien PROG4IMEUR(17)</Incident>
+<TrackLimits Driver="jeufeu06 r" ID="19" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="468.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Nikko Guss" ID="3" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="468.6">No Further Action</TrackLimits>
+<Score et="469.2">Jacek Stanisz(2) lap=2 point=1 t=40.791 et=469.040</Score>
+<Score et="470.5">Kacper Sidor(16) lap=2 point=1 t=39.213 et=470.483</Score>
+<Incident et="475.1">julien PROG4IMEUR(17) reported contact (141.66) with Immovable</Incident>
+<TrackLimits Driver="Murilo Pereira" ID="10" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="477.1">No Further Action</TrackLimits>
+<TrackLimits Driver="julien PROG4IMEUR" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="479.4">No Further Action</TrackLimits>
+<Score et="493.7">eli hugh(6) lap=2 point=2 t=-1.000 et=493.440</Score>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="495.9">No Further Action</TrackLimits>
+<Score et="497.3">Pepo Dumont(9) lap=2 point=2 t=103.377 et=497.260</Score>
+<Incident et="498.7">Joel Wilbrink(15) reported contact (1254.29) with Immovable</Incident>
+<TrackLimits Driver="Maks Beast" ID="1" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="499.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="500.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Murilo Pereira" ID="10" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="500.8">No Further Action</TrackLimits>
+<Incident et="501.5">Mattias Boyer(0) reported contact (1196.21) with Immovable</Incident>
+<TrackLimits Driver="jeufeu06 r" ID="19" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="501.7">No Further Action</TrackLimits>
+<Score et="505.6">Maks Beast(1) lap=2 point=2 t=102.581 et=505.580</Score>
+<Score et="505.9">camionero 85(20) lap=2 point=2 t=102.561 et=505.780</Score>
+<TrackLimits Driver="Mattias Boyer" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="506.5">No Further Action</TrackLimits>
+<Score et="510.8">Lourenco Conrado(12) lap=2 point=2 t=103.389 et=510.560</Score>
+<Score et="511.5">Bruno Fernandez#9286(7) lap=2 point=2 t=103.526 et=511.260</Score>
+<Score et="514.1">Patrick Giloi(5) lap=2 point=2 t=105.254 et=513.840</Score>
+<Score et="516.8">Eduardo Arocas(14) lap=2 point=2 t=106.013 et=516.760</Score>
+<Score et="517.3">Murilo Pereira(10) lap=2 point=2 t=107.236 et=517.060</Score>
+<Score et="520.8">Cristiano Carloni(8) lap=2 point=2 t=107.787 et=520.720</Score>
+<Sector et="521.5">Joel Wilbrink(15) reports new suspension damage</Sector>
+<Incident et="521.6">Joel Wilbrink(15) reported contact (2412.35) with Immovable</Incident>
+<Score et="523.8">Mattias Boyer(0) lap=2 point=2 t=114.534 et=523.760</Score>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="524.4">No Further Action</TrackLimits>
+<Score et="527.6">jeufeu06 r(19) lap=2 point=2 t=109.391 et=527.500</Score>
+<Incident et="529.9">Kacper Sidor(16) reported contact (1150.68) with another vehicle Thomas Guzner(4)</Incident>
+<Incident et="530.0">Thomas Guzner(4) reported contact (1310.37) with another vehicle Kacper Sidor(16)</Incident>
+<TrackLimits Driver="Thomas Guzner" ID="4" Lap="2" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="530.6">No Further Action</TrackLimits>
+<Sector et="531.0">Kacper Sidor(16) reports new suspension damage</Sector>
+<Incident et="531.1">Kacper Sidor(16) reported contact (6031.85) with Immovable</Incident>
+<TrackLimits Driver="Jacek Stanisz" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="532.1">No Further Action</TrackLimits>
+<Score et="532.2">Nikko Guss(3) lap=2 point=2 t=112.742 et=532.040</Score>
+<TrackLimits Driver="Kacper Sidor" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="532.9">No Further Action</TrackLimits>
+<Score et="533.6">eli hugh(6) lap=3 point=0 t=-1.000 et=533.360</Score>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="534.3">No Further Action</TrackLimits>
+<Score et="537.3">Pepo Dumont(9) lap=3 point=0 t=143.327 et=537.220</Score>
+<Score et="538.7">Jacek Stanisz(2) lap=2 point=2 t=110.345 et=538.600</Score>
+<Score et="539.9">Thomas Guzner(4) lap=2 point=2 t=-1.000 et=539.600</Score>
+<TrackLimits Driver="Kacper Sidor" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="543.7">No Further Action</TrackLimits>
+<Score et="544.0">Joel Wilbrink(15) lap=2 point=2 t=137.530 et=543.880</Score>
+<Score et="545.0">julien PROG4IMEUR(17) lap=2 point=2 t=125.128 et=544.920</Score>
+<Score et="545.6">Maks Beast(1) lap=3 point=0 t=142.456 et=545.460</Score>
+<Score et="546.0">camionero 85(20) lap=3 point=0 t=142.649 et=545.880</Score>
+<Sector et="546.3">Mattias Boyer(0) reports new suspension damage</Sector>
+<Incident et="546.3">Mattias Boyer(0) reported contact (4588.48) with Immovable</Incident>
+<TrackLimits Driver="Mattias Boyer" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="548.1">No Further Action</TrackLimits>
+<Score et="550.9">Lourenco Conrado(12) lap=3 point=0 t=143.481 et=550.660</Score>
+<Incident et="551.7">eli hugh(6) reported contact (189.14) with Immovable</Incident>
+<Score et="551.9">Bruno Fernandez#9286(7) lap=3 point=0 t=143.959 et=551.700</Score>
+<TrackLimits Driver="eli hugh" ID="6" Lap="3" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="553.5">No Further Action</TrackLimits>
+<Score et="554.8">Patrick Giloi(5) lap=3 point=0 t=146.020 et=554.620</Score>
+<Score et="556.4">Kacper Sidor(16) lap=2 point=2 t=125.143 et=556.413</Score>
+<Score et="557.2">Eduardo Arocas(14) lap=3 point=0 t=146.253 et=557.000</Score>
+<Score et="558.2">Murilo Pereira(10) lap=3 point=0 t=148.091 et=557.920</Score>
+<Score et="561.6">Cristiano Carloni(8) lap=3 point=0 t=148.630 et=561.560</Score>
+<Incident et="565.0">Joel Wilbrink(15) reported contact (1028.33) with Immovable</Incident>
+<Sector et="565.1">Joel Wilbrink(15) reports new suspension damage</Sector>
+<TrackLimits Driver="Mattias Boyer" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="565.9">No Further Action</TrackLimits>
+<Incident et="566.6">Joel Wilbrink(15) reported contact (880.74) with Immovable</Incident>
+<Incident et="569.0">Joel Wilbrink(15) reported contact (104.62) with Immovable</Incident>
+<Score et="569.3">jeufeu06 r(19) lap=3 point=0 t=151.089 et=569.200</Score>
+<Incident et="570.5">Joel Wilbrink(15) reported contact (64.22) with Immovable</Incident>
+<Incident et="570.6">Joel Wilbrink(15) reported contact (101.24) with Immovable</Incident>
+<Sector Driver="eli hugh" ID="6" Sector="1" Class="GT3" et="571.5">eli hugh(6) set new best for sector 1</Sector>
+<Score et="571.5">eli hugh(6) lap=3 point=1 t=38.052 et=571.400</Score>
+<Score et="574.6">Nikko Guss(3) lap=3 point=0 t=155.176 et=574.460</Score>
+<Score et="575.9">Pepo Dumont(9) lap=3 point=1 t=38.626 et=575.840</Score>
+<TrackLimits Driver="Thomas Guzner" ID="4" Lap="2" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="576.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="577.2">No Further Action</TrackLimits>
+<Score et="580.4">Jacek Stanisz(2) lap=3 point=0 t=152.008 et=580.260</Score>
+<Score et="581.0">Thomas Guzner(4) lap=3 point=0 t=-1.000 et=580.980</Score>
+<TrackLimits Driver="Eduardo Arocas" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="582.6">No Further Action</TrackLimits>
+<Score et="583.7">Maks Beast(1) lap=3 point=1 t=38.183 et=583.640</Score>
+<Score et="584.6">camionero 85(20) lap=3 point=1 t=38.544 et=584.420</Score>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="585.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="585.3">No Further Action</TrackLimits>
+<TrackLimits Driver="julien PROG4IMEUR" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="586.8">No Further Action</TrackLimits>
+<Score et="589.6">Lourenco Conrado(12) lap=3 point=1 t=38.682 et=589.340</Score>
+<TrackLimits Driver="Maks Beast" ID="1" Lap="3" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="590.6">Warning</TrackLimits>
+<Score et="590.7">Bruno Fernandez#9286(7) lap=3 point=1 t=38.752 et=590.440</Score>
+<TrackLimits Driver="julien PROG4IMEUR" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="592.2">No Further Action</TrackLimits>
+<TrackLimits Driver="camionero 85" ID="20" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="594.3">No Further Action</TrackLimits>
+<Score et="594.7">Patrick Giloi(5) lap=3 point=1 t=39.823 et=594.440</Score>
+<Score et="595.8">Eduardo Arocas(14) lap=3 point=1 t=38.638 et=595.640</Score>
+<Score et="597.0">Murilo Pereira(10) lap=3 point=1 t=38.818 et=596.740</Score>
+<TrackLimits Driver="julien PROG4IMEUR" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="599.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Bruno Fernandez#9286" ID="7" Lap="3" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="601.5">Warning</TrackLimits>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="601.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Murilo Pereira" ID="10" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="601.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Eduardo Arocas" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="602.3">No Further Action</TrackLimits>
+<Score et="602.3">Cristiano Carloni(8) lap=3 point=1 t=40.691 et=602.260</Score>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="605.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="607.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Thomas Guzner" ID="4" Lap="3" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="607.6">No Further Action</TrackLimits>
+<Score et="609.7">jeufeu06 r(19) lap=3 point=1 t=40.412 et=609.600</Score>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="610.0">No Further Action</TrackLimits>
+<Incident et="610.8">Kacper Sidor(16) reported contact (1053.43) with Immovable</Incident>
+<TrackLimits Driver="Kacper Sidor" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="611.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="612.9">No Further Action</TrackLimits>
+<Score et="615.2">Nikko Guss(3) lap=3 point=1 t=40.516 et=614.980</Score>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="616.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="619.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="619.3">No Further Action</TrackLimits>
+<Score et="620.8">Thomas Guzner(4) lap=3 point=1 t=39.798 et=620.780</Score>
+<Score et="621.3">Jacek Stanisz(2) lap=3 point=1 t=40.987 et=621.240</Score>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="622.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="626.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="630.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="633.6">No Further Action</TrackLimits>
+<Sector Driver="eli hugh" ID="6" Sector="2" Class="GT3" et="634.8">eli hugh(6) set new best for sector 2</Sector>
+<Score et="634.8">eli hugh(6) lap=3 point=2 t=101.241 et=634.600</Score>
+<TrackLimits Driver="Patrick Giloi" ID="5" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="635.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Joel Wilbrink" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="638.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Eduardo Arocas" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="639.0">No Further Action</TrackLimits>
+<Score et="640.3">Pepo Dumont(9) lap=3 point=2 t=102.992 et=640.200</Score>
+<TrackLimits Driver="Eduardo Arocas" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="641.2">No Further Action</TrackLimits>
+<TrackLimits Driver="camionero 85" ID="20" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="643.8">No Further Action</TrackLimits>
+<Score et="646.4">julien PROG4IMEUR(17) lap=3 point=0 t=226.533 et=646.320</Score>
+<Score et="647.8">Maks Beast(1) lap=3 point=2 t=-1.000 et=647.760</Score>
+<Score et="649.3">camionero 85(20) lap=3 point=2 t=103.342 et=649.220</Score>
+<TrackLimits Driver="Bruno Fernandez#9286" ID="7" Lap="3" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="649.8">No Further Action</TrackLimits>
+<TrackLimits Driver="camionero 85" ID="20" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="650.5">No Further Action</TrackLimits>
+<Score et="653.6">Lourenco Conrado(12) lap=3 point=2 t=102.718 et=653.360</Score>
+<Score et="655.6">Bruno Fernandez#9286(7) lap=3 point=2 t=-1.000 et=655.340</Score>
+<Score et="659.5">Patrick Giloi(5) lap=3 point=2 t=104.663 et=659.280</Score>
+<Score et="660.5">Eduardo Arocas(14) lap=3 point=2 t=103.439 et=660.440</Score>
+<TrackLimits Driver="Cristiano Carloni" ID="8" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="660.6">No Further Action</TrackLimits>
+<Score et="662.0">Murilo Pereira(10) lap=3 point=2 t=103.856 et=661.780</Score>
+<Score et="669.4">Cristiano Carloni(8) lap=3 point=2 t=107.737 et=669.300</Score>
+<Score et="674.8">eli hugh(6) lap=4 point=0 t=141.240 et=674.600</Score>
+<Score et="676.4">jeufeu06 r(19) lap=3 point=2 t=107.038 et=676.240</Score>
+<Score et="680.2">Pepo Dumont(9) lap=4 point=0 t=142.833 et=680.040</Score>
+<Score et="681.4">Nikko Guss(3) lap=3 point=2 t=106.865 et=681.340</Score>
+<Incident et="686.0">julien PROG4IMEUR(17) reported contact (1022.58) with Immovable</Incident>
+<Incident et="686.9">Thomas Guzner(4) reported contact (3000.79) with Immovable</Incident>
+<Incident et="687.5">julien PROG4IMEUR(17) reported contact (804.07) with Immovable</Incident>
+<Incident et="687.7">Thomas Guzner(4) reported contact (35.94) with Wing</Incident>
+<Incident et="687.7">Thomas Guzner(4) reported contact (21.73) with Wing</Incident>
+<Score et="687.8">Maks Beast(1) lap=4 point=0 t=-1.000 et=687.760</Score>
+<Incident et="688.5">Thomas Guzner(4) reported contact (27.67) with Wing</Incident>
+<Score et="688.8">Jacek Stanisz(2) lap=3 point=2 t=108.410 et=688.660</Score>
+<TrackLimits Driver="julien PROG4IMEUR" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="689.0">No Further Action</TrackLimits>
+<Score et="689.3">camionero 85(20) lap=4 point=0 t=143.329 et=689.200</Score>
+<Incident et="691.4">Thomas Guzner(4) reported contact (7.42) with Wing</Incident>
+<Incident et="691.7">Thomas Guzner(4) reported contact (12.67) with Wing</Incident>
+<Incident et="692.2">Thomas Guzner(4) reported contact (9.93) with Wing</Incident>
+<Score et="693.8">Lourenco Conrado(12) lap=4 point=0 t=142.958 et=693.600</Score>
+<TrackLimits Driver="Thomas Guzner" ID="4" Lap="3" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="695.0">No Further Action</TrackLimits>
+<Score et="696.2">Bruno Fernandez#9286(7) lap=4 point=0 t=-1.000 et=695.980</Score>
+<TrackLimits Driver="Murilo Pereira" ID="10" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="697.9">No Further Action</TrackLimits>
+<Score et="698.3">Thomas Guzner(4) lap=3 point=2 t=117.299 et=698.280</Score>
+<Score et="699.6">julien PROG4IMEUR(17) lap=3 point=1 t=53.190 et=699.520</Score>
+<Score et="700.9">Eduardo Arocas(14) lap=4 point=0 t=143.792 et=700.800</Score>
+<Score et="701.1">Patrick Giloi(5) lap=4 point=0 t=146.333 et=700.940</Score>
+<Score et="710.5">Murilo Pereira(10) lap=4 point=0 t=152.373 et=710.300</Score>
+<Score et="710.5">Cristiano Carloni(8) lap=4 point=0 t=148.911 et=710.480</Score>
+<Sector et="711.4">Thomas Guzner(4) reports new suspension damage</Sector>
+<Incident et="711.5">Thomas Guzner(4) reported contact (3195.37) with Immovable</Incident>
+<Score et="712.9">eli hugh(6) lap=4 point=1 t=38.201 et=712.800</Score>
+<Incident et="713.9">Thomas Guzner(4) reported contact (85.35) with Sign</Incident>
+<Incident et="713.9">Thomas Guzner(4) reported contact (83.35) with Sign</Incident>
+<Incident et="713.9">Thomas Guzner(4) reported contact (2456.79) with Immovable</Incident>
+<TrackLimits Driver="Maks Beast" ID="1" Lap="4" WarningPoints="0.25" CurrentPoints="0.5" Resolution="4" et="714.9">Warning</TrackLimits>
+<Score et="717.5">jeufeu06 r(19) lap=4 point=0 t=148.203 et=717.400</Score>
+<Incident et="717.9">Thomas Guzner(4) reported contact (834.57) with Immovable</Incident>
+<Score et="718.9">Pepo Dumont(9) lap=4 point=1 t=38.739 et=718.780</Score>
+<TrackLimits Driver="Lourenco Conrado" ID="12" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="719.7">No Further Action</TrackLimits>
+<Score et="722.9">Nikko Guss(3) lap=4 point=0 t=148.336 et=722.800</Score>
+<TrackLimits Driver="Bruno Fernandez#9286" ID="7" Lap="4" WarningPoints="0.25" CurrentPoints="0.5" Resolution="4" et="724.0">Warning</TrackLimits>
+<Score et="726.2">Maks Beast(1) lap=4 point=1 t=-1.000 et=726.100</Score>
+<Score et="727.7">camionero 85(20) lap=4 point=1 t=38.392 et=727.600</Score>
+<Incident et="730.1">Thomas Guzner(4) reported contact (6.31) with Immovable</Incident>
+<Incident et="730.2">Thomas Guzner(4) reported contact (6.31) with Immovable</Incident>
+<Score et="730.5">Jacek Stanisz(2) lap=4 point=0 t=150.147 et=730.400</Score>
+<Incident et="730.6">Thomas Guzner(4) reported contact (22.12) with Immovable</Incident>
+<Score et="732.8">Lourenco Conrado(12) lap=4 point=1 t=38.847 et=732.460</Score>
+<TrackLimits Driver="Maks Beast" ID="1" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="735.1">No Further Action</TrackLimits>
+<Score et="735.7">Bruno Fernandez#9286(7) lap=4 point=1 t=-1.000 et=735.420</Score>
+<TrackLimits Driver="Thomas Guzner" ID="4" Lap="3" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="737.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Murilo Pereira" ID="10" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="737.2">No Further Action</TrackLimits>
+<Score et="739.8">Eduardo Arocas(14) lap=4 point=1 t=38.925 et=739.720</Score>
+<Score et="741.3">Patrick Giloi(5) lap=4 point=1 t=40.149 et=741.100</Score>
+<TrackLimits Driver="Lourenco Conrado" ID="12" Lap="4" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="741.6">Warning</TrackLimits>
+<TrackLimits Driver="jeufeu06 r" ID="19" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="743.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Bruno Fernandez#9286" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="746.4">No Further Action</TrackLimits>
+<TrackLimits Driver="julien PROG4IMEUR" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="746.7">No Further Action</TrackLimits>
+<Incident et="749.4">Jacek Stanisz(2) reported contact (88.24) with Immovable</Incident>
+<Score et="751.0">Cristiano Carloni(8) lap=4 point=1 t=40.353 et=750.820</Score>
+<Score et="751.4">Murilo Pereira(10) lap=4 point=1 t=40.897 et=751.200</Score>
+<TrackLimits Driver="Jacek Stanisz" ID="2" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="753.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Murilo Pereira" ID="10" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="758.5">No Further Action</TrackLimits>
+<Score et="758.5">jeufeu06 r(19) lap=4 point=1 t=41.025 et=758.420</Score>
+<Score et="762.7">Nikko Guss(3) lap=4 point=1 t=39.742 et=762.540</Score>
+<Score et="771.4">Jacek Stanisz(2) lap=4 point=1 t=40.903 et=771.300</Score>
+<Score et="773.1">julien PROG4IMEUR(17) lap=3 point=2 t=126.732 et=773.060</Score>
+<Sector Driver="eli hugh" ID="6" Sector="2" Class="GT3" et="776.0">eli hugh(6) set new best for sector 2</Sector>
+<Score et="776.0">eli hugh(6) lap=4 point=2 t=101.183 et=775.780</Score>
+<Score et="783.9">Pepo Dumont(9) lap=4 point=2 t=103.760 et=783.800</Score>
+<Score et="790.8">Maks Beast(1) lap=4 point=2 t=-1.000 et=790.740</Score>
+<Score et="791.5">camionero 85(20) lap=4 point=2 t=102.249 et=791.440</Score>
+<Score et="796.9">Lourenco Conrado(12) lap=4 point=2 t=-1.000 et=796.680</Score>
+<TrackLimits Driver="eli hugh" ID="6" Lap="4" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="798.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Bruno Fernandez#9286" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="799.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Patrick Giloi" ID="5" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="799.8">No Further Action</TrackLimits>
+<TrackLimits Driver="jeufeu06 r" ID="19" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="800.9">No Further Action</TrackLimits>
+<Score et="804.2">Eduardo Arocas(14) lap=4 point=2 t=103.223 et=804.020</Score>
+<Score et="805.0">Bruno Fernandez#9286(7) lap=4 point=2 t=-1.000 et=804.660</Score>
+<Score et="806.1">Patrick Giloi(5) lap=4 point=2 t=104.887 et=805.840</Score>
+<Score et="816.0">Cristiano Carloni(8) lap=4 point=2 t=105.445 et=815.920</Score>
+<Score et="816.2">eli hugh(6) lap=5 point=0 t=141.490 et=816.080</Score>
+<Score et="816.3">Murilo Pereira(10) lap=4 point=2 t=105.749 et=816.040</Score>
+<Score et="823.9">Pepo Dumont(9) lap=5 point=0 t=143.779 et=823.820</Score>
+<Score et="825.4">jeufeu06 r(19) lap=4 point=2 t=107.910 et=825.300</Score>
+<TrackLimits Driver="Bruno Fernandez#9286" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="827.4">No Further Action</TrackLimits>
+<Score et="828.8">Nikko Guss(3) lap=4 point=2 t=105.844 et=828.640</Score>
+<Score et="830.9">Maks Beast(1) lap=5 point=0 t=-1.000 et=830.780</Score>
+<Score et="831.6">camionero 85(20) lap=5 point=0 t=142.264 et=831.460</Score>
+<Score et="837.1">Lourenco Conrado(12) lap=5 point=0 t=-1.000 et=836.900</Score>
+<Score et="839.0">Jacek Stanisz(2) lap=4 point=2 t=108.581 et=838.980</Score>
+<Score et="844.3">Eduardo Arocas(14) lap=5 point=0 t=143.425 et=844.220</Score>
+<Score et="845.5">Bruno Fernandez#9286(7) lap=5 point=0 t=-1.000 et=845.180</Score>
+<Score et="847.4">Patrick Giloi(5) lap=5 point=0 t=146.284 et=847.220</Score>
+<Incident et="848.8">Maks Beast(1) reported contact (205.18) with Immovable</Incident>
+<TrackLimits Driver="Maks Beast" ID="1" Lap="5" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="850.6">No Further Action</TrackLimits>
+</Stream>
+<FormationAndStart>1</FormationAndStart>
+<MostLapsCompleted>5</MostLapsCompleted>
+<Driver>
+<Name>eli hugh</Name>
+<Connected>1</Connected>
+<VehFile>397_25_BMW.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>BMW GT3 Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>7</CarNumber>
+<TeamName>team eli eli</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>1</GridPos>
+<Position>1</Position>
+<ClassGridPos>1</ClassGridPos>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="2" et="99.4225" s1="42.7117" s2="63.3661" s3="39.6603" topspeed="257.65" fuel="0.337" fuelUsed="0.163" ve="0.459" veUsed="0.051" twfl="0.988" twfr="0.988" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">145.7381</Lap>
+<Lap num="2" p="1" et="245.1799" s1="38.1981" s2="68.4499" s3="39.8802" topspeed="259.45" fuel="0.306" fuelUsed="0.031" ve="0.412" veUsed="0.047" twfl="0.976" twfr="0.980" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">146.5282</Lap>
+<Lap num="3" p="1" et="391.7000" s1="38.3159" topspeed="260.35" fuel="0.271" fuelUsed="0.035" ve="0.365" veUsed="0.047" twfl="0.969" twfr="0.969" twrl="0.976" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="4" p="1" et="533.3601" s1="38.0516" s2="63.1896" s3="39.9990" topspeed="260.80" fuel="0.235" fuelUsed="0.035" ve="0.314" veUsed="0.051" twfl="0.957" twfr="0.957" twrl="0.969" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">141.2402</Lap>
+<Lap num="5" p="1" et="674.6001" s1="38.2013" s2="62.9816" s3="40.3074" topspeed="260.35" fuel="0.204" fuelUsed="0.031" ve="0.267" veUsed="0.047" twfl="0.945" twfr="0.949" twrl="0.961" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">141.4903</Lap>
+<BestLapTime>141.2402</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>camionero 85</Name>
+<Connected>1</Connected>
+<VehFile>31_25_WRT_B619D040.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>The Bend Team WRT 2025 #31:LM</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>21</CarNumber>
+<TeamName>The Bend Team WRT 2025 #31</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>7</GridPos>
+<Position>4</Position>
+<ClassGridPos>7</ClassGridPos>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="7" et="99.4225" s1="53.2825" s2="64.6788" s3="40.6143" topspeed="255.85" fuel="0.420" fuelUsed="0.080" ve="0.573" veUsed="-0.082" twfl="0.988" twfr="0.988" twrl="0.976" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">158.5756</Lap>
+<Lap num="2" p="4" et="258.0000" s1="39.0385" s2="65.8653" s3="40.3103" topspeed="258.55" fuel="0.388" fuelUsed="0.031" ve="0.525" veUsed="0.047" twfl="0.976" twfr="0.976" twrl="0.969" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">145.2142</Lap>
+<Lap num="3" p="4" et="403.2200" s1="38.8678" s2="63.6928" s3="40.0886" topspeed="257.65" fuel="0.353" fuelUsed="0.035" ve="0.478" veUsed="0.047" twfl="0.961" twfr="0.965" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">142.6492</Lap>
+<Lap num="4" p="4" et="545.8799" s1="38.5438" s2="64.7983" s3="39.9869" topspeed="258.55" fuel="0.322" fuelUsed="0.031" ve="0.431" veUsed="0.047" twfl="0.949" twfr="0.949" twrl="0.957" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">143.3290</Lap>
+<Lap num="5" p="4" et="689.2000" s1="38.3924" s2="63.8568" s3="40.0144" topspeed="258.55" fuel="0.286" fuelUsed="0.035" ve="0.384" veUsed="0.047" twfl="0.933" twfr="0.933" twrl="0.945" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">142.2635</Lap>
+<BestLapTime>142.2635</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Maks Beast</Name>
+<Connected>1</Connected>
+<VehFile>31_25_WRT_FB7E8382.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>The Bend Team WRT 2025 #31:BRZ</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>2</CarNumber>
+<TeamName>The Bend Team WRT 2025 #31</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>2</GridPos>
+<Position>3</Position>
+<ClassGridPos>2</ClassGridPos>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="8" et="99.4225" s1="43.6405" s2="74.0688" s3="41.3151" topspeed="254.50" fuel="0.361" fuelUsed="0.139" ve="0.490" veUsed="0.051" twfl="0.961" twfr="0.961" twrl="0.961" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">159.0244</Lap>
+<Lap num="2" p="3" et="258.4600" s1="38.9570" s2="64.7587" s3="40.8228" topspeed="256.30" fuel="0.325" fuelUsed="0.035" ve="0.443" veUsed="0.047" twfl="0.945" twfr="0.949" twrl="0.953" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">144.5386</Lap>
+<Lap num="3" p="3" et="403.0000" s1="38.3286" s2="64.2522" s3="39.8751" topspeed="257.20" fuel="0.294" fuelUsed="0.031" ve="0.392" veUsed="0.051" twfl="0.929" twfr="0.933" twrl="0.949" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">142.4559</Lap>
+<Lap num="4" p="3" et="545.4600" s1="38.1831" topspeed="257.65" fuel="0.259" fuelUsed="0.035" ve="0.345" veUsed="0.047" twfl="0.914" twfr="0.922" twrl="0.941" twrr="0.937" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="5" p="3" et="687.7600" topspeed="257.20" fuel="0.224" fuelUsed="0.035" ve="0.294" veUsed="0.051" twfl="0.898" twfr="0.906" twrl="0.933" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>142.4559</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Pepo Dumont</Name>
+<Connected>1</Connected>
+<VehFile>397_24_BMW.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>BMW GT3 Custom Team #397</VehName>
+<Category>WEC 2024, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>10</CarNumber>
+<TeamName>Andromeda Racing Team</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>3</GridPos>
+<Position>2</Position>
+<ClassGridPos>3</ClassGridPos>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="3" et="99.4225" s1="44.0779" s2="66.9711" s3="39.9334" topspeed="256.75" fuel="0.361" fuelUsed="0.139" ve="0.490" veUsed="0.051" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">150.9824</Lap>
+<Lap num="2" p="2" et="250.4199" s1="38.8155" s2="64.6102" s3="40.0434" topspeed="257.65" fuel="0.329" fuelUsed="0.031" ve="0.443" veUsed="0.047" twfl="0.980" twfr="0.980" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">143.4691</Lap>
+<Lap num="3" p="2" et="393.8799" s1="38.8092" s2="64.5680" s3="39.9500" topspeed="258.10" fuel="0.294" fuelUsed="0.035" ve="0.396" veUsed="0.047" twfl="0.969" twfr="0.969" twrl="0.980" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">143.3272</Lap>
+<Lap num="4" p="2" et="537.2200" s1="38.6263" s2="64.3661" s3="39.8404" topspeed="258.55" fuel="0.263" fuelUsed="0.031" ve="0.349" veUsed="0.047" twfl="0.957" twfr="0.961" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">142.8329</Lap>
+<Lap num="5" p="2" et="680.0400" s1="38.7393" s2="65.0211" s3="40.0183" topspeed="258.10" fuel="0.231" fuelUsed="0.031" ve="0.302" veUsed="0.047" twfl="0.945" twfr="0.949" twrl="0.969" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">143.7787</Lap>
+<BestLapTime>142.8329</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Lourenco Conrado</Name>
+<Connected>1</Connected>
+<VehFile>10_25_RSLM3C7CA220.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>Racing Spirit of Léman 2025 #10:LM</VehName>
+<Category>WEC 2025, GT3, Aston Martin Vantage AMR LMGT3</Category>
+<CarType>Aston Martin Vantage AMR LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>13</CarNumber>
+<TeamName>Racing Spirit of Léman 2025 #10</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>18</GridPos>
+<Position>5</Position>
+<ClassGridPos>18</ClassGridPos>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="10" et="99.4225" s1="50.4390" s2="69.2730" s3="41.4850" topspeed="251.35" fuel="0.373" fuelUsed="0.127" ve="0.518" veUsed="0.051" twfl="0.992" twfr="0.992" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">161.1969</Lap>
+<Lap num="2" p="6" et="260.6201" s1="39.3759" s2="66.6729" s3="40.4916" topspeed="258.10" fuel="0.337" fuelUsed="0.035" ve="0.471" veUsed="0.047" twfl="0.984" twfr="0.984" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">146.5404</Lap>
+<Lap num="3" p="5" et="407.1599" s1="39.2784" s2="64.1110" s3="40.0918" topspeed="259.00" fuel="0.306" fuelUsed="0.031" ve="0.420" veUsed="0.051" twfl="0.976" twfr="0.976" twrl="0.984" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">143.4812</Lap>
+<Lap num="4" p="5" et="550.6599" s1="38.6820" s2="64.0363" s3="40.2399" topspeed="260.80" fuel="0.271" fuelUsed="0.035" ve="0.373" veUsed="0.047" twfl="0.965" twfr="0.965" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">142.9582</Lap>
+<Lap num="5" p="5" et="693.6001" s1="38.8466" topspeed="259.45" fuel="0.239" fuelUsed="0.031" ve="0.325" veUsed="0.047" twfl="0.957" twfr="0.957" twrl="0.969" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>142.9582</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Eduardo Arocas</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRON37F74D7D.VEH</VehFile>
+<UpgradeCode>c6180600 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:WEC3</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>15</CarNumber>
+<TeamName>Iron Lynx 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>20</GridPos>
+<Position>6</Position>
+<ClassGridPos>20</ClassGridPos>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="15" et="99.4225" s1="57.8392" s2="67.1995" s3="40.6185" topspeed="256.75" fuel="0.459" fuelUsed="0.041" ve="0.596" veUsed="0.404" twfl="0.973" twfr="0.969" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">165.6572</Lap>
+<Lap num="2" p="11" et="265.0801" s1="40.6846" s2="64.7099" s3="40.2721" topspeed="257.20" fuel="0.424" fuelUsed="0.035" ve="0.549" veUsed="0.047" twfl="0.961" twfr="0.961" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">145.6666</Lap>
+<Lap num="3" p="8" et="410.7600" s1="39.0309" s2="66.9825" s3="40.2391" topspeed="258.10" fuel="0.388" fuelUsed="0.035" ve="0.502" veUsed="0.047" twfl="0.953" twfr="0.953" twrl="0.969" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">146.2525</Lap>
+<Lap num="4" p="7" et="557.0000" s1="38.6381" s2="64.8009" s3="40.3527" topspeed="258.55" fuel="0.357" fuelUsed="0.031" ve="0.455" veUsed="0.047" twfl="0.941" twfr="0.941" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">143.7917</Lap>
+<Lap num="5" p="6" et="700.8000" s1="38.9247" s2="64.2987" s3="40.2016" topspeed="258.10" fuel="0.322" fuelUsed="0.035" ve="0.408" veUsed="0.047" twfl="0.933" twfr="0.929" twrl="0.957" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">143.4250</Lap>
+<BestLapTime>143.4250</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Bruno Fernandez#9286</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>8</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>4</GridPos>
+<Position>7</Position>
+<ClassGridPos>4</ClassGridPos>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="12" et="99.4225" s1="43.2538" s2="77.1717" s3="42.2339" topspeed="252.70" fuel="0.427" fuelUsed="0.073" ve="0.549" veUsed="0.051" twfl="0.988" twfr="0.973" twrl="0.984" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">162.6595</Lap>
+<Lap num="2" p="7" et="262.1001" s1="39.6946" s2="65.1154" s3="40.8306" topspeed="248.19" fuel="0.396" fuelUsed="0.031" ve="0.506" veUsed="0.043" twfl="0.973" twfr="0.961" twrl="0.980" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">145.6406</Lap>
+<Lap num="3" p="6" et="407.7400" s1="39.2989" s2="64.2270" s3="40.4328" topspeed="253.60" fuel="0.365" fuelUsed="0.031" ve="0.459" veUsed="0.047" twfl="0.957" twfr="0.949" twrl="0.973" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">143.9587</Lap>
+<Lap num="4" p="6" et="551.7000" s1="38.7520" topspeed="253.15" fuel="0.333" fuelUsed="0.031" ve="0.412" veUsed="0.047" twfl="0.945" twfr="0.937" twrl="0.965" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="5" p="7" et="695.9800" topspeed="252.25" fuel="0.302" fuelUsed="0.031" ve="0.365" veUsed="0.047" twfl="0.929" twfr="0.910" twrl="0.953" twrr="0.933" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>143.9587</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Patrick Giloi</Name>
+<Connected>1</Connected>
+<VehFile>78_25_AKKOF71490E4.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>Akkodis ASP Team 2025 #78:LM</VehName>
+<Category>WEC 2025, GT3, Lexus RCF LMGT3</Category>
+<CarType>Lexus RCF LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>6</CarNumber>
+<TeamName>Akkodis ASP Team 2025 #78</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>5</GridPos>
+<Position>8</Position>
+<ClassGridPos>5</ClassGridPos>
+<ClassPosition>8</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="4" et="99.4225" s1="44.4175" s2="67.3372" s3="41.0013" topspeed="250.90" fuel="0.435" fuelUsed="0.065" ve="0.533" veUsed="0.047" twfl="0.969" twfr="0.973" twrl="0.976" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">152.7559</Lap>
+<Lap num="2" p="8" et="252.1799" s1="40.4539" s2="65.1469" s3="50.8024" topspeed="252.70" fuel="0.396" fuelUsed="0.039" ve="0.486" veUsed="0.047" twfl="0.957" twfr="0.961" twrl="0.961" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">156.4033</Lap>
+<Lap num="3" p="7" et="408.6001" s1="40.0379" s2="65.2161" s3="40.7659" topspeed="255.40" fuel="0.361" fuelUsed="0.035" ve="0.443" veUsed="0.043" twfl="0.945" twfr="0.949" twrl="0.953" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">146.0199</Lap>
+<Lap num="4" p="8" et="554.6201" s1="39.8229" s2="64.8400" s3="41.6701" topspeed="254.95" fuel="0.325" fuelUsed="0.035" ve="0.396" veUsed="0.047" twfl="0.933" twfr="0.937" twrl="0.945" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">146.3331</Lap>
+<Lap num="5" p="8" et="700.9399" s1="40.1491" s2="64.7375" s3="41.3970" topspeed="254.50" fuel="0.290" fuelUsed="0.035" ve="0.353" veUsed="0.043" twfl="0.922" twfr="0.925" twrl="0.937" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">146.2837</Lap>
+<BestLapTime>146.0199</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Murilo Pereira</Name>
+<Connected>1</Connected>
+<VehFile>88_25_PROT96BF1930.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #88:WEC</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>11</CarNumber>
+<TeamName>Proton Competition 2025 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>6</GridPos>
+<Position>10</Position>
+<ClassGridPos>6</ClassGridPos>
+<ClassPosition>10</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="13" et="99.4225" s1="54.0831" s2="66.0979" s3="43.2631" topspeed="252.70" fuel="0.435" fuelUsed="0.065" ve="0.557" veUsed="0.443" twfl="0.988" twfr="0.988" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">163.4441</Lap>
+<Lap num="2" p="10" et="262.8799" s1="39.3719" s2="66.3582" s3="41.2268" topspeed="254.05" fuel="0.404" fuelUsed="0.031" ve="0.510" veUsed="0.047" twfl="0.976" twfr="0.980" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">146.9569</Lap>
+<Lap num="3" p="9" et="409.8401" s1="39.7718" s2="67.4640" s3="40.8555" topspeed="251.80" fuel="0.373" fuelUsed="0.031" ve="0.463" veUsed="0.047" twfl="0.965" twfr="0.969" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">148.0912</Lap>
+<Lap num="4" p="9" et="557.9199" s1="38.8181" s2="65.0380" s3="48.5168" topspeed="254.05" fuel="0.341" fuelUsed="0.031" ve="0.416" veUsed="0.047" twfl="0.949" twfr="0.953" twrl="0.957" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">152.3729</Lap>
+<BestLapTime>146.9569</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Mattias Boyer</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRONC4D9EC57.VEH</VehFile>
+<UpgradeCode>c6180600 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:EC2</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>1</CarNumber>
+<TeamName>Iron Lynx 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>16</GridPos>
+<Position>20</Position>
+<ClassGridPos>16</ClassGridPos>
+<ClassPosition>20</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="11" et="99.4225" s1="49.5855" s2="69.9033" s3="42.3891" topspeed="251.80" fuel="0.318" fuelUsed="0.182" ve="0.408" veUsed="0.051" twfl="0.984" twfr="0.984" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">161.8779</Lap>
+<Lap num="2" p="9" et="261.3201" s1="39.9683" s2="66.4961" s3="41.4528" topspeed="255.85" fuel="0.282" fuelUsed="0.035" ve="0.361" veUsed="0.047" twfl="0.980" twfr="0.976" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">147.9173</Lap>
+<BestLapTime>147.9173</BestLapTime>
+<Laps>2</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Cristiano Carloni</Name>
+<Connected>1</Connected>
+<VehFile>46_24_WRT_F1E39333.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>Team WRT 2024 #46:WE2</VehName>
+<Category>WEC 2024, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>9</CarNumber>
+<TeamName>Team WRT 2024 #46</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>14</GridPos>
+<Position>9</Position>
+<ClassGridPos>14</ClassGridPos>
+<ClassPosition>9</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="14" et="99.4225" s1="57.3189" s2="66.7956" s3="41.2885" topspeed="249.09" fuel="0.443" fuelUsed="0.057" ve="0.604" veUsed="0.055" twfl="0.965" twfr="0.961" twrl="0.969" twrr="0.933" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">165.4029</Lap>
+<Lap num="2" p="12" et="264.8401" s1="40.9607" s2="65.7690" s3="41.3651" topspeed="251.80" fuel="0.412" fuelUsed="0.031" ve="0.557" veUsed="0.047" twfl="0.949" twfr="0.949" twrl="0.965" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">148.0948</Lap>
+<Lap num="3" p="10" et="412.9399" s1="41.1160" s2="66.6714" s3="40.8423" topspeed="251.35" fuel="0.380" fuelUsed="0.031" ve="0.510" veUsed="0.047" twfl="0.929" twfr="0.937" twrl="0.957" twrr="0.922" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">148.6298</Lap>
+<Lap num="4" p="10" et="561.5601" s1="40.6907" s2="67.0468" s3="41.1735" topspeed="253.60" fuel="0.345" fuelUsed="0.035" ve="0.463" veUsed="0.047" twfl="0.918" twfr="0.925" twrl="0.953" twrr="0.918" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">148.9109</Lap>
+<BestLapTime>148.0948</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>jeufeu06 r</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRON3680959B.VEH</VehFile>
+<UpgradeCode>c6180600 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>20</CarNumber>
+<TeamName>Iron Lynx 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>13</GridPos>
+<Position>11</Position>
+<ClassGridPos>13</ClassGridPos>
+<ClassPosition>11</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="9" et="99.4225" s1="47.3570" s2="68.3981" s3="43.9346" topspeed="249.99" fuel="0.439" fuelUsed="0.061" ve="0.569" veUsed="0.051" twfl="0.992" twfr="0.992" twrl="0.996" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">159.6898</Lap>
+<Lap num="2" p="14" et="259.1201" s1="39.7152" s2="78.4347" s3="40.8321" topspeed="253.60" fuel="0.404" fuelUsed="0.035" ve="0.522" veUsed="0.047" twfl="0.965" twfr="0.957" twrl="0.949" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">158.9819</Lap>
+<Lap num="3" p="11" et="418.1001" s1="40.5820" s2="68.8088" s3="41.6980" topspeed="249.99" fuel="0.373" fuelUsed="0.031" ve="0.478" veUsed="0.043" twfl="0.957" twfr="0.949" twrl="0.945" twrr="0.925" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">151.0888</Lap>
+<Lap num="4" p="11" et="569.2000" s1="40.4124" s2="66.6252" s3="41.1655" topspeed="251.35" fuel="0.337" fuelUsed="0.035" ve="0.431" veUsed="0.047" twfl="0.949" twfr="0.941" twrl="0.941" twrr="0.922" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">148.2031</Lap>
+<BestLapTime>148.2031</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Nikko Guss</Name>
+<Connected>1</Connected>
+<VehFile>87_25_AKKOA15D50DC.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>Akkodis ASP Team 2025 #87:LM</VehName>
+<Category>WEC 2025, GT3, Lexus RCF LMGT3</Category>
+<CarType>Lexus RCF LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>4</CarNumber>
+<TeamName>Akkodis ASP Team 2025 #87</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>12</GridPos>
+<Position>12</Position>
+<ClassGridPos>12</ClassGridPos>
+<ClassPosition>12</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="17" et="99.4225" s1="58.0876" s2="69.8333" s3="42.4136" topspeed="245.94" fuel="0.486" fuelUsed="0.014" ve="0.600" veUsed="0.039" twfl="0.984" twfr="0.980" twrl="0.992" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">170.3344</Lap>
+<Lap num="2" p="15" et="269.7600" s1="39.7346" s2="68.3608" s3="41.4292" topspeed="256.30" fuel="0.455" fuelUsed="0.031" ve="0.557" veUsed="0.043" twfl="0.976" twfr="0.976" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">149.5247</Lap>
+<Lap num="3" p="12" et="419.3000" s1="41.3177" s2="71.4241" s3="42.4346" topspeed="252.25" fuel="0.416" fuelUsed="0.039" ve="0.514" veUsed="0.043" twfl="0.969" twfr="0.969" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">155.1765</Lap>
+<Lap num="4" p="12" et="574.4600" s1="40.5164" s2="66.3490" s3="41.4705" topspeed="251.80" fuel="0.384" fuelUsed="0.031" ve="0.467" veUsed="0.047" twfl="0.961" twfr="0.961" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">148.3359</Lap>
+<BestLapTime>148.3359</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>julien PROG4IMEUR</Name>
+<Connected>1</Connected>
+<VehFile>397_25_MUSTANG.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>Mustang Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>18</CarNumber>
+<TeamName>Streakys la GERME</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>10</GridPos>
+<Position>14</Position>
+<ClassGridPos>10</ClassGridPos>
+<ClassPosition>14</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="10" et="99.4225" topspeed="252.70" fuel="0.318" fuelUsed="0.182" ve="0.957" veUsed="0.043" twfl="0.992" twfr="0.992" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="16" et="271.2600" s1="39.4459" s2="67.4231" s3="41.6635" topspeed="254.50" fuel="0.286" fuelUsed="0.031" ve="0.914" veUsed="0.043" twfl="0.980" twfr="0.980" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">148.5325</Lap>
+<Lap num="3" p="15" et="419.8000" s1="40.9697" s2="84.1579" s3="101.4055" topspeed="254.05" fuel="0.259" fuelUsed="0.027" ve="0.875" veUsed="0.039" twfl="0.973" twfr="0.976" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">226.5331</Lap>
+<BestLapTime>148.5325</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Joel Wilbrink</Name>
+<Connected>1</Connected>
+<VehFile>63_25_IRON95DE5ECE.VEH</VehFile>
+<UpgradeCode>c6180600 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #63:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>16</CarNumber>
+<TeamName>Iron Lynx 2025 #63</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>9</GridPos>
+<Position>16</Position>
+<ClassGridPos>9</ClassGridPos>
+<ClassPosition>16</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="6" et="99.4225" s1="46.3057" s2="69.0474" s3="42.6039" topspeed="248.64" fuel="0.388" fuelUsed="0.112" ve="0.498" veUsed="0.051" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">157.9570</Lap>
+<Lap num="2" p="5" et="257.3799" s1="39.6215" s2="67.0802" s3="42.2662" topspeed="251.80" fuel="0.353" fuelUsed="0.035" ve="0.451" veUsed="0.047" twfl="0.988" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">148.9678</Lap>
+<BestLapTime>148.9678</BestLapTime>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Jacek Stanisz</Name>
+<Connected>1</Connected>
+<VehFile>31_25_WRT_B619D040.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>The Bend Team WRT 2025 #31:LM</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>3</CarNumber>
+<TeamName>The Bend Team WRT 2025 #31</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>11</GridPos>
+<Position>13</Position>
+<ClassGridPos>11</ClassGridPos>
+<ClassPosition>13</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="16" et="99.4225" s1="56.6794" s2="68.1871" s3="42.3401" topspeed="243.24" fuel="0.439" fuelUsed="0.061" ve="0.596" veUsed="0.055" twfl="0.976" twfr="0.965" twrl="0.969" twrr="0.933" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">167.2066</Lap>
+<Lap num="2" p="18" et="266.6399" s1="51.3937" s2="67.5550" s3="42.6617" topspeed="240.08" fuel="0.404" fuelUsed="0.035" ve="0.549" veUsed="0.047" twfl="0.937" twfr="0.937" twrl="0.933" twrr="0.882" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">161.6104</Lap>
+<Lap num="3" p="13" et="428.2400" s1="40.7908" s2="69.5542" s3="41.6627" topspeed="245.49" fuel="0.373" fuelUsed="0.031" ve="0.502" veUsed="0.047" twfl="0.929" twfr="0.929" twrl="0.929" twrr="0.878" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">152.0077</Lap>
+<Lap num="4" p="13" et="580.2600" s1="40.9875" s2="67.4221" s3="41.7377" topspeed="244.59" fuel="0.337" fuelUsed="0.035" ve="0.455" veUsed="0.047" twfl="0.922" twfr="0.922" twrl="0.922" twrr="0.871" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">150.1473</Lap>
+<BestLapTime>150.1473</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=2,Braking=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>88_24_PROT935AB9F2.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #88:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>17</CarNumber>
+<TeamName>Proton Racing 2024 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>8</GridPos>
+<Position>19</Position>
+<ClassGridPos>8</ClassGridPos>
+<ClassPosition>19</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="19" et="99.4225" topspeed="246.43" fuel="0.384" fuelUsed="0.034" ve="0.494" veUsed="0.046" twfl="0.953" twfr="0.973" twrl="0.945" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<Lap num="2" p="19" et="278.0649" s1="46.4989" s2="65.6691" s3="41.0378" topspeed="251.35" fuel="0.353" fuelUsed="0.031" ve="0.447" veUsed="0.047" twfl="0.945" twfr="0.965" twrl="0.941" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">153.2057</Lap>
+<BestLapTime>153.2057</BestLapTime>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Ciro Ascione</Name>
+<Connected>1</Connected>
+<VehFile>63_25_IRON3E8BB8AD.VEH</VehFile>
+<UpgradeCode>c6180600 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #63:ELMS</VehName>
+<Category>ELMS 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>19</CarNumber>
+<TeamName>Iron Lynx 2025 #63</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>21</GridPos>
+<Position>21</Position>
+<ClassGridPos>21</ClassGridPos>
+<ClassPosition>21</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="5" et="99.4225" topspeed="254.05" fuel="0.392" fuelUsed="0.108" ve="0.502" veUsed="0.059" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="13" et="257.0601" s1="39.2132" s2="79.6645" s3="40.4878" topspeed="258.10" fuel="0.353" fuelUsed="0.039" ve="0.451" veUsed="0.051" twfl="0.969" twfr="0.957" twrl="0.914" twrr="0.867" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">159.3655</Lap>
+<BestLapTime>159.3655</BestLapTime>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Thomas Guzner</Name>
+<Connected>1</Connected>
+<VehFile>77_24_PROTF290ED44.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #77:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>5</CarNumber>
+<TeamName>Proton Racing 2024 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>15</GridPos>
+<Position>15</Position>
+<ClassGridPos>15</ClassGridPos>
+<ClassPosition>15</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="18" et="99.4225" s1="63.6253" s2="65.7317" s3="41.7877" topspeed="252.70" fuel="0.349" fuelUsed="0.151" ve="0.447" veUsed="0.043" twfl="0.988" twfr="0.988" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">171.1446</Lap>
+<Lap num="2" p="17" et="270.5801" s1="39.8956" s2="68.3357" topspeed="250.90" fuel="0.318" fuelUsed="0.031" ve="0.404" veUsed="0.043" twfl="0.976" twfr="0.980" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="3" p="14" et="420.7000" topspeed="252.70" fuel="0.286" fuelUsed="0.031" ve="0.361" veUsed="0.043" twfl="0.945" twfr="0.961" twrl="0.929" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>171.1446</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Lukas Reisner</Name>
+<Connected>1</Connected>
+<VehFile>31_25_WRT_D751317E.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>The Bend Team WRT 2025 #31:WEC</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>12</CarNumber>
+<TeamName>The Bend Team WRT 2025 #31</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>17</GridPos>
+<Position>17</Position>
+<ClassGridPos>17</ClassGridPos>
+<ClassPosition>17</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Sam Anderson#7098</Name>
+<Connected>1</Connected>
+<VehFile>10_25_RSLM1720DFDA.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>Racing Spirit of Léman 2025 #10:COTA</VehName>
+<Category>WEC 2025, GT3, Aston Martin Vantage AMR LMGT3</Category>
+<CarType>Aston Martin Vantage AMR LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>14</CarNumber>
+<TeamName>Racing Spirit of Léman 2025 #10</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>19</GridPos>
+<Position>18</Position>
+<ClassGridPos>19</ClassGridPos>
+<ClassPosition>18</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+</Race>
+</RaceResults>
+</rFactorXML>

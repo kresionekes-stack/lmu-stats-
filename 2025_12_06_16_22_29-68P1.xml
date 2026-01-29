@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Race Weekend</Setting>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1765034257</DateTime>
+<TimeString>2025/12/06 16:17:37</TimeString>
+<TrackVenue>Fuji Speedway</TrackVenue>
+<TrackCourse>Fuji Speedway</TrackCourse>
+<TrackEvent>6 Hours of Fuji</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\FujiWEC_2023\1.21\layoutFuji.mas</TrackData>
+<TrackLength>4535.8</TrackLength>
+<GameVersion>1.1000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>60</RaceTime>
+<MechFailRate>1</MechFailRate>
+<DamageMult>50</DamageMult>
+<FuelMult>0</FuelMult>
+<TireMult>0</TireMult>
+<VehiclesAllowed>Ferrari_499P,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>11</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Practice1>
+<DateTime>1765034260</DateTime>
+<TimeString>2025/12/06 16:17:40</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>360</Minutes>
+<Stream>
+<Score et="63.8">Kacper Sidor(0) lap=0 point=1 t=-1.000 et=63.821</Score>
+<TrackLimits Driver="Kacper Sidor" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="5" et="68.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="5" et="87.1">No Further Action</TrackLimits>
+<Score et="92.6">Kacper Sidor(0) lap=0 point=2 t=-1.000 et=92.625</Score>
+<Score et="128.2">Kacper Sidor(0) lap=1 point=0 t=-1.000 et=128.225</Score>
+<Score et="162.1">Kacper Sidor(0) lap=1 point=1 t=33.910 et=162.135</Score>
+<Sector Driver="Kacper Sidor" ID="0" Sector="1" Class="Hyper" et="162.1">Kacper Sidor(0) set new best for sector 1</Sector>
+<Score et="188.3">Kacper Sidor(0) lap=1 point=2 t=60.070 et=188.295</Score>
+<Sector Driver="Kacper Sidor" ID="0" Sector="2" Class="Hyper" et="188.3">Kacper Sidor(0) set new best for sector 2</Sector>
+<Score et="223.8">Kacper Sidor(0) lap=2 point=0 t=95.561 et=223.786</Score>
+<Sector Driver="Kacper Sidor" ID="0" Sector="3" Class="Hyper" et="223.8">Kacper Sidor(0) set new best for sector 3</Sector>
+<TrackLimits Driver="Kacper Sidor" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="248.5">No Further Action</TrackLimits>
+<Score et="257.3">Kacper Sidor(0) lap=2 point=1 t=33.504 et=257.291</Score>
+<Sector Driver="Kacper Sidor" ID="0" Sector="1" Class="Hyper" et="257.3">Kacper Sidor(0) set new best for sector 1</Sector>
+<Score et="280.4">Kacper Sidor(0) lap=2 point=2 t=-1.000 et=280.409</Score>
+<Score et="280.4">Kacper Sidor(0) lap=3 point=0 t=-1.000 et=280.409</Score>
+</Stream>
+<MostLapsCompleted>3</MostLapsCompleted>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>83_25_AFCOD752C710.VEH</VehFile>
+<UpgradeCode>cc000000 00000000 00000000 00000000</UpgradeCode>
+<VehName>AF Corse 2025 #83:LM</VehName>
+<Category>WEC 2025, Hypercar, Ferrari 499P</Category>
+<CarType>Ferrari 499P</CarType>
+<CarClass>Hyper</CarClass>
+<CarNumber>83</CarNumber>
+<TeamName>AF Corse</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>1</Position>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>2</LapRankIncludingDiscos>
+<Lap num="1" p="1" et="--.---" topspeed="286.03" fuel="0.792" fuelUsed="-0.001" ve="1.000" veUsed="0.000" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="1" et="128.2251" s1="33.9097" s2="26.1598" s3="35.4917" topspeed="310.36" fuel="0.792" fuelUsed="0.000" ve="1.000" veUsed="0.000" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">95.5612</Lap>
+<Lap num="3" p="1" et="223.7864" s1="33.5042" topspeed="313.51" fuel="0.792" fuelUsed="0.000" ve="1.000" veUsed="0.000" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>95.5612</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,TC=2,ABS=1,Stability=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+</Practice1>
+</RaceResults>
+</rFactorXML>

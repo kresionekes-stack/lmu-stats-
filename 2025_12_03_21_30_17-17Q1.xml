@@ -1,0 +1,1001 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Multiplayer</Setting>
+<ServerName></ServerName>
+<ClientFuelVisible>3</ClientFuelVisible>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1764793265</DateTime>
+<TimeString>2025/12/03 21:21:05</TimeString>
+<TrackVenue>Sebring International Raceway</TrackVenue>
+<TrackCourse>Sebring International Raceway</TrackCourse>
+<TrackEvent>1000 Miles of Sebring</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\Sebring_2023\1.17\layoutSebring.mas</TrackData>
+<TrackLength>5820.3</TrackLength>
+<GameVersion>1.1000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>20</RaceTime>
+<MechFailRate>0</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>Ferrari_488_GTE_EVO,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>63</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Qualify>
+<DateTime>1764793360</DateTime>
+<TimeString>2025/12/03 21:22:40</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>5</Minutes>
+<Stream>
+<Score et="63.7">Kacper Sidor(2) lap=1 point=0 t=-1.000 et=63.641</Score>
+<Sector et="67.0">Clover Nyan(14) reports new suspension damage</Sector>
+<Sector et="67.0">Clover Nyan(14) reports new suspension damage</Sector>
+<Incident et="67.0">Clover Nyan(14) reported contact (1108.03) with Immovable</Incident>
+<Incident et="68.1">Kacper Sidor(2) reported contact (63.83) with Immovable</Incident>
+<Score et="68.8">Jose Bravo#7956(5) lap=1 point=0 t=-1.000 et=68.700</Score>
+<TrackLimits Driver="Clover Nyan" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="5" et="68.9">No Further Action</TrackLimits>
+<Incident et="69.6">Daniel Rokka(19) reported contact (234.33) with Immovable</Incident>
+<Score et="70.5">Vide Wennman(24) lap=1 point=0 t=-1.000 et=70.420</Score>
+<Incident et="71.7">Clover Nyan(14) reported contact (1213.11) with Immovable</Incident>
+<Score et="73.1">Clover Nyan(14) lap=1 point=0 t=-1.000 et=73.080</Score>
+<Score et="73.4">Tiago Cochard(3) lap=1 point=0 t=-1.000 et=73.300</Score>
+<Score et="73.4">JULIEN GIBERT(18) lap=1 point=0 t=-1.000 et=73.280</Score>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="73.8">No Further Action</TrackLimits>
+<Score et="74.5">Romain BORTOT(16) lap=1 point=0 t=-1.000 et=74.500</Score>
+<Sector et="75.0">Marco Negri(11) reports new suspension damage</Sector>
+<Incident et="75.1">Marco Negri(11) reported contact (2462.92) with Immovable</Incident>
+<TrackLimits Driver="Ilya Wolahi" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="5" et="75.1">No Further Action</TrackLimits>
+<Sector et="75.2">Marco Negri(11) reports new suspension damage</Sector>
+<Score et="76.0">Gabriel Felix(20) lap=1 point=0 t=-1.000 et=75.940</Score>
+<Score et="76.1">Andrea Postal(13) lap=1 point=0 t=-1.000 et=75.960</Score>
+<Score et="76.6">Quentin FOURRIER(12) lap=1 point=0 t=-1.000 et=76.540</Score>
+<Score et="78.0">mattia gambino(1) lap=1 point=0 t=-1.000 et=77.880</Score>
+<Score et="78.4">Clover Nyan(14) lap=1 point=1 t=-1.000 et=77.448</Score>
+<Score et="78.4">Clover Nyan(14) lap=1 point=2 t=-1.000 et=77.448</Score>
+<Score et="79.0">Nicolas Charras(22) lap=1 point=0 t=-1.000 et=78.920</Score>
+<Score et="80.1">jose Zurita(8) lap=1 point=0 t=-1.000 et=80.060</Score>
+<Score et="80.5">Bastian Spiegelberg(21) lap=1 point=0 t=-1.000 et=80.440</Score>
+<Score et="83.7">Vincent S(6) lap=1 point=0 t=-1.000 et=83.580</Score>
+<Incident et="88.3">Jose Bravo#7956(5) reported contact (3359.50) with Immovable</Incident>
+<Sector et="88.8">Jose Bravo#7956(5) reports new suspension damage</Sector>
+<Score et="91.0">Ilya Wolahi(15) lap=1 point=0 t=-1.000 et=90.920</Score>
+<TrackLimits Driver="Jose Bravo#7956" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="93.2">No Further Action</TrackLimits>
+<Incident et="93.3">Clover Nyan(14) reported contact (452.78) with Immovable</Incident>
+<Score et="95.1">daniel scott#1680(9) lap=1 point=0 t=-1.000 et=95.060</Score>
+<Score et="95.3">Daniel Rokka(19) lap=1 point=0 t=-1.000 et=95.180</Score>
+<Score et="100.1">James Di Rico(0) lap=1 point=0 t=-1.000 et=99.960</Score>
+<TrackLimits Driver="Bastian Spiegelberg" ID="21" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="102.4">No Further Action</TrackLimits>
+<Score et="106.0">Bastian Spiegelberg(21) lap=1 point=1 t=-1.000 et=105.912</Score>
+<Score et="106.0">Bastian Spiegelberg(21) lap=1 point=2 t=-1.000 et=105.912</Score>
+<Score et="108.3">Jose Bravo#7956(5) lap=1 point=1 t=-1.000 et=107.273</Score>
+<Score et="108.3">Jose Bravo#7956(5) lap=1 point=2 t=-1.000 et=107.273</Score>
+<Score et="111.4">Kacper Sidor(2) lap=1 point=1 t=47.733 et=111.374</Score>
+<Sector Driver="Kacper Sidor" ID="2" Sector="1" Class="GTE" et="111.4">Kacper Sidor(2) set new best for sector 1</Sector>
+<Score et="118.5">Vide Wennman(24) lap=1 point=1 t=48.017 et=118.440</Score>
+<Score et="118.8">Johan Rossouw(4) lap=1 point=0 t=-1.000 et=118.700</Score>
+<Sector et="119.5">James Di Rico(0) reports new suspension damage</Sector>
+<Incident et="119.5">James Di Rico(0) reported contact (2198.98) with Immovable</Incident>
+<Sector Driver="Tiago Cochard" ID="3" Sector="1" Class="GTE" et="120.0">Tiago Cochard(3) set new best for sector 1</Sector>
+<Score et="120.1">Tiago Cochard(3) lap=1 point=1 t=46.671 et=119.980</Score>
+<Score et="122.4">JULIEN GIBERT(18) lap=1 point=1 t=49.014 et=122.300</Score>
+<Incident et="122.5">Bastian Spiegelberg(21) reported contact (1007.73) with Immovable</Incident>
+<Score et="122.7">Romain BORTOT(16) lap=1 point=1 t=48.167 et=122.660</Score>
+<Score et="123.0">alejandro diaz#1477(7) lap=1 point=0 t=-1.000 et=122.840</Score>
+<Score et="123.8">Gabriel Felix(20) lap=1 point=1 t=47.757 et=123.700</Score>
+<Score et="124.8">mattia gambino(1) lap=1 point=1 t=46.790 et=124.660</Score>
+<Incident et="124.9">James Di Rico(0) reported contact (91.01) with Immovable</Incident>
+<Score et="125.1">Quentin FOURRIER(12) lap=1 point=1 t=48.419 et=124.960</Score>
+<Score et="125.3">Andrea Postal(13) lap=1 point=1 t=49.219 et=125.180</Score>
+<Score et="125.5">James Di Rico(0) lap=1 point=1 t=-1.000 et=125.355</Score>
+<Score et="125.5">James Di Rico(0) lap=1 point=2 t=-1.000 et=125.355</Score>
+<Score et="127.7">Nicolas Charras(22) lap=1 point=1 t=48.654 et=127.560</Score>
+<Score et="128.4">jose Zurita(8) lap=1 point=1 t=48.232 et=128.300</Score>
+<Score et="133.0">Vincent S(6) lap=1 point=1 t=49.347 et=132.940</Score>
+<TrackLimits Driver="Marco Negri" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="5" et="136.5">No Further Action</TrackLimits>
+<Sector Driver="Ilya Wolahi" ID="15" Sector="1" Class="GTE" et="137.4">Ilya Wolahi(15) set new best for sector 1</Sector>
+<Score et="137.5">Ilya Wolahi(15) lap=1 point=1 t=46.459 et=137.380</Score>
+<TrackLimits Driver="daniel scott#1680" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="143.6">No Further Action</TrackLimits>
+<Score et="144.8">Kacper Sidor(2) lap=1 point=2 t=81.132 et=144.773</Score>
+<Sector Driver="Kacper Sidor" ID="2" Sector="2" Class="GTE" et="144.8">Kacper Sidor(2) set new best for sector 2</Sector>
+<Score et="145.0">Daniel Rokka(19) lap=1 point=1 t=49.760 et=144.940</Score>
+<Score et="145.4">daniel scott#1680(9) lap=1 point=1 t=50.303 et=145.360</Score>
+<Score et="146.2">Marco Negri(11) lap=1 point=0 t=-1.000 et=146.140</Score>
+<TrackLimits Driver="jose Zurita" ID="8" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="146.7">No Further Action</TrackLimits>
+<Sector Driver="Vide Wennman" ID="24" Sector="2" Class="GTE" et="151.8">Vide Wennman(24) set new best for sector 2</Sector>
+<Score et="151.8">Vide Wennman(24) lap=1 point=2 t=81.296 et=151.720</Score>
+<Sector Driver="Tiago Cochard" ID="3" Sector="2" Class="GTE" et="153.2">Tiago Cochard(3) set new best for sector 2</Sector>
+<Score et="153.2">Tiago Cochard(3) lap=1 point=2 t=79.817 et=153.120</Score>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="155.4">No Further Action</TrackLimits>
+<Score et="156.6">Romain BORTOT(16) lap=1 point=2 t=82.021 et=156.520</Score>
+<Score et="157.0">JULIEN GIBERT(18) lap=1 point=2 t=83.668 et=156.940</Score>
+<Score et="157.2">Gabriel Felix(20) lap=1 point=2 t=81.209 et=157.140</Score>
+<Sector Driver="mattia gambino" ID="1" Sector="2" Class="GTE" et="157.8">mattia gambino(1) set new best for sector 2</Sector>
+<Score et="157.9">mattia gambino(1) lap=1 point=2 t=79.929 et=157.800</Score>
+<Score et="159.8">Andrea Postal(13) lap=1 point=2 t=83.791 et=159.740</Score>
+<TrackLimits Driver="Quentin FOURRIER" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="159.9">No Further Action</TrackLimits>
+<Score et="161.2">Clover Nyan(14) lap=2 point=0 t=-1.000 et=161.160</Score>
+<Score et="161.7">Nicolas Charras(22) lap=1 point=2 t=82.725 et=161.640</Score>
+<Incident et="162.1">daniel scott#1680(9) reported contact (2065.86) with Immovable</Incident>
+<TrackLimits Driver="Vincent S" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="163.0">No Further Action</TrackLimits>
+<TrackLimits Driver="daniel scott#1680" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="164.6">No Further Action</TrackLimits>
+<Score et="166.4">jose Zurita(8) lap=1 point=2 t=86.205 et=166.260</Score>
+<Sector et="168.3">Romain BORTOT(16) reports new suspension damage</Sector>
+<Incident et="168.4">Romain BORTOT(16) reported contact (1080.00) with Immovable</Incident>
+<TrackLimits Driver="Tiago Cochard" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="168.8">No Further Action</TrackLimits>
+<Score et="169.3">Jose Bravo#7956(5) lap=2 point=0 t=-1.000 et=169.180</Score>
+<Score et="170.2">alejandro diaz#1477(7) lap=1 point=1 t=47.193 et=170.040</Score>
+<Sector Driver="Ilya Wolahi" ID="15" Sector="2" Class="GTE" et="170.3">Ilya Wolahi(15) set new best for sector 2</Sector>
+<Score et="170.3">Ilya Wolahi(15) lap=1 point=2 t=79.360 et=170.280</Score>
+<Score et="171.1">Vincent S(6) lap=1 point=2 t=87.394 et=170.980</Score>
+<TrackLimits Driver="Andrea Postal" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="171.3">No Further Action</TrackLimits>
+<Score et="172.8">Johan Rossouw(4) lap=1 point=1 t=53.906 et=172.600</Score>
+<TrackLimits Driver="Romain BORTOT" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="175.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Nicolas Charras" ID="22" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="178.4">No Further Action</TrackLimits>
+<Score et="179.4">Daniel Rokka(19) lap=1 point=2 t=84.188 et=179.360</Score>
+<TrackLimits Driver="jose Zurita" ID="8" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="180.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Romain BORTOT" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="181.5">No Further Action</TrackLimits>
+<Score et="184.3">James Di Rico(0) lap=2 point=0 t=-1.000 et=184.260</Score>
+<Score et="185.4">daniel scott#1680(9) lap=1 point=2 t=90.279 et=185.320</Score>
+<TrackLimits Driver="Romain BORTOT" ID="16" Lap="1" WarningPoints="0.25" CurrentPoints="0.25" Resolution="3" et="186.5">Invalid Lap Cut Track</TrackLimits>
+<Incident et="190.6">Konstantin Scheppan(17) reported contact (2116.63) with Immovable</Incident>
+<Sector et="191.0">Konstantin Scheppan(17) reports new suspension damage</Sector>
+<Incident et="191.1">Konstantin Scheppan(17) reported contact (2974.29) with Immovable</Incident>
+<Score et="191.9">Kacper Sidor(2) lap=2 point=0 t=128.225 et=191.866</Score>
+<Sector Driver="Kacper Sidor" ID="2" Sector="3" Class="GTE" et="191.9">Kacper Sidor(2) set new best for sector 3</Sector>
+<TrackLimits Driver="Jose Bravo#7956" ID="5" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="192.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Marco Negri" ID="11" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="193.2">No Further Action</TrackLimits>
+<Score et="194.5">Quentin FOURRIER(12) lap=1 point=2 t=117.921 et=194.460</Score>
+<Score et="194.7">Marco Negri(11) lap=1 point=1 t=48.512 et=194.640</Score>
+<Score et="195.8">Bastian Spiegelberg(21) lap=2 point=0 t=-1.000 et=195.780</Score>
+<Sector Driver="Vide Wennman" ID="24" Sector="3" Class="GTE" et="196.0">Vide Wennman(24) set new best for sector 3</Sector>
+<Score et="196.1">Vide Wennman(24) lap=2 point=0 t=125.527 et=195.960</Score>
+<Sector Driver="Tiago Cochard" ID="3" Sector="3" Class="GTE" et="197.3">Tiago Cochard(3) set new best for sector 3</Sector>
+<Score et="197.4">Tiago Cochard(3) lap=2 point=0 t=123.971 et=197.280</Score>
+<TrackLimits Driver="Quentin FOURRIER" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="199.2">No Further Action</TrackLimits>
+<Sector et="200.7">Quentin FOURRIER(12) reports new suspension damage</Sector>
+<Incident et="200.8">Quentin FOURRIER(12) reported contact (1065.77) with Immovable</Incident>
+<Sector Driver="mattia gambino" ID="1" Sector="3" Class="GTE" et="201.9">mattia gambino(1) set new best for sector 3</Sector>
+<Score et="201.9">mattia gambino(1) lap=2 point=0 t=123.943 et=201.820</Score>
+<Score et="202.6">Gabriel Felix(20) lap=2 point=0 t=126.574 et=202.500</Score>
+<Score et="203.1">alejandro diaz#1477(7) lap=1 point=2 t=80.156 et=203.000</Score>
+<Incident et="203.2">Nicolas Charras(22) reported contact (123.88) with Immovable</Incident>
+<Score et="203.9">JULIEN GIBERT(18) lap=2 point=0 t=130.551 et=203.820</Score>
+<TrackLimits Driver="Nicolas Charras" ID="22" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="205.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="205.3">No Further Action</TrackLimits>
+<Score et="206.0">Johan Rossouw(4) lap=1 point=2 t=87.164 et=205.860</Score>
+<Score et="207.5">Andrea Postal(13) lap=2 point=0 t=131.422 et=207.380</Score>
+<Score et="207.6">Nicolas Charras(22) lap=2 point=0 t=128.640 et=207.560</Score>
+<Score et="208.1">Clover Nyan(14) lap=2 point=1 t=46.895 et=208.060</Score>
+<TrackLimits Driver="Bastian Spiegelberg" ID="21" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="209.1">No Further Action</TrackLimits>
+<Score et="213.1">Romain BORTOT(16) lap=2 point=0 t=-1.000 et=213.060</Score>
+<TrackLimits Driver="James Di Rico" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="213.6">No Further Action</TrackLimits>
+<Score et="215.0">Ilya Wolahi(15) lap=2 point=0 t=124.066 et=214.980</Score>
+<Incident et="215.1">Jose Bravo#7956(5) reported contact (70.54) with Wheel</Incident>
+<Incident et="215.1">Jose Bravo#7956(5) reported contact (321.94) with Immovable</Incident>
+<Incident et="215.1">Jose Bravo#7956(5) reported contact (1542.53) with Immovable</Incident>
+<Sector et="215.1">Jose Bravo#7956(5) reports new suspension damage</Sector>
+<Incident et="215.2">Jose Bravo#7956(5) reported contact (1845.19) with Immovable</Incident>
+<TrackLimits Driver="Quentin FOURRIER" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="215.9">No Further Action</TrackLimits>
+<Incident et="217.3">Jose Bravo#7956(5) reported contact (715.87) with Immovable</Incident>
+<Score et="218.9">Vincent S(6) lap=2 point=0 t=135.215 et=218.800</Score>
+<Score et="219.7">jose Zurita(8) lap=2 point=0 t=139.593 et=219.660</Score>
+<TrackLimits Driver="Daniel Rokka" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="220.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Quentin FOURRIER" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="220.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Jose Bravo#7956" ID="5" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="223.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Bastian Spiegelberg" ID="21" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="224.8">No Further Action</TrackLimits>
+<Score et="225.5">Jose Bravo#7956(5) lap=2 point=1 t=56.245 et=225.420</Score>
+<Score et="228.3">Daniel Rokka(19) lap=2 point=0 t=133.106 et=228.280</Score>
+<Score et="229.0">Marco Negri(11) lap=1 point=2 t=82.819 et=228.960</Score>
+<Score et="229.1">jose Zurita(8) lap=2 point=1 t=-1.000 et=229.043</Score>
+<Score et="229.1">jose Zurita(8) lap=2 point=2 t=-1.000 et=229.043</Score>
+<Sector et="229.4">Vincent S(6) reports new suspension damage</Sector>
+<Incident et="229.5">Vincent S(6) reported contact (2991.43) with Immovable</Incident>
+<Incident et="229.5">Vincent S(6) reported contact (70.94) with Wing</Incident>
+<Sector et="229.6">Vincent S(6) reports new suspension damage</Sector>
+<TrackLimits Driver="Vincent S" ID="6" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="230.7">No Further Action</TrackLimits>
+<Score et="233.8">daniel scott#1680(9) lap=2 point=0 t=138.602 et=233.660</Score>
+<TrackLimits Driver="James Di Rico" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="234.0">No Further Action</TrackLimits>
+<Score et="239.7">James Di Rico(0) lap=2 point=1 t=-1.000 et=239.560</Score>
+<TrackLimits Driver="James Di Rico" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="239.8">No Further Action</TrackLimits>
+<Score et="240.0">Kacper Sidor(2) lap=2 point=1 t=48.170 et=240.036</Score>
+<Score et="241.4">Clover Nyan(14) lap=2 point=2 t=80.126 et=241.280</Score>
+<Score et="242.5">Vide Wennman(24) lap=2 point=1 t=46.491 et=242.440</Score>
+<Score et="243.0">Vincent S(6) lap=2 point=1 t=-1.000 et=242.933</Score>
+<Score et="243.0">Vincent S(6) lap=2 point=2 t=-1.000 et=242.933</Score>
+<Incident et="243.6">alejandro diaz#1477(7) reported contact (2053.97) with Immovable</Incident>
+<Sector Driver="Tiago Cochard" ID="3" Sector="1" Class="GTE" et="243.6">Tiago Cochard(3) set new best for sector 1</Sector>
+<Score et="243.6">Tiago Cochard(3) lap=2 point=1 t=46.289 et=243.560</Score>
+<Sector et="243.7">Jose Bravo#7956(5) reports new suspension damage</Sector>
+<Incident et="243.8">Jose Bravo#7956(5) reported contact (6325.87) with Immovable</Incident>
+<TrackLimits Driver="Bastian Spiegelberg" ID="21" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="244.1">No Further Action</TrackLimits>
+<TrackLimits Driver="alejandro diaz#1477" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="245.4">No Further Action</TrackLimits>
+<Score et="245.7">Bastian Spiegelberg(21) lap=2 point=1 t=49.807 et=245.580</Score>
+<Incident et="247.7">daniel scott#1680(9) reported contact (2868.46) with Immovable</Incident>
+<Score et="247.9">alejandro diaz#1477(7) lap=2 point=0 t=124.914 et=247.760</Score>
+<Score et="249.4">mattia gambino(1) lap=2 point=1 t=47.543 et=249.360</Score>
+<Score et="250.1">Gabriel Felix(20) lap=2 point=1 t=47.566 et=250.080</Score>
+<Score et="250.8">Johan Rossouw(4) lap=2 point=0 t=131.908 et=250.600</Score>
+<Incident et="251.3">Jose Bravo#7956(5) reported contact (1501.74) with Immovable</Incident>
+<TrackLimits Driver="daniel scott#1680" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="252.1">No Further Action</TrackLimits>
+<Incident et="252.2">Jose Bravo#7956(5) reported contact (25.13) with Wing</Incident>
+<Score et="252.4">JULIEN GIBERT(18) lap=2 point=1 t=48.506 et=252.340</Score>
+<Score et="255.4">Nicolas Charras(22) lap=2 point=1 t=47.792 et=255.340</Score>
+<Score et="255.6">Andrea Postal(13) lap=2 point=1 t=48.182 et=255.560</Score>
+<Score et="260.3">Romain BORTOT(16) lap=2 point=1 t=47.176 et=260.240</Score>
+<TrackLimits Driver="Jose Bravo#7956" ID="5" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="260.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Clover Nyan" ID="14" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="260.6">No Further Action</TrackLimits>
+<Score et="260.6">daniel scott#1680(9) lap=2 point=1 t=-1.000 et=260.521</Score>
+<Score et="260.6">daniel scott#1680(9) lap=2 point=2 t=-1.000 et=260.521</Score>
+<TrackLimits Driver="alejandro diaz#1477" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="260.7">No Further Action</TrackLimits>
+<Score et="261.6">Ilya Wolahi(15) lap=2 point=1 t=46.483 et=261.460</Score>
+<Score et="263.0">Mario Logarusic(10) lap=1 point=0 t=-1.000 et=262.900</Score>
+<Score et="264.3">Quentin FOURRIER(12) lap=2 point=0 t=187.707 et=264.240</Score>
+<Sector et="272.8">Mario Logarusic(10) reports new suspension damage</Sector>
+<Sector et="272.8">Mario Logarusic(10) reports new suspension damage</Sector>
+<Incident et="272.9">Mario Logarusic(10) reported contact (86.34) with Immovable</Incident>
+<Incident et="272.9">Mario Logarusic(10) reported contact (3014.20) with Immovable</Incident>
+<Incident et="273.0">Mario Logarusic(10) reported contact (24.15) with Wheel</Incident>
+<Incident et="273.0">Mario Logarusic(10) reported contact (1859.08) with Wheel</Incident>
+<Score et="273.8">Kacper Sidor(2) lap=2 point=2 t=81.882 et=273.748</Score>
+<Score et="274.1">James Di Rico(0) lap=2 point=2 t=89.798 et=274.060</Score>
+<Score et="274.3">Marco Negri(11) lap=2 point=0 t=128.022 et=274.160</Score>
+<TrackLimits Driver="Johan Rossouw" ID="4" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="274.4">No Further Action</TrackLimits>
+<Score et="275.5">Vide Wennman(24) lap=2 point=2 t=79.450 et=275.400</Score>
+<Score et="276.6">Daniel Rokka(19) lap=2 point=1 t=48.125 et=276.400</Score>
+<Score et="276.9">Tiago Cochard(3) lap=2 point=2 t=79.521 et=276.800</Score>
+<Incident et="278.6">Jose Bravo#7956(5) reported contact (1613.22) with Immovable</Incident>
+<Score et="279.9">Bastian Spiegelberg(21) lap=2 point=2 t=84.051 et=279.820</Score>
+<Score et="280.9">Mario Logarusic(10) lap=1 point=1 t=-1.000 et=280.799</Score>
+<Score et="280.9">Mario Logarusic(10) lap=1 point=2 t=-1.000 et=280.799</Score>
+<Score et="282.4">mattia gambino(1) lap=2 point=2 t=80.494 et=282.320</Score>
+<TrackLimits Driver="Jose Bravo#7956" ID="5" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="282.6">No Further Action</TrackLimits>
+<Score et="283.5">Gabriel Felix(20) lap=2 point=2 t=80.969 et=283.480</Score>
+<Penalty et="285.6">daniel scott#1680 received Stop/Go penalty, 10s, 0laps for &quot;Speeding In Pitlane&quot;. Result: penalties=1, 1st=Stop/Go,10s</Penalty>
+<Score et="286.4">JULIEN GIBERT(18) lap=2 point=2 t=82.454 et=286.280</Score>
+<Score et="289.3">Nicolas Charras(22) lap=2 point=2 t=81.661 et=289.220</Score>
+<Score et="289.9">Andrea Postal(13) lap=2 point=2 t=82.435 et=289.820</Score>
+<TrackLimits Driver="alejandro diaz#1477" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="291.3">No Further Action</TrackLimits>
+<Score et="292.2">Jose Bravo#7956(5) lap=2 point=2 t=122.932 et=292.120</Score>
+<TrackLimits Driver="Tiago Cochard" ID="3" Lap="2" WarningPoints="0.25" CurrentPoints="0.25" Resolution="3" et="292.4">Invalid Lap Cut Track</TrackLimits>
+<Score et="292.6">Clover Nyan(14) lap=3 point=0 t=131.335 et=292.500</Score>
+<TrackLimits Driver="James Di Rico" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="293.1">No Further Action</TrackLimits>
+<TrackLimits Driver="alejandro diaz#1477" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="293.6">No Further Action</TrackLimits>
+<Score et="294.3">Romain BORTOT(16) lap=2 point=2 t=81.200 et=294.260</Score>
+<TrackLimits Driver="daniel scott#1680" ID="9" Lap="2" WarningPoints="4.25" CurrentPoints="4.25" Resolution="3" et="294.4">Invalid Lap Cut Track</TrackLimits>
+<Sector Driver="Ilya Wolahi" ID="15" Sector="2" Class="GTE" et="294.4">Ilya Wolahi(15) set new best for sector 2</Sector>
+<Score et="294.5">Ilya Wolahi(15) lap=2 point=2 t=79.381 et=294.360</Score>
+<Score et="294.8">alejandro diaz#1477(7) lap=2 point=1 t=46.910 et=294.680</Score>
+<Incident et="297.7">daniel scott#1680(9) reported contact (7527.54) with Immovable</Incident>
+<Sector et="297.8">daniel scott#1680(9) reports new suspension damage</Sector>
+<Incident et="299.8">daniel scott#1680(9) reported contact (3394.19) with Immovable</Incident>
+<TrackLimits Driver="Marco Negri" ID="11" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="303.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Nicolas Charras" ID="22" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="303.4">No Further Action</TrackLimits>
+<Score et="304.6">Johan Rossouw(4) lap=2 point=1 t=53.769 et=304.380</Score>
+<TrackLimits Driver="Romain BORTOT" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0.25" Resolution="5" et="306.1">No Further Action</TrackLimits>
+<TrackLimits Driver="daniel scott#1680" ID="9" Lap="2" WarningPoints="0" CurrentPoints="4.25" Resolution="5" et="306.3">No Further Action</TrackLimits>
+<Score et="306.8">daniel scott#1680(9) lap=3 point=0 t=-1.000 et=306.708</Score>
+<Score et="306.8">daniel scott#1680(9) lap=3 point=1 t=-1.000 et=306.708</Score>
+<Score et="306.8">daniel scott#1680(9) lap=3 point=2 t=-1.000 et=306.708</Score>
+<TrackLimits Driver="Jose Bravo#7956" ID="5" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="309.0">No Further Action</TrackLimits>
+<Score et="310.5">Daniel Rokka(19) lap=2 point=2 t=82.119 et=310.400</Score>
+<Incident et="311.3">Tiago Cochard(3) reported contact (719.74) with Immovable</Incident>
+<Score et="313.0">Quentin FOURRIER(12) lap=2 point=1 t=48.698 et=312.940</Score>
+<TrackLimits Driver="Tiago Cochard" ID="3" Lap="2" WarningPoints="0" CurrentPoints="0.25" Resolution="5" et="313.2">No Further Action</TrackLimits>
+<Incident et="317.4">mattia gambino(1) reported contact (110.69) with Wing</Incident>
+<Incident et="317.5">mattia gambino(1) reported contact (70.63) with Wheel</Incident>
+<Sector et="317.5">mattia gambino(1) reports new suspension damage</Sector>
+<Sector et="317.5">mattia gambino(1) reports new suspension damage</Sector>
+<Incident et="317.5">mattia gambino(1) reported contact (662.16) with Immovable</Incident>
+<Score et="318.8">Kacper Sidor(2) lap=3 point=0 t=126.907 et=318.773</Score>
+<Score et="319.8">Vide Wennman(24) lap=3 point=0 t=123.771 et=319.720</Score>
+<Score et="321.2">James Di Rico(0) lap=3 point=0 t=136.809 et=321.080</Score>
+<Score et="321.3">Tiago Cochard(3) lap=3 point=0 t=-1.000 et=321.280</Score>
+<Score et="323.0">Marco Negri(11) lap=2 point=1 t=48.771 et=322.920</Score>
+<Score et="326.4">Bastian Spiegelberg(21) lap=3 point=0 t=130.589 et=326.360</Score>
+<Score et="328.0">alejandro diaz#1477(7) lap=2 point=2 t=80.210 et=327.980</Score>
+<Score et="328.6">Tiago Cochard(3) lap=3 point=1 t=-1.000 et=328.488</Score>
+<Score et="328.6">Tiago Cochard(3) lap=3 point=2 t=-1.000 et=328.488</Score>
+<Score et="329.4">Gabriel Felix(20) lap=3 point=0 t=126.852 et=329.360</Score>
+<TrackLimits Driver="mattia gambino" ID="1" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="329.7">No Further Action</TrackLimits>
+<Score et="330.9">mattia gambino(1) lap=3 point=0 t=-1.000 et=330.851</Score>
+<Score et="330.9">mattia gambino(1) lap=3 point=1 t=-1.000 et=330.851</Score>
+<Score et="330.9">mattia gambino(1) lap=3 point=2 t=-1.000 et=330.851</Score>
+<Score et="332.1">JULIEN GIBERT(18) lap=3 point=0 t=128.131 et=331.960</Score>
+<TrackLimits Driver="Vide Wennman" ID="24" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="333.1">No Further Action</TrackLimits>
+<Score et="334.8">Nicolas Charras(22) lap=3 point=0 t=127.145 et=334.700</Score>
+<TrackLimits Driver="James Di Rico" ID="0" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="335.4">No Further Action</TrackLimits>
+<Score et="335.4">Andrea Postal(13) lap=3 point=0 t=127.958 et=335.340</Score>
+<Score et="337.5">Johan Rossouw(4) lap=2 point=2 t=86.704 et=337.320</Score>
+<Sector Driver="Ilya Wolahi" ID="15" Sector="3" Class="GTE" et="338.2">Ilya Wolahi(15) set new best for sector 3</Sector>
+<Score et="338.2">Ilya Wolahi(15) lap=3 point=0 t=123.180 et=338.160</Score>
+<Score et="339.4">Romain BORTOT(16) lap=3 point=0 t=126.151 et=339.220</Score>
+<TrackLimits Driver="Bastian Spiegelberg" ID="21" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="339.7">No Further Action</TrackLimits>
+<Score et="339.8">Clover Nyan(14) lap=3 point=1 t=47.237 et=339.740</Score>
+<Score et="345.4">Ilya Wolahi(15) lap=3 point=1 t=-1.000 et=344.949</Score>
+<Score et="345.4">Ilya Wolahi(15) lap=3 point=2 t=-1.000 et=344.949</Score>
+<TrackLimits Driver="James Di Rico" ID="0" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="347.0">No Further Action</TrackLimits>
+<Score et="347.2">Quentin FOURRIER(12) lap=2 point=2 t=82.935 et=347.180</Score>
+<Score et="347.9">JULIEN GIBERT(18) lap=3 point=1 t=-1.000 et=347.756</Score>
+<Score et="347.9">JULIEN GIBERT(18) lap=3 point=2 t=-1.000 et=347.756</Score>
+<Incident et="348.3">Romain BORTOT(16) reported contact (131.79) with Immovable</Incident>
+<TrackLimits Driver="Romain BORTOT" ID="16" Lap="3" WarningPoints="0" CurrentPoints="0.25" Resolution="5" et="350.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Romain BORTOT" ID="16" Lap="3" WarningPoints="0" CurrentPoints="0.25" Resolution="5" et="354.5">No Further Action</TrackLimits>
+<Score et="356.7">Daniel Rokka(19) lap=3 point=0 t=128.248 et=356.520</Score>
+<Score et="356.8">Marco Negri(11) lap=2 point=2 t=82.578 et=356.740</Score>
+<TrackLimits Driver="Nicolas Charras" ID="22" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="357.9">No Further Action</TrackLimits>
+<Incident et="359.0">Romain BORTOT(16) reported contact (265.98) with Immovable</Incident>
+<Incident et="362.9">Romain BORTOT(16) reported contact (1875.00) with Immovable</Incident>
+<Score et="366.0">Kacper Sidor(2) lap=3 point=1 t=47.211 et=365.984</Score>
+<Score et="366.2">Vide Wennman(24) lap=3 point=1 t=46.438 et=366.160</Score>
+<Score et="369.0">Nicolas Charras(22) lap=3 point=1 t=-1.000 et=368.894</Score>
+<Score et="369.0">Nicolas Charras(22) lap=3 point=2 t=-1.000 et=368.894</Score>
+<TrackLimits Driver="Romain BORTOT" ID="16" Lap="3" WarningPoints="0" CurrentPoints="0.25" Resolution="5" et="369.6">No Further Action</TrackLimits>
+<TrackLimits Driver="James Di Rico" ID="0" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="370.5">No Further Action</TrackLimits>
+<Score et="371.8">James Di Rico(0) lap=3 point=1 t=50.691 et=371.760</Score>
+<Score et="372.2">alejandro diaz#1477(7) lap=3 point=0 t=124.298 et=372.060</Score>
+<Sector Driver="Clover Nyan" ID="14" Sector="2" Class="GTE" et="372.6">Clover Nyan(14) set new best for sector 2</Sector>
+<Score et="372.7">Clover Nyan(14) lap=3 point=2 t=80.109 et=372.600</Score>
+<TrackLimits Driver="Bastian Spiegelberg" ID="21" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="373.3">No Further Action</TrackLimits>
+<Score et="374.8">Bastian Spiegelberg(21) lap=3 point=1 t=48.298 et=374.660</Score>
+<Score et="376.9">Gabriel Felix(20) lap=3 point=1 t=47.522 et=376.880</Score>
+<Score et="381.5">Johan Rossouw(4) lap=3 point=0 t=130.722 et=381.340</Score>
+<TrackLimits Driver="Clover Nyan" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="386.8">No Further Action</TrackLimits>
+<TrackLimits Driver="James Di Rico" ID="0" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="390.3">No Further Action</TrackLimits>
+<Score et="390.7">alejandro diaz#1477(7) lap=3 point=1 t=-1.000 et=390.646</Score>
+<Score et="390.7">alejandro diaz#1477(7) lap=3 point=2 t=-1.000 et=390.646</Score>
+<Score et="393.5">Quentin FOURRIER(12) lap=3 point=0 t=129.146 et=393.400</Score>
+<Sector et="396.0">Marco Negri(11) reports new suspension damage</Sector>
+<Incident et="396.0">Marco Negri(11) reported contact (1586.56) with Immovable</Incident>
+<Sector et="396.1">Marco Negri(11) reports new suspension damage</Sector>
+<Score et="396.9">Johan Rossouw(4) lap=3 point=1 t=-1.000 et=396.745</Score>
+<Score et="396.9">Johan Rossouw(4) lap=3 point=2 t=-1.000 et=396.745</Score>
+<TrackLimits Driver="Marco Negri" ID="11" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="398.5">No Further Action</TrackLimits>
+<Score et="399.2">Vide Wennman(24) lap=3 point=2 t=79.366 et=399.100</Score>
+<Score et="399.3">Kacper Sidor(2) lap=3 point=2 t=80.477 et=399.250</Score>
+<Score et="403.1">Marco Negri(11) lap=3 point=0 t=128.839 et=403.000</Score>
+<TrackLimits Driver="James Di Rico" ID="0" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="403.2">No Further Action</TrackLimits>
+<Score et="404.2">Daniel Rokka(19) lap=3 point=1 t=47.599 et=404.120</Score>
+<Score et="406.6">Romain BORTOT(16) lap=3 point=1 t=67.282 et=406.500</Score>
+<Score et="408.6">Bastian Spiegelberg(21) lap=3 point=2 t=82.170 et=408.540</Score>
+<Score et="409.0">James Di Rico(0) lap=3 point=2 t=-1.000 et=408.940</Score>
+<Score et="410.0">Gabriel Felix(20) lap=3 point=2 t=80.643 et=410.000</Score>
+<Score et="418.8">Marco Negri(11) lap=3 point=1 t=-1.000 et=418.700</Score>
+<Score et="418.8">Marco Negri(11) lap=3 point=2 t=-1.000 et=418.700</Score>
+<TrackLimits Driver="Bastian Spiegelberg" ID="21" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="420.8">No Further Action</TrackLimits>
+<Score et="423.0">Clover Nyan(14) lap=4 point=0 t=130.398 et=422.900</Score>
+<Score et="424.4">Quentin FOURRIER(12) lap=3 point=1 t=-1.000 et=424.349</Score>
+<Score et="424.4">Quentin FOURRIER(12) lap=3 point=2 t=-1.000 et=424.349</Score>
+<Score et="438.9">Daniel Rokka(19) lap=3 point=2 t=82.270 et=438.800</Score>
+<Score et="441.9">Romain BORTOT(16) lap=3 point=2 t=102.642 et=441.860</Score>
+<Score et="444.0">Kacper Sidor(2) lap=4 point=0 t=125.218 et=443.991</Score>
+<Score et="444.1">Vide Wennman(24) lap=4 point=0 t=124.279 et=444.000</Score>
+<Score et="455.1">Bastian Spiegelberg(21) lap=4 point=0 t=128.680 et=455.040</Score>
+<TrackLimits Driver="Romain BORTOT" ID="16" Lap="3" WarningPoints="0" CurrentPoints="0.25" Resolution="5" et="456.8">No Further Action</TrackLimits>
+<Score et="457.8">Gabriel Felix(20) lap=4 point=0 t=128.381 et=457.740</Score>
+</Stream>
+<MostLapsCompleted>4</MostLapsCompleted>
+<Driver>
+<Name>Ilya Wolahi</Name>
+<Connected>1</Connected>
+<VehFile>83_AFCORSE7FBCECA5.VEH</VehFile>
+<UpgradeCode>00000200 00000000 00000000 00000000</UpgradeCode>
+<VehName>AF Corse #83:LM</VehName>
+<Category>WEC 2023, GTE, Ferrari 488 GTE EVO</Category>
+<CarType>Ferrari 488 GTE EVO</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>16</CarNumber>
+<TeamName>AF Corse #83</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>1</Position>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="16" et="--.---" topspeed="214.41" fuel="0.129" fuelUsed="0.871" twfl="0.992" twfr="0.996" twrl="0.992" twrr="0.992" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="3" et="90.9199" s1="46.4586" s2="32.9018" s3="44.7055" topspeed="249.54" fuel="0.098" fuelUsed="0.031" twfl="0.961" twfr="0.969" twrl="0.973" twrr="0.976" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">124.0658</Lap>
+<Lap num="3" p="1" et="214.9800" s1="46.4835" s2="32.8974" s3="43.7996" topspeed="250.90" fuel="0.063" fuelUsed="0.035" twfl="0.937" twfr="0.941" twrl="0.957" twrr="0.961" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">123.1805</Lap>
+<BestLapTime>123.1805</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Vide Wennman</Name>
+<Connected>1</Connected>
+<VehFile>21_AFCORSEFDF53F44.VEH</VehFile>
+<UpgradeCode>00000200 00000000 00000000 00000000</UpgradeCode>
+<VehName>AF Corse #21:LM</VehName>
+<Category>WEC 2023, GTE, Ferrari 488 GTE EVO</Category>
+<CarType>Ferrari 488 GTE EVO</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>25</CarNumber>
+<TeamName>AF Corse #21</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>2</Position>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="3" et="--.---" topspeed="214.41" fuel="0.129" fuelUsed="0.871" twfl="0.996" twfr="0.996" twrl="0.992" twrr="0.992" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="1" et="70.4199" s1="48.0165" s2="33.2794" s3="44.2309" topspeed="248.19" fuel="0.098" fuelUsed="0.031" twfl="0.976" twfr="0.980" twrl="0.976" twrr="0.976" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">125.5269</Lap>
+<Lap num="3" p="1" et="195.9600" s1="46.4912" s2="32.9586" s3="44.3215" topspeed="248.64" fuel="0.063" fuelUsed="0.035" twfl="0.961" twfr="0.965" twrl="0.957" twrr="0.961" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">123.7714</Lap>
+<Lap num="4" p="2" et="319.7200" s1="46.4379" s2="32.9276" s3="44.9135" topspeed="249.99" fuel="0.027" fuelUsed="0.035" twfl="0.914" twfr="0.902" twrl="0.941" twrr="0.945" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">124.2791</Lap>
+<BestLapTime>123.7714</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>mattia gambino</Name>
+<Connected>1</Connected>
+<VehFile>74_KESSELED952BC5.VEH</VehFile>
+<UpgradeCode>00000200 00000000 00000000 00000000</UpgradeCode>
+<VehName>Kessel Racing #74:LM</VehName>
+<Category>WEC 2023, GTE, Ferrari 488 GTE EVO</Category>
+<CarType>Ferrari 488 GTE EVO</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>2</CarNumber>
+<TeamName>Kessel Racing #74</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>3</Position>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="11" et="--.---" topspeed="214.86" fuel="0.133" fuelUsed="0.867" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="1" et="77.8799" s1="46.7899" s2="33.1389" s3="44.0146" topspeed="250.44" fuel="0.098" fuelUsed="0.035" twfl="0.976" twfr="0.953" twrl="0.980" twrr="0.980" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">123.9434</Lap>
+<Lap num="3" p="2" et="201.8201" s1="47.5430" s2="32.9514" topspeed="249.99" fuel="0.141" fuelUsed="-0.043" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<BestLapTime>123.9434</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Tiago Cochard</Name>
+<Connected>1</Connected>
+<VehFile>57_KESSELLC54EE96D.VEH</VehFile>
+<UpgradeCode>00000200 00000000 00000000 00000000</UpgradeCode>
+<VehName>Kessel Racing #57:LM</VehName>
+<Category>WEC 2023, GTE, Ferrari 488 GTE EVO</Category>
+<CarType>Ferrari 488 GTE EVO</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>4</CarNumber>
+<TeamName>Kessel Racing #57</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>4</Position>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="6" et="--.---" topspeed="213.51" fuel="0.075" fuelUsed="0.925" twfl="0.996" twfr="0.996" twrl="0.992" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="1" et="73.3000" s1="46.6714" s2="33.1456" s3="44.1540" topspeed="247.74" fuel="0.035" fuelUsed="0.039" twfl="0.973" twfr="0.973" twrl="0.973" twrr="0.976" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">123.9711</Lap>
+<Lap num="3" p="3" et="197.2800" s1="46.2889" s2="33.2324" topspeed="249.54" fuel="0.000" fuelUsed="0.035" twfl="0.949" twfr="0.953" twrl="0.953" twrr="0.957" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<BestLapTime>123.9711</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,ABS=2</ControlAndAids>
+</Driver>
+<Driver>
+<Name>alejandro diaz#1477</Name>
+<Connected>1</Connected>
+<VehFile>33_CORVETT80C98836.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Corvette Racing #33:EC</VehName>
+<Category>WEC 2023, GTE, Corvette C8.R GTE</Category>
+<CarType>Corvette C8.R GTE</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>8</CarNumber>
+<TeamName>Corvette Racing #33</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>5</Position>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="21" et="--.---" topspeed="202.25" fuel="0.192" fuelUsed="0.808" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="4" et="122.8401" s1="47.1929" s2="32.9628" s3="44.7587" topspeed="249.09" fuel="0.157" fuelUsed="0.035" twfl="0.965" twfr="0.855" twrl="0.976" twrr="0.980" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">124.9145</Lap>
+<Lap num="3" p="5" et="247.7600" s1="46.9105" s2="33.3000" s3="44.0879" topspeed="249.99" fuel="0.125" fuelUsed="0.031" twfl="0.890" twfr="0.808" twrl="0.957" twrr="0.957" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">124.2983</Lap>
+<BestLapTime>124.2983</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>57_KESSELLC54EE96D.VEH</VehFile>
+<UpgradeCode>00000200 00000000 00000000 00000000</UpgradeCode>
+<VehName>Kessel Racing #57:LM</VehName>
+<Category>WEC 2023, GTE, Ferrari 488 GTE EVO</Category>
+<CarType>Ferrari 488 GTE EVO</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>3</CarNumber>
+<TeamName>Kessel Racing #57</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>6</Position>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="1" et="--.---" topspeed="212.61" fuel="0.145" fuelUsed="0.006" twfl="0.992" twfr="0.996" twrl="0.992" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="1" et="63.6410" s1="47.7330" s2="33.3985" s3="47.0934" topspeed="248.41" fuel="0.110" fuelUsed="0.035" twfl="0.969" twfr="0.710" twrl="0.976" twrr="0.976" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">128.2249</Lap>
+<Lap num="3" p="7" et="191.8659" s1="48.1697" s2="33.7124" s3="45.0250" topspeed="250.44" fuel="0.078" fuelUsed="0.031" twfl="0.945" twfr="0.675" twrl="0.961" twrr="0.965" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">126.9071</Lap>
+<Lap num="4" p="6" et="318.7730" s1="47.2109" s2="33.2664" s3="44.7407" topspeed="249.22" fuel="0.043" fuelUsed="0.035" twfl="0.922" twfr="0.651" twrl="0.945" twrr="0.949" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">125.2180</Lap>
+<BestLapTime>125.2180</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Romain BORTOT</Name>
+<Connected>1</Connected>
+<VehFile>16_PROTON9F4BBEF5.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition #16:LM</VehName>
+<Category>WEC 2023, GTE, Porsche 911 RSR-19</Category>
+<CarType>Porsche 911 RSR-19</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>17</CarNumber>
+<TeamName>Proton Competition #16</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>7</Position>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="7" et="--.---" topspeed="213.06" fuel="0.251" fuelUsed="0.749" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="13" et="74.5000" s1="48.1668" s2="33.8546" topspeed="246.39" fuel="0.220" fuelUsed="0.031" twfl="0.953" twfr="0.953" twrl="0.816" twrr="0.847" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="3" p="6" et="213.0601" s1="47.1758" s2="34.0239" s3="44.9515" topspeed="245.04" fuel="0.188" fuelUsed="0.031" twfl="0.933" twfr="0.698" twrl="0.796" twrr="0.831" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">126.1512</Lap>
+<BestLapTime>126.1512</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Gabriel Felix</Name>
+<Connected>1</Connected>
+<VehFile>100_WALKEN1B80023E.VEH</VehFile>
+<UpgradeCode>00000200 00000000 00000000 00000000</UpgradeCode>
+<VehName>Walkenhorst Motorsport #100:LM</VehName>
+<Category>WEC 2023, GTE, Ferrari 488 GTE EVO</Category>
+<CarType>Ferrari 488 GTE EVO</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>21</CarNumber>
+<TeamName>Walkenhorst Motorsport #100</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>8</Position>
+<ClassPosition>8</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="8" et="--.---" topspeed="213.51" fuel="0.098" fuelUsed="0.902" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="4" et="75.9399" s1="47.7574" s2="33.4520" s3="45.3651" topspeed="248.19" fuel="0.063" fuelUsed="0.035" twfl="0.973" twfr="0.969" twrl="0.980" twrr="0.980" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">126.5745</Lap>
+<Lap num="3" p="6" et="202.5000" s1="47.5663" s2="33.4026" s3="45.8829" topspeed="248.19" fuel="0.031" fuelUsed="0.031" twfl="0.941" twfr="0.933" twrl="0.961" twrr="0.965" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">126.8518</Lap>
+<Lap num="4" p="8" et="329.3601" s1="47.5216" s2="33.1214" s3="47.7376" topspeed="248.19" fuel="0.000" fuelUsed="0.031" twfl="0.922" twfr="0.918" twrl="0.945" twrr="0.953" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">128.3806</Lap>
+<BestLapTime>126.5745</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Nicolas Charras</Name>
+<Connected>1</Connected>
+<VehFile>85_IRONDAM1563682E.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Dames #85:LM</VehName>
+<Category>WEC 2023, GTE, Porsche 911 RSR-19</Category>
+<CarType>Porsche 911 RSR-19</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>23</CarNumber>
+<TeamName>Iron Dames #85</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>9</Position>
+<ClassPosition>9</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="12" et="--.---" topspeed="208.55" fuel="0.541" fuelUsed="0.459" twfl="0.996" twfr="0.996" twrl="0.996" twrr="1.000" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="6" et="78.9199" s1="48.6545" s2="34.0704" s3="45.9152" topspeed="245.49" fuel="0.510" fuelUsed="0.031" twfl="0.973" twfr="0.961" twrl="0.984" twrr="0.984" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">128.6401</Lap>
+<Lap num="3" p="8" et="207.5601" s1="47.7920" s2="33.8692" s3="45.4837" topspeed="246.84" fuel="0.475" fuelUsed="0.035" twfl="0.949" twfr="0.847" twrl="0.969" twrr="0.969" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">127.1449</Lap>
+<BestLapTime>127.1449</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Andrea Postal</Name>
+<Connected>1</Connected>
+<VehFile>21_AFCORSEFDF53F44.VEH</VehFile>
+<UpgradeCode>00000200 00000000 00000000 00000000</UpgradeCode>
+<VehName>AF Corse #21:LM</VehName>
+<Category>WEC 2023, GTE, Ferrari 488 GTE EVO</Category>
+<CarType>Ferrari 488 GTE EVO</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>14</CarNumber>
+<TeamName>AF Corse #21</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>10</Position>
+<ClassPosition>10</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="9" et="--.---" topspeed="203.60" fuel="0.482" fuelUsed="0.518" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="7" et="75.9600" s1="49.2191" s2="34.5717" s3="47.6314" topspeed="246.39" fuel="0.451" fuelUsed="0.031" twfl="0.976" twfr="0.980" twrl="0.980" twrr="0.984" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">131.4221</Lap>
+<Lap num="3" p="9" et="207.3799" s1="48.1820" s2="34.2533" s3="45.5231" topspeed="247.29" fuel="0.416" fuelUsed="0.035" twfl="0.961" twfr="0.965" twrl="0.969" twrr="0.973" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">127.9584</Lap>
+<BestLapTime>127.9584</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Marco Negri</Name>
+<Connected>1</Connected>
+<VehFile>98_NORTHWE595AFE33.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Northwest AMR #98:PL</VehName>
+<Category>WEC 2023, GTE, Aston Martin Vantage AMR</Category>
+<CarType>Aston Martin Vantage AMR</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>12</CarNumber>
+<TeamName>Northwest AMR #98</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>11</Position>
+<ClassPosition>11</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="22" et="--.---" topspeed="217.11" fuel="0.102" fuelUsed="0.898" twfl="0.992" twfr="0.996" twrl="0.992" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="7" et="146.1399" s1="48.5122" s2="34.3064" s3="45.2034" topspeed="249.99" fuel="0.067" fuelUsed="0.035" twfl="0.976" twfr="0.976" twrl="0.980" twrr="0.980" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">128.0220</Lap>
+<Lap num="3" p="11" et="274.1599" s1="48.7710" s2="33.8067" s3="46.2613" topspeed="249.99" fuel="0.035" fuelUsed="0.031" twfl="0.961" twfr="0.957" twrl="0.965" twrr="0.969" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">128.8390</Lap>
+<BestLapTime>128.0220</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Steering=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>JULIEN GIBERT</Name>
+<Connected>1</Connected>
+<VehFile>55_GMB2DFFBF6F.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>GMB Motorsport #55:LM</VehName>
+<Category>WEC 2023, GTE, Aston Martin Vantage AMR</Category>
+<CarType>Aston Martin Vantage AMR</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>19</CarNumber>
+<TeamName>GMB Motorsport #55</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>12</Position>
+<ClassPosition>12</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="5" et="--.---" topspeed="212.16" fuel="0.992" fuelUsed="0.008" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="6" et="73.2800" s1="49.0138" s2="34.6544" s3="46.8831" topspeed="245.04" fuel="0.961" fuelUsed="0.031" twfl="0.976" twfr="0.980" twrl="0.980" twrr="0.980" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">130.5513</Lap>
+<Lap num="3" p="9" et="203.8201" s1="48.5056" s2="33.9485" s3="45.6766" topspeed="247.29" fuel="0.925" fuelUsed="0.035" twfl="0.961" twfr="0.780" twrl="0.961" twrr="0.961" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">128.1308</Lap>
+<BestLapTime>128.1308</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Daniel Rokka</Name>
+<Connected>1</Connected>
+<VehFile>777_DSTATI5BFA7EF3.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>D&apos;station Racing #777:LM</VehName>
+<Category>WEC 2023, GTE, Aston Martin Vantage AMR</Category>
+<CarType>Aston Martin Vantage AMR</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>20</CarNumber>
+<TeamName>D&apos;station Racing #777</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>13</Position>
+<ClassPosition>13</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="18" et="--.---" topspeed="212.61" fuel="0.176" fuelUsed="0.824" twfl="0.996" twfr="0.996" twrl="0.988" twrr="0.992" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="10" et="95.1799" s1="49.7600" s2="34.4279" s3="48.9186" topspeed="249.09" fuel="0.141" fuelUsed="0.035" twfl="0.929" twfr="0.922" twrl="0.898" twrr="0.875" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">133.1065</Lap>
+<Lap num="3" p="13" et="228.2800" s1="48.1249" s2="33.9939" s3="46.1295" topspeed="249.54" fuel="0.106" fuelUsed="0.035" twfl="0.914" twfr="0.906" twrl="0.882" twrr="0.863" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">128.2484</Lap>
+<BestLapTime>128.2484</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,ABS=2,AutoShift=3,Clutch,AutoLift,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Bastian Spiegelberg</Name>
+<Connected>1</Connected>
+<VehFile>33_CORVETT9BB51D89.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Corvette Racing #33:LM</VehName>
+<Category>WEC 2023, GTE, Corvette C8.R GTE</Category>
+<CarType>Corvette C8.R GTE</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>22</CarNumber>
+<TeamName>Corvette Racing #33</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>14</Position>
+<ClassPosition>14</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="14" et="--.---" topspeed="205.85" fuel="0.365" fuelUsed="0.635" twfl="0.984" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="5" et="80.4399" topspeed="236.03" fuel="0.365" fuelUsed="0.000" twfl="0.965" twfr="0.976" twrl="0.984" twrr="0.984" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="3" p="11" et="195.7800" s1="49.8072" s2="34.2440" s3="46.5381" topspeed="245.94" fuel="0.333" fuelUsed="0.031" twfl="0.941" twfr="0.953" twrl="0.969" twrr="0.969" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">130.5893</Lap>
+<Lap num="4" p="14" et="326.3601" s1="48.2980" s2="33.8722" s3="46.5096" topspeed="244.14" fuel="0.306" fuelUsed="0.027" twfl="0.906" twfr="0.910" twrl="0.953" twrr="0.953" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">128.6798</Lap>
+<BestLapTime>128.6798</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Quentin FOURRIER</Name>
+<Connected>1</Connected>
+<VehFile>911_PROTON8153440A.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition #911:LM</VehName>
+<Category>WEC 2023, GTE, Porsche 911 RSR-19</Category>
+<CarType>Porsche 911 RSR-19</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>13</CarNumber>
+<TeamName>Proton Competition #911</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>15</Position>
+<ClassPosition>15</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="10" et="--.---" topspeed="213.96" fuel="0.173" fuelUsed="0.827" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="16" et="76.5400" s1="48.4192" s2="69.5019" s3="69.7858" topspeed="244.59" fuel="0.137" fuelUsed="0.035" twfl="0.937" twfr="0.953" twrl="0.902" twrr="0.910" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">187.7068</Lap>
+<Lap num="3" p="14" et="264.2400" s1="48.6982" s2="34.2369" s3="46.2108" topspeed="246.39" fuel="0.106" fuelUsed="0.031" twfl="0.922" twfr="0.890" twrl="0.882" twrr="0.890" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">129.1459</Lap>
+<BestLapTime>129.1459</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Clover Nyan</Name>
+<Connected>1</Connected>
+<VehFile>66_JMW36916B99.VEH</VehFile>
+<UpgradeCode>00000200 00000000 00000000 00000000</UpgradeCode>
+<VehName>JMW Motorsport #66:LM</VehName>
+<Category>WEC 2023, GTE, Ferrari 488 GTE EVO</Category>
+<CarType>Ferrari 488 GTE EVO</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>15</CarNumber>
+<TeamName>JMW Motorsport #66</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>16</Position>
+<ClassPosition>16</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="4" et="--.---" topspeed="209.00" fuel="0.992" fuelUsed="0.008" twfl="0.992" twfr="0.996" twrl="0.992" twrr="0.992" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="1" et="73.0801" topspeed="212.16" fuel="0.992" fuelUsed="0.000" twfl="0.984" twfr="0.992" twrl="0.984" twrr="0.988" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="3" p="11" et="161.1599" s1="46.8949" s2="33.2309" s3="51.2088" topspeed="245.94" fuel="0.957" fuelUsed="0.035" twfl="0.914" twfr="0.929" twrl="0.906" twrr="0.945" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">131.3346</Lap>
+<Lap num="4" p="15" et="292.5000" s1="47.2370" s2="32.8719" s3="50.2888" topspeed="247.74" fuel="0.925" fuelUsed="0.031" twfl="0.855" twfr="0.910" twrl="0.812" twrr="0.886" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">130.3977</Lap>
+<BestLapTime>130.3977</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Johan Rossouw</Name>
+<Connected>1</Connected>
+<VehFile>21_AFCORSE40ECD71F.VEH</VehFile>
+<UpgradeCode>00000200 00000000 00000000 00000000</UpgradeCode>
+<VehName>AF Corse #21:BR</VehName>
+<Category>WEC 2023, GTE, Ferrari 488 GTE EVO</Category>
+<CarType>Ferrari 488 GTE EVO</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>5</CarNumber>
+<TeamName>AF Corse #21</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>17</Position>
+<ClassPosition>17</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="20" et="--.---" topspeed="213.06" fuel="0.145" fuelUsed="0.855" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="11" et="118.7000" s1="53.9062" s2="33.2577" s3="44.7438" topspeed="247.29" fuel="0.110" fuelUsed="0.035" twfl="0.976" twfr="0.969" twrl="0.965" twrr="0.976" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">131.9077</Lap>
+<Lap num="3" p="15" et="250.6001" s1="53.7685" s2="32.9352" s3="44.0185" topspeed="248.19" fuel="0.075" fuelUsed="0.035" twfl="0.937" twfr="0.949" twrl="0.945" twrr="0.898" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">130.7222</Lap>
+<BestLapTime>130.7222</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Vincent S</Name>
+<Connected>1</Connected>
+<VehFile>25_ORTLMA14S6SD.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>ORT by TF #25:LM</VehName>
+<Category>WEC 2023, GTE, Aston Martin Vantage AMR</Category>
+<CarType>Aston Martin Vantage AMR</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>7</CarNumber>
+<TeamName>ORT by TF #25</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>18</Position>
+<ClassPosition>18</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="15" et="--.---" topspeed="210.81" fuel="0.361" fuelUsed="0.639" twfl="0.980" twfr="0.996" twrl="0.976" twrr="0.992" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="10" et="83.5801" s1="49.3466" s2="38.0476" s3="47.8210" topspeed="247.29" fuel="0.329" fuelUsed="0.031" twfl="0.831" twfr="0.918" twrl="0.941" twrr="0.969" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">135.2152</Lap>
+<BestLapTime>135.2152</BestLapTime>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>James Di Rico</Name>
+<Connected>1</Connected>
+<VehFile>57_KESSELLC54EE96D.VEH</VehFile>
+<UpgradeCode>00000200 00000000 00000000 00000000</UpgradeCode>
+<VehName>Kessel Racing #57:LM</VehName>
+<Category>WEC 2023, GTE, Ferrari 488 GTE EVO</Category>
+<CarType>Ferrari 488 GTE EVO</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>1</CarNumber>
+<TeamName>Kessel Racing #57</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>19</Position>
+<ClassPosition>19</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="19" et="--.---" topspeed="207.65" fuel="0.133" fuelUsed="0.867" twfl="0.992" twfr="0.996" twrl="0.992" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="3" et="99.9600" topspeed="236.48" fuel="0.133" fuelUsed="0.000" twfl="0.980" twfr="0.976" twrl="0.969" twrr="0.733" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="3" p="16" et="184.2600" topspeed="243.24" fuel="0.102" fuelUsed="0.031" twfl="0.922" twfr="0.835" twrl="0.941" twrr="0.714" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">136.8085</Lap>
+<BestLapTime>136.8085</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>daniel scott#1680</Name>
+<Connected>1</Connected>
+<VehFile>33_CORVETT9BB51D89.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Corvette Racing #33:LM</VehName>
+<Category>WEC 2023, GTE, Corvette C8.R GTE</Category>
+<CarType>Corvette C8.R GTE</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>10</CarNumber>
+<TeamName>Corvette Racing #33</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>20</Position>
+<ClassPosition>20</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="17" et="--.---" topspeed="204.95" fuel="0.992" fuelUsed="0.008" twfl="0.992" twfr="0.996" twrl="0.992" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="12" et="95.0601" s1="50.3030" s2="39.9763" s3="48.3223" topspeed="238.28" fuel="0.961" fuelUsed="0.031" twfl="0.969" twfr="0.973" twrl="0.973" twrr="0.976" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">138.6017</Lap>
+<Lap num="3" p="16" et="233.6599" topspeed="225.67" fuel="1.000" fuelUsed="-0.039" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<BestLapTime>138.6017</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>jose Zurita</Name>
+<Connected>1</Connected>
+<VehFile>60_IRONLYNB5413BF4.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx #60:LM</VehName>
+<Category>WEC 2023, GTE, Porsche 911 RSR-19</Category>
+<CarType>Porsche 911 RSR-19</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>9</CarNumber>
+<TeamName>Iron Lynx #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>21</Position>
+<ClassPosition>21</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="13" et="--.---" topspeed="207.20" fuel="0.992" fuelUsed="0.008" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="11" et="80.0601" s1="48.2321" s2="37.9728" s3="53.3886" topspeed="244.59" fuel="0.957" fuelUsed="0.035" twfl="0.973" twfr="0.973" twrl="0.973" twrr="0.980" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">139.5935</Lap>
+<BestLapTime>139.5935</BestLapTime>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,ABS=2,Clutch,Opposite,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Jose Bravo#7956</Name>
+<Connected>1</Connected>
+<VehFile>25_ORTLMA14S6SD.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>ORT by TF #25:LM</VehName>
+<Category>WEC 2023, GTE, Aston Martin Vantage AMR</Category>
+<CarType>Aston Martin Vantage AMR</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>6</CarNumber>
+<TeamName>ORT by TF #25</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>22</Position>
+<ClassPosition>22</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="2" et="--.---" topspeed="205.40" fuel="0.369" fuelUsed="0.631" twfl="0.992" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="2" et="68.7000" topspeed="234.68" fuel="0.369" fuelUsed="0.000" twfl="0.980" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Mario Logarusic</Name>
+<Connected>1</Connected>
+<VehFile>56_REXY8A686597.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Project 1 - AO #56:LM</VehName>
+<Category>WEC 2023, GTE, Porsche 911 RSR-19</Category>
+<CarType>Porsche 911 RSR-19</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>11</CarNumber>
+<TeamName>Project 1 - AO #56</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>23</Position>
+<ClassPosition>23</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Lap num="1" p="23" et="--.---" topspeed="206.30" fuel="0.992" fuelUsed="0.008" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,ABS=2,AutoShift=3,Clutch,AutoLift,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Konstantin Scheppan</Name>
+<Connected>1</Connected>
+<VehFile>57_KESSELLC54EE96D.VEH</VehFile>
+<UpgradeCode>00000200 00000000 00000000 00000000</UpgradeCode>
+<VehName>Kessel Racing #57:LM</VehName>
+<Category>WEC 2023, GTE, Ferrari 488 GTE EVO</Category>
+<CarType>Ferrari 488 GTE EVO</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>18</CarNumber>
+<TeamName>Kessel Racing #57</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>24</Position>
+<ClassPosition>24</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>r t#3713</Name>
+<Connected>1</Connected>
+<VehFile>25_ORTLMA14S6SD.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>ORT by TF #25:LM</VehName>
+<Category>WEC 2023, GTE, Aston Martin Vantage AMR</Category>
+<CarType>Aston Martin Vantage AMR</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>24</CarNumber>
+<TeamName>ORT by TF #25</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>25</Position>
+<ClassPosition>25</ClassPosition>
+<LapRankIncludingDiscos>26</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+</Qualify>
+</RaceResults>
+</rFactorXML>

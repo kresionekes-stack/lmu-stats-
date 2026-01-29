@@ -1,0 +1,869 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Race Weekend</Setting>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1765741212</DateTime>
+<TimeString>2025/12/14 20:40:12</TimeString>
+<TrackVenue>Autodromo Nazionale Monza</TrackVenue>
+<TrackCourse>Monza Curva Grande Circuit</TrackCourse>
+<TrackEvent>Monza Curva Grande Circuit</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\Monza_2023\1.21\layoutGrande.mas</TrackData>
+<TrackLength>5745.1</TrackLength>
+<GameVersion>1.2000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>15</RaceTime>
+<MechFailRate>1</MechFailRate>
+<DamageMult>50</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>McLaren_720S_LMGT3_Evo,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>11</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Qualify>
+<DateTime>1765741591</DateTime>
+<TimeString>2025/12/14 20:46:31</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>10</Minutes>
+<Stream>
+<Score et="62.9">Kacper Sidor(0) lap=0 point=1 t=-1.000 et=62.940</Score>
+<TrackLimits Driver="Kacper Sidor" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="68.7">No Further Action</TrackLimits>
+<Score et="70.2">Lin Hodenius(9) lap=0 point=1 t=-1.000 et=70.206</Score>
+<TrackLimits Driver="Kacper Sidor" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="81.8">No Further Action</TrackLimits>
+<Score et="83.8">Ian James(3) lap=0 point=1 t=-1.000 et=83.809</Score>
+<Score et="93.5">François Heriau(2) lap=0 point=1 t=-1.000 et=93.509</Score>
+<Score et="98.2">José María López(14) lap=0 point=1 t=-1.000 et=98.149</Score>
+<Score et="101.9">Kacper Sidor(0) lap=0 point=2 t=-1.000 et=101.904</Score>
+<Score et="102.9">Sean Gelael(17) lap=0 point=1 t=-1.000 et=102.895</Score>
+<Score et="103.5">Finn Gehrsitz(11) lap=0 point=1 t=-1.000 et=103.518</Score>
+<Score et="105.6">Francesco Castellacci(7) lap=0 point=1 t=-1.000 et=105.546</Score>
+<Score et="108.2">Timur Boguslavskiy(4) lap=0 point=1 t=-1.000 et=108.200</Score>
+<Score et="109.0">Lin Hodenius(9) lap=0 point=2 t=-1.000 et=108.943</Score>
+<Score et="115.3">Stefano Gattuso(15) lap=0 point=1 t=-1.000 et=115.290</Score>
+<Score et="120.9">Rui Andrade(12) lap=0 point=1 t=-1.000 et=120.859</Score>
+<Score et="122.9">Ian James(3) lap=0 point=2 t=-1.000 et=122.914</Score>
+<Score et="133.0">François Heriau(2) lap=0 point=2 t=-1.000 et=132.957</Score>
+<Score et="137.0">José María López(14) lap=0 point=2 t=-1.000 et=136.998</Score>
+<Score et="137.9">Ahmad Al Harthy(6) lap=0 point=1 t=-1.000 et=137.853</Score>
+<Score et="139.4">Kacper Sidor(0) lap=1 point=0 t=-1.000 et=139.395</Score>
+<Score et="142.1">Sean Gelael(17) lap=0 point=2 t=-1.000 et=142.129</Score>
+<Score et="142.6">Finn Gehrsitz(11) lap=0 point=2 t=-1.000 et=142.592</Score>
+<Score et="145.0">Francesco Castellacci(7) lap=0 point=2 t=-1.000 et=144.954</Score>
+<Score et="145.3">Matteo Cairoli(8) lap=0 point=1 t=-1.000 et=145.285</Score>
+<Score et="146.7">Lin Hodenius(9) lap=1 point=0 t=-1.000 et=146.683</Score>
+<Score et="147.1">Timur Boguslavskiy(4) lap=0 point=2 t=-1.000 et=147.094</Score>
+<Score et="153.2">Rahel Frey(13) lap=0 point=1 t=-1.000 et=153.171</Score>
+<Score et="154.9">Stefano Gattuso(15) lap=0 point=2 t=-1.000 et=154.921</Score>
+<Score et="156.6">Jonny Edgar(5) lap=0 point=1 t=-1.000 et=156.594</Score>
+<Score et="159.8">Rui Andrade(12) lap=0 point=2 t=-1.000 et=159.830</Score>
+<Score et="160.9">Ian James(3) lap=1 point=0 t=-1.000 et=160.872</Score>
+<Score et="166.2">Kacper Sidor(0) lap=1 point=1 t=26.814 et=166.209</Score>
+<Sector Driver="Kacper Sidor" ID="0" Sector="1" Class="GT3" et="166.2">Kacper Sidor(0) set new best for sector 1</Sector>
+<Score et="171.3">François Heriau(2) lap=1 point=0 t=-1.000 et=171.247</Score>
+<Score et="173.6">Lin Hodenius(9) lap=1 point=1 t=26.878 et=173.561</Score>
+<Score et="174.9">Eduardo Barrichello(1) lap=0 point=1 t=-1.000 et=174.851</Score>
+<Score et="174.9">José María López(14) lap=1 point=0 t=-1.000 et=174.915</Score>
+<Score et="175.8">Bernardo Sousa(10) lap=0 point=1 t=-1.000 et=175.837</Score>
+<Score et="176.4">Ahmad Al Harthy(6) lap=0 point=2 t=-1.000 et=176.439</Score>
+<Score et="180.3">Sean Gelael(17) lap=1 point=0 t=-1.000 et=180.317</Score>
+<Score et="180.7">Finn Gehrsitz(11) lap=1 point=0 t=-1.000 et=180.657</Score>
+<Score et="183.2">Francesco Castellacci(7) lap=1 point=0 t=-1.000 et=183.206</Score>
+<Score et="183.9">Matteo Cairoli(8) lap=0 point=2 t=-1.000 et=183.871</Score>
+<Score et="185.0">Timur Boguslavskiy(4) lap=1 point=0 t=-1.000 et=185.004</Score>
+<Score et="187.8">Ian James(3) lap=1 point=1 t=26.949 et=187.821</Score>
+<Score et="192.0">Rahel Frey(13) lap=0 point=2 t=-1.000 et=191.996</Score>
+<Score et="193.4">Stefano Gattuso(15) lap=1 point=0 t=-1.000 et=193.415</Score>
+<Score et="195.7">Jonny Edgar(5) lap=0 point=2 t=-1.000 et=195.658</Score>
+<Score et="197.8">Rui Andrade(12) lap=1 point=0 t=-1.000 et=197.823</Score>
+<Score et="198.0">François Heriau(2) lap=1 point=1 t=26.775 et=198.023</Score>
+<Sector Driver="François Heriau" ID="2" Sector="1" Class="GT3" et="198.0">François Heriau(2) set new best for sector 1</Sector>
+<Score et="198.5">Ryan Hardwick(16) lap=0 point=1 t=-1.000 et=198.456</Score>
+<Score et="202.3">José María López(14) lap=1 point=1 t=27.348 et=202.263</Score>
+<Score et="206.0">Kacper Sidor(0) lap=1 point=2 t=66.607 et=206.002</Score>
+<Sector Driver="Kacper Sidor" ID="0" Sector="2" Class="GT3" et="206.0">Kacper Sidor(0) set new best for sector 2</Sector>
+<Score et="207.3">Sean Gelael(17) lap=1 point=1 t=26.952 et=207.269</Score>
+<Score et="208.0">Finn Gehrsitz(11) lap=1 point=1 t=27.358 et=208.015</Score>
+<Score et="210.0">Francesco Castellacci(7) lap=1 point=1 t=26.779 et=209.986</Score>
+<Score et="212.2">Timur Boguslavskiy(4) lap=1 point=1 t=27.146 et=212.150</Score>
+<Score et="212.3">Lin Hodenius(9) lap=1 point=2 t=65.636 et=212.318</Score>
+<Sector Driver="Lin Hodenius" ID="9" Sector="2" Class="GT3" et="212.3">Lin Hodenius(9) set new best for sector 2</Sector>
+<Score et="213.9">Eduardo Barrichello(1) lap=0 point=2 t=-1.000 et=213.905</Score>
+<Score et="214.1">Ahmad Al Harthy(6) lap=1 point=0 t=-1.000 et=214.127</Score>
+<Score et="215.7">Bernardo Sousa(10) lap=0 point=2 t=-1.000 et=215.706</Score>
+<Score et="220.4">Stefano Gattuso(15) lap=1 point=1 t=27.014 et=220.429</Score>
+<Score et="221.4">Matteo Cairoli(8) lap=1 point=0 t=-1.000 et=221.394</Score>
+<Score et="225.3">Rui Andrade(12) lap=1 point=1 t=27.421 et=225.243</Score>
+<Score et="226.9">Ian James(3) lap=1 point=2 t=66.050 et=226.922</Score>
+<Score et="229.8">Rahel Frey(13) lap=1 point=0 t=-1.000 et=229.823</Score>
+<Score et="233.8">Jonny Edgar(5) lap=1 point=0 t=-1.000 et=233.751</Score>
+<Score et="237.4">Ryan Hardwick(16) lap=0 point=2 t=-1.000 et=237.373</Score>
+<Score et="237.5">François Heriau(2) lap=1 point=2 t=66.219 et=237.467</Score>
+<Score et="241.1">José María López(14) lap=1 point=2 t=66.174 et=241.088</Score>
+<Score et="241.3">Ahmad Al Harthy(6) lap=1 point=1 t=27.144 et=241.271</Score>
+<Score et="243.8">Kacper Sidor(0) lap=2 point=0 t=104.389 et=243.784</Score>
+<Sector Driver="Kacper Sidor" ID="0" Sector="3" Class="GT3" et="243.8">Kacper Sidor(0) set new best for sector 3</Sector>
+<Score et="246.6">Sean Gelael(17) lap=1 point=2 t=66.251 et=246.568</Score>
+<Score et="247.0">Finn Gehrsitz(11) lap=1 point=2 t=66.362 et=247.019</Score>
+<Score et="248.3">Matteo Cairoli(8) lap=1 point=1 t=26.871 et=248.265</Score>
+<Score et="249.4">Francesco Castellacci(7) lap=1 point=2 t=66.181 et=249.387</Score>
+<Score et="250.1">Lin Hodenius(9) lap=2 point=0 t=103.389 et=250.071</Score>
+<Sector Driver="Lin Hodenius" ID="9" Sector="3" Class="GT3" et="250.1">Lin Hodenius(9) set new best for sector 3</Sector>
+<Score et="251.1">Timur Boguslavskiy(4) lap=1 point=2 t=66.054 et=251.058</Score>
+<Score et="251.9">Eduardo Barrichello(1) lap=1 point=0 t=-1.000 et=251.853</Score>
+<Score et="254.3">Bernardo Sousa(10) lap=1 point=0 t=-1.000 et=254.321</Score>
+<Score et="256.8">Rahel Frey(13) lap=1 point=1 t=27.000 et=256.823</Score>
+<Score et="260.1">Stefano Gattuso(15) lap=1 point=2 t=66.644 et=260.059</Score>
+<Score et="261.2">Jonny Edgar(5) lap=1 point=1 t=27.431 et=261.182</Score>
+<Score et="264.3">Rui Andrade(12) lap=1 point=2 t=66.434 et=264.256</Score>
+<Score et="264.9">Ian James(3) lap=2 point=0 t=104.040 et=264.912</Score>
+<Score et="270.6">Kacper Sidor(0) lap=2 point=1 t=26.818 et=270.602</Score>
+<Score et="275.4">Ryan Hardwick(16) lap=1 point=0 t=-1.000 et=275.357</Score>
+<Score et="275.8">François Heriau(2) lap=2 point=0 t=104.524 et=275.772</Score>
+<TrackLimits Driver="Kacper Sidor" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="276.3">No Further Action</TrackLimits>
+<Score et="277.0">Lin Hodenius(9) lap=2 point=1 t=26.873 et=276.944</Score>
+<Score et="278.8">Eduardo Barrichello(1) lap=1 point=1 t=26.952 et=278.805</Score>
+<Score et="279.0">José María López(14) lap=2 point=0 t=104.104 et=279.019</Score>
+<Score et="279.9">Ahmad Al Harthy(6) lap=1 point=2 t=65.724 et=279.851</Score>
+<Sector Driver="Ahmad Al Harthy" ID="6" Sector="2" Class="GT3" et="279.9">Ahmad Al Harthy(6) set new best for sector 2</Sector>
+<Score et="281.3">Bernardo Sousa(10) lap=1 point=1 t=27.010 et=281.331</Score>
+<Score et="284.8">Sean Gelael(17) lap=2 point=0 t=104.429 et=284.747</Score>
+<Score et="285.1">Finn Gehrsitz(11) lap=2 point=0 t=104.459 et=285.117</Score>
+<Score et="286.8">Matteo Cairoli(8) lap=1 point=2 t=65.391 et=286.784</Score>
+<Sector Driver="Matteo Cairoli" ID="8" Sector="2" Class="GT3" et="286.8">Matteo Cairoli(8) set new best for sector 2</Sector>
+<Score et="287.6">Francesco Castellacci(7) lap=2 point=0 t=104.417 et=287.623</Score>
+<Score et="289.0">Timur Boguslavskiy(4) lap=2 point=0 t=104.004 et=289.008</Score>
+<Score et="291.9">Ian James(3) lap=2 point=1 t=26.944 et=291.856</Score>
+<Score et="295.6">Rahel Frey(13) lap=1 point=2 t=65.766 et=295.590</Score>
+<Score et="298.6">Stefano Gattuso(15) lap=2 point=0 t=105.192 et=298.607</Score>
+<Score et="300.3">Jonny Edgar(5) lap=1 point=2 t=66.506 et=300.257</Score>
+<Score et="302.3">Rui Andrade(12) lap=2 point=0 t=104.442 et=302.265</Score>
+<Score et="302.4">Ryan Hardwick(16) lap=1 point=1 t=27.030 et=302.387</Score>
+<Score et="302.6">François Heriau(2) lap=2 point=1 t=26.772 et=302.543</Score>
+<Sector Driver="François Heriau" ID="2" Sector="1" Class="GT3" et="302.6">François Heriau(2) set new best for sector 1</Sector>
+<Score et="306.4">José María López(14) lap=2 point=1 t=27.346 et=306.365</Score>
+<Score et="309.3">Kacper Sidor(0) lap=2 point=2 t=65.495 et=309.279</Score>
+<Score et="311.7">Sean Gelael(17) lap=2 point=1 t=26.953 et=311.700</Score>
+<Score et="312.5">Finn Gehrsitz(11) lap=2 point=1 t=27.363 et=312.479</Score>
+<Score et="314.4">Francesco Castellacci(7) lap=2 point=1 t=26.773 et=314.395</Score>
+<Score et="315.7">Lin Hodenius(9) lap=2 point=2 t=65.652 et=315.723</Score>
+<Score et="316.2">Timur Boguslavskiy(4) lap=2 point=1 t=27.147 et=316.155</Score>
+<Score et="317.5">Ahmad Al Harthy(6) lap=2 point=0 t=103.387 et=317.515</Score>
+<Sector Driver="Ahmad Al Harthy" ID="6" Sector="3" Class="GT3" et="317.5">Ahmad Al Harthy(6) set new best for sector 3</Sector>
+<Score et="317.9">Eduardo Barrichello(1) lap=1 point=2 t=66.015 et=317.868</Score>
+<Score et="321.1">Bernardo Sousa(10) lap=1 point=2 t=66.812 et=321.133</Score>
+<Score et="324.3">Matteo Cairoli(8) lap=2 point=0 t=102.911 et=324.305</Score>
+<Sector Driver="Matteo Cairoli" ID="8" Sector="3" Class="GT3" et="324.3">Matteo Cairoli(8) set new best for sector 3</Sector>
+<Score et="325.6">Stefano Gattuso(15) lap=2 point=1 t=27.026 et=325.633</Score>
+<Score et="329.7">Rui Andrade(12) lap=2 point=1 t=27.416 et=329.681</Score>
+<Score et="331.0">Ian James(3) lap=2 point=2 t=66.049 et=330.961</Score>
+<Score et="333.4">Rahel Frey(13) lap=2 point=0 t=103.615 et=333.438</Score>
+<Score et="338.4">Jonny Edgar(5) lap=2 point=0 t=104.621 et=338.372</Score>
+<Score et="341.3">Ryan Hardwick(16) lap=1 point=2 t=65.964 et=341.321</Score>
+<Score et="342.0">François Heriau(2) lap=2 point=2 t=66.256 et=342.027</Score>
+<Score et="344.7">Ahmad Al Harthy(6) lap=2 point=1 t=27.142 et=344.657</Score>
+<Score et="345.2">José María López(14) lap=2 point=2 t=66.212 et=345.231</Score>
+<Score et="347.2">Kacper Sidor(0) lap=3 point=0 t=103.408 et=347.192</Score>
+<Score et="351.0">Sean Gelael(17) lap=2 point=2 t=66.257 et=351.004</Score>
+<Score et="351.2">Matteo Cairoli(8) lap=2 point=1 t=26.875 et=351.180</Score>
+<Score et="351.6">Finn Gehrsitz(11) lap=2 point=2 t=66.469 et=351.585</Score>
+<Score et="353.5">Lin Hodenius(9) lap=3 point=0 t=103.407 et=353.478</Score>
+<Score et="353.8">Francesco Castellacci(7) lap=2 point=2 t=66.181 et=353.804</Score>
+<Score et="355.1">Timur Boguslavskiy(4) lap=2 point=2 t=66.064 et=355.072</Score>
+<Score et="355.8">Eduardo Barrichello(1) lap=2 point=0 t=103.984 et=355.837</Score>
+<Score et="359.8">Bernardo Sousa(10) lap=2 point=0 t=105.455 et=359.776</Score>
+<Score et="360.4">Rahel Frey(13) lap=2 point=1 t=26.999 et=360.436</Score>
+<Score et="365.3">Stefano Gattuso(15) lap=2 point=2 t=66.689 et=365.296</Score>
+<Score et="365.8">Jonny Edgar(5) lap=2 point=1 t=27.427 et=365.799</Score>
+<Score et="368.7">Rui Andrade(12) lap=2 point=2 t=66.445 et=368.710</Score>
+<Score et="369.0">Ian James(3) lap=3 point=0 t=104.056 et=368.968</Score>
+<Score et="374.0">Kacper Sidor(0) lap=3 point=1 t=26.795 et=373.987</Score>
+<Score et="379.3">Ryan Hardwick(16) lap=2 point=0 t=103.927 et=379.284</Score>
+<Score et="380.3">François Heriau(2) lap=3 point=0 t=104.563 et=380.334</Score>
+<Score et="380.4">Lin Hodenius(9) lap=3 point=1 t=26.869 et=380.348</Score>
+<Score et="382.8">Eduardo Barrichello(1) lap=2 point=1 t=26.961 et=382.798</Score>
+<Score et="383.2">José María López(14) lap=3 point=0 t=104.132 et=383.151</Score>
+<Score et="383.3">Ahmad Al Harthy(6) lap=2 point=2 t=65.760 et=383.275</Score>
+<Score et="386.8">Bernardo Sousa(10) lap=2 point=1 t=27.025 et=386.801</Score>
+<Score et="389.2">Sean Gelael(17) lap=3 point=0 t=104.448 et=389.194</Score>
+<Score et="389.7">Finn Gehrsitz(11) lap=3 point=0 t=104.595 et=389.711</Score>
+<Score et="389.8">Matteo Cairoli(8) lap=2 point=2 t=65.451 et=389.756</Score>
+<Score et="392.0">Francesco Castellacci(7) lap=3 point=0 t=104.413 et=392.036</Score>
+<Score et="393.0">Timur Boguslavskiy(4) lap=3 point=0 t=104.024 et=393.032</Score>
+<Score et="395.9">Ian James(3) lap=3 point=1 t=26.939 et=395.907</Score>
+<Score et="399.2">Rahel Frey(13) lap=2 point=2 t=65.791 et=399.229</Score>
+<Score et="403.8">Stefano Gattuso(15) lap=3 point=0 t=105.218 et=403.825</Score>
+<Score et="404.9">Jonny Edgar(5) lap=2 point=2 t=66.527 et=404.900</Score>
+<Score et="406.3">Ryan Hardwick(16) lap=2 point=1 t=27.014 et=406.298</Score>
+<Score et="406.7">Rui Andrade(12) lap=3 point=0 t=104.464 et=406.729</Score>
+<Score et="407.1">François Heriau(2) lap=3 point=1 t=26.767 et=407.101</Score>
+<Sector Driver="François Heriau" ID="2" Sector="1" Class="GT3" et="407.1">François Heriau(2) set new best for sector 1</Sector>
+<Score et="410.5">José María López(14) lap=3 point=1 t=27.348 et=410.499</Score>
+<Score et="412.5">Kacper Sidor(0) lap=3 point=2 t=65.320 et=412.512</Score>
+<Score et="416.2">Sean Gelael(17) lap=3 point=1 t=26.963 et=416.157</Score>
+<Score et="417.1">Finn Gehrsitz(11) lap=3 point=1 t=27.358 et=417.069</Score>
+<Score et="418.8">Francesco Castellacci(7) lap=3 point=1 t=26.769 et=418.805</Score>
+<Score et="419.2">Lin Hodenius(9) lap=3 point=2 t=65.752 et=419.231</Score>
+<Score et="420.2">Timur Boguslavskiy(4) lap=3 point=1 t=27.141 et=420.173</Score>
+<Score et="421.0">Ahmad Al Harthy(6) lap=3 point=0 t=103.474 et=420.989</Score>
+<Score et="421.8">Eduardo Barrichello(1) lap=2 point=2 t=65.959 et=421.796</Score>
+<Score et="426.7">Bernardo Sousa(10) lap=2 point=2 t=66.932 et=426.708</Score>
+<Score et="427.3">Matteo Cairoli(8) lap=3 point=0 t=102.995 et=427.300</Score>
+<Score et="430.8">Stefano Gattuso(15) lap=3 point=1 t=27.011 et=430.837</Score>
+<Score et="434.2">Rui Andrade(12) lap=3 point=1 t=27.412 et=434.141</Score>
+<Score et="435.0">Ian James(3) lap=3 point=2 t=66.064 et=435.032</Score>
+<Score et="437.1">Rahel Frey(13) lap=3 point=0 t=103.644 et=437.082</Score>
+<Score et="443.0">Jonny Edgar(5) lap=3 point=0 t=104.649 et=443.021</Score>
+<Score et="445.3">Ryan Hardwick(16) lap=2 point=2 t=65.974 et=445.257</Score>
+<Score et="446.6">François Heriau(2) lap=3 point=2 t=66.277 et=446.612</Score>
+<Score et="448.1">Ahmad Al Harthy(6) lap=3 point=1 t=27.139 et=448.128</Score>
+<Score et="449.4">José María López(14) lap=3 point=2 t=66.217 et=449.368</Score>
+<Score et="450.0">Kacper Sidor(0) lap=4 point=0 t=102.841 et=450.033</Score>
+<Score et="454.2">Matteo Cairoli(8) lap=3 point=1 t=26.876 et=454.175</Score>
+<Score et="455.4">Sean Gelael(17) lap=3 point=2 t=66.169 et=455.363</Score>
+<Score et="456.1">Finn Gehrsitz(11) lap=3 point=2 t=66.414 et=456.125</Score>
+<Score et="457.0">Lin Hodenius(9) lap=4 point=0 t=103.546 et=457.025</Score>
+<Score et="458.2">Francesco Castellacci(7) lap=3 point=2 t=66.192 et=458.228</Score>
+<Score et="459.1">Timur Boguslavskiy(4) lap=3 point=2 t=66.064 et=459.096</Score>
+<Score et="459.7">Eduardo Barrichello(1) lap=3 point=0 t=103.880 et=459.717</Score>
+<Score et="464.1">Rahel Frey(13) lap=3 point=1 t=27.008 et=464.090</Score>
+<Score et="465.4">Bernardo Sousa(10) lap=3 point=0 t=105.589 et=465.365</Score>
+<Score et="470.5">Jonny Edgar(5) lap=3 point=1 t=27.426 et=470.447</Score>
+<Score et="470.5">Stefano Gattuso(15) lap=3 point=2 t=66.697 et=470.522</Score>
+<Score et="473.1">Ian James(3) lap=4 point=0 t=104.093 et=473.061</Score>
+<Score et="473.1">Rui Andrade(12) lap=3 point=2 t=66.410 et=473.139</Score>
+<Score et="476.9">Kacper Sidor(0) lap=4 point=1 t=26.851 et=476.884</Score>
+<TrackLimits Driver="Kacper Sidor" ID="0" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="482.6">No Further Action</TrackLimits>
+<Score et="483.3">Ryan Hardwick(16) lap=3 point=0 t=103.968 et=483.252</Score>
+<Score et="483.9">Lin Hodenius(9) lap=4 point=1 t=26.868 et=483.893</Score>
+<Score et="484.9">François Heriau(2) lap=4 point=0 t=104.596 et=484.930</Score>
+<Score et="486.7">Eduardo Barrichello(1) lap=3 point=1 t=26.962 et=486.679</Score>
+<Score et="486.8">Ahmad Al Harthy(6) lap=3 point=2 t=65.761 et=486.749</Score>
+<Score et="487.3">José María López(14) lap=4 point=0 t=104.143 et=487.294</Score>
+<Score et="492.4">Bernardo Sousa(10) lap=3 point=1 t=27.015 et=492.380</Score>
+<Score et="492.8">Matteo Cairoli(8) lap=3 point=2 t=65.488 et=492.788</Score>
+<Score et="493.5">Sean Gelael(17) lap=4 point=0 t=104.338 et=493.533</Score>
+<Score et="494.2">Finn Gehrsitz(11) lap=4 point=0 t=104.484 et=494.196</Score>
+<Score et="496.5">Francesco Castellacci(7) lap=4 point=0 t=104.412 et=496.448</Score>
+<Score et="497.1">Timur Boguslavskiy(4) lap=4 point=0 t=104.021 et=497.053</Score>
+<Score et="500.0">Ian James(3) lap=4 point=1 t=26.939 et=500.000</Score>
+<Score et="503.0">Rahel Frey(13) lap=3 point=2 t=65.879 et=502.962</Score>
+<Score et="509.1">Stefano Gattuso(15) lap=4 point=0 t=105.272 et=509.097</Score>
+<Score et="509.6">Jonny Edgar(5) lap=3 point=2 t=66.563 et=509.584</Score>
+<Score et="510.3">Ryan Hardwick(16) lap=3 point=1 t=27.010 et=510.262</Score>
+<Score et="511.2">Rui Andrade(12) lap=4 point=0 t=104.440 et=511.169</Score>
+<Score et="511.7">François Heriau(2) lap=4 point=1 t=26.764 et=511.694</Score>
+<Sector Driver="François Heriau" ID="2" Sector="1" Class="GT3" et="511.7">François Heriau(2) set new best for sector 1</Sector>
+<Score et="514.6">José María López(14) lap=4 point=1 t=27.337 et=514.632</Score>
+<Score et="515.4">Kacper Sidor(0) lap=4 point=2 t=65.383 et=515.416</Score>
+<Score et="520.5">Sean Gelael(17) lap=4 point=1 t=26.950 et=520.483</Score>
+<Score et="521.6">Finn Gehrsitz(11) lap=4 point=1 t=27.347 et=521.543</Score>
+<Score et="522.8">Lin Hodenius(9) lap=4 point=2 t=65.774 et=522.799</Score>
+<Score et="523.2">Francesco Castellacci(7) lap=4 point=1 t=26.766 et=523.213</Score>
+<Score et="524.2">Timur Boguslavskiy(4) lap=4 point=1 t=27.133 et=524.185</Score>
+<Score et="524.5">Ahmad Al Harthy(6) lap=4 point=0 t=103.456 et=524.445</Score>
+<Score et="525.8">Eduardo Barrichello(1) lap=3 point=2 t=66.040 et=525.757</Score>
+<TrackLimits Driver="Kacper Sidor" ID="0" Lap="4" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="528.5">Invalid Lap Cut Track</TrackLimits>
+<Score et="530.4">Matteo Cairoli(8) lap=4 point=0 t=103.062 et=530.362</Score>
+<Score et="532.2">Bernardo Sousa(10) lap=3 point=2 t=66.800 et=532.165</Score>
+<Score et="536.1">Stefano Gattuso(15) lap=4 point=1 t=27.034 et=536.131</Score>
+<Score et="538.6">Rui Andrade(12) lap=4 point=1 t=27.413 et=538.582</Score>
+<Score et="539.2">Ian James(3) lap=4 point=2 t=66.097 et=539.158</Score>
+<Score et="540.8">Rahel Frey(13) lap=4 point=0 t=103.739 et=540.821</Score>
+<Score et="547.7">Jonny Edgar(5) lap=4 point=0 t=104.685 et=547.706</Score>
+<Score et="549.2">Ryan Hardwick(16) lap=3 point=2 t=65.964 et=549.216</Score>
+<Score et="551.2">François Heriau(2) lap=4 point=2 t=66.284 et=551.214</Score>
+<Score et="551.6">Ahmad Al Harthy(6) lap=4 point=1 t=27.131 et=551.576</Score>
+<Score et="552.6">Kacper Sidor(0) lap=5 point=0 t=-1.000 et=552.576</Score>
+<Score et="553.5">José María López(14) lap=4 point=2 t=66.239 et=553.533</Score>
+<Score et="557.2">Matteo Cairoli(8) lap=4 point=1 t=26.878 et=557.240</Score>
+<Score et="559.8">Sean Gelael(17) lap=4 point=2 t=66.267 et=559.800</Score>
+<Score et="560.6">Finn Gehrsitz(11) lap=4 point=2 t=66.363 et=560.558</Score>
+<Score et="560.6">Lin Hodenius(9) lap=5 point=0 t=103.561 et=560.586</Score>
+<Score et="562.7">Francesco Castellacci(7) lap=4 point=2 t=66.213 et=562.661</Score>
+<Score et="563.1">Timur Boguslavskiy(4) lap=4 point=2 t=66.066 et=563.119</Score>
+<Score et="563.8">Eduardo Barrichello(1) lap=4 point=0 t=104.055 et=563.772</Score>
+<Score et="567.8">Rahel Frey(13) lap=4 point=1 t=27.010 et=567.831</Score>
+<Score et="570.8">Bernardo Sousa(10) lap=4 point=0 t=105.443 et=570.807</Score>
+<Score et="575.1">Jonny Edgar(5) lap=4 point=1 t=27.422 et=575.128</Score>
+<Score et="575.9">Stefano Gattuso(15) lap=4 point=2 t=66.759 et=575.856</Score>
+<Score et="577.7">Rui Andrade(12) lap=4 point=2 t=66.472 et=577.640</Score>
+<Score et="579.3">Kacper Sidor(0) lap=5 point=1 t=26.762 et=579.338</Score>
+<Sector Driver="Kacper Sidor" ID="0" Sector="1" Class="GT3" et="579.3">Kacper Sidor(0) set new best for sector 1</Sector>
+<Score et="583.2">Ian James(3) lap=5 point=0 t=-1.000 et=583.217</Score>
+<Score et="587.2">Ryan Hardwick(16) lap=4 point=0 t=103.984 et=587.235</Score>
+<Score et="587.5">Lin Hodenius(9) lap=5 point=1 t=26.867 et=587.452</Score>
+<Score et="590.2">Ahmad Al Harthy(6) lap=4 point=2 t=65.760 et=590.204</Score>
+<Score et="590.7">Eduardo Barrichello(1) lap=4 point=1 t=26.949 et=590.721</Score>
+<Score et="591.5">José María López(14) lap=5 point=0 t=104.187 et=591.481</Score>
+<Score et="595.7">François Heriau(2) lap=5 point=0 t=-1.000 et=595.670</Score>
+<Score et="595.9">Matteo Cairoli(8) lap=4 point=2 t=65.479 et=595.841</Score>
+<Score et="597.8">Bernardo Sousa(10) lap=4 point=1 t=27.031 et=597.839</Score>
+<Score et="598.7">Finn Gehrsitz(11) lap=5 point=0 t=104.464 et=598.660</Score>
+<Score et="600.9">Francesco Castellacci(7) lap=5 point=0 t=104.454 et=600.902</Score>
+<Score et="601.1">Timur Boguslavskiy(4) lap=5 point=0 t=104.023 et=601.076</Score>
+<Score et="604.2">Sean Gelael(17) lap=5 point=0 t=-1.000 et=604.145</Score>
+<Score et="606.7">Rahel Frey(13) lap=4 point=2 t=65.906 et=606.727</Score>
+<Score et="614.3">Ryan Hardwick(16) lap=4 point=1 t=27.020 et=614.255</Score>
+<Score et="614.3">Jonny Edgar(5) lap=4 point=2 t=66.587 et=614.293</Score>
+<Score et="614.4">Stefano Gattuso(15) lap=5 point=0 t=105.310 et=614.407</Score>
+<Score et="615.7">Rui Andrade(12) lap=5 point=0 t=104.527 et=615.696</Score>
+<Score et="617.9">Kacper Sidor(0) lap=5 point=2 t=65.333 et=617.909</Score>
+<Score et="618.8">José María López(14) lap=5 point=1 t=27.341 et=618.823</Score>
+<Score et="626.0">Finn Gehrsitz(11) lap=5 point=1 t=27.341 et=626.001</Score>
+<Score et="626.4">Lin Hodenius(9) lap=5 point=2 t=65.780 et=626.366</Score>
+<Score et="627.7">Francesco Castellacci(7) lap=5 point=1 t=26.766 et=627.668</Score>
+<Score et="627.9">Ahmad Al Harthy(6) lap=5 point=0 t=103.441 et=627.885</Score>
+<Score et="628.2">Timur Boguslavskiy(4) lap=5 point=1 t=27.132 et=628.207</Score>
+<Score et="629.8">Eduardo Barrichello(1) lap=4 point=2 t=66.047 et=629.819</Score>
+<Score et="633.4">Matteo Cairoli(8) lap=5 point=0 t=103.056 et=633.417</Score>
+<Score et="637.7">Bernardo Sousa(10) lap=4 point=2 t=66.919 et=637.726</Score>
+<Score et="650.6">Rahel Frey(13) lap=5 point=0 t=-1.000 et=650.589</Score>
+<Score et="652.4">Jonny Edgar(5) lap=5 point=0 t=104.731 et=652.437</Score>
+<Score et="653.2">Ryan Hardwick(16) lap=4 point=2 t=65.996 et=653.231</Score>
+<Score et="657.7">José María López(14) lap=5 point=2 t=66.248 et=657.730</Score>
+<Score et="661.1">Kacper Sidor(0) lap=6 point=0 t=-1.000 et=661.058</Score>
+<Score et="665.1">Eduardo Barrichello(1) lap=5 point=0 t=-1.000 et=665.080</Score>
+<Score et="665.1">Eduardo Barrichello(1) lap=5 point=1 t=-1.000 et=665.080</Score>
+<Score et="665.1">Eduardo Barrichello(1) lap=5 point=2 t=-1.000 et=665.080</Score>
+<Score et="665.1">Eduardo Barrichello(1) lap=6 point=0 t=-1.000 et=665.080</Score>
+<Score et="665.1">Timur Boguslavskiy(4) lap=5 point=2 t=-1.000 et=665.080</Score>
+<Score et="665.1">Timur Boguslavskiy(4) lap=6 point=0 t=-1.000 et=665.080</Score>
+<Score et="665.1">Jonny Edgar(5) lap=5 point=1 t=-1.000 et=665.080</Score>
+<Score et="665.1">Jonny Edgar(5) lap=5 point=2 t=-1.000 et=665.080</Score>
+<Score et="665.1">Jonny Edgar(5) lap=6 point=0 t=-1.000 et=665.080</Score>
+<Score et="665.1">Ahmad Al Harthy(6) lap=5 point=1 t=-1.000 et=665.080</Score>
+<Score et="665.1">Ahmad Al Harthy(6) lap=5 point=2 t=-1.000 et=665.080</Score>
+<Score et="665.1">Ahmad Al Harthy(6) lap=6 point=0 t=-1.000 et=665.080</Score>
+<Score et="665.1">Francesco Castellacci(7) lap=5 point=2 t=-1.000 et=665.080</Score>
+<Score et="665.1">Francesco Castellacci(7) lap=6 point=0 t=-1.000 et=665.080</Score>
+<Score et="665.1">Matteo Cairoli(8) lap=5 point=1 t=-1.000 et=665.080</Score>
+<Score et="665.1">Matteo Cairoli(8) lap=5 point=2 t=-1.000 et=665.080</Score>
+<Score et="665.1">Matteo Cairoli(8) lap=6 point=0 t=-1.000 et=665.080</Score>
+<Score et="665.1">Lin Hodenius(9) lap=6 point=0 t=-1.000 et=665.080</Score>
+<Score et="665.1">Bernardo Sousa(10) lap=5 point=0 t=-1.000 et=665.080</Score>
+<Score et="665.1">Finn Gehrsitz(11) lap=5 point=2 t=-1.000 et=665.080</Score>
+<Score et="665.1">Finn Gehrsitz(11) lap=6 point=0 t=-1.000 et=665.080</Score>
+<Score et="665.1">Rui Andrade(12) lap=5 point=1 t=-1.000 et=665.080</Score>
+<Score et="665.1">Rui Andrade(12) lap=5 point=2 t=-1.000 et=665.080</Score>
+<Score et="665.1">Rui Andrade(12) lap=6 point=0 t=-1.000 et=665.080</Score>
+<Score et="665.1">José María López(14) lap=6 point=0 t=-1.000 et=665.080</Score>
+<Score et="665.1">Stefano Gattuso(15) lap=5 point=1 t=-1.000 et=665.080</Score>
+<Score et="665.1">Stefano Gattuso(15) lap=5 point=2 t=-1.000 et=665.080</Score>
+<Score et="665.1">Stefano Gattuso(15) lap=6 point=0 t=-1.000 et=665.080</Score>
+<Score et="665.1">Ryan Hardwick(16) lap=5 point=0 t=-1.000 et=665.080</Score>
+</Stream>
+<MostLapsCompleted>6</MostLapsCompleted>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>ce390b00 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>59</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>1</Position>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>19</LapRankIncludingDiscos>
+<Lap num="1" p="1" et="--.---" topspeed="267.15" fuel="0.165" fuelUsed="0.544" ve="0.231" veUsed="0.039" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="1" et="139.3948" s1="26.8142" s2="39.7930" s3="37.7816" topspeed="275.22" fuel="0.141" fuelUsed="0.024" ve="0.192" veUsed="0.039" twfl="0.996" twfr="0.996" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.3889</Lap>
+<Lap num="3" p="4" et="243.7837" s1="26.8185" s2="38.6769" s3="37.9129" topspeed="275.22" fuel="0.114" fuelUsed="0.027" ve="0.153" veUsed="0.039" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.4083</Lap>
+<Lap num="4" p="1" et="347.1919" s1="26.7947" s2="38.5249" s3="37.5218" topspeed="275.27" fuel="0.086" fuelUsed="0.027" ve="0.118" veUsed="0.035" twfl="0.988" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.8414</Lap>
+<Lap num="5" p="1" et="450.0333" s1="26.8507" s2="38.5319" topspeed="275.22" fuel="0.063" fuelUsed="0.024" ve="0.078" veUsed="0.039" twfl="0.984" twfr="0.984" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="6" p="1" et="552.5761" s1="26.7623" s2="38.5709" topspeed="275.23" fuel="0.039" fuelUsed="0.024" ve="0.039" veUsed="0.039" twfl="0.980" twfr="0.980" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<BestLapTime>102.8414</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">PlayerControl,TC=2,Stability=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Matteo Cairoli</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRON7779B4B1.VEH</VehFile>
+<UpgradeCode>ce390b00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:WEC</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>60</CarNumber>
+<TeamName>Iron Lynx</TeamName>
+<isPlayer>0</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>2</Position>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>19</LapRankIncludingDiscos>
+<Lap num="1" p="13" et="--.---" topspeed="261.30" fuel="0.176" fuelUsed="0.615" ve="0.220" veUsed="0.040" twfl="0.984" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="1" et="221.3937" s1="26.8709" s2="38.5196" s3="37.5210" topspeed="274.77" fuel="0.145" fuelUsed="0.031" ve="0.180" veUsed="0.039" twfl="0.973" twfr="0.976" twrl="0.973" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.9115</Lap>
+<Lap num="3" p="1" et="324.3052" s1="26.8751" s2="38.5761" s3="37.5435" topspeed="274.77" fuel="0.114" fuelUsed="0.031" ve="0.141" veUsed="0.039" twfl="0.961" twfr="0.969" twrl="0.961" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.9947</Lap>
+<Lap num="4" p="2" et="427.2999" s1="26.8755" s2="38.6125" s3="37.5739" topspeed="274.77" fuel="0.082" fuelUsed="0.031" ve="0.102" veUsed="0.039" twfl="0.945" twfr="0.957" twrl="0.949" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.0619</Lap>
+<Lap num="5" p="2" et="530.3618" s1="26.8781" s2="38.6010" s3="37.5765" topspeed="274.77" fuel="0.051" fuelUsed="0.031" ve="0.063" veUsed="0.039" twfl="0.933" twfr="0.949" twrl="0.937" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.0557</Lap>
+<Lap num="6" p="2" et="633.4175" topspeed="244.85" fuel="0.051" fuelUsed="0.000" ve="0.063" veUsed="0.000" twfl="0.933" twfr="0.949" twrl="0.937" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>102.9115</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">AIControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Ahmad Al Harthy</Name>
+<Connected>1</Connected>
+<VehFile>46_25_WRT_596F2E7B.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>Team WRT 2025 #46:WEC</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>46</CarNumber>
+<TeamName>Team WRT</TeamName>
+<isPlayer>0</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>3</Position>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>19</LapRankIncludingDiscos>
+<Lap num="1" p="12" et="--.---" topspeed="259.52" fuel="0.184" fuelUsed="0.557" ve="0.251" veUsed="0.039" twfl="0.984" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="1" et="214.1271" s1="27.1440" s2="38.5803" s3="37.6631" topspeed="270.31" fuel="0.157" fuelUsed="0.027" ve="0.212" veUsed="0.039" twfl="0.973" twfr="0.980" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.3875</Lap>
+<Lap num="3" p="2" et="317.5146" s1="27.1421" s2="38.6183" s3="37.7138" topspeed="270.35" fuel="0.125" fuelUsed="0.031" ve="0.173" veUsed="0.039" twfl="0.961" twfr="0.969" twrl="0.961" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.4742</Lap>
+<Lap num="4" p="3" et="420.9888" s1="27.1390" s2="38.6216" s3="37.6954" topspeed="270.38" fuel="0.098" fuelUsed="0.027" ve="0.129" veUsed="0.043" twfl="0.949" twfr="0.961" twrl="0.949" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.4561</Lap>
+<Lap num="5" p="3" et="524.4448" s1="27.1307" s2="38.6288" s3="37.6810" topspeed="270.35" fuel="0.067" fuelUsed="0.031" ve="0.090" veUsed="0.039" twfl="0.937" twfr="0.949" twrl="0.937" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.4406</Lap>
+<Lap num="6" p="3" et="627.8854" topspeed="243.80" fuel="0.067" fuelUsed="0.000" ve="0.090" veUsed="0.000" twfl="0.937" twfr="0.949" twrl="0.937" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>103.3875</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">AIControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Lin Hodenius</Name>
+<Connected>1</Connected>
+<VehFile>61_25_IRONCD7DD0C0.VEH</VehFile>
+<UpgradeCode>ce390b00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #61:WEC</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>61</CarNumber>
+<TeamName>Iron Lynx</TeamName>
+<isPlayer>0</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>4</Position>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>19</LapRankIncludingDiscos>
+<Lap num="1" p="2" et="--.---" topspeed="261.26" fuel="0.184" fuelUsed="0.607" ve="0.231" veUsed="0.039" twfl="0.988" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="1" et="146.6828" s1="26.8781" s2="38.7577" s3="37.7528" topspeed="274.50" fuel="0.153" fuelUsed="0.031" ve="0.192" veUsed="0.039" twfl="0.973" twfr="0.976" twrl="0.973" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.3886</Lap>
+<Lap num="3" p="3" et="250.0713" s1="26.8726" s2="38.7793" s3="37.7552" topspeed="274.52" fuel="0.118" fuelUsed="0.035" ve="0.149" veUsed="0.043" twfl="0.961" twfr="0.969" twrl="0.961" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.4072</Lap>
+<Lap num="4" p="4" et="353.4785" s1="26.8692" s2="38.8832" s3="37.7940" topspeed="274.77" fuel="0.086" fuelUsed="0.031" ve="0.110" veUsed="0.039" twfl="0.945" twfr="0.957" twrl="0.949" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.5464</Lap>
+<Lap num="5" p="4" et="457.0249" s1="26.8684" s2="38.9053" s3="37.7874" topspeed="274.77" fuel="0.055" fuelUsed="0.031" ve="0.071" veUsed="0.039" twfl="0.933" twfr="0.945" twrl="0.937" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.5610</Lap>
+<Lap num="6" p="4" et="560.5859" s1="26.8665" s2="38.9134" topspeed="274.77" fuel="0.035" fuelUsed="0.020" ve="0.047" veUsed="0.024" twfl="0.925" twfr="0.941" twrl="0.929" twrr="0.933" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<BestLapTime>103.3886</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">AIControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Rahel Frey</Name>
+<Connected>1</Connected>
+<VehFile>85_25_IRON9ED25837.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Dames 2025 #85:WEC</VehName>
+<Category>WEC 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>85</CarNumber>
+<TeamName>Iron Dames</TeamName>
+<isPlayer>0</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>5</Position>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>19</LapRankIncludingDiscos>
+<Lap num="1" p="14" et="--.---" topspeed="260.35" fuel="0.141" fuelUsed="0.594" ve="0.192" veUsed="0.038" twfl="0.988" twfr="0.988" twrl="0.984" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="4" et="229.8233" s1="26.9998" s2="38.7664" s3="37.8484" topspeed="273.87" fuel="0.110" fuelUsed="0.031" ve="0.153" veUsed="0.039" twfl="0.980" twfr="0.980" twrl="0.973" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.6146</Lap>
+<Lap num="3" p="5" et="333.4379" s1="26.9986" s2="38.7920" s3="37.8538" topspeed="273.87" fuel="0.082" fuelUsed="0.027" ve="0.110" veUsed="0.043" twfl="0.969" twfr="0.973" twrl="0.957" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.6444</Lap>
+<Lap num="4" p="5" et="437.0823" s1="27.0081" s2="38.8713" s3="37.8594" topspeed="273.87" fuel="0.055" fuelUsed="0.027" ve="0.071" veUsed="0.039" twfl="0.961" twfr="0.965" twrl="0.945" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.7389</Lap>
+<Lap num="5" p="5" et="540.8212" s1="27.0101" s2="38.8958" topspeed="273.87" fuel="0.024" fuelUsed="0.031" ve="0.035" veUsed="0.035" twfl="0.949" twfr="0.953" twrl="0.933" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<BestLapTime>103.6146</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">AIControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Eduardo Barrichello</Name>
+<Connected>1</Connected>
+<VehFile>10_25_RSLMA53F60AD.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>Racing Spirit of Léman 2025 #10:WEC</VehName>
+<Category>WEC 2025, GT3, Aston Martin Vantage AMR LMGT3</Category>
+<CarType>Aston Martin Vantage AMR LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>10</CarNumber>
+<TeamName>Racing Spirit of Léman</TeamName>
+<isPlayer>0</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>6</Position>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>19</LapRankIncludingDiscos>
+<Lap num="1" p="16" et="--.---" topspeed="262.21" fuel="0.180" fuelUsed="0.536" ve="0.251" veUsed="0.039" twfl="0.984" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="6" et="251.8528" s1="26.9524" s2="39.0627" s3="37.9691" topspeed="272.52" fuel="0.149" fuelUsed="0.031" ve="0.212" veUsed="0.039" twfl="0.973" twfr="0.976" twrl="0.976" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.9841</Lap>
+<Lap num="3" p="6" et="355.8369" s1="26.9606" s2="38.9980" s3="37.9217" topspeed="272.52" fuel="0.122" fuelUsed="0.027" ve="0.169" veUsed="0.043" twfl="0.957" twfr="0.965" twrl="0.965" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.8803</Lap>
+<Lap num="4" p="6" et="459.7173" s1="26.9619" s2="39.0779" s3="38.0148" topspeed="272.52" fuel="0.094" fuelUsed="0.027" ve="0.129" veUsed="0.039" twfl="0.941" twfr="0.953" twrl="0.953" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.0545</Lap>
+<Lap num="5" p="6" et="563.7718" s1="26.9487" s2="39.0981" topspeed="272.52" fuel="0.075" fuelUsed="0.020" ve="0.106" veUsed="0.024" twfl="0.933" twfr="0.945" twrl="0.945" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="6" p="6" et="665.0800" topspeed="0.00" fuel="1.000" fuelUsed="0.000" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="15,N/A" rcompound="15,N/A" FL="15,N/A" FR="15,N/A" RL="15,N/A" RR="15,N/A">--.----</Lap>
+<BestLapTime>103.8803</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">AIControl</ControlAndAids>
+<ControlAndAids startLap="6" endLap="6">UnknownControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Ryan Hardwick</Name>
+<Connected>1</Connected>
+<VehFile>92_25_MANT6E267DC3.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>Manthey 1st Phorm 2025 #92:WEC</VehName>
+<Category>WEC 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>92</CarNumber>
+<TeamName>Manthey 1st Phorm</TeamName>
+<isPlayer>0</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>7</Position>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>19</LapRankIncludingDiscos>
+<Lap num="1" p="18" et="--.---" topspeed="259.98" fuel="0.157" fuelUsed="0.578" ve="0.212" veUsed="0.038" twfl="0.988" twfr="0.988" twrl="0.984" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="6" et="275.3570" s1="27.0300" s2="38.9341" s3="37.9626" topspeed="273.61" fuel="0.125" fuelUsed="0.031" ve="0.173" veUsed="0.039" twfl="0.980" twfr="0.980" twrl="0.973" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.9267</Lap>
+<Lap num="3" p="7" et="379.2837" s1="27.0139" s2="38.9599" s3="37.9945" topspeed="273.87" fuel="0.098" fuelUsed="0.027" ve="0.133" veUsed="0.039" twfl="0.969" twfr="0.973" twrl="0.961" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.9683</Lap>
+<Lap num="4" p="7" et="483.2520" s1="27.0101" s2="38.9543" s3="38.0192" topspeed="273.87" fuel="0.067" fuelUsed="0.031" ve="0.090" veUsed="0.043" twfl="0.961" twfr="0.965" twrl="0.945" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.9835</Lap>
+<Lap num="5" p="7" et="587.2355" s1="27.0199" s2="38.9758" topspeed="273.61" fuel="0.047" fuelUsed="0.020" ve="0.067" veUsed="0.024" twfl="0.953" twfr="0.957" twrl="0.937" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>103.9267</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">AIControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Timur Boguslavskiy</Name>
+<Connected>1</Connected>
+<VehFile>31_25_WRT_D751317E.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>The Bend Team WRT 2025 #31:WEC</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>31</CarNumber>
+<TeamName>The Bend Team WRT</TeamName>
+<isPlayer>0</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>8</Position>
+<ClassPosition>8</ClassPosition>
+<LapRankIncludingDiscos>19</LapRankIncludingDiscos>
+<Lap num="1" p="9" et="--.---" topspeed="259.61" fuel="0.149" fuelUsed="0.593" ve="0.200" veUsed="0.040" twfl="0.988" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="2" et="185.0040" s1="27.1463" s2="38.9072" s3="37.9507" topspeed="270.38" fuel="0.118" fuelUsed="0.031" ve="0.161" veUsed="0.039" twfl="0.976" twfr="0.980" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.0042</Lap>
+<Lap num="3" p="8" et="289.0082" s1="27.1470" s2="38.9167" s3="37.9599" topspeed="270.37" fuel="0.090" fuelUsed="0.027" ve="0.122" veUsed="0.039" twfl="0.965" twfr="0.969" twrl="0.965" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.0236</Lap>
+<Lap num="4" p="8" et="393.0318" s1="27.1414" s2="38.9224" s3="37.9571" topspeed="270.39" fuel="0.059" fuelUsed="0.031" ve="0.082" veUsed="0.039" twfl="0.949" twfr="0.961" twrl="0.949" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.0208</Lap>
+<Lap num="5" p="8" et="497.0526" s1="27.1327" s2="38.9337" s3="37.9568" topspeed="270.41" fuel="0.031" fuelUsed="0.027" ve="0.039" veUsed="0.043" twfl="0.937" twfr="0.949" twrl="0.937" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.0232</Lap>
+<Lap num="6" p="8" et="601.0759" s1="27.1316" topspeed="270.42" fuel="0.020" fuelUsed="0.012" ve="0.027" veUsed="0.012" twfl="0.933" twfr="0.949" twrl="0.937" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>104.0042</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">AIControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Ian James</Name>
+<Connected>1</Connected>
+<VehFile>27_25_THORC7A590F0.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>Heart of Racing Team 2025 #27:WEC</VehName>
+<Category>WEC 2025, GT3, Aston Martin Vantage AMR LMGT3</Category>
+<CarType>Aston Martin Vantage AMR LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>27</CarNumber>
+<TeamName>Heart of Racing Team</TeamName>
+<isPlayer>0</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>9</Position>
+<ClassPosition>9</ClassPosition>
+<LapRankIncludingDiscos>19</LapRankIncludingDiscos>
+<Lap num="1" p="3" et="--.---" topspeed="262.25" fuel="0.137" fuelUsed="0.579" ve="0.192" veUsed="0.038" twfl="0.984" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="2" et="160.8718" s1="26.9489" s2="39.1011" s3="37.9900" topspeed="272.53" fuel="0.110" fuelUsed="0.027" ve="0.149" veUsed="0.043" twfl="0.973" twfr="0.976" twrl="0.976" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.0401</Lap>
+<Lap num="3" p="8" et="264.9119" s1="26.9439" s2="39.1051" s3="38.0070" topspeed="272.54" fuel="0.078" fuelUsed="0.031" ve="0.110" veUsed="0.039" twfl="0.957" twfr="0.965" twrl="0.965" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.0560</Lap>
+<Lap num="4" p="9" et="368.9678" s1="26.9390" s2="39.1248" s3="38.0291" topspeed="272.57" fuel="0.051" fuelUsed="0.027" ve="0.071" veUsed="0.039" twfl="0.941" twfr="0.953" twrl="0.953" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.0928</Lap>
+<Lap num="5" p="9" et="473.0607" s1="26.9390" s2="39.1580" topspeed="272.56" fuel="0.024" fuelUsed="0.027" ve="0.031" veUsed="0.039" twfl="0.929" twfr="0.941" twrl="0.941" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<BestLapTime>104.0401</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">AIControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>José María López</Name>
+<Connected>1</Connected>
+<VehFile>87_25_AKKO208CDD39.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>Akkodis ASP Team 2025 #87:WEC</VehName>
+<Category>WEC 2025, GT3, Lexus RCF LMGT3</Category>
+<CarType>Lexus RCF LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>87</CarNumber>
+<TeamName>Akkodis ASP Team</TeamName>
+<isPlayer>0</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>10</Position>
+<ClassPosition>10</ClassPosition>
+<LapRankIncludingDiscos>19</LapRankIncludingDiscos>
+<Lap num="1" p="5" et="--.---" topspeed="256.88" fuel="0.188" fuelUsed="0.664" ve="0.220" veUsed="0.040" twfl="0.988" twfr="0.992" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="3" et="174.9146" s1="27.3485" s2="38.8254" s3="37.9303" topspeed="268.91" fuel="0.157" fuelUsed="0.031" ve="0.180" veUsed="0.039" twfl="0.980" twfr="0.984" twrl="0.976" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.1042</Lap>
+<Lap num="3" p="10" et="279.0188" s1="27.3461" s2="38.8657" s3="37.9205" topspeed="268.91" fuel="0.122" fuelUsed="0.035" ve="0.145" veUsed="0.035" twfl="0.969" twfr="0.976" twrl="0.965" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.1323</Lap>
+<Lap num="4" p="10" et="383.1510" s1="27.3480" s2="38.8691" s3="37.9262" topspeed="268.91" fuel="0.090" fuelUsed="0.031" ve="0.106" veUsed="0.039" twfl="0.961" twfr="0.969" twrl="0.953" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.1433</Lap>
+<Lap num="5" p="10" et="487.2943" s1="27.3375" s2="38.9015" s3="37.9481" topspeed="268.91" fuel="0.055" fuelUsed="0.035" ve="0.067" veUsed="0.039" twfl="0.949" twfr="0.961" twrl="0.941" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.1871</Lap>
+<Lap num="6" p="10" et="591.4814" s1="27.3415" s2="38.9069" topspeed="268.91" fuel="0.035" fuelUsed="0.020" ve="0.039" veUsed="0.027" twfl="0.941" twfr="0.953" twrl="0.937" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>104.1042</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">AIControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Sean Gelael</Name>
+<Connected>1</Connected>
+<VehFile>95_25_UNIT9DF0EEED.VEH</VehFile>
+<UpgradeCode>ce390b00 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #95:WEC</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>95</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>0</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>11</Position>
+<ClassPosition>11</ClassPosition>
+<LapRankIncludingDiscos>19</LapRankIncludingDiscos>
+<Lap num="1" p="6" et="--.---" topspeed="261.71" fuel="0.129" fuelUsed="0.579" ve="0.180" veUsed="0.040" twfl="0.988" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="5" et="180.3175" s1="26.9520" s2="39.2986" s3="38.1788" topspeed="273.42" fuel="0.098" fuelUsed="0.031" ve="0.141" veUsed="0.039" twfl="0.976" twfr="0.980" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.4293</Lap>
+<Lap num="3" p="12" et="284.7468" s1="26.9530" s2="39.3044" s3="38.1902" topspeed="273.42" fuel="0.071" fuelUsed="0.027" ve="0.102" veUsed="0.039" twfl="0.965" twfr="0.973" twrl="0.961" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.4475</Lap>
+<Lap num="4" p="11" et="389.1943" s1="26.9626" s2="39.2060" s3="38.1696" topspeed="273.42" fuel="0.043" fuelUsed="0.027" ve="0.063" veUsed="0.039" twfl="0.953" twfr="0.961" twrl="0.949" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.3382</Lap>
+<Lap num="5" p="11" et="493.5325" s1="26.9501" s2="39.3171" topspeed="273.42" fuel="0.016" fuelUsed="0.027" ve="0.024" veUsed="0.039" twfl="0.941" twfr="0.953" twrl="0.937" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<Lap num="6" p="105" et="604.1454" topspeed="58.93" fuel="0.708" fuelUsed="0.000" ve="0.310" veUsed="0.000" twfl="0.941" twfr="0.953" twrl="0.937" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>104.3382</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">AIControl</ControlAndAids>
+<ControlAndAids startLap="6" endLap="6">UnknownControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Francesco Castellacci</Name>
+<Connected>1</Connected>
+<VehFile>54_25_AFCOC5FA7500.VEH</VehFile>
+<UpgradeCode>ce390b00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Vista AF Corse 2025 #54:WEC</VehName>
+<Category>WEC 2025, GT3, Ferrari 296 LMGT3</Category>
+<CarType>Ferrari 296 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>54</CarNumber>
+<TeamName>Vista AF Corse</TeamName>
+<isPlayer>0</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>12</Position>
+<ClassPosition>12</ClassPosition>
+<LapRankIncludingDiscos>19</LapRankIncludingDiscos>
+<Lap num="1" p="8" et="--.---" topspeed="262.16" fuel="0.188" fuelUsed="0.562" ve="0.251" veUsed="0.039" twfl="0.988" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="5" et="183.2061" s1="26.7795" s2="39.4014" s3="38.2357" topspeed="277.47" fuel="0.157" fuelUsed="0.031" ve="0.212" veUsed="0.039" twfl="0.976" twfr="0.980" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.4167</Lap>
+<Lap num="3" p="11" et="287.6227" s1="26.7725" s2="39.4083" s3="38.2323" topspeed="277.47" fuel="0.129" fuelUsed="0.027" ve="0.173" veUsed="0.039" twfl="0.965" twfr="0.969" twrl="0.961" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.4132</Lap>
+<Lap num="4" p="12" et="392.0359" s1="26.7693" s2="39.4226" s3="38.2198" topspeed="277.47" fuel="0.098" fuelUsed="0.031" ve="0.133" veUsed="0.039" twfl="0.953" twfr="0.961" twrl="0.949" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.4118</Lap>
+<Lap num="5" p="12" et="496.4478" s1="26.7657" s2="39.4476" s3="38.2409" topspeed="277.47" fuel="0.071" fuelUsed="0.027" ve="0.094" veUsed="0.039" twfl="0.941" twfr="0.949" twrl="0.937" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.4542</Lap>
+<Lap num="6" p="12" et="600.9019" s1="26.7659" topspeed="277.47" fuel="0.059" fuelUsed="0.012" ve="0.082" veUsed="0.012" twfl="0.937" twfr="0.949" twrl="0.933" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>104.4118</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">AIControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Rui Andrade</Name>
+<Connected>1</Connected>
+<VehFile>81_25_TFSP2359C8D5.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>TF Sport 2025 #81:WEC</VehName>
+<Category>WEC 2025, GT3, Chevrolet Corvette Z06 LMGT3.R</Category>
+<CarType>Chevrolet Corvette Z06 LMGT3.R</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>81</CarNumber>
+<TeamName>TF Sport</TeamName>
+<isPlayer>0</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>13</Position>
+<ClassPosition>13</ClassPosition>
+<LapRankIncludingDiscos>19</LapRankIncludingDiscos>
+<Lap num="1" p="11" et="--.---" topspeed="258.13" fuel="0.173" fuelUsed="0.552" ve="0.239" veUsed="0.041" twfl="0.988" twfr="0.992" twrl="0.984" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="8" et="197.8226" s1="27.4208" s2="39.0128" s3="38.0086" topspeed="266.66" fuel="0.145" fuelUsed="0.027" ve="0.196" veUsed="0.043" twfl="0.976" twfr="0.980" twrl="0.973" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.4422</Lap>
+<Lap num="3" p="13" et="302.2648" s1="27.4164" s2="39.0284" s3="38.0193" topspeed="266.66" fuel="0.114" fuelUsed="0.031" ve="0.157" veUsed="0.039" twfl="0.965" twfr="0.973" twrl="0.961" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.4641</Lap>
+<Lap num="4" p="13" et="406.7289" s1="27.4117" s2="38.9986" s3="38.0294" topspeed="266.66" fuel="0.082" fuelUsed="0.031" ve="0.114" veUsed="0.043" twfl="0.957" twfr="0.965" twrl="0.945" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.4397</Lap>
+<Lap num="5" p="13" et="511.1686" s1="27.4129" s2="39.0586" s3="38.0558" topspeed="266.66" fuel="0.055" fuelUsed="0.027" ve="0.075" veUsed="0.039" twfl="0.945" twfr="0.957" twrl="0.933" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.5274</Lap>
+<Lap num="6" p="13" et="615.6960" topspeed="242.43" fuel="0.055" fuelUsed="0.000" ve="0.075" veUsed="0.000" twfl="0.945" twfr="0.957" twrl="0.933" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>104.4397</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">AIControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Finn Gehrsitz</Name>
+<Connected>1</Connected>
+<VehFile>78_25_AKKO96D85C9B.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>Akkodis ASP Team 2025 #78:EC3</VehName>
+<Category>WEC 2025, GT3, Lexus RCF LMGT3</Category>
+<CarType>Lexus RCF LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>78</CarNumber>
+<TeamName>Akkodis ASP Team</TeamName>
+<isPlayer>0</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>14</Position>
+<ClassPosition>14</ClassPosition>
+<LapRankIncludingDiscos>19</LapRankIncludingDiscos>
+<Lap num="1" p="7" et="--.---" topspeed="256.85" fuel="0.224" fuelUsed="0.629" ve="0.263" veUsed="0.037" twfl="0.988" twfr="0.992" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="6" et="180.6573" s1="27.3577" s2="39.0043" s3="38.0972" topspeed="268.91" fuel="0.188" fuelUsed="0.035" ve="0.224" veUsed="0.039" twfl="0.980" twfr="0.984" twrl="0.976" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.4593</Lap>
+<Lap num="3" p="14" et="285.1166" s1="27.3627" s2="39.1060" s3="38.1261" topspeed="268.91" fuel="0.157" fuelUsed="0.031" ve="0.184" veUsed="0.039" twfl="0.969" twfr="0.976" twrl="0.965" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.5948</Lap>
+<Lap num="4" p="14" et="389.7114" s1="27.3578" s2="39.0557" s3="38.0707" topspeed="268.91" fuel="0.122" fuelUsed="0.035" ve="0.145" veUsed="0.039" twfl="0.961" twfr="0.969" twrl="0.953" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.4842</Lap>
+<Lap num="5" p="14" et="494.1956" s1="27.3474" s2="39.0154" s3="38.1013" topspeed="268.91" fuel="0.090" fuelUsed="0.031" ve="0.106" veUsed="0.039" twfl="0.949" twfr="0.961" twrl="0.941" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.4641</Lap>
+<Lap num="6" p="14" et="598.6597" s1="27.3410" topspeed="268.91" fuel="0.078" fuelUsed="0.012" ve="0.090" veUsed="0.016" twfl="0.945" twfr="0.957" twrl="0.941" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>104.4593</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">AIControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>François Heriau</Name>
+<Connected>1</Connected>
+<VehFile>21_25_AFCO36CA1D94.VEH</VehFile>
+<UpgradeCode>ce390b00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Vista AF Corse 2025 #21:WEC</VehName>
+<Category>WEC 2025, GT3, Ferrari 296 LMGT3</Category>
+<CarType>Ferrari 296 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>21</CarNumber>
+<TeamName>Vista AF Corse</TeamName>
+<isPlayer>0</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>15</Position>
+<ClassPosition>15</ClassPosition>
+<LapRankIncludingDiscos>19</LapRankIncludingDiscos>
+<Lap num="1" p="4" et="--.---" topspeed="262.16" fuel="0.141" fuelUsed="0.609" ve="0.192" veUsed="0.038" twfl="0.988" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="4" et="171.2474" s1="26.7752" s2="39.4441" s3="38.3051" topspeed="277.47" fuel="0.114" fuelUsed="0.027" ve="0.153" veUsed="0.039" twfl="0.976" twfr="0.980" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.5244</Lap>
+<Lap num="3" p="15" et="275.7718" s1="26.7717" s2="39.4839" s3="38.3069" topspeed="277.47" fuel="0.082" fuelUsed="0.031" ve="0.110" veUsed="0.043" twfl="0.965" twfr="0.969" twrl="0.961" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.5625</Lap>
+<Lap num="4" p="15" et="380.3343" s1="26.7670" s2="39.5103" s3="38.3185" topspeed="277.47" fuel="0.055" fuelUsed="0.027" ve="0.071" veUsed="0.039" twfl="0.953" twfr="0.961" twrl="0.949" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.5958</Lap>
+<Lap num="5" p="15" et="484.9301" s1="26.7638" s2="39.5203" topspeed="277.48" fuel="0.027" fuelUsed="0.027" ve="0.035" veUsed="0.035" twfl="0.941" twfr="0.949" twrl="0.937" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<Lap num="6" p="105" et="595.6697" topspeed="59.18" fuel="0.750" fuelUsed="0.000" ve="0.250" veUsed="0.000" twfl="0.941" twfr="0.949" twrl="0.937" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>104.5244</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">AIControl</ControlAndAids>
+<ControlAndAids startLap="6" endLap="6">UnknownControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Jonny Edgar</Name>
+<Connected>1</Connected>
+<VehFile>33_25_TFSP9C2F26A0.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>TF Sport 2025 #33:WEC</VehName>
+<Category>WEC 2025, GT3, Chevrolet Corvette Z06 LMGT3.R</Category>
+<CarType>Chevrolet Corvette Z06 LMGT3.R</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>33</CarNumber>
+<TeamName>TF Sport</TeamName>
+<isPlayer>0</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>16</Position>
+<ClassPosition>16</ClassPosition>
+<LapRankIncludingDiscos>19</LapRankIncludingDiscos>
+<Lap num="1" p="15" et="--.---" topspeed="258.10" fuel="0.208" fuelUsed="0.517" ve="0.290" veUsed="0.040" twfl="0.988" twfr="0.992" twrl="0.984" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="14" et="233.7513" s1="27.4310" s2="39.0751" s3="38.1151" topspeed="266.39" fuel="0.180" fuelUsed="0.027" ve="0.247" veUsed="0.043" twfl="0.976" twfr="0.980" twrl="0.973" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.6212</Lap>
+<Lap num="3" p="16" et="338.3725" s1="27.4270" s2="39.1003" s3="38.1214" topspeed="266.66" fuel="0.149" fuelUsed="0.031" ve="0.208" veUsed="0.039" twfl="0.965" twfr="0.973" twrl="0.961" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.6487</Lap>
+<Lap num="4" p="16" et="443.0212" s1="27.4256" s2="39.1375" s3="38.1216" topspeed="266.42" fuel="0.122" fuelUsed="0.027" ve="0.165" veUsed="0.043" twfl="0.957" twfr="0.965" twrl="0.945" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.6848</Lap>
+<Lap num="5" p="16" et="547.7060" s1="27.4224" s2="39.1650" s3="38.1432" topspeed="266.66" fuel="0.090" fuelUsed="0.031" ve="0.125" veUsed="0.039" twfl="0.945" twfr="0.957" twrl="0.933" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.7307</Lap>
+<Lap num="6" p="16" et="652.4366" topspeed="242.28" fuel="0.090" fuelUsed="0.000" ve="0.125" veUsed="0.000" twfl="0.945" twfr="0.957" twrl="0.933" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>104.6212</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">AIControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Stefano Gattuso</Name>
+<Connected>1</Connected>
+<VehFile>88_25_PROT96BF1930.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #88:WEC</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>88</CarNumber>
+<TeamName>Proton Competition</TeamName>
+<isPlayer>0</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>17</Position>
+<ClassPosition>17</ClassPosition>
+<LapRankIncludingDiscos>19</LapRankIncludingDiscos>
+<Lap num="1" p="10" et="--.---" topspeed="263.06" fuel="0.188" fuelUsed="0.542" ve="0.259" veUsed="0.041" twfl="0.988" twfr="0.992" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="10" et="193.4151" s1="27.0143" s2="39.6295" s3="38.5484" topspeed="274.46" fuel="0.161" fuelUsed="0.027" ve="0.220" veUsed="0.039" twfl="0.976" twfr="0.980" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.1922</Lap>
+<Lap num="3" p="17" et="298.6073" s1="27.0261" s2="39.6625" s3="38.5291" topspeed="274.33" fuel="0.129" fuelUsed="0.031" ve="0.176" veUsed="0.043" twfl="0.965" twfr="0.973" twrl="0.965" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.2177</Lap>
+<Lap num="4" p="17" et="403.8251" s1="27.0115" s2="39.6854" s3="38.5748" topspeed="274.43" fuel="0.102" fuelUsed="0.027" ve="0.137" veUsed="0.039" twfl="0.957" twfr="0.965" twrl="0.953" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.2717</Lap>
+<Lap num="5" p="17" et="509.0967" s1="27.0341" s2="39.7251" s3="38.5508" topspeed="274.32" fuel="0.071" fuelUsed="0.031" ve="0.098" veUsed="0.039" twfl="0.945" twfr="0.957" twrl="0.941" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.3100</Lap>
+<Lap num="6" p="17" et="614.4067" topspeed="246.12" fuel="0.071" fuelUsed="0.000" ve="0.098" veUsed="0.000" twfl="0.945" twfr="0.957" twrl="0.941" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>105.1922</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">AIControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Bernardo Sousa</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT3E1A7C40.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:WEC</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>77</CarNumber>
+<TeamName>Proton Competition</TeamName>
+<isPlayer>0</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>18</Position>
+<ClassPosition>18</ClassPosition>
+<LapRankIncludingDiscos>19</LapRankIncludingDiscos>
+<Lap num="1" p="17" et="--.---" topspeed="262.70" fuel="0.145" fuelUsed="0.585" ve="0.200" veUsed="0.040" twfl="0.988" twfr="0.992" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="17" et="254.3211" s1="27.0103" s2="39.8018" s3="38.6430" topspeed="274.51" fuel="0.118" fuelUsed="0.027" ve="0.161" veUsed="0.039" twfl="0.976" twfr="0.980" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.4551</Lap>
+<Lap num="3" p="18" et="359.7763" s1="27.0246" s2="39.9075" s3="38.6566" topspeed="274.36" fuel="0.086" fuelUsed="0.031" ve="0.118" veUsed="0.043" twfl="0.965" twfr="0.973" twrl="0.965" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.5887</Lap>
+<Lap num="4" p="18" et="465.3649" s1="27.0150" s2="39.7850" s3="38.6425" topspeed="274.48" fuel="0.059" fuelUsed="0.027" ve="0.078" veUsed="0.039" twfl="0.957" twfr="0.965" twrl="0.953" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.4425</Lap>
+<Lap num="5" p="18" et="570.8074" s1="27.0312" s2="39.8876" topspeed="274.34" fuel="0.039" fuelUsed="0.020" ve="0.051" veUsed="0.027" twfl="0.949" twfr="0.961" twrl="0.945" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>105.4425</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">AIControl</ControlAndAids>
+</Driver>
+</Qualify>
+</RaceResults>
+</rFactorXML>

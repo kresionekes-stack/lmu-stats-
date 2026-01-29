@@ -1,0 +1,788 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Multiplayer</Setting>
+<ServerName></ServerName>
+<ClientFuelVisible>3</ClientFuelVisible>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1765922420</DateTime>
+<TimeString>2025/12/16 23:00:20</TimeString>
+<TrackVenue>Circuit de Spa-Francorchamps</TrackVenue>
+<TrackCourse>Circuit de Spa-Francorchamps</TrackCourse>
+<TrackEvent>6 Hours of Spa-Francorchamps</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\Spa_2023\1.21\layoutSpa.mas</TrackData>
+<TrackLength>6981.6</TrackLength>
+<GameVersion>1.2000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>20</RaceTime>
+<MechFailRate>0</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>Mercedes_AMG_GT3,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>63</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Race>
+<DateTime>1765923039</DateTime>
+<TimeString>2025/12/16 23:10:39</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>20</Minutes>
+<Stream>
+<ChatMessage et="20.4">E Arocas: Slowing to pit</ChatMessage>
+<ChatMessage et="35.5">A Hughes: 8/10 bmw cars top 10</ChatMessage>
+<Incident et="49.7">Aidan Hughes(3) reported contact (847.14) with another vehicle Egor Dvoitsov(5)</Incident>
+<Incident et="49.7">Egor Dvoitsov(5) reported contact (846.24) with another vehicle Aidan Hughes(3)</Incident>
+<Score et="81.1">OLAF TYBERSKI(4) lap=1 point=0 t=-1.000 et=81.080</Score>
+<Penalty Driver="Brady Barker" ID="9" Penalty="Drive Thru" Time="0" Laps="0" Reason="Speeding" et="97.3">Brady Barker received Drive Thru penalty, 0s, 0laps for Speeding. Result: penalties=1, 1st=Drive Thru,0s</Penalty>
+<TrackLimits Driver="Miguel Angelo#1358" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="105.1">No Further Action</TrackLimits>
+<Incident et="123.5">Brady Barker(9) reported contact (104.18) with Immovable</Incident>
+<TrackLimits Driver="Brady Barker" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="125.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Aurelien Marsoni" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="126.8">No Further Action</TrackLimits>
+<TrackLimits Driver="eli hugh" ID="10" Lap="0" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="126.9">Warning</TrackLimits>
+<TrackLimits Driver="Matiss Bidot" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="128.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Eduardo Arocas" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="128.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Scheel Kabaal" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="128.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Sergio Martins" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="130.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Berry Schoeman" ID="18" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="131.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="131.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Robi Rob" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="133.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Miguel Angelo#1358" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="134.5">No Further Action</TrackLimits>
+<Sector Driver="Pedro Baeta" ID="13" Sector="1" Class="GT3" et="139.6">Pedro Baeta(13) set new best for sector 1</Sector>
+<Score et="139.6">Pedro Baeta(13) lap=0 point=1 t=42.229 et=139.500</Score>
+<Score et="140.2">Aurelien Marsoni(12) lap=0 point=1 t=42.809 et=140.080</Score>
+<Score et="141.8">Matiss Bidot(1) lap=0 point=1 t=44.497 et=141.760</Score>
+<TrackLimits Driver="eli hugh" ID="10" Lap="0" WarningPoints="0.5" CurrentPoints="0.75" Resolution="4" et="142.1">Warning</TrackLimits>
+<Score et="142.4">Sean Higgins(11) lap=0 point=1 t=44.931 et=142.200</Score>
+<Score et="143.5">Scheel Kabaal(6) lap=0 point=1 t=46.119 et=143.400</Score>
+<Score et="143.8">Hudson Hall(14) lap=0 point=1 t=46.319 et=143.600</Score>
+<Score et="144.4">Sergio Martins(0) lap=0 point=1 t=47.108 et=144.380</Score>
+<Score et="145.4">Berry Schoeman(18) lap=0 point=1 t=48.047 et=145.320</Score>
+<Score et="145.5">Kacper Sidor(19) lap=0 point=1 t=48.238 et=145.501</Score>
+<Incident et="146.4">Scheel Kabaal(6) reported contact (196.83) with another vehicle Hudson Hall(14)</Incident>
+<Incident et="146.5">Hudson Hall(14) reported contact (121.58) with another vehicle Scheel Kabaal(6)</Incident>
+<Score et="147.0">Miguel Angelo#1358(8) lap=0 point=1 t=49.715 et=146.980</Score>
+<Score et="147.1">Brady Barker(9) lap=0 point=1 t=-1.000 et=146.960</Score>
+<Score et="147.6">Robi Rob(15) lap=0 point=1 t=50.244 et=147.520</Score>
+<TrackLimits Driver="Matiss Bidot" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="149.1">No Further Action</TrackLimits>
+<Score et="149.4">Eduardo Arocas(20) lap=0 point=1 t=51.979 et=149.260</Score>
+<Score et="150.5">Aidan Hughes(3) lap=0 point=1 t=53.148 et=150.420</Score>
+<Incident et="151.1">Scheel Kabaal(6) reported contact (19.17) with another vehicle Hudson Hall(14)</Incident>
+<Incident et="151.2">Scheel Kabaal(6) reported contact (302.73) with another vehicle Hudson Hall(14)</Incident>
+<Incident et="151.3">Hudson Hall(14) reported contact (228.41) with another vehicle Scheel Kabaal(6)</Incident>
+<Incident et="151.8">Hudson Hall(14) reported contact (118.80) with another vehicle Scheel Kabaal(6)</Incident>
+<Score et="151.9">Lassanger Castro(7) lap=0 point=1 t=54.510 et=151.780</Score>
+<Score et="152.8">eli hugh(10) lap=0 point=1 t=-1.000 et=152.620</Score>
+<Score et="155.4">Lourenco Conrado(17) lap=0 point=1 t=57.833 et=155.100</Score>
+<Score et="155.7">Norbert Lorenz(2) lap=0 point=1 t=58.375 et=155.640</Score>
+<Score et="157.2">Egor Dvoitsov(5) lap=0 point=1 t=59.815 et=157.080</Score>
+<Score et="157.2">OLAF TYBERSKI(4) lap=1 point=1 t=-1.000 et=157.200</Score>
+<TrackLimits Driver="Aidan Hughes" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="157.6">No Further Action</TrackLimits>
+<TrackLimits Driver="eli hugh" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="159.6">No Further Action</TrackLimits>
+<Score et="160.9">Neni Bonbill(16) lap=0 point=1 t=63.587 et=160.860</Score>
+<TrackLimits Driver="Lassanger Castro" ID="7" Lap="0" WarningPoints="0.5" CurrentPoints="0.5" Resolution="4" et="161.2">Warning</TrackLimits>
+<TrackLimits Driver="Norbert Lorenz" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="165.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Lourenco Conrado" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="165.6">No Further Action</TrackLimits>
+<Incident et="166.5">Robi Rob(15) reported contact (84.14) with another vehicle Brady Barker(9)</Incident>
+<Incident et="166.6">Brady Barker(9) reported contact (25.10) with another vehicle Robi Rob(15)</Incident>
+<Incident et="166.9">Robi Rob(15) reported contact (411.13) with another vehicle Brady Barker(9)</Incident>
+<Incident et="167.1">Brady Barker(9) reported contact (331.67) with another vehicle Robi Rob(15)</Incident>
+<TrackLimits Driver="Berry Schoeman" ID="18" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="171.0">No Further Action</TrackLimits>
+<Incident et="177.9">Eduardo Arocas(20) reported contact (51.82) with another vehicle Robi Rob(15)</Incident>
+<Incident et="178.4">Robi Rob(15) reported contact (147.20) with another vehicle Eduardo Arocas(20)</Incident>
+<TrackLimits Driver="Brady Barker" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="182.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Aidan Hughes" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="191.8">No Further Action</TrackLimits>
+<Sector Driver="Pedro Baeta" ID="13" Sector="2" Class="GT3" et="203.8">Pedro Baeta(13) set new best for sector 2</Sector>
+<Score et="203.8">Pedro Baeta(13) lap=0 point=2 t=106.476 et=203.740</Score>
+<Score et="204.7">Aurelien Marsoni(12) lap=0 point=2 t=107.376 et=204.640</Score>
+<Score et="206.3">Matiss Bidot(1) lap=0 point=2 t=108.905 et=206.180</Score>
+<Score et="207.3">Sean Higgins(11) lap=0 point=2 t=109.788 et=207.060</Score>
+<Incident et="208.6">Berry Schoeman(18) reported contact (361.26) with Immovable</Incident>
+<Incident et="209.1">Berry Schoeman(18) reported contact (1286.68) with Immovable</Incident>
+<Incident et="209.1">Berry Schoeman(18) reported contact (1286.68) with Immovable</Incident>
+<Score et="209.8">Scheel Kabaal(6) lap=0 point=2 t=112.339 et=209.620</Score>
+<Score et="210.6">Hudson Hall(14) lap=0 point=2 t=113.147 et=210.420</Score>
+<Score et="210.7">Sergio Martins(0) lap=0 point=2 t=113.355 et=210.620</Score>
+<TrackLimits Driver="eli hugh" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="211.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Berry Schoeman" ID="18" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="211.5">No Further Action</TrackLimits>
+<Score et="213.2">Kacper Sidor(19) lap=0 point=2 t=115.895 et=213.158</Score>
+<Score et="213.6">Miguel Angelo#1358(8) lap=0 point=2 t=116.269 et=213.540</Score>
+<Score et="215.0">Eduardo Arocas(20) lap=0 point=2 t=117.627 et=214.900</Score>
+<Score et="215.3">Berry Schoeman(18) lap=0 point=2 t=118.002 et=215.280</Score>
+<Score et="215.6">Robi Rob(15) lap=0 point=2 t=118.332 et=215.600</Score>
+<Score et="215.9">Aidan Hughes(3) lap=0 point=2 t=118.535 et=215.800</Score>
+<TrackLimits Driver="Berry Schoeman" ID="18" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="216.1">No Further Action</TrackLimits>
+<Score et="216.4">Lassanger Castro(7) lap=0 point=2 t=-1.000 et=216.300</Score>
+<Score et="217.4">eli hugh(10) lap=0 point=2 t=-1.000 et=217.240</Score>
+<Incident et="218.0">Robi Rob(15) reported contact (92.30) with another vehicle Berry Schoeman(18)</Incident>
+<Incident et="218.3">Berry Schoeman(18) reported contact (8.77) with another vehicle Robi Rob(15)</Incident>
+<Incident et="218.4">Berry Schoeman(18) reported contact (25.66) with another vehicle Robi Rob(15)</Incident>
+<Incident et="218.8">Berry Schoeman(18) reported contact (153.28) with another vehicle Robi Rob(15)</Incident>
+<Incident et="218.8">Robi Rob(15) reported contact (302.42) with another vehicle Berry Schoeman(18)</Incident>
+<Incident et="218.9">Berry Schoeman(18) reported contact (171.28) with another vehicle Robi Rob(15)</Incident>
+<Incident et="218.9">Robi Rob(15) reported contact (302.42) with another vehicle Berry Schoeman(18)</Incident>
+<Score et="219.8">Lourenco Conrado(17) lap=0 point=2 t=122.361 et=219.640</Score>
+<Incident et="219.9">Robi Rob(15) reported contact (485.82) with another vehicle Berry Schoeman(18)</Incident>
+<Incident et="219.9">Berry Schoeman(18) reported contact (524.82) with another vehicle Robi Rob(15)</Incident>
+<Incident et="220.9">Robi Rob(15) reported contact (360.51) with another vehicle Berry Schoeman(18)</Incident>
+<Incident et="221.6">Berry Schoeman(18) reported contact (363.62) with another vehicle Robi Rob(15)</Incident>
+<Incident et="221.7">Robi Rob(15) reported contact (426.99) with another vehicle Berry Schoeman(18)</Incident>
+<Score et="222.0">OLAF TYBERSKI(4) lap=1 point=2 t=-1.000 et=221.940</Score>
+<Sector et="222.1">Berry Schoeman(18) reports new suspension damage</Sector>
+<Score et="223.0">Norbert Lorenz(2) lap=0 point=2 t=125.672 et=222.940</Score>
+<Incident et="224.5">Berry Schoeman(18) reported contact (1071.78) with Immovable</Incident>
+<TrackLimits Driver="Lassanger Castro" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="225.3">No Further Action</TrackLimits>
+<Score et="225.3">Egor Dvoitsov(5) lap=0 point=2 t=127.953 et=225.220</Score>
+<TrackLimits Driver="Berry Schoeman" ID="18" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="225.8">No Further Action</TrackLimits>
+<TrackLimits Driver="eli hugh" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="227.2">No Further Action</TrackLimits>
+<Score et="228.1">Neni Bonbill(16) lap=0 point=2 t=130.757 et=228.020</Score>
+<TrackLimits Driver="Berry Schoeman" ID="18" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="230.2">No Further Action</TrackLimits>
+<Score et="231.4">Brady Barker(9) lap=0 point=2 t=-1.000 et=231.280</Score>
+<Incident et="232.3">Kacper Sidor(19) reported contact (850.83) with another vehicle Miguel Angelo#1358(8)</Incident>
+<Incident et="232.3">Miguel Angelo#1358(8) reported contact (581.72) with another vehicle Kacper Sidor(19)</Incident>
+<TrackLimits Driver="Robi Rob" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="232.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Sergio Martins" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="233.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Hudson Hall" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="234.7">No Further Action</TrackLimits>
+<Incident et="235.1">Kacper Sidor(19) reported contact (625.99) with Immovable</Incident>
+<Incident et="235.3">Kacper Sidor(19) reported contact (108.07) with Wheel</Incident>
+<Incident et="235.8">Miguel Angelo#1358(8) reported contact (1258.05) with Immovable</Incident>
+<Incident et="236.0">Miguel Angelo#1358(8) reported contact (4462.88) with Immovable</Incident>
+<Incident et="236.0">Kacper Sidor(19) reported contact (1800.79) with Immovable</Incident>
+<ChatMessage et="237.4">K Sidor: sorry</ChatMessage>
+<TrackLimits Driver="Eduardo Arocas" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="237.7">No Further Action</TrackLimits>
+<Incident et="237.8">Miguel Angelo#1358(8) reported contact (48.17) with Immovable</Incident>
+<Incident et="238.0">Miguel Angelo#1358(8) reported contact (150.44) with Immovable</Incident>
+<TrackLimits Driver="Miguel Angelo#1358" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="240.8">No Further Action</TrackLimits>
+<Sector Driver="Pedro Baeta" ID="13" Sector="3" Class="GT3" et="243.7">Pedro Baeta(13) set new best for sector 3</Sector>
+<Score et="243.7">Pedro Baeta(13) lap=1 point=0 t=146.353 et=243.620</Score>
+<Score et="244.7">Aurelien Marsoni(12) lap=1 point=0 t=147.429 et=244.700</Score>
+<Score et="246.2">Matiss Bidot(1) lap=1 point=0 t=148.841 et=246.120</Score>
+<TrackLimits Driver="Hudson Hall" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="246.6">No Further Action</TrackLimits>
+<ChatMessage et="247.1">M Angelo#1358: at least a bit oif space</ChatMessage>
+<Incident et="247.3">Miguel Angelo#1358(8) reported contact (394.88) with Immovable</Incident>
+<Score et="247.7">Sean Higgins(11) lap=1 point=0 t=150.149 et=247.420</Score>
+<TrackLimits Driver="Robi Rob" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="248.9">No Further Action</TrackLimits>
+<Incident et="249.4">Berry Schoeman(18) reported contact (94.77) with Wheel</Incident>
+<ChatMessage et="249.8">M Angelo#1358: please</ChatMessage>
+<Score et="250.3">Scheel Kabaal(6) lap=1 point=0 t=152.879 et=250.160</Score>
+<TrackLimits Driver="Egor Dvoitsov" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="250.5">No Further Action</TrackLimits>
+<Score et="251.4">Hudson Hall(14) lap=1 point=0 t=153.956 et=251.220</Score>
+<Score et="251.4">Sergio Martins(0) lap=1 point=0 t=154.031 et=251.300</Score>
+<Incident et="251.8">Kacper Sidor(19) reported contact (55.73) with Immovable</Incident>
+<TrackLimits Driver="Miguel Angelo#1358" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="253.6">No Further Action</TrackLimits>
+<Score et="255.6">Eduardo Arocas(20) lap=1 point=0 t=158.143 et=255.420</Score>
+<Score et="257.0">Aidan Hughes(3) lap=1 point=0 t=159.509 et=256.780</Score>
+<Score et="258.4">Lassanger Castro(7) lap=1 point=0 t=-1.000 et=258.260</Score>
+<Score et="258.7">eli hugh(10) lap=1 point=0 t=-1.000 et=258.580</Score>
+<TrackLimits Driver="Egor Dvoitsov" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="259.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="259.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Lourenco Conrado" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="262.4">No Further Action</TrackLimits>
+<Score et="262.5">OLAF TYBERSKI(4) lap=1 point=0 t=-1.000 et=262.400</Score>
+<Score et="264.2">Norbert Lorenz(2) lap=1 point=0 t=166.772 et=264.040</Score>
+<TrackLimits Driver="Robi Rob" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="264.3">No Further Action</TrackLimits>
+<Score et="266.4">Berry Schoeman(18) lap=1 point=0 t=169.125 et=266.400</Score>
+<TrackLimits Driver="Lourenco Conrado" ID="17" Lap="0" WarningPoints="1.75" CurrentPoints="1.75" Resolution="4" et="267.2">Warning</TrackLimits>
+<Incident et="267.9">Miguel Angelo#1358(8) reported contact (15.11) with Immovable</Incident>
+<Score et="268.2">Robi Rob(15) lap=1 point=0 t=170.735 et=268.000</Score>
+<Incident et="268.3">Miguel Angelo#1358(8) reported contact (53.40) with Immovable</Incident>
+<TrackLimits Driver="Lassanger Castro" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="268.7">No Further Action</TrackLimits>
+<Score et="269.7">Egor Dvoitsov(5) lap=1 point=0 t=172.359 et=269.640</Score>
+<Score et="270.1">Neni Bonbill(16) lap=1 point=0 t=172.792 et=270.060</Score>
+<TrackLimits Driver="Aurelien Marsoni" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="270.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Brady Barker" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="271.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Matiss Bidot" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="272.0">No Further Action</TrackLimits>
+<Score et="272.3">Lourenco Conrado(17) lap=1 point=0 t=-1.000 et=272.080</Score>
+<TrackLimits Driver="Miguel Angelo#1358" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="272.4">No Further Action</TrackLimits>
+<TrackLimits Driver="OLAF TYBERSKI" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="273.8">No Further Action</TrackLimits>
+<Incident et="277.3">eli hugh(10) reported contact (57.97) with Immovable</Incident>
+<TrackLimits Driver="Sergio Martins" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="277.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Hudson Hall" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="278.6">No Further Action</TrackLimits>
+<TrackLimits Driver="eli hugh" ID="10" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="279.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Brady Barker" ID="9" Lap="0" WarningPoints="0.5" CurrentPoints="0.5" Resolution="4" et="279.4">Warning</TrackLimits>
+<TrackLimits Driver="Eduardo Arocas" ID="20" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="281.0">No Further Action</TrackLimits>
+<Sector Driver="Pedro Baeta" ID="13" Sector="1" Class="GT3" et="282.1">Pedro Baeta(13) set new best for sector 1</Sector>
+<Score et="282.2">Pedro Baeta(13) lap=1 point=1 t=38.429 et=282.060</Score>
+<TrackLimits Driver="Lassanger Castro" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="283.1">No Further Action</TrackLimits>
+<Score et="283.6">Aurelien Marsoni(12) lap=1 point=1 t=38.783 et=283.480</Score>
+<Score et="285.2">Matiss Bidot(1) lap=1 point=1 t=39.074 et=285.180</Score>
+<TrackLimits Driver="Scheel Kabaal" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="285.7">No Further Action</TrackLimits>
+<Incident et="286.2">eli hugh(10) reported contact (1907.20) with Immovable</Incident>
+<Score et="286.9">Sean Higgins(11) lap=1 point=1 t=39.294 et=286.720</Score>
+<Incident et="287.8">Lassanger Castro(7) reported contact (832.79) with Immovable</Incident>
+<Sector et="288.0">Lassanger Castro(7) reports new suspension damage</Sector>
+<Incident et="288.5">Lassanger Castro(7) reported contact (1153.51) with Immovable</Incident>
+<Incident et="288.8">Lassanger Castro(7) reported contact (2045.83) with Immovable</Incident>
+<Sector et="289.0">Lassanger Castro(7) reports new suspension damage</Sector>
+<TrackLimits Driver="Lassanger Castro" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="289.2">No Further Action</TrackLimits>
+<Sector et="289.2">Lassanger Castro(7) reports new suspension damage</Sector>
+<Incident et="289.9">Lassanger Castro(7) reported contact (2644.55) with Immovable</Incident>
+<Score et="290.9">Sergio Martins(0) lap=1 point=1 t=39.457 et=290.760</Score>
+<Incident et="291.1">Lassanger Castro(7) reported contact (1631.98) with Immovable</Incident>
+<TrackLimits Driver="OLAF TYBERSKI" ID="4" Lap="1" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="291.6">Warning</TrackLimits>
+<Incident et="292.1">Lassanger Castro(7) reported contact (1779.17) with Immovable</Incident>
+<Score et="292.6">Hudson Hall(14) lap=1 point=1 t=41.233 et=292.460</Score>
+<TrackLimits Driver="eli hugh" ID="10" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="292.9">No Further Action</TrackLimits>
+<Sector et="294.0">Norbert Lorenz(2) reports new suspension damage</Sector>
+<Incident et="294.1">Norbert Lorenz(2) reported contact (6668.28) with another vehicle Lassanger Castro(7)</Incident>
+<Incident et="294.1">Lassanger Castro(7) reported contact (6609.36) with another vehicle Norbert Lorenz(2)</Incident>
+<Incident et="294.1">Lassanger Castro(7) reported contact (372.27) with Wheel</Incident>
+<Score et="294.4">Eduardo Arocas(20) lap=1 point=1 t=38.839 et=294.260</Score>
+<Incident et="294.7">Norbert Lorenz(2) reported contact (604.73) with Immovable</Incident>
+<Incident et="294.9">Lassanger Castro(7) reported contact (1204.68) with Immovable</Incident>
+<Score et="295.4">Aidan Hughes(3) lap=1 point=1 t=38.442 et=295.220</Score>
+<Score et="295.5">Kacper Sidor(19) lap=1 point=0 t=198.187 et=295.450</Score>
+<Incident et="296.8">Lassanger Castro(7) reported contact (846.99) with Immovable</Incident>
+<Incident et="297.7">Lassanger Castro(7) reported contact (386.68) with Immovable</Incident>
+<Incident et="299.3">Egor Dvoitsov(5) reported contact (127.15) with Wheel</Incident>
+<Incident et="299.4">Egor Dvoitsov(5) reported contact (51.39) with Wheel</Incident>
+<Score et="299.4">Scheel Kabaal(6) lap=1 point=1 t=49.162 et=299.320</Score>
+<TrackLimits Driver="Berry Schoeman" ID="18" Lap="1" WarningPoints="0.5" CurrentPoints="0.5" Resolution="4" et="299.5">Warning</TrackLimits>
+<Sector et="299.7">Robi Rob(15) reports new suspension damage</Sector>
+<Incident et="299.7">Robi Rob(15) reported contact (550.19) with Immovable</Incident>
+<Incident et="300.0">Egor Dvoitsov(5) reported contact (16.45) with Wheel</Incident>
+<Incident et="300.1">Egor Dvoitsov(5) reported contact (279.50) with Wheel</Incident>
+<Incident et="300.4">Robi Rob(15) reported contact (1126.67) with Immovable</Incident>
+<Incident et="301.0">Egor Dvoitsov(5) reported contact (85.46) with Wheel</Incident>
+<Incident et="301.5">Norbert Lorenz(2) reported contact (389.59) with Wheel</Incident>
+<TrackLimits Driver="Robi Rob" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="302.8">No Further Action</TrackLimits>
+<Score et="303.0">OLAF TYBERSKI(4) lap=1 point=1 t=-1.000 et=302.960</Score>
+<Incident et="303.2">Norbert Lorenz(2) reported contact (969.29) with Immovable</Incident>
+<Score et="304.4">Brady Barker(9) lap=1 point=0 t=-1.000 et=304.180</Score>
+<TrackLimits Driver="Aidan Hughes" ID="3" Lap="1" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="304.5">Warning</TrackLimits>
+<TrackLimits Driver="Norbert Lorenz" ID="2" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="305.3">No Further Action</TrackLimits>
+<Score et="305.7">Berry Schoeman(18) lap=1 point=1 t=-1.000 et=305.960</Score>
+<Score et="308.1">Robi Rob(15) lap=1 point=1 t=40.000 et=308.000</Score>
+<Score et="309.1">Egor Dvoitsov(5) lap=1 point=1 t=39.367 et=309.000</Score>
+<Score et="309.5">eli hugh(10) lap=1 point=1 t=50.802 et=309.380</Score>
+</Stream>
+<FormationAndStart>1</FormationAndStart>
+<MostLapsCompleted>1</MostLapsCompleted>
+<Driver>
+<Name>Pedro Baeta</Name>
+<Connected>1</Connected>
+<VehFile>31_25_WRT_B619D040.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>The Bend Team WRT 2025 #31:LM</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>14</CarNumber>
+<TeamName>The Bend Team WRT 2025 #31</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>1</GridPos>
+<Position>1</Position>
+<ClassGridPos>1</ClassGridPos>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="2" et="97.2625" s1="42.2293" s2="64.2470" s3="39.8769" topspeed="259.90" fuel="0.314" fuelUsed="0.186" ve="0.427" veUsed="0.051" twfl="0.988" twfr="0.988" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">146.3532</Lap>
+<BestLapTime>146.3532</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Aurelien Marsoni</Name>
+<Connected>1</Connected>
+<VehFile>46_25_WRT_874F6E78.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>Team WRT 2025 #46:LM</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>13</CarNumber>
+<TeamName>Team WRT 2025 #46</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>2</GridPos>
+<Position>2</Position>
+<ClassGridPos>2</ClassGridPos>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="3" et="97.2625" s1="42.8092" s2="64.5671" s3="40.0529" topspeed="258.10" fuel="0.353" fuelUsed="0.147" ve="0.478" veUsed="0.051" twfl="0.988" twfr="0.992" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">147.4293</Lap>
+<BestLapTime>147.4293</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Matiss Bidot</Name>
+<Connected>1</Connected>
+<VehFile>397_25_AMG.VEH</VehFile>
+<UpgradeCode>c6180600 00000000 00000000 00000000</UpgradeCode>
+<VehName>Mercedes AMG Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>2</CarNumber>
+<TeamName>WS E Sport Racing WS4</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>8</GridPos>
+<Position>3</Position>
+<ClassGridPos>8</ClassGridPos>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="4" et="97.2625" s1="44.4967" s2="64.4084" s3="39.9360" topspeed="256.30" fuel="0.384" fuelUsed="0.116" ve="0.498" veUsed="0.051" twfl="0.992" twfr="0.988" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">148.8411</Lap>
+<BestLapTime>148.8411</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Sean Higgins</Name>
+<Connected>1</Connected>
+<VehFile>46_24_WRT_C8F1B81C.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>Team WRT 2024 #46:LM</VehName>
+<Category>WEC 2024, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>12</CarNumber>
+<TeamName>Team WRT 2024 #46</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>7</GridPos>
+<Position>4</Position>
+<ClassGridPos>7</ClassGridPos>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="5" et="97.2625" s1="44.9309" s2="64.8567" s3="40.3618" topspeed="256.30" fuel="0.310" fuelUsed="0.190" ve="0.420" veUsed="0.051" twfl="0.988" twfr="0.988" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">150.1494</Lap>
+<BestLapTime>150.1494</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Scheel Kabaal</Name>
+<Connected>1</Connected>
+<VehFile>61_25_IRON9E1F4C52.VEH</VehFile>
+<UpgradeCode>c6180600 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #61:EC2</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>7</CarNumber>
+<TeamName>Iron Lynx 2025 #61</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>11</GridPos>
+<Position>9</Position>
+<ClassGridPos>11</ClassGridPos>
+<ClassPosition>9</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="6" et="97.2625" s1="46.1193" s2="66.2194" s3="40.5401" topspeed="250.44" fuel="0.322" fuelUsed="0.178" ve="0.416" veUsed="0.055" twfl="0.918" twfr="0.976" twrl="0.918" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">152.8789</Lap>
+<BestLapTime>152.8789</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Hudson Hall</Name>
+<Connected>1</Connected>
+<VehFile>31_25_WRT_B619D040.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>The Bend Team WRT 2025 #31:LM</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>15</CarNumber>
+<TeamName>The Bend Team WRT 2025 #31</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>13</GridPos>
+<Position>6</Position>
+<ClassGridPos>13</ClassGridPos>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="7" et="97.2625" s1="46.3190" s2="66.8279" s3="40.8094" topspeed="254.95" fuel="0.294" fuelUsed="0.206" ve="0.400" veUsed="0.051" twfl="0.988" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">153.9563</Lap>
+<BestLapTime>153.9563</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Sergio Martins</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRON3680959B.VEH</VehFile>
+<UpgradeCode>c6180600 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>1</CarNumber>
+<TeamName>Iron Lynx 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>17</GridPos>
+<Position>5</Position>
+<ClassGridPos>17</ClassGridPos>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="8" et="97.2625" s1="47.1083" s2="66.2462" s3="40.6768" topspeed="254.95" fuel="0.373" fuelUsed="0.127" ve="0.478" veUsed="0.051" twfl="0.992" twfr="0.988" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">154.0314</Lap>
+<BestLapTime>154.0314</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Eduardo Arocas</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRON37F74D7D.VEH</VehFile>
+<UpgradeCode>c6180600 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:WEC3</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>21</CarNumber>
+<TeamName>Iron Lynx 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>5</GridPos>
+<Position>7</Position>
+<ClassGridPos>5</ClassGridPos>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="9" et="97.2625" s1="51.9793" s2="65.6481" s3="40.5157" topspeed="257.20" fuel="0.337" fuelUsed="0.163" ve="0.435" veUsed="0.055" twfl="0.925" twfr="0.925" twrl="0.914" twrr="0.925" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">158.1432</Lap>
+<BestLapTime>158.1432</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Aidan Hughes</Name>
+<Connected>1</Connected>
+<VehFile>46_25_WRT_874F6E78.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>Team WRT 2025 #46:LM</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>4</CarNumber>
+<TeamName>Team WRT 2025 #46</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>6</GridPos>
+<Position>8</Position>
+<ClassGridPos>6</ClassGridPos>
+<ClassPosition>8</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="10" et="97.2625" s1="53.1483" s2="65.3866" s3="40.9740" topspeed="257.65" fuel="0.698" fuelUsed="-0.198" ve="0.953" veUsed="0.047" twfl="0.949" twfr="0.953" twrl="0.969" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">159.5088</Lap>
+<BestLapTime>159.5088</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Norbert Lorenz</Name>
+<Connected>1</Connected>
+<VehFile>31_24_WRT_F2B895A5.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>Team WRT 2024 #31:LM</VehName>
+<Category>WEC 2024, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>3</CarNumber>
+<TeamName>Team WRT 2024 #31</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>16</GridPos>
+<Position>17</Position>
+<ClassGridPos>16</ClassGridPos>
+<ClassPosition>17</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="13" et="97.2625" s1="58.3749" s2="67.2973" s3="41.0999" topspeed="255.85" fuel="0.341" fuelUsed="0.159" ve="0.467" veUsed="0.533" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">166.7721</Lap>
+<BestLapTime>166.7721</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,AutoShift=3,Clutch,AutoLift,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Berry Schoeman</Name>
+<Connected>1</Connected>
+<VehFile>397_25_AMV.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>AMR GT3 Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Aston Martin Vantage AMR LMGT3</Category>
+<CarType>Aston Martin Vantage AMR LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>19</CarNumber>
+<TeamName>BlueSpin Racing Team</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>14</GridPos>
+<Position>11</Position>
+<ClassGridPos>14</ClassGridPos>
+<ClassPosition>11</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="14" et="97.2625" s1="48.0468" s2="69.9554" s3="51.1229" topspeed="240.08" fuel="0.396" fuelUsed="0.104" ve="0.553" veUsed="0.047" twfl="0.925" twfr="0.949" twrl="0.902" twrr="0.937" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">169.1251</Lap>
+<BestLapTime>169.1251</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Robi Rob</Name>
+<Connected>1</Connected>
+<VehFile>46_25_WRT_596F2E7B.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>Team WRT 2025 #46:WEC</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>16</CarNumber>
+<TeamName>Team WRT 2025 #46</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>19</GridPos>
+<Position>12</Position>
+<ClassGridPos>19</ClassGridPos>
+<ClassPosition>12</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="15" et="97.2625" s1="50.2443" s2="68.0878" s3="52.4032" topspeed="249.99" fuel="0.322" fuelUsed="0.178" ve="0.439" veUsed="0.051" twfl="0.949" twfr="0.969" twrl="0.925" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">170.7353</Lap>
+<BestLapTime>170.7353</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,ABS=2,AutoShift=3,Clutch,AutoLift,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Egor Dvoitsov</Name>
+<Connected>1</Connected>
+<VehFile>88_24_PROT935AB9F2.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #88:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>6</CarNumber>
+<TeamName>Proton Racing 2024 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>12</GridPos>
+<Position>13</Position>
+<ClassGridPos>12</ClassGridPos>
+<ClassPosition>13</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="16" et="97.2625" s1="59.8150" s2="68.1376" s3="44.4064" topspeed="253.15" fuel="0.318" fuelUsed="0.182" ve="0.408" veUsed="0.592" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">172.3589</Lap>
+<BestLapTime>172.3589</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Neni Bonbill</Name>
+<Connected>1</Connected>
+<VehFile>46_25_WRT_596F2E7B.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>Team WRT 2025 #46:WEC</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>17</CarNumber>
+<TeamName>Team WRT 2025 #46</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>9</GridPos>
+<Position>15</Position>
+<ClassGridPos>9</ClassGridPos>
+<ClassPosition>15</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="17" et="97.2625" s1="63.5871" s2="67.1697" s3="42.0351" topspeed="252.70" fuel="0.345" fuelUsed="0.155" ve="0.467" veUsed="-0.255" twfl="0.992" twfr="0.992" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">172.7919</Lap>
+<BestLapTime>172.7919</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>63_25_IRON3E8BB8AD.VEH</VehFile>
+<UpgradeCode>c6180600 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #63:ELMS</VehName>
+<Category>ELMS 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>20</CarNumber>
+<TeamName>Iron Lynx 2025 #63</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>21</GridPos>
+<Position>21</Position>
+<ClassGridPos>21</ClassGridPos>
+<ClassPosition>21</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="19" et="97.2625" s1="48.2381" s2="67.6573" s3="82.2917" topspeed="254.95" fuel="0.420" fuelUsed="0.038" ve="0.541" veUsed="0.049" twfl="0.988" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">198.1871</Lap>
+<BestLapTime>198.1871</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Accident</DNFReason>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>OLAF TYBERSKI</Name>
+<Connected>1</Connected>
+<VehFile>31_25_WRT_FB7E8382.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>The Bend Team WRT 2025 #31:BRZ</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>5</CarNumber>
+<TeamName>The Bend Team WRT 2025 #31</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>4</GridPos>
+<Position>10</Position>
+<ClassGridPos>4</ClassGridPos>
+<ClassPosition>10</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="4" et="97.2625" topspeed="258.10" fuel="0.318" fuelUsed="0.182" ve="0.435" veUsed="0.106" twfl="0.969" twfr="0.969" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>eli hugh</Name>
+<Connected>1</Connected>
+<VehFile>397_25_AMG.VEH</VehFile>
+<UpgradeCode>c6180600 00000000 00000000 00000000</UpgradeCode>
+<VehName>Mercedes AMG Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>11</CarNumber>
+<TeamName>team eli</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>18</GridPos>
+<Position>14</Position>
+<ClassGridPos>18</ClassGridPos>
+<ClassPosition>14</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="12" et="97.2625" topspeed="255.85" fuel="0.451" fuelUsed="0.049" ve="0.584" veUsed="0.416" twfl="0.937" twfr="0.961" twrl="0.929" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Lourenco Conrado</Name>
+<Connected>1</Connected>
+<VehFile>10_25_RSLM3C7CA220.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>Racing Spirit of Léman 2025 #10:LM</VehName>
+<Category>WEC 2025, GT3, Aston Martin Vantage AMR LMGT3</Category>
+<CarType>Aston Martin Vantage AMR LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>18</CarNumber>
+<TeamName>Racing Spirit of Léman 2025 #10</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>20</GridPos>
+<Position>16</Position>
+<ClassGridPos>20</ClassGridPos>
+<ClassPosition>16</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="18" et="97.2625" s1="57.8332" s2="64.5282" topspeed="254.50" fuel="0.353" fuelUsed="0.147" ve="0.494" veUsed="0.506" twfl="0.988" twfr="0.992" twrl="0.988" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Lassanger Castro</Name>
+<Connected>1</Connected>
+<VehFile>31_25_WRT_FB7E8382.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>The Bend Team WRT 2025 #31:BRZ</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>8</CarNumber>
+<TeamName>The Bend Team WRT 2025 #31</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>10</GridPos>
+<Position>20</Position>
+<ClassGridPos>10</ClassGridPos>
+<ClassPosition>20</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="11" et="97.2625" s1="54.5104" topspeed="255.85" fuel="0.318" fuelUsed="0.182" ve="0.451" veUsed="0.051" twfl="0.980" twfr="0.984" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Accident</DNFReason>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Brady Barker</Name>
+<Connected>1</Connected>
+<VehFile>78_25_AKKOF71490E4.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>Akkodis ASP Team 2025 #78:LM</VehName>
+<Category>WEC 2025, GT3, Lexus RCF LMGT3</Category>
+<CarType>Lexus RCF LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>10</CarNumber>
+<TeamName>Akkodis ASP Team 2025 #78</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>15</GridPos>
+<Position>18</Position>
+<ClassGridPos>15</ClassGridPos>
+<ClassPosition>18</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="19" et="97.2625" topspeed="250.44" fuel="0.153" fuelUsed="0.347" ve="0.188" veUsed="0.000" twfl="0.957" twfr="0.969" twrl="0.957" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Miguel Angelo#1358</Name>
+<Connected>1</Connected>
+<VehFile>31_25_WRT_FB7E8382.VEH</VehFile>
+<UpgradeCode>630c0300 00000000 00000000 00000000</UpgradeCode>
+<VehName>The Bend Team WRT 2025 #31:BRZ</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>9</CarNumber>
+<TeamName>The Bend Team WRT 2025 #31</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>3</GridPos>
+<Position>19</Position>
+<ClassGridPos>3</ClassGridPos>
+<ClassPosition>19</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+</Race>
+</RaceResults>
+</rFactorXML>

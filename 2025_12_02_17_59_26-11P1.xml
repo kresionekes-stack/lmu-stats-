@@ -1,0 +1,1445 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Multiplayer</Setting>
+<ServerName></ServerName>
+<ClientFuelVisible>3</ClientFuelVisible>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1764693896</DateTime>
+<TimeString>2025/12/02 17:44:56</TimeString>
+<TrackVenue>Sebring International Raceway</TrackVenue>
+<TrackCourse>Sebring International Raceway</TrackCourse>
+<TrackEvent>1000 Miles of Sebring</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\Sebring_2023\1.17\layoutSebring.mas</TrackData>
+<TrackLength>5820.3</TrackLength>
+<GameVersion>1.1000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>60</RaceTime>
+<MechFailRate>0</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>Ferrari_488_GTE_EVO,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>2147483647</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>0</TireWarmers>
+<Practice1>
+<DateTime>1764693897</DateTime>
+<TimeString>2025/12/02 17:44:57</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>16</Minutes>
+<Stream>
+<TrackLimits Driver="Daniil Stepin" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="5" et="94.9">No Further Action</TrackLimits>
+<Score et="115.1">Rafal Rudnicki(0) lap=1 point=0 t=-1.000 et=115.020</Score>
+<Score et="123.4">Kacper Sidor(2) lap=1 point=0 t=-1.000 et=123.347</Score>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="137.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Rafal Rudnicki" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="146.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="147.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Rafal Rudnicki" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="150.7">No Further Action</TrackLimits>
+<Score et="153.3">Daniil Stepin(3) lap=1 point=0 t=-1.000 et=153.320</Score>
+<TrackLimits Driver="Grzegorz Zawro" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="5" et="153.9">No Further Action</TrackLimits>
+<Incident et="157.6">Arnout Boer(11) reported contact (199.21) with Immovable</Incident>
+<TrackLimits Driver="F DZD" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="5" et="161.9">No Further Action</TrackLimits>
+<Sector et="164.0">Grzegorz Zawro(6) reports new suspension damage</Sector>
+<Incident et="164.1">Grzegorz Zawro(6) reported contact (799.57) with Immovable</Incident>
+<TrackLimits Driver="Grzegorz Zawro" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="5" et="166.0">No Further Action</TrackLimits>
+<Score et="173.5">Grzegorz Zawro(6) lap=1 point=0 t=-1.000 et=173.360</Score>
+<Score et="173.6">Kacper Sidor(2) lap=1 point=1 t=-1.000 et=173.589</Score>
+<Score et="173.6">Kacper Sidor(2) lap=1 point=2 t=-1.000 et=173.589</Score>
+<Sector Driver="Rafal Rudnicki" ID="0" Sector="1" Class="GTE" et="175.7">Rafal Rudnicki(0) set new best for sector 1</Sector>
+<Score et="175.7">Rafal Rudnicki(0) lap=1 point=1 t=60.601 et=175.620</Score>
+<Score et="177.7">F DZD(1) lap=1 point=0 t=-1.000 et=177.680</Score>
+<Incident et="191.7">in yerox(4) reported contact (2263.23) with Immovable</Incident>
+<Incident et="192.2">Rafal Rudnicki(0) reported contact (99.89) with Sign</Incident>
+<Incident et="192.3">Rafal Rudnicki(0) reported contact (225.82) with Sign</Incident>
+<Incident et="193.1">Rafal Rudnicki(0) reported contact (30.83) with Sign</Incident>
+<Incident et="193.3">Rafal Rudnicki(0) reported contact (1189.37) with Immovable</Incident>
+<TrackLimits Driver="Rafal Rudnicki" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="197.3">No Further Action</TrackLimits>
+<TrackLimits Driver="in yerox" ID="4" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="5" et="197.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Daniil Stepin" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="201.3">No Further Action</TrackLimits>
+<Incident et="203.4">Daniil Stepin(3) reported contact (2065.63) with Immovable</Incident>
+<TrackLimits Driver="Daniil Stepin" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="207.3">No Further Action</TrackLimits>
+<Score et="207.5">Arnout Boer(11) lap=1 point=0 t=-1.000 et=207.340</Score>
+<Score et="209.9">DeeJay Jordan(9) lap=1 point=0 t=-1.000 et=209.820</Score>
+<Score et="210.8">in yerox(4) lap=1 point=0 t=-1.000 et=210.720</Score>
+<TrackLimits Driver="Daniil Stepin" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="213.6">No Further Action</TrackLimits>
+<Score et="216.7">Daniil Stepin(3) lap=1 point=1 t=63.282 et=216.600</Score>
+<Sector Driver="Rafal Rudnicki" ID="0" Sector="2" Class="GTE" et="218.6">Rafal Rudnicki(0) set new best for sector 2</Sector>
+<Score et="218.7">Rafal Rudnicki(0) lap=1 point=2 t=103.575 et=218.600</Score>
+<Sector Driver="Grzegorz Zawro" ID="6" Sector="1" Class="GTE" et="220.6">Grzegorz Zawro(6) set new best for sector 1</Sector>
+<Score et="220.6">Grzegorz Zawro(6) lap=1 point=1 t=47.167 et=220.520</Score>
+<Sector Driver="F DZD" ID="1" Sector="1" Class="GTE" et="224.4">F DZD(1) set new best for sector 1</Sector>
+<Score et="224.4">F DZD(1) lap=1 point=1 t=46.705 et=224.400</Score>
+<TrackLimits Driver="Arnout Boer" ID="11" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="229.4">No Further Action</TrackLimits>
+<Sector et="233.1">Daniil Stepin(3) reports new suspension damage</Sector>
+<Sector et="233.1">Daniil Stepin(3) reports new suspension damage</Sector>
+<Incident et="233.2">Daniil Stepin(3) reported contact (5407.33) with Immovable</Incident>
+<Score et="236.0">Edo Zambelli(13) lap=1 point=0 t=-1.000 et=235.860</Score>
+<Score et="237.5">Daniil Stepin(3) lap=1 point=2 t=-1.000 et=237.003</Score>
+<TrackLimits Driver="Adam Schrecengost" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="5" et="253.1">No Further Action</TrackLimits>
+<Sector Driver="Grzegorz Zawro" ID="6" Sector="2" Class="GTE" et="254.3">Grzegorz Zawro(6) set new best for sector 2</Sector>
+<Score et="254.3">Grzegorz Zawro(6) lap=1 point=2 t=80.935 et=254.280</Score>
+<Score et="255.6">Arnout Boer(11) lap=1 point=1 t=48.240 et=255.580</Score>
+<Sector Driver="F DZD" ID="1" Sector="2" Class="GTE" et="257.5">F DZD(1) set new best for sector 2</Sector>
+<Score et="257.5">F DZD(1) lap=1 point=2 t=79.747 et=257.440</Score>
+<Score et="258.5">DeeJay Jordan(9) lap=1 point=1 t=48.376 et=258.200</Score>
+<Incident et="259.7">Olivier de Ponte(18) reported contact (263.49) with Immovable</Incident>
+<Score et="260.9">in yerox(4) lap=1 point=1 t=50.106 et=260.840</Score>
+<Sector Driver="Rafal Rudnicki" ID="0" Sector="3" Class="GTE" et="264.5">Rafal Rudnicki(0) set new best for sector 3</Sector>
+<Score et="264.5">Rafal Rudnicki(0) lap=2 point=0 t=149.415 et=264.440</Score>
+<TrackLimits Driver="Grzegorz Zawro" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="268.2">No Further Action</TrackLimits>
+<Score et="270.6">gaetano paziente(7) lap=1 point=0 t=-1.000 et=270.540</Score>
+<Score et="270.9">Adam Schrecengost(12) lap=1 point=0 t=-1.000 et=270.720</Score>
+<Score et="271.7">Renato Schillaci(15) lap=1 point=0 t=-1.000 et=271.620</Score>
+<Score et="279.6">Filippo Carollo(8) lap=1 point=0 t=-1.000 et=279.520</Score>
+<Score et="283.5">Edo Zambelli(13) lap=1 point=1 t=47.399 et=283.260</Score>
+<Score et="288.4">qud race(16) lap=1 point=0 t=-1.000 et=288.340</Score>
+<Sector et="289.0">in yerox(4) reports new suspension damage</Sector>
+<Incident et="289.1">in yerox(4) reported contact (2111.26) with Immovable</Incident>
+<Sector et="289.4">in yerox(4) reports new suspension damage</Sector>
+<Score et="289.4">Arnout Boer(11) lap=1 point=2 t=81.966 et=289.300</Score>
+<TrackLimits Driver="Jefferson Mendes" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="5" et="289.4">No Further Action</TrackLimits>
+<Score et="292.8">DeeJay Jordan(9) lap=1 point=2 t=82.826 et=292.640</Score>
+<TrackLimits Driver="Rafal Rudnicki" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="293.1">No Further Action</TrackLimits>
+<Incident et="297.6">Bryan Lagden(20) reported contact (1342.72) with Immovable</Incident>
+<TrackLimits Driver="in yerox" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="298.1">No Further Action</TrackLimits>
+<Sector Driver="Grzegorz Zawro" ID="6" Sector="3" Class="GTE" et="298.8">Grzegorz Zawro(6) set new best for sector 3</Sector>
+<Score et="298.8">Jefferson Mendes(14) lap=1 point=0 t=-1.000 et=298.540</Score>
+<Score et="298.8">Grzegorz Zawro(6) lap=2 point=0 t=125.425 et=298.780</Score>
+<Score et="301.3">Olivier de Ponte(18) lap=1 point=0 t=-1.000 et=301.180</Score>
+<Sector Driver="F DZD" ID="1" Sector="3" Class="GTE" et="301.8">F DZD(1) set new best for sector 3</Sector>
+<Score et="301.9">F DZD(1) lap=2 point=0 t=124.115 et=301.800</Score>
+<Sector et="302.5">Filippo Carollo(8) reports new suspension damage</Sector>
+<Incident et="302.6">Filippo Carollo(8) reported contact (2999.04) with Immovable</Incident>
+<TrackLimits Driver="DeeJay Jordan" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="305.8">No Further Action</TrackLimits>
+<Score et="307.5">Filippo Carollo(8) lap=1 point=1 t=-1.000 et=307.412</Score>
+<Score et="307.5">Filippo Carollo(8) lap=1 point=2 t=-1.000 et=307.412</Score>
+<Score et="312.2">Nicolas Ferracci(5) lap=1 point=0 t=-1.000 et=312.160</Score>
+<TrackLimits Driver="Edo Zambelli" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="312.9">No Further Action</TrackLimits>
+<Incident et="313.4">Grzegorz Zawro(6) reported contact (275.09) with another vehicle Jefferson Mendes(14)</Incident>
+<Incident et="313.4">Jefferson Mendes(14) reported contact (694.13) with another vehicle Grzegorz Zawro(6)</Incident>
+<Score et="314.1">Rafal Rudnicki(0) lap=2 point=1 t=49.533 et=313.960</Score>
+<Score et="314.1">in yerox(4) lap=1 point=2 t=103.329 et=314.060</Score>
+<Incident et="314.9">Edo Zambelli(13) reported contact (1387.73) with Immovable</Incident>
+<Incident et="315.9">Edo Zambelli(13) reported contact (222.80) with Immovable</Incident>
+<Score et="319.2">Adam Schrecengost(12) lap=1 point=1 t=48.355 et=319.060</Score>
+<TrackLimits Driver="Edo Zambelli" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="320.6">No Further Action</TrackLimits>
+<Incident et="321.7">Bryan Lagden(20) reported contact (2482.67) with Immovable</Incident>
+<Sector et="322.3">Grzegorz Zawro(6) reports new suspension damage</Sector>
+<Incident et="322.4">Grzegorz Zawro(6) reported contact (1636.48) with Immovable</Incident>
+<TrackLimits Driver="Jefferson Mendes" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="323.1">No Further Action</TrackLimits>
+<Incident et="324.3">Renato Schillaci(15) reported contact (369.48) with another vehicle gaetano paziente(7)</Incident>
+<Incident et="324.3">Renato Schillaci(15) reported contact (635.66) with another vehicle gaetano paziente(7)</Incident>
+<Incident et="324.4">gaetano paziente(7) reported contact (607.49) with another vehicle Renato Schillaci(15)</Incident>
+<Score et="326.4">Grzegorz Zawro(6) lap=2 point=1 t=-1.000 et=326.320</Score>
+<Score et="326.4">Grzegorz Zawro(6) lap=2 point=2 t=-1.000 et=326.320</Score>
+<Score et="328.2">Edo Zambelli(13) lap=1 point=2 t=92.480 et=328.340</Score>
+<Score et="329.6">gaetano paziente(7) lap=1 point=1 t=58.983 et=329.520</Score>
+<Score et="330.2">Renato Schillaci(15) lap=1 point=1 t=58.483 et=330.120</Score>
+<Sector Driver="Arnout Boer" ID="11" Sector="3" Class="GTE" et="333.2">Arnout Boer(11) set new best for sector 3</Sector>
+<Score et="333.2">Arnout Boer(11) lap=2 point=0 t=125.837 et=333.180</Score>
+<Sector et="338.4">in yerox(4) reports new suspension damage</Sector>
+<Incident et="338.4">in yerox(4) reported contact (958.26) with Immovable</Incident>
+<Score et="339.3">DeeJay Jordan(9) lap=2 point=0 t=129.369 et=339.180</Score>
+<TrackLimits Driver="Nicolas Ferracci" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="340.0">No Further Action</TrackLimits>
+<Sector et="341.7">F DZD(1) reports new suspension damage</Sector>
+<Incident et="341.8">F DZD(1) reported contact (1378.08) with another vehicle Jefferson Mendes(14)</Incident>
+<Incident et="341.9">Jefferson Mendes(14) reported contact (1343.31) with another vehicle F DZD(1)</Incident>
+<Incident et="343.6">Jefferson Mendes(14) reported contact (708.40) with Immovable</Incident>
+<Sector et="343.8">Jefferson Mendes(14) reports new suspension damage</Sector>
+<Incident et="344.4">in yerox(4) reported contact (46.33) with Immovable</Incident>
+<Incident et="344.4">in yerox(4) reported contact (45.51) with Immovable</Incident>
+<Incident et="345.8">in yerox(4) reported contact (36.71) with Immovable</Incident>
+<Incident et="346.9">in yerox(4) reported contact (33.08) with Immovable</Incident>
+<TrackLimits Driver="qud race" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="347.0">No Further Action</TrackLimits>
+<Score et="347.0">francois cevert#3284(17) lap=1 point=0 t=-1.000 et=346.900</Score>
+<Score et="347.2">Jefferson Mendes(14) lap=1 point=1 t=-1.000 et=346.850</Score>
+<Score et="347.2">Jefferson Mendes(14) lap=1 point=2 t=-1.000 et=346.850</Score>
+<Score et="347.2">VINCE MAUFFROY(10) lap=1 point=0 t=-1.000 et=347.100</Score>
+<Incident et="347.9">in yerox(4) reported contact (32.70) with Immovable</Incident>
+<Score et="348.1">Rafal Rudnicki(0) lap=2 point=2 t=83.562 et=348.000</Score>
+<Incident et="348.9">in yerox(4) reported contact (32.81) with Immovable</Incident>
+<Score et="349.3">qud race(16) lap=1 point=1 t=60.833 et=349.180</Score>
+<Incident et="349.9">in yerox(4) reported contact (32.63) with Immovable</Incident>
+<Score et="350.1">in yerox(4) lap=2 point=0 t=-1.000 et=349.995</Score>
+<Score et="350.1">in yerox(4) lap=2 point=1 t=-1.000 et=349.995</Score>
+<Score et="350.1">in yerox(4) lap=2 point=2 t=-1.000 et=349.995</Score>
+<ChatMessage et="351.4">F DZD: Slowing to pit</ChatMessage>
+<TrackLimits Driver="Olivier de Ponte" ID="18" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="352.1">No Further Action</TrackLimits>
+<Score et="353.0">Adam Schrecengost(12) lap=1 point=2 t=82.207 et=352.920</Score>
+<Score et="353.0">Olivier de Ponte(18) lap=1 point=1 t=51.801 et=352.980</Score>
+<TrackLimits Driver="DeeJay Jordan" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="353.6">No Further Action</TrackLimits>
+<Score et="356.0">F DZD(1) lap=2 point=1 t=-1.000 et=355.853</Score>
+<Score et="356.0">F DZD(1) lap=2 point=2 t=-1.000 et=355.853</Score>
+<Incident et="356.1">gaetano paziente(7) reported contact (155.10) with another vehicle Renato Schillaci(15)</Incident>
+<Score et="361.6">Nicolas Ferracci(5) lap=1 point=1 t=49.318 et=361.480</Score>
+<Score et="363.8">Renato Schillaci(15) lap=1 point=2 t=92.124 et=363.760</Score>
+<Score et="364.1">gaetano paziente(7) lap=1 point=2 t=93.455 et=363.980</Score>
+<Score et="364.9">Didier Duclos(19) lap=1 point=0 t=-1.000 et=364.880</Score>
+<Score et="372.0">Philipp Berger(21) lap=1 point=0 t=-1.000 et=371.960</Score>
+<Score et="374.0">Edo Zambelli(13) lap=2 point=0 t=138.278 et=374.140</Score>
+<Sector et="376.2">Didier Duclos(19) reports new suspension damage</Sector>
+<Incident et="376.2">Didier Duclos(19) reported contact (3210.78) with Immovable</Incident>
+<Sector et="376.3">Didier Duclos(19) reports new suspension damage</Sector>
+<TrackLimits Driver="qud race" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="376.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Didier Duclos" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="377.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Nicolas Ferracci" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="378.4">No Further Action</TrackLimits>
+<Sector Driver="Arnout Boer" ID="11" Sector="1" Class="GTE" et="379.7">Arnout Boer(11) set new best for sector 1</Sector>
+<Score et="379.7">Arnout Boer(11) lap=2 point=1 t=46.452 et=379.620</Score>
+<Score et="381.4">Lasse Bjerre(23) lap=1 point=0 t=-1.000 et=381.300</Score>
+<TrackLimits Driver="gaetano paziente" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="385.4">No Further Action</TrackLimits>
+<Score et="387.3">Olivier de Ponte(18) lap=1 point=2 t=86.102 et=387.280</Score>
+<Score et="388.4">Didier Duclos(19) lap=1 point=1 t=-1.000 et=388.346</Score>
+<Score et="388.4">Didier Duclos(19) lap=1 point=2 t=-1.000 et=388.346</Score>
+<Score et="388.8">DeeJay Jordan(9) lap=2 point=1 t=49.484 et=388.660</Score>
+<Score et="389.7">qud race(16) lap=1 point=2 t=101.212 et=389.560</Score>
+<Score et="393.8">Rafal Rudnicki(0) lap=3 point=0 t=129.291 et=393.720</Score>
+<Score et="394.5">francois cevert#3284(17) lap=1 point=1 t=47.493 et=394.400</Score>
+<Score et="394.8">Filippo Carollo(8) lap=2 point=0 t=-1.000 et=394.700</Score>
+<Score et="395.3">VINCE MAUFFROY(10) lap=1 point=1 t=48.104 et=395.200</Score>
+<Score et="397.5">Atsadawut Jungwat(24) lap=1 point=0 t=-1.000 et=397.280</Score>
+<Score et="397.9">Nicolas Ferracci(5) lap=1 point=2 t=85.640 et=397.800</Score>
+<Score et="398.7">Adam Schrecengost(12) lap=2 point=0 t=127.865 et=398.580</Score>
+<Incident et="399.2">Daniil Stepin(3) reported contact (1535.80) with Immovable</Incident>
+<Incident et="399.2">Daniil Stepin(3) reported contact (90.67) with Wing</Incident>
+<Score et="400.8">Bryan Lagden(20) lap=1 point=0 t=-1.000 et=400.820</Score>
+<Incident et="401.0">Grzegorz Zawro(6) reported contact (88.32) with Immovable</Incident>
+<TrackLimits Driver="Grzegorz Zawro" ID="6" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="402.8">No Further Action</TrackLimits>
+<Score et="404.0">Daniil Stepin(3) lap=2 point=0 t=-1.000 et=403.493</Score>
+<Score et="404.0">Daniil Stepin(3) lap=2 point=1 t=-1.000 et=403.493</Score>
+<Score et="404.0">Daniil Stepin(3) lap=2 point=2 t=-1.000 et=403.493</Score>
+<TrackLimits Driver="Lasse Bjerre" ID="23" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="407.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Nicolas Ferracci" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="409.9">No Further Action</TrackLimits>
+<Score et="410.0">Grzegorz Zawro(6) lap=3 point=0 t=-1.000 et=409.880</Score>
+<Score et="412.8">Arnout Boer(11) lap=2 point=2 t=79.531 et=412.700</Score>
+<Score et="417.7">Jefferson Mendes(14) lap=2 point=0 t=-1.000 et=417.440</Score>
+<Score et="419.2">Alexis Xeo(26) lap=1 point=0 t=-1.000 et=419.140</Score>
+<Score et="421.5">Edo Zambelli(13) lap=2 point=1 t=47.390 et=421.520</Score>
+<Score et="421.6">bastien bouchentouf(27) lap=1 point=0 t=-1.000 et=421.480</Score>
+<Sector et="423.2">Olivier de Ponte(18) reports new suspension damage</Sector>
+<Score et="423.2">DeeJay Jordan(9) lap=2 point=2 t=83.888 et=423.080</Score>
+<Incident et="423.3">Olivier de Ponte(18) reported contact (1884.22) with Immovable</Incident>
+<Sector et="423.3">Olivier de Ponte(18) reports new suspension damage</Sector>
+<Score et="425.4">gaetano paziente(7) lap=2 point=0 t=154.766 et=425.300</Score>
+<TrackLimits Driver="Olivier de Ponte" ID="18" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="426.2">No Further Action</TrackLimits>
+<Score et="426.8">Renato Schillaci(15) lap=2 point=0 t=155.134 et=426.760</Score>
+<Score et="427.6">francois cevert#3284(17) lap=1 point=2 t=80.540 et=427.440</Score>
+<Incident et="428.0">Olivier de Ponte(18) reported contact (96.47) with Cone</Incident>
+<Incident et="428.0">Olivier de Ponte(18) reported contact (71.07) with Cone</Incident>
+<Incident et="428.7">Olivier de Ponte(18) reported contact (70.28) with Cone</Incident>
+<Score et="428.8">VINCE MAUFFROY(10) lap=1 point=2 t=81.528 et=428.620</Score>
+<Incident et="428.8">Olivier de Ponte(18) reported contact (1127.96) with Immovable</Incident>
+<Sector et="429.4">Alexis Xeo(26) reports new suspension damage</Sector>
+<Incident et="429.5">Alexis Xeo(26) reported contact (5250.38) with Immovable</Incident>
+<Score et="433.1">Philipp Berger(21) lap=1 point=1 t=-1.000 et=433.085</Score>
+<Score et="433.1">Philipp Berger(21) lap=1 point=2 t=-1.000 et=433.085</Score>
+<Incident et="433.3">Alexis Xeo(26) reported contact (111.66) with Immovable</Incident>
+<Incident et="435.0">Olivier de Ponte(18) reported contact (304.69) with Immovable</Incident>
+<Sector et="436.7">Jefferson Mendes(14) reports new suspension damage</Sector>
+<Incident et="436.8">Jefferson Mendes(14) reported contact (1589.38) with Immovable</Incident>
+<TrackLimits Driver="Olivier de Ponte" ID="18" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="437.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Grzegorz Zawro" ID="6" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="438.1">No Further Action</TrackLimits>
+<ChatMessage et="439.1">O d Ponte: Go Right</ChatMessage>
+<Score et="439.2">Lasse Bjerre(23) lap=1 point=1 t=57.844 et=439.140</Score>
+<Score et="439.4">F DZD(1) lap=3 point=0 t=-1.000 et=439.300</Score>
+<Score et="441.4">Rafal Rudnicki(0) lap=3 point=1 t=47.594 et=441.320</Score>
+<Score et="441.4">Jefferson Mendes(14) lap=2 point=1 t=-1.000 et=441.071</Score>
+<Score et="441.4">Jefferson Mendes(14) lap=2 point=2 t=-1.000 et=441.071</Score>
+<Score et="443.7">Nicolas Ferracci(5) lap=2 point=0 t=131.382 et=443.540</Score>
+<Score et="443.9">Filippo Carollo(8) lap=2 point=1 t=49.094 et=443.800</Score>
+<TrackLimits Driver="qud race" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="444.7">No Further Action</TrackLimits>
+<Score et="446.4">Adam Schrecengost(12) lap=2 point=1 t=47.763 et=446.340</Score>
+<Score et="461.4">Alexis Xeo(26) lap=1 point=1 t=-1.000 et=449.913</Score>
+<Score et="461.4">Alexis Xeo(26) lap=1 point=2 t=-1.000 et=449.913</Score>
+<Score et="461.4">Bryan Lagden(20) lap=1 point=1 t=49.369 et=450.180</Score>
+<Score et="461.6">qud race(16) lap=2 point=0 t=165.073 et=453.420</Score>
+<Score et="461.6">chris Valenza(25) lap=1 point=0 t=-1.000 et=454.460</Score>
+<Score et="461.6">Edo Zambelli(13) lap=2 point=2 t=80.678 et=454.820</Score>
+<Score et="461.6">Arnout Boer(11) lap=3 point=0 t=123.781 et=456.960</Score>
+<Score et="461.6">Grzegorz Zawro(6) lap=3 point=1 t=47.086 et=456.960</Score>
+<Sector et="465.3">Daniil Stepin(3) reports new suspension damage</Sector>
+<Incident et="465.3">Daniil Stepin(3) reported contact (1238.46) with another vehicle DeeJay Jordan(9)</Incident>
+<Incident et="465.4">DeeJay Jordan(9) reported contact (1362.27) with another vehicle Daniil Stepin(3)</Incident>
+<Incident et="466.0">Daniil Stepin(3) reported contact (478.28) with Immovable</Incident>
+<Sector et="466.2">Kacper Sidor(2) reports new suspension damage</Sector>
+<Incident et="466.2">Kacper Sidor(2) reported contact (2495.75) with another vehicle Alexis Xeo(26)</Incident>
+<Sector et="466.3">Kacper Sidor(2) reports new suspension damage</Sector>
+<Incident et="466.3">Kacper Sidor(2) reported contact (3132.62) with Immovable</Incident>
+<TrackLimits Driver="Bryan Lagden" ID="20" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="467.3">No Further Action</TrackLimits>
+<Score et="468.4">Daniil Stepin(3) lap=3 point=0 t=-1.000 et=467.957</Score>
+<Score et="468.4">Daniil Stepin(3) lap=3 point=1 t=-1.000 et=467.957</Score>
+<Score et="468.4">Daniil Stepin(3) lap=3 point=2 t=-1.000 et=467.957</Score>
+<Score et="468.7">bastien bouchentouf(27) lap=1 point=1 t=47.098 et=468.580</Score>
+<Incident et="469.1">Kacper Sidor(2) reported contact (38.41) with Immovable</Incident>
+<Score et="472.2">francois cevert#3284(17) lap=2 point=0 t=124.730 et=471.640</Score>
+<Score et="472.6">gaetano paziente(7) lap=2 point=1 t=47.190 et=472.500</Score>
+<Score et="473.4">Lasse Bjerre(23) lap=1 point=2 t=92.075 et=473.380</Score>
+<Score et="473.6">VINCE MAUFFROY(10) lap=2 point=0 t=126.473 et=473.560</Score>
+<Score et="474.9">Rafal Rudnicki(0) lap=3 point=2 t=81.077 et=474.800</Score>
+<Score et="475.9">Didier Duclos(19) lap=2 point=0 t=-1.000 et=475.840</Score>
+<Score et="478.3">Filippo Carollo(8) lap=2 point=2 t=83.436 et=478.140</Score>
+<Score et="478.5">DeeJay Jordan(9) lap=3 point=0 t=-1.000 et=478.008</Score>
+<Score et="478.5">DeeJay Jordan(9) lap=3 point=1 t=-1.000 et=478.008</Score>
+<Score et="478.5">DeeJay Jordan(9) lap=3 point=2 t=-1.000 et=478.008</Score>
+<TrackLimits Driver="Renato Schillaci" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="479.3">No Further Action</TrackLimits>
+<Score et="480.0">Adam Schrecengost(12) lap=2 point=2 t=81.277 et=479.860</Score>
+<TrackLimits Driver="Grzegorz Zawro" ID="6" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="480.1">No Further Action</TrackLimits>
+<Score et="480.4">qud race(16) lap=2 point=1 t=-1.000 et=480.669</Score>
+<Score et="480.4">qud race(16) lap=2 point=2 t=-1.000 et=480.669</Score>
+<Score et="480.5">Renato Schillaci(15) lap=2 point=1 t=53.685 et=480.440</Score>
+<Sector et="482.8">Lasse Bjerre(23) reports new suspension damage</Sector>
+<Incident et="482.9">Lasse Bjerre(23) reported contact (2181.75) with another vehicle Rafal Rudnicki(0)</Incident>
+<Incident et="482.9">Rafal Rudnicki(0) reported contact (2325.60) with another vehicle Lasse Bjerre(23)</Incident>
+<TrackLimits Driver="Atsadawut Jungwat" ID="24" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="485.2">No Further Action</TrackLimits>
+<Score et="486.5">F DZD(1) lap=3 point=1 t=47.106 et=486.400</Score>
+<TrackLimits Driver="F DZD" ID="1" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="486.9">No Further Action</TrackLimits>
+<Score et="487.4">Bryan Lagden(20) lap=1 point=2 t=86.454 et=487.260</Score>
+<TrackLimits Driver="Lasse Bjerre" ID="23" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="489.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Atsadawut Jungwat" ID="24" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="489.7">No Further Action</TrackLimits>
+<Incident et="490.0">Daniil Stepin(3) reported contact (471.55) with Immovable</Incident>
+<Score et="490.8">Atsadawut Jungwat(24) lap=1 point=1 t=93.342 et=490.640</Score>
+<Score et="491.0">Nicolas Ferracci(5) lap=2 point=1 t=47.367 et=490.900</Score>
+<Incident et="491.2">Daniil Stepin(3) reported contact (999.40) with Immovable</Incident>
+<TrackLimits Driver="Lasse Bjerre" ID="23" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="494.9">No Further Action</TrackLimits>
+<Score et="499.4">Grzegorz Zawro(6) lap=3 point=2 t=89.466 et=499.340</Score>
+<Score et="499.5">Edo Zambelli(13) lap=3 point=0 t=125.194 et=499.340</Score>
+<Score et="502.0">bastien bouchentouf(27) lap=1 point=2 t=80.500 et=501.980</Score>
+<TrackLimits Driver="Arnout Boer" ID="11" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="502.6">No Further Action</TrackLimits>
+<Score et="503.6">Arnout Boer(11) lap=3 point=1 t=46.644 et=503.600</Score>
+<TrackLimits Driver="chris Valenza" ID="25" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="504.0">No Further Action</TrackLimits>
+<Score et="505.1">Jefferson Mendes(14) lap=3 point=0 t=-1.000 et=504.880</Score>
+<Score et="505.8">gaetano paziente(7) lap=2 point=2 t=80.461 et=505.760</Score>
+<TrackLimits Driver="chris Valenza" ID="25" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="510.5">No Further Action</TrackLimits>
+<Score et="513.1">chris Valenza(25) lap=1 point=1 t=58.470 et=512.940</Score>
+<Incident et="513.1">Kevin M#3814(22) reported contact (211.85) with Immovable</Incident>
+<Score et="514.4">Renato Schillaci(15) lap=2 point=2 t=87.572 et=514.340</Score>
+<TrackLimits Driver="francois cevert#3284" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="517.1">No Further Action</TrackLimits>
+<Score et="517.7">Alexis Xeo(26) lap=2 point=0 t=-1.000 et=517.680</Score>
+<Score et="518.4">francois cevert#3284(17) lap=2 point=1 t=46.761 et=518.400</Score>
+<Score et="519.9">F DZD(1) lap=3 point=2 t=80.482 et=519.780</Score>
+<Score et="520.7">VINCE MAUFFROY(10) lap=2 point=1 t=47.015 et=520.580</Score>
+<Score et="521.1">Lasse Bjerre(23) lap=2 point=0 t=139.792 et=521.080</Score>
+<TrackLimits Driver="Didier Duclos" ID="19" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="523.8">No Further Action</TrackLimits>
+<Score et="525.2">Nicolas Ferracci(5) lap=2 point=2 t=81.532 et=525.080</Score>
+<Score et="525.3">Adam Schrecengost(12) lap=3 point=0 t=126.643 et=525.220</Score>
+<TrackLimits Driver="Renato Schillaci" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="526.4">No Further Action</TrackLimits>
+<Score et="526.5">Didier Duclos(19) lap=2 point=1 t=50.521 et=526.360</Score>
+<Score et="526.9">Kacper Sidor(2) lap=2 point=0 t=-1.000 et=526.928</Score>
+<Score et="527.5">Atsadawut Jungwat(24) lap=1 point=2 t=130.109 et=527.400</Score>
+<Score et="530.7">Renato Schillaci(15) lap=3 point=0 t=-1.000 et=530.650</Score>
+<Score et="530.7">Renato Schillaci(15) lap=3 point=1 t=-1.000 et=530.650</Score>
+<Score et="530.7">Renato Schillaci(15) lap=3 point=2 t=-1.000 et=530.650</Score>
+<TrackLimits Driver="chris Valenza" ID="25" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="531.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Alexis Xeo" ID="26" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="531.2">No Further Action</TrackLimits>
+<Score et="533.2">Bryan Lagden(20) lap=2 point=0 t=132.243 et=533.060</Score>
+<TrackLimits Driver="Jefferson Mendes" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="534.9">No Further Action</TrackLimits>
+<Incident et="535.3">Grzegorz Zawro(6) reported contact (344.42) with Immovable</Incident>
+<Sector Driver="Arnout Boer" ID="11" Sector="2" Class="GTE" et="536.4">Arnout Boer(11) set new best for sector 2</Sector>
+<Score et="536.4">Arnout Boer(11) lap=3 point=2 t=79.432 et=536.380</Score>
+<TrackLimits Driver="Grzegorz Zawro" ID="6" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="537.4">No Further Action</TrackLimits>
+<Incident et="538.5">Filippo Falgares(31) reported contact (2643.98) with Immovable</Incident>
+<Score et="542.8">Daniil Stepin(3) lap=4 point=0 t=-1.000 et=542.660</Score>
+<Score et="544.3">Grzegorz Zawro(6) lap=4 point=0 t=134.286 et=544.160</Score>
+<TrackLimits Driver="Nicolas Ferracci" ID="5" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="544.6">No Further Action</TrackLimits>
+<Score et="546.2">bastien bouchentouf(27) lap=2 point=0 t=124.622 et=546.100</Score>
+<Score et="546.6">Edo Zambelli(13) lap=3 point=1 t=47.210 et=546.540</Score>
+<TrackLimits Driver="Bryan Lagden" ID="20" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="547.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Lasse Bjerre" ID="23" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="548.9">No Further Action</TrackLimits>
+<Score et="551.3">chris Valenza(25) lap=1 point=2 t=96.721 et=551.180</Score>
+<Score et="551.4">gaetano paziente(7) lap=3 point=0 t=125.950 et=551.260</Score>
+<Score et="551.5">francois cevert#3284(17) lap=2 point=2 t=79.810 et=551.440</Score>
+<Score et="553.9">VINCE MAUFFROY(10) lap=2 point=2 t=80.205 et=553.780</Score>
+<Score et="554.7">Jefferson Mendes(14) lap=3 point=1 t=49.569 et=554.440</Score>
+<Incident et="559.1">Renato Schillaci(15) reported contact (919.67) with Immovable</Incident>
+<Score et="563.9">F DZD(1) lap=4 point=0 t=124.515 et=563.820</Score>
+<TrackLimits Driver="gaetano paziente" ID="7" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="564.1">No Further Action</TrackLimits>
+<Score et="564.5">Alexis Xeo(26) lap=2 point=1 t=46.704 et=564.380</Score>
+<Sector et="565.0">bastien bouchentouf(27) reports new suspension damage</Sector>
+<Incident et="565.1">bastien bouchentouf(27) reported contact (1201.74) with Immovable</Incident>
+<Incident et="565.1">bastien bouchentouf(27) reported contact (15.02) with Wing</Incident>
+<Incident et="565.2">bastien bouchentouf(27) reported contact (27.82) with Wing</Incident>
+<Sector et="565.3">bastien bouchentouf(27) reports new suspension damage</Sector>
+<TrackLimits Driver="chris Valenza" ID="25" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="566.5">No Further Action</TrackLimits>
+<TrackLimits Driver="VINCE MAUFFROY" ID="10" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="568.2">No Further Action</TrackLimits>
+<Incident et="569.5">bastien bouchentouf(27) reported contact (86.18) with Immovable</Incident>
+<Score et="571.0">bastien bouchentouf(27) lap=2 point=1 t=-1.000 et=570.936</Score>
+<Score et="571.0">bastien bouchentouf(27) lap=2 point=2 t=-1.000 et=570.936</Score>
+<Score et="571.7">Nicolas Ferracci(5) lap=3 point=0 t=128.123 et=571.660</Score>
+<Score et="573.0">Atsadawut Jungwat(24) lap=2 point=0 t=175.519 et=572.800</Score>
+<TrackLimits Driver="Grzegorz Zawro" ID="6" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="5" et="573.1">No Further Action</TrackLimits>
+<Score et="573.2">Adam Schrecengost(12) lap=3 point=1 t=47.804 et=573.020</Score>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="573.6">No Further Action</TrackLimits>
+<Score et="575.3">Kevin M#3814(22) lap=1 point=0 t=-1.000 et=575.260</Score>
+<Score et="575.8">Kacper Sidor(2) lap=2 point=1 t=48.868 et=575.796</Score>
+<Score et="580.0">Edo Zambelli(13) lap=3 point=2 t=80.512 et=579.840</Score>
+<Score et="580.0">Lasse Bjerre(23) lap=2 point=1 t=-1.000 et=579.897</Score>
+<Score et="580.0">Lasse Bjerre(23) lap=2 point=2 t=-1.000 et=579.897</Score>
+<Score et="580.8">Arnout Boer(11) lap=4 point=0 t=123.747 et=580.700</Score>
+<Score et="581.2">Bryan Lagden(20) lap=2 point=1 t=48.036 et=581.100</Score>
+<TrackLimits Driver="Grzegorz Zawro" ID="6" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="5" et="582.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Jefferson Mendes" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="584.8">No Further Action</TrackLimits>
+<Score et="585.3">gaetano paziente(7) lap=3 point=1 t=-1.000 et=585.140</Score>
+<Score et="585.3">gaetano paziente(7) lap=3 point=2 t=-1.000 et=585.140</Score>
+<Score et="586.6">Nando Lorris#4059(28) lap=1 point=0 t=-1.000 et=586.520</Score>
+<Score et="588.6">Filippo Carollo(8) lap=3 point=0 t=-1.000 et=588.445</Score>
+<Score et="588.6">Filippo Carollo(8) lap=3 point=1 t=-1.000 et=588.445</Score>
+<Score et="588.6">Filippo Carollo(8) lap=3 point=2 t=-1.000 et=588.445</Score>
+<Score et="590.4">Jefferson Mendes(14) lap=3 point=2 t=85.340 et=590.220</Score>
+<Score et="591.7">Daniil Stepin(3) lap=4 point=1 t=48.929 et=591.600</Score>
+<Score et="592.2">Grzegorz Zawro(6) lap=4 point=1 t=47.929 et=592.100</Score>
+<Incident et="593.3">Nicolas Ferracci(5) reported contact (2480.70) with Immovable</Incident>
+<Score et="595.6">francois cevert#3284(17) lap=3 point=0 t=123.830 et=595.460</Score>
+<TrackLimits Driver="Edo Zambelli" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="596.3">No Further Action</TrackLimits>
+<Score et="597.4">chris Valenza(25) lap=2 point=0 t=142.858 et=597.320</Score>
+<Score et="597.6">Alexis Xeo(26) lap=2 point=2 t=79.763 et=597.440</Score>
+<Score et="599.3">VINCE MAUFFROY(10) lap=3 point=0 t=125.667 et=599.240</Score>
+<Score et="604.4">Filippo Falgares(31) lap=1 point=0 t=-1.000 et=604.320</Score>
+<Score et="604.6">Thomas Rozay(32) lap=1 point=0 t=-1.000 et=604.600</Score>
+<Score et="606.6">Adam Schrecengost(12) lap=3 point=2 t=81.156 et=606.380</Score>
+<Score et="609.9">Kacper Sidor(2) lap=2 point=2 t=82.979 et=609.907</Score>
+<Score et="610.9">F DZD(1) lap=4 point=1 t=46.950 et=610.760</Score>
+<Score et="615.1">Bryan Lagden(20) lap=2 point=2 t=81.822 et=614.880</Score>
+<Score et="617.6">Ruven Kandler(29) lap=1 point=0 t=-1.000 et=617.540</Score>
+<Score et="619.9">Atsadawut Jungwat(24) lap=2 point=1 t=47.018 et=619.820</Score>
+<Sector Driver="Kevin M#3814" ID="22" Sector="1" Class="GTE" et="621.4">Kevin M#3814(22) set new best for sector 1</Sector>
+<Score et="621.5">Kevin M#3814(22) lap=1 point=1 t=46.137 et=621.400</Score>
+<Score et="624.7">Edo Zambelli(13) lap=4 point=0 t=125.297 et=624.620</Score>
+<Score et="626.3">Daniil Stepin(3) lap=4 point=2 t=83.514 et=626.180</Score>
+<Sector Driver="Arnout Boer" ID="11" Sector="1" Class="GTE" et="626.7">Arnout Boer(11) set new best for sector 1</Sector>
+<Score et="626.8">Arnout Boer(11) lap=4 point=1 t=45.985 et=626.680</Score>
+<Score et="626.8">Grzegorz Zawro(6) lap=4 point=2 t=82.504 et=626.680</Score>
+<Incident et="628.4">Thomas Rozay(32) reported contact (2980.75) with Immovable</Incident>
+<Incident et="628.5">Jefferson Mendes(14) reported contact (1950.10) with Immovable</Incident>
+<Incident et="631.0">Thomas Rozay(32) reported contact (24.73) with Immovable</Incident>
+<Score et="631.6">Jefferson Mendes(14) lap=4 point=0 t=-1.000 et=631.423</Score>
+<Score et="631.6">Jefferson Mendes(14) lap=4 point=1 t=-1.000 et=631.423</Score>
+<Score et="631.6">Jefferson Mendes(14) lap=4 point=2 t=-1.000 et=631.423</Score>
+<Incident et="632.0">Thomas Rozay(32) reported contact (11.40) with Immovable</Incident>
+<Score et="634.3">Nando Lorris#4059(28) lap=1 point=1 t=47.724 et=634.240</Score>
+<Incident et="634.6">Thomas Rozay(32) reported contact (9.22) with Immovable</Incident>
+<Incident et="634.8">Thomas Rozay(32) reported contact (8.57) with Immovable</Incident>
+<Score et="636.1">Thomas Rozay(32) lap=1 point=1 t=-1.000 et=636.006</Score>
+<Score et="636.1">Thomas Rozay(32) lap=1 point=2 t=-1.000 et=636.006</Score>
+<TrackLimits Driver="Edo Zambelli" ID="13" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="5" et="637.9">No Further Action</TrackLimits>
+<Score et="638.5">Isamu Kubo(34) lap=1 point=0 t=-1.000 et=638.140</Score>
+<Sector et="639.8">Ruven Kandler(29) reports new suspension damage</Sector>
+<Incident et="639.8">Ruven Kandler(29) reported contact (5261.10) with Immovable</Incident>
+<Sector et="640.0">Ruven Kandler(29) reports new suspension damage</Sector>
+<Sector Driver="Alexis Xeo" ID="26" Sector="3" Class="GTE" et="641.3">Alexis Xeo(26) set new best for sector 3</Sector>
+<Score et="641.3">Alexis Xeo(26) lap=3 point=0 t=123.573 et=641.260</Score>
+<TrackLimits Driver="Grzegorz Zawro" ID="6" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="5" et="642.2">No Further Action</TrackLimits>
+<Score et="642.2">francois cevert#3284(17) lap=3 point=1 t=46.654 et=642.120</Score>
+<TrackLimits Driver="Ruven Kandler" ID="29" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="642.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Daniil Stepin" ID="3" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="5" et="642.9">No Further Action</TrackLimits>
+<Score et="643.7">F DZD(1) lap=4 point=2 t=79.748 et=643.560</Score>
+<Score et="646.3">chris Valenza(25) lap=2 point=1 t=48.839 et=646.160</Score>
+<Score et="646.4">VINCE MAUFFROY(10) lap=3 point=1 t=47.106 et=646.340</Score>
+<Incident et="648.2">Ruven Kandler(29) reported contact (922.60) with Immovable</Incident>
+<Score et="651.4">Filippo Falgares(31) lap=1 point=1 t=46.990 et=651.300</Score>
+<Score et="651.4">Adam Schrecengost(12) lap=4 point=0 t=126.067 et=651.280</Score>
+<Score et="654.1">Atsadawut Jungwat(24) lap=2 point=2 t=81.101 et=653.900</Score>
+<Sector Driver="Kevin M#3814" ID="22" Sector="2" Class="GTE" et="654.2">Kevin M#3814(22) set new best for sector 2</Sector>
+<Score et="654.3">Kevin M#3814(22) lap=1 point=2 t=78.871 et=654.140</Score>
+<Score et="654.6">bastien bouchentouf(27) lap=3 point=0 t=-1.000 et=654.540</Score>
+<TrackLimits Driver="Ruven Kandler" ID="29" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="655.3">No Further Action</TrackLimits>
+<Sector et="655.4">gaetano paziente(7) reports new suspension damage</Sector>
+<Score et="655.5">Kacper Sidor(2) lap=3 point=0 t=128.531 et=655.459</Score>
+<Incident et="655.5">gaetano paziente(7) reported contact (660.48) with Immovable</Incident>
+<TrackLimits Driver="Srecko Ples" ID="33" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="5" et="657.7">No Further Action</TrackLimits>
+<Incident et="658.1">gaetano paziente(7) reported contact (628.46) with Immovable</Incident>
+<TrackLimits Driver="Ruven Kandler" ID="29" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="659.3">No Further Action</TrackLimits>
+<Score et="659.6">Arnout Boer(11) lap=4 point=2 t=78.814 et=659.520</Score>
+<Score et="660.6">gaetano paziente(7) lap=4 point=0 t=-1.000 et=660.438</Score>
+<Score et="660.6">gaetano paziente(7) lap=4 point=1 t=-1.000 et=660.438</Score>
+<Score et="660.6">gaetano paziente(7) lap=4 point=2 t=-1.000 et=660.438</Score>
+<Incident et="661.3">Kevin M#3814(22) reported contact (592.50) with another vehicle Atsadawut Jungwat(24)</Incident>
+<Incident et="661.4">Atsadawut Jungwat(24) reported contact (412.63) with another vehicle Kevin M#3814(22)</Incident>
+<Incident et="661.5">Filippo Carollo(8) reported contact (831.67) with another vehicle Renato Schillaci(15)</Incident>
+<Incident et="661.5">Renato Schillaci(15) reported contact (937.22) with another vehicle Filippo Carollo(8)</Incident>
+<Sector et="661.7">chris Valenza(25) reports new suspension damage</Sector>
+<Incident et="661.7">chris Valenza(25) reported contact (4331.71) with Immovable</Incident>
+<Score et="661.8">Bryan Lagden(20) lap=3 point=0 t=128.605 et=661.660</Score>
+<Sector et="661.9">chris Valenza(25) reports new suspension damage</Sector>
+<Incident et="662.5">Filippo Carollo(8) reported contact (2276.15) with Immovable</Incident>
+<Sector et="663.6">Daniil Stepin(3) reports new suspension damage</Sector>
+<Incident et="663.7">Daniil Stepin(3) reported contact (2088.18) with Immovable</Incident>
+<Incident et="664.7">Grzegorz Zawro(6) reported contact (348.38) with Immovable</Incident>
+<TrackLimits Driver="Grzegorz Zawro" ID="6" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="5" et="666.6">No Further Action</TrackLimits>
+<Score et="667.1">Renato Schillaci(15) lap=4 point=0 t=-1.000 et=666.922</Score>
+<Score et="667.1">Renato Schillaci(15) lap=4 point=1 t=-1.000 et=666.922</Score>
+<Score et="667.1">Renato Schillaci(15) lap=4 point=2 t=-1.000 et=666.922</Score>
+<TrackLimits Driver="Ruven Kandler" ID="29" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="667.4">No Further Action</TrackLimits>
+<Score et="667.9">Nando Lorris#4059(28) lap=1 point=2 t=81.349 et=667.880</Score>
+<Score et="668.8">Filippo Carollo(8) lap=4 point=0 t=-1.000 et=668.726</Score>
+<Score et="668.8">Filippo Carollo(8) lap=4 point=1 t=-1.000 et=668.726</Score>
+<Score et="668.8">Filippo Carollo(8) lap=4 point=2 t=-1.000 et=668.726</Score>
+<Score et="671.8">Edo Zambelli(13) lap=4 point=1 t=47.021 et=671.640</Score>
+<Score et="672.0">chris Valenza(25) lap=2 point=2 t=-1.000 et=671.956</Score>
+<Score et="674.0">Grzegorz Zawro(6) lap=5 point=0 t=129.761 et=673.920</Score>
+<Score et="675.4">francois cevert#3284(17) lap=3 point=2 t=79.828 et=675.280</Score>
+<TrackLimits Driver="Daniil Stepin" ID="3" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="5" et="675.8">No Further Action</TrackLimits>
+<Score et="677.2">Srecko Ples(33) lap=1 point=0 t=-1.000 et=677.000</Score>
+<Score et="679.7">VINCE MAUFFROY(10) lap=3 point=2 t=80.429 et=679.660</Score>
+<Incident et="680.3">Renato Schillaci(15) reported contact (107.17) with Immovable</Incident>
+<Sector et="682.6">Ruven Kandler(29) reports new suspension damage</Sector>
+<Incident et="682.7">Ruven Kandler(29) reported contact (4460.51) with Immovable</Incident>
+<Sector et="682.9">Ruven Kandler(29) reports new suspension damage</Sector>
+<Incident et="683.0">Ruven Kandler(29) reported contact (102.58) with Wing</Incident>
+<Score et="683.9">Daniil Stepin(3) lap=5 point=0 t=141.115 et=683.780</Score>
+<Score et="684.3">Filippo Falgares(31) lap=1 point=2 t=79.946 et=684.260</Score>
+<Score et="687.3">Alexis Xeo(26) lap=3 point=1 t=46.001 et=687.260</Score>
+<Score et="687.5">Ruven Kandler(29) lap=1 point=1 t=-1.000 et=687.394</Score>
+<Score et="687.5">Ruven Kandler(29) lap=1 point=2 t=-1.000 et=687.394</Score>
+<Score et="688.1">F DZD(1) lap=5 point=0 t=124.137 et=687.940</Score>
+<TrackLimits Driver="Isamu Kubo" ID="34" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="693.0">No Further Action</TrackLimits>
+<Score et="694.0">Isamu Kubo(34) lap=1 point=1 t=55.627 et=693.780</Score>
+<TrackLimits Driver="Filippo Falgares" ID="31" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="698.1">No Further Action</TrackLimits>
+<Score et="698.3">Adam Schrecengost(12) lap=4 point=1 t=46.929 et=698.220</Score>
+<Score et="698.5">Kevin M#3814(22) lap=2 point=0 t=123.117 et=698.380</Score>
+<Score et="699.0">Atsadawut Jungwat(24) lap=3 point=0 t=126.032 et=698.840</Score>
+<Score et="699.8">Nicolas Ferracci(5) lap=3 point=1 t=-1.000 et=699.675</Score>
+<Score et="699.8">Nicolas Ferracci(5) lap=3 point=2 t=-1.000 et=699.675</Score>
+<Score et="701.3">bastien bouchentouf(27) lap=3 point=1 t=46.688 et=701.220</Score>
+<Score et="701.7">Thomas Rozay(32) lap=2 point=0 t=-1.000 et=701.880</Score>
+<Score et="702.9">Kacper Sidor(2) lap=3 point=1 t=47.471 et=702.930</Score>
+<Sector et="703.2">Nando Lorris#4059(28) reports new suspension damage</Sector>
+<Incident et="703.3">Nando Lorris#4059(28) reported contact (2393.77) with Immovable</Incident>
+<Score et="703.5">Arnout Boer(11) lap=5 point=0 t=122.664 et=703.360</Score>
+<Sector et="703.7">Daniil Stepin(3) reports new suspension damage</Sector>
+<Incident et="703.7">Daniil Stepin(3) reported contact (529.21) with Immovable</Incident>
+<Score et="705.1">Edo Zambelli(13) lap=4 point=2 t=80.265 et=704.900</Score>
+<Score et="709.3">Bryan Lagden(20) lap=3 point=1 t=47.489 et=709.160</Score>
+<Score et="711.6">J Julmy(30) lap=1 point=0 t=-1.000 et=711.520</Score>
+<Incident et="712.6">Nando Lorris#4059(28) reported contact (522.47) with Immovable</Incident>
+<TrackLimits Driver="Nando Lorris#4059" ID="28" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="714.3">No Further Action</TrackLimits>
+<Score et="717.3">Daniil Stepin(3) lap=5 point=1 t=-1.000 et=716.792</Score>
+<Score et="717.3">Daniil Stepin(3) lap=5 point=2 t=-1.000 et=716.792</Score>
+<Sector Driver="francois cevert#3284" ID="17" Sector="3" Class="GTE" et="719.0">francois cevert#3284(17) set new best for sector 3</Sector>
+<Score et="719.1">francois cevert#3284(17) lap=4 point=0 t=123.538 et=719.000</Score>
+<TrackLimits Driver="Edo Zambelli" ID="13" Lap="4" WarningPoints="0.25" CurrentPoints="0.25" Resolution="3" et="719.8">Invalid Lap Cut Track</TrackLimits>
+<Incident et="720.2">Nando Lorris#4059(28) reported contact (62.79) with Cone</Incident>
+<Incident et="720.3">Nando Lorris#4059(28) reported contact (62.36) with Cone</Incident>
+<Incident et="720.3">Nando Lorris#4059(28) reported contact (175.01) with Cone</Incident>
+<Incident et="720.3">Nando Lorris#4059(28) reported contact (182.71) with Cone</Incident>
+<Score et="720.4">Alexis Xeo(26) lap=3 point=2 t=79.064 et=720.320</Score>
+<Incident et="721.0">Nando Lorris#4059(28) reported contact (18.45) with Cone</Incident>
+<Incident et="721.1">Nando Lorris#4059(28) reported contact (126.50) with Cone</Incident>
+<Incident et="721.7">Nando Lorris#4059(28) reported contact (195.70) with Cone</Incident>
+<Incident et="721.7">Nando Lorris#4059(28) reported contact (2800.00) with Cone</Incident>
+<Incident et="721.8">Nando Lorris#4059(28) reported contact (194.70) with Cone</Incident>
+<Incident et="721.8">Nando Lorris#4059(28) reported contact (564.68) with Cone</Incident>
+<Sector et="721.8">Nando Lorris#4059(28) reports new suspension damage</Sector>
+<Incident et="721.9">Nando Lorris#4059(28) reported contact (6231.41) with Immovable</Incident>
+<TrackLimits Driver="Grzegorz Zawro" ID="6" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="5" et="723.4">No Further Action</TrackLimits>
+<Score et="724.4">Grzegorz Zawro(6) lap=5 point=1 t=50.402 et=724.340</Score>
+<Score et="724.5">VINCE MAUFFROY(10) lap=4 point=0 t=125.177 et=724.400</Score>
+<Score et="725.4">Srecko Ples(33) lap=1 point=1 t=48.336 et=725.320</Score>
+<Score et="728.3">Isamu Kubo(34) lap=1 point=2 t=89.924 et=728.080</Score>
+<Score et="728.3">Filippo Falgares(31) lap=2 point=0 t=123.969 et=728.280</Score>
+<Score et="731.7">Adam Schrecengost(12) lap=4 point=2 t=80.169 et=731.460</Score>
+<Score et="731.9">Nando Lorris#4059(28) lap=2 point=0 t=-1.000 et=731.824</Score>
+<Score et="731.9">Nando Lorris#4059(28) lap=2 point=1 t=-1.000 et=731.824</Score>
+<Score et="731.9">Nando Lorris#4059(28) lap=2 point=2 t=-1.000 et=731.824</Score>
+<TrackLimits Driver="Alexis Xeo" ID="26" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="732.3">No Further Action</TrackLimits>
+<Score et="734.6">F DZD(1) lap=5 point=1 t=46.492 et=734.440</Score>
+<Score et="734.7">bastien bouchentouf(27) lap=3 point=2 t=80.077 et=734.620</Score>
+<Score et="736.2">Kacper Sidor(2) lap=3 point=2 t=80.704 et=736.163</Score>
+<TrackLimits Driver="Grzegorz Zawro" ID="6" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="5" et="739.4">No Further Action</TrackLimits>
+<Score et="742.8">Bryan Lagden(20) lap=3 point=2 t=81.018 et=742.680</Score>
+<Sector Driver="Kevin M#3814" ID="22" Sector="1" Class="GTE" et="744.2">Kevin M#3814(22) set new best for sector 1</Sector>
+<Score et="744.2">Kevin M#3814(22) lap=2 point=1 t=45.806 et=744.200</Score>
+<Sector et="744.7">Arnout Boer(11) reports new suspension damage</Sector>
+<Sector et="744.7">Arnout Boer(11) reports new suspension damage</Sector>
+<Incident et="744.8">Arnout Boer(11) reported contact (2028.38) with Immovable</Incident>
+<TrackLimits Driver="Arnout Boer" ID="11" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="5" et="745.1">No Further Action</TrackLimits>
+<Score et="745.3">Grzegorz Zawro(6) lap=5 point=2 t=-1.000 et=745.254</Score>
+<Incident et="745.6">Arnout Boer(11) reported contact (950.95) with Immovable</Incident>
+<Incident et="745.7">Arnout Boer(11) reported contact (2051.23) with Immovable</Incident>
+<Score et="746.2">Atsadawut Jungwat(24) lap=3 point=1 t=47.126 et=745.960</Score>
+<Incident et="746.9">Arnout Boer(11) reported contact (62.35) with Immovable</Incident>
+<Score et="749.5">Edo Zambelli(13) lap=5 point=0 t=-1.000 et=749.420</Score>
+<Score et="750.3">Arnout Boer(11) lap=5 point=1 t=-1.000 et=750.182</Score>
+<Score et="750.3">Arnout Boer(11) lap=5 point=2 t=-1.000 et=750.182</Score>
+<Incident et="751.5">Filippo Carollo(8) reported contact (89.52) with another vehicle gaetano paziente(7)</Incident>
+<Incident et="751.5">gaetano paziente(7) reported contact (103.83) with another vehicle Filippo Carollo(8)</Incident>
+<Score et="752.0">Filippo Carollo(8) lap=5 point=0 t=-1.000 et=751.860</Score>
+<Score et="752.0">gaetano paziente(7) lap=5 point=0 t=-1.000 et=751.940</Score>
+<Score et="752.5">Thomas Rozay(32) lap=2 point=1 t=50.579 et=752.460</Score>
+<Score et="752.6">Renato Schillaci(15) lap=5 point=0 t=-1.000 et=752.560</Score>
+<Score et="756.7">Didier Duclos(19) lap=2 point=2 t=-1.000 et=756.551</Score>
+<Score et="759.4">J Julmy(30) lap=1 point=1 t=47.827 et=759.340</Score>
+<Score et="759.8">Srecko Ples(33) lap=1 point=2 t=82.679 et=759.660</Score>
+<Sector et="763.4">F DZD(1) reports new suspension damage</Sector>
+<Incident et="763.4">F DZD(1) reported contact (3968.04) with Immovable</Incident>
+<Incident et="763.6">Filippo Carollo(8) reported contact (908.09) with Immovable</Incident>
+<Incident et="764.9">Isamu Kubo(34) reported contact (1195.73) with Immovable</Incident>
+<Incident et="765.3">F DZD(1) reported contact (556.80) with Immovable</Incident>
+<Score et="765.4">francois cevert#3284(17) lap=4 point=1 t=46.345 et=765.340</Score>
+<Incident et="765.7">Isamu Kubo(34) reported contact (15.49) with Immovable</Incident>
+<Score et="766.2">Alexis Xeo(26) lap=4 point=0 t=124.800 et=766.060</Score>
+<Incident et="768.2">Thomas Rozay(32) reported contact (2668.39) with Immovable</Incident>
+<Sector et="770.9">gaetano paziente(7) reports new suspension damage</Sector>
+<Incident et="770.9">Renato Schillaci(15) reported contact (80.96) with another vehicle gaetano paziente(7)</Incident>
+<Incident et="771.3">gaetano paziente(7) reported contact (50.69) with another vehicle Renato Schillaci(15)</Incident>
+<Score et="771.3">VINCE MAUFFROY(10) lap=4 point=1 t=46.804 et=771.220</Score>
+<Incident et="771.3">Renato Schillaci(15) reported contact (170.42) with another vehicle gaetano paziente(7)</Incident>
+<Score et="771.9">Isamu Kubo(34) lap=2 point=0 t=-1.000 et=771.504</Score>
+<Score et="771.9">Isamu Kubo(34) lap=2 point=1 t=-1.000 et=771.504</Score>
+<Score et="771.9">Isamu Kubo(34) lap=2 point=2 t=-1.000 et=771.504</Score>
+<TrackLimits Driver="Filippo Carollo" ID="8" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="5" et="772.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Srecko Ples" ID="33" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="774.1">No Further Action</TrackLimits>
+<Score et="774.7">Filippo Falgares(31) lap=2 point=1 t=46.420 et=774.700</Score>
+<Score et="775.9">F DZD(1) lap=5 point=2 t=-1.000 et=775.760</Score>
+<Sector Driver="Kevin M#3814" ID="22" Sector="2" Class="GTE" et="776.8">Kevin M#3814(22) set new best for sector 2</Sector>
+<Score et="776.8">Kevin M#3814(22) lap=2 point=2 t=78.339 et=776.720</Score>
+<Score et="776.9">Adam Schrecengost(12) lap=5 point=0 t=125.444 et=776.740</Score>
+<Incident et="778.0">Nicolas Ferracci(5) reported contact (218.11) with Immovable</Incident>
+<Score et="779.3">bastien bouchentouf(27) lap=4 point=0 t=124.693 et=779.220</Score>
+<TrackLimits Driver="Nicolas Ferracci" ID="5" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="779.8">No Further Action</TrackLimits>
+<Score et="779.8">Atsadawut Jungwat(24) lap=3 point=2 t=80.733 et=779.580</Score>
+<Score et="781.2">Kacper Sidor(2) lap=4 point=0 t=125.754 et=781.213</Score>
+<Sector et="783.0">Bryan Lagden(20) reports new suspension damage</Sector>
+<Incident et="783.1">Bryan Lagden(20) reported contact (2072.47) with Immovable</Incident>
+<Sector et="783.1">Bryan Lagden(20) reports new suspension damage</Sector>
+<TrackLimits Driver="Thomas Rozay" ID="32" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="784.0">No Further Action</TrackLimits>
+<Incident et="784.8">Bryan Lagden(20) reported contact (128.85) with Cone</Incident>
+<Incident et="784.9">Bryan Lagden(20) reported contact (128.93) with Cone</Incident>
+<Penalty et="785.3">Dani Rodal Martinez received Stop/Go penalty, 10s, 0laps for &quot;Speeding In Pitlane&quot;. Result: penalties=1, 1st=Stop/Go,10s</Penalty>
+<Incident et="785.4">Bryan Lagden(20) reported contact (27.63) with Cone</Incident>
+<Incident et="785.4">Bryan Lagden(20) reported contact (5937.24) with Immovable</Incident>
+<Incident et="785.4">Bryan Lagden(20) reported contact (130.18) with Cone</Incident>
+<Incident et="785.5">Bryan Lagden(20) reported contact (149.60) with Wing</Incident>
+<Incident et="785.6">Bryan Lagden(20) reported contact (4.75) with Wing</Incident>
+<Incident et="785.8">Renato Schillaci(15) reported contact (1177.03) with another vehicle gaetano paziente(7)</Incident>
+<Incident et="785.8">gaetano paziente(7) reported contact (798.78) with another vehicle Renato Schillaci(15)</Incident>
+<Incident et="785.9">Bryan Lagden(20) reported contact (8.76) with Wing</Incident>
+<TrackLimits Driver="gaetano paziente" ID="7" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="5" et="787.4">No Further Action</TrackLimits>
+<Incident et="788.6">Bryan Lagden(20) reported contact (36.46) with Immovable</Incident>
+<Incident et="789.2">Bryan Lagden(20) reported contact (17.74) with Cone</Incident>
+<TrackLimits Driver="Renato Schillaci" ID="15" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="5" et="789.2">No Further Action</TrackLimits>
+<Incident et="789.5">Bryan Lagden(20) reported contact (8.52) with Wing</Incident>
+<Incident et="789.5">Bryan Lagden(20) reported contact (10.83) with Wing</Incident>
+<Sector et="790.0">Renato Schillaci(15) reports new suspension damage</Sector>
+<Incident et="790.1">Renato Schillaci(15) reported contact (1168.35) with Immovable</Incident>
+<Incident et="790.4">Bryan Lagden(20) reported contact (15.72) with Cone</Incident>
+<Incident et="791.6">Bryan Lagden(20) reported contact (16.41) with Cone</Incident>
+<Incident et="791.8">Bryan Lagden(20) reported contact (15.40) with Wing</Incident>
+<Score et="792.1">Bryan Lagden(20) lap=4 point=0 t=-1.000 et=791.960</Score>
+<Score et="792.1">Bryan Lagden(20) lap=4 point=1 t=-1.000 et=791.960</Score>
+<Score et="792.1">Bryan Lagden(20) lap=4 point=2 t=-1.000 et=791.960</Score>
+<Incident et="792.7">Renato Schillaci(15) reported contact (1032.13) with Immovable</Incident>
+<Score et="796.3">Edo Zambelli(13) lap=5 point=1 t=46.859 et=796.280</Score>
+<Score et="796.7">Renato Schillaci(15) lap=5 point=1 t=-1.000 et=796.578</Score>
+<Score et="796.7">Renato Schillaci(15) lap=5 point=2 t=-1.000 et=796.578</Score>
+<Score et="797.3">Dani Rodal Martinez(35) lap=1 point=0 t=-1.000 et=797.274</Score>
+<Score et="797.3">Dani Rodal Martinez(35) lap=1 point=1 t=-1.000 et=797.274</Score>
+<Score et="797.3">Dani Rodal Martinez(35) lap=1 point=2 t=-1.000 et=797.274</Score>
+<Score et="798.0">francois cevert#3284(17) lap=4 point=2 t=78.939 et=797.940</Score>
+<Score et="799.9">Ruven Kandler(29) lap=2 point=0 t=-1.000 et=799.780</Score>
+<Score et="802.3">gaetano paziente(7) lap=5 point=1 t=50.275 et=802.200</Score>
+<Score et="802.9">Thomas Rozay(32) lap=2 point=2 t=100.921 et=802.800</Score>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="5" et="803.0">No Further Action</TrackLimits>
+<Score et="803.2">Nicolas Ferracci(5) lap=4 point=0 t=-1.000 et=803.140</Score>
+<TrackLimits Driver="J Julmy" ID="30" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="803.6">No Further Action</TrackLimits>
+<Score et="804.4">VINCE MAUFFROY(10) lap=4 point=2 t=79.888 et=804.300</Score>
+<Score et="804.9">Srecko Ples(33) lap=2 point=0 t=127.813 et=804.800</Score>
+<Score et="805.5">Nando Lorris#4059(28) lap=3 point=0 t=-1.000 et=805.400</Score>
+<Sector et="807.6">Nicolas Ferracci(5) reports new suspension damage</Sector>
+<Sector et="807.6">Nicolas Ferracci(5) reports new suspension damage</Sector>
+<Incident et="807.6">Nicolas Ferracci(5) reported contact (1442.78) with Immovable</Incident>
+<Score et="807.7">Filippo Falgares(31) lap=2 point=2 t=-1.000 et=807.629</Score>
+<Incident et="809.4">Nicolas Ferracci(5) reported contact (5394.94) with Immovable</Incident>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="5" et="809.6">No Further Action</TrackLimits>
+<Sector et="809.6">Nicolas Ferracci(5) reports new suspension damage</Sector>
+<TrackLimits Driver="francois cevert#3284" ID="17" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="5" et="811.8">No Further Action</TrackLimits>
+<Incident et="812.3">Nicolas Ferracci(5) reported contact (3061.19) with Immovable</Incident>
+<Sector et="812.4">Srecko Ples(33) reports new suspension damage</Sector>
+<Incident et="812.5">Srecko Ples(33) reported contact (2155.61) with Immovable</Incident>
+<Score et="812.5">Alexis Xeo(26) lap=4 point=1 t=46.383 et=812.440</Score>
+<TrackLimits Driver="J Julmy" ID="30" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="812.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Ruven Kandler" ID="29" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="813.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Nicolas Ferracci" ID="5" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="5" et="815.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Thomas Rozay" ID="32" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="816.0">No Further Action</TrackLimits>
+<Sector et="816.1">Srecko Ples(33) reports new suspension damage</Sector>
+<Incident et="816.2">Srecko Ples(33) reported contact (590.96) with Immovable</Incident>
+<Score et="816.6">J Julmy(30) lap=1 point=2 t=105.010 et=816.540</Score>
+<Incident et="817.4">Nicolas Ferracci(5) reported contact (99.54) with Immovable</Incident>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="5" et="818.8">No Further Action</TrackLimits>
+<Incident et="818.9">Srecko Ples(33) reported contact (54.34) with Immovable</Incident>
+<Incident et="819.7">Nicolas Ferracci(5) reported contact (45.13) with Immovable</Incident>
+<Sector Driver="Kevin M#3814" ID="22" Sector="3" Class="GTE" et="820.2">Kevin M#3814(22) set new best for sector 3</Sector>
+<Score et="820.2">Kevin M#3814(22) lap=3 point=0 t=121.797 et=820.180</Score>
+<TrackLimits Driver="Srecko Ples" ID="33" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="820.5">No Further Action</TrackLimits>
+<Incident et="820.6">Nicolas Ferracci(5) reported contact (45.54) with Immovable</Incident>
+<Incident et="821.7">Nicolas Ferracci(5) reported contact (44.66) with Immovable</Incident>
+<Score et="822.5">Nicolas Ferracci(5) lap=4 point=1 t=-1.000 et=822.490</Score>
+<Score et="822.5">Nicolas Ferracci(5) lap=4 point=2 t=-1.000 et=822.490</Score>
+<TrackLimits Driver="Ruven Kandler" ID="29" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="823.2">No Further Action</TrackLimits>
+<Score et="824.4">Adam Schrecengost(12) lap=5 point=1 t=47.607 et=824.340</Score>
+<Score et="825.1">Atsadawut Jungwat(24) lap=4 point=0 t=126.090 et=824.940</Score>
+<Incident et="825.4">Kevin M#3814(22) reported contact (402.66) with Wheel</Incident>
+<Incident et="825.4">Kevin M#3814(22) reported contact (427.17) with Wheel</Incident>
+<Score et="825.7">bastien bouchentouf(27) lap=4 point=1 t=46.375 et=825.600</Score>
+<Score et="829.5">Edo Zambelli(13) lap=5 point=2 t=79.932 et=829.340</Score>
+<Score et="830.3">Arnout Boer(11) lap=6 point=0 t=-1.000 et=830.160</Score>
+<Score et="835.6">gaetano paziente(7) lap=5 point=2 t=83.620 et=835.560</Score>
+<Incident et="836.2">Nicolas Ferracci(5) reported contact (737.02) with Immovable</Incident>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="5" et="840.3">No Further Action</TrackLimits>
+<Sector et="840.9">Ruven Kandler(29) reports new suspension damage</Sector>
+<Incident et="841.0">Ruven Kandler(29) reported contact (1294.37) with Immovable</Incident>
+<Sector et="841.1">Ruven Kandler(29) reports new suspension damage</Sector>
+<Score et="842.0">Kacper Sidor(2) lap=4 point=1 t=60.731 et=841.944</Score>
+<Score et="842.0">francois cevert#3284(17) lap=5 point=0 t=122.881 et=841.880</Score>
+<TrackLimits Driver="Edo Zambelli" ID="13" Lap="5" WarningPoints="0.75" CurrentPoints="1" Resolution="3" et="843.8">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Ruven Kandler" ID="29" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="846.1">No Further Action</TrackLimits>
+<Score et="846.1">Alexis Xeo(26) lap=4 point=2 t=79.950 et=846.000</Score>
+<Score et="849.0">VINCE MAUFFROY(10) lap=5 point=0 t=124.519 et=848.920</Score>
+<Score et="849.5">Thomas Rozay(32) lap=3 point=0 t=147.435 et=849.320</Score>
+<TrackLimits Driver="gaetano paziente" ID="7" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="5" et="850.7">No Further Action</TrackLimits>
+<Score et="853.6">Nando Lorris#4059(28) lap=3 point=1 t=48.141 et=853.540</Score>
+<Score et="855.9">F DZD(1) lap=6 point=0 t=-1.000 et=855.760</Score>
+<Score et="857.8">Adam Schrecengost(12) lap=5 point=2 t=80.934 et=857.660</Score>
+<Score et="859.0">bastien bouchentouf(27) lap=4 point=2 t=79.605 et=858.840</Score>
+<Score et="860.5">Nolann Claret(36) lap=1 point=0 t=-1.000 et=860.480</Score>
+<Score et="863.3">Srecko Ples(33) lap=2 point=1 t=58.372 et=863.180</Score>
+<Score et="865.5">VINCE MAUFFROY(10) lap=5 point=1 t=-1.000 et=865.075</Score>
+<Score et="865.5">VINCE MAUFFROY(10) lap=5 point=2 t=-1.000 et=865.075</Score>
+<Incident et="865.7">Edo Zambelli(13) reported contact (2870.99) with Immovable</Incident>
+<Score et="866.6">J Julmy(30) lap=2 point=0 t=155.021 et=866.540</Score>
+<Score et="868.0">Isamu Kubo(34) lap=3 point=0 t=-1.000 et=867.780</Score>
+<TrackLimits Driver="Ruven Kandler" ID="29" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="868.2">No Further Action</TrackLimits>
+<Incident et="868.4">Edo Zambelli(13) reported contact (102.72) with Immovable</Incident>
+<TrackLimits Driver="Ruven Kandler" ID="29" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="869.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Ruven Kandler" ID="29" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="870.5">No Further Action</TrackLimits>
+<Score et="870.9">Bryan Lagden(20) lap=5 point=0 t=-1.000 et=870.780</Score>
+<TrackLimits Driver="Atsadawut Jungwat" ID="24" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="5" et="872.4">No Further Action</TrackLimits>
+<Score et="873.6">Edo Zambelli(13) lap=6 point=0 t=-1.000 et=873.514</Score>
+<Score et="873.6">Edo Zambelli(13) lap=6 point=1 t=-1.000 et=873.514</Score>
+<Score et="873.6">Edo Zambelli(13) lap=6 point=2 t=-1.000 et=873.514</Score>
+<Score et="874.8">Atsadawut Jungwat(24) lap=4 point=1 t=49.536 et=874.460</Score>
+<Score et="875.3">Kevin M#3814(22) lap=3 point=1 t=55.019 et=875.200</Score>
+<Score et="876.1">Kacper Sidor(2) lap=4 point=2 t=94.840 et=876.052</Score>
+<TrackLimits Driver="Ruven Kandler" ID="29" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="877.0">No Further Action</TrackLimits>
+<Score et="878.4">Ruven Kandler(29) lap=2 point=1 t=78.560 et=878.340</Score>
+<Score et="881.3">gaetano paziente(7) lap=6 point=0 t=129.199 et=881.140</Score>
+<Incident et="883.9">F DZD(1) reported contact (3586.88) with Immovable</Incident>
+<Incident et="884.7">F DZD(1) reported contact (2249.72) with Immovable</Incident>
+<Sector et="884.7">F DZD(1) reports new suspension damage</Sector>
+<Score et="885.8">Nicolas Ferracci(5) lap=5 point=0 t=-1.000 et=885.720</Score>
+<Score et="887.1">Nando Lorris#4059(28) lap=3 point=2 t=81.678 et=887.080</Score>
+<Score et="888.1">francois cevert#3284(17) lap=5 point=1 t=46.079 et=887.960</Score>
+<Incident et="893.7">Ruven Kandler(29) reported contact (3407.64) with Immovable</Incident>
+<Sector et="895.4">Nicolas Ferracci(5) reports new suspension damage</Sector>
+<Incident et="895.5">Nicolas Ferracci(5) reported contact (373.63) with Immovable</Incident>
+<Score et="897.3">Srecko Ples(33) lap=2 point=2 t=92.392 et=897.200</Score>
+<TrackLimits Driver="Nicolas Ferracci" ID="5" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="5" et="897.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Thomas Rozay" ID="32" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="900.1">No Further Action</TrackLimits>
+<Score et="900.5">F DZD(1) lap=6 point=1 t=-1.000 et=900.451</Score>
+<Score et="900.5">F DZD(1) lap=6 point=2 t=-1.000 et=900.451</Score>
+<Score et="902.7">Adam Schrecengost(12) lap=6 point=0 t=125.837 et=902.560</Score>
+<Score et="903.6">bastien bouchentouf(27) lap=5 point=0 t=124.327 et=903.560</Score>
+<Score et="904.0">Thomas Rozay(32) lap=3 point=1 t=55.055 et=904.380</Score>
+<TrackLimits Driver="Nolann Claret" ID="36" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="5" et="904.4">No Further Action</TrackLimits>
+<Score et="907.4">Nolann Claret(36) lap=1 point=1 t=46.952 et=907.420</Score>
+<Score et="908.8">Atsadawut Jungwat(24) lap=4 point=2 t=83.689 et=908.620</Score>
+<Score et="908.9">Kevin M#3814(22) lap=3 point=2 t=88.625 et=908.800</Score>
+<TrackLimits Driver="Ruven Kandler" ID="29" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="5" et="913.6">No Further Action</TrackLimits>
+<Score et="913.8">J Julmy(30) lap=2 point=1 t=47.214 et=913.760</Score>
+<Score et="916.7">Isamu Kubo(34) lap=3 point=1 t=48.685 et=916.480</Score>
+<TrackLimits Driver="Bryan Lagden" ID="20" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="5" et="917.8">No Further Action</TrackLimits>
+<Score et="919.0">Bryan Lagden(20) lap=5 point=1 t=48.038 et=918.800</Score>
+<Score et="920.1">Adam Schrecengost(12) lap=6 point=1 t=-1.000 et=919.962</Score>
+<Score et="920.1">Adam Schrecengost(12) lap=6 point=2 t=-1.000 et=919.962</Score>
+<Score et="921.2">francois cevert#3284(17) lap=5 point=2 t=79.163 et=921.040</Score>
+<Score et="922.2">gaetano paziente(7) lap=6 point=1 t=-1.000 et=922.083</Score>
+<Score et="922.2">gaetano paziente(7) lap=6 point=2 t=-1.000 et=922.083</Score>
+<TrackLimits Driver="Kevin M#3814" ID="22" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="923.7">No Further Action</TrackLimits>
+<Incident et="924.0">Thomas Rozay(32) reported contact (1288.23) with Immovable</Incident>
+<Incident et="924.2">Thomas Rozay(32) reported contact (3475.16) with Immovable</Incident>
+<Sector et="924.2">Thomas Rozay(32) reports new suspension damage</Sector>
+<Score et="924.4">Jerome Donnet(37) lap=1 point=0 t=-1.000 et=924.280</Score>
+<Incident et="925.1">Thomas Rozay(32) reported contact (305.92) with Immovable</Incident>
+<TrackLimits Driver="Thomas Rozay" ID="32" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="5" et="926.0">No Further Action</TrackLimits>
+<Score et="926.6">Srecko Ples(33) lap=3 point=0 t=-1.000 et=926.456</Score>
+<Score et="926.6">Srecko Ples(33) lap=3 point=1 t=-1.000 et=926.456</Score>
+<Score et="926.6">Srecko Ples(33) lap=3 point=2 t=-1.000 et=926.456</Score>
+<Score et="927.3">Kacper Sidor(2) lap=5 point=0 t=-1.000 et=927.308</Score>
+<Score et="927.3">Kacper Sidor(2) lap=5 point=1 t=-1.000 et=927.308</Score>
+<Score et="927.3">Kacper Sidor(2) lap=5 point=2 t=-1.000 et=927.308</Score>
+</Stream>
+<MostLapsCompleted>6</MostLapsCompleted>
+<Driver>
+<Name>Kevin M#3814</Name>
+<Connected>1</Connected>
+<VehFile>57_KESSELLC54EE96D.VEH</VehFile>
+<UpgradeCode>00000200 00000000 00000000 00000000</UpgradeCode>
+<VehName>Kessel Racing #57:LM</VehName>
+<Category>WEC 2023, GTE, Ferrari 488 GTE EVO</Category>
+<CarType>Ferrari 488 GTE EVO</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>57</CarNumber>
+<TeamName>Kessel Racing</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>1</Position>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="22" et="--.---" topspeed="213.51" fuel="0.165" fuelUsed="0.835" twfl="0.992" twfr="0.996" twrl="0.992" twrr="0.992" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="1" et="575.2600" s1="46.1372" s2="32.7343" s3="44.2457" topspeed="248.64" fuel="0.129" fuelUsed="0.035" twfl="0.973" twfr="0.976" twrl="0.976" twrr="0.976" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">123.1172</Lap>
+<Lap num="3" p="1" et="698.3799" s1="45.8063" s2="32.5323" s3="43.4583" topspeed="249.09" fuel="0.094" fuelUsed="0.035" twfl="0.953" twfr="0.957" twrl="0.957" twrr="0.961" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">121.7970</Lap>
+<BestLapTime>121.7970</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,ABS=2,Clutch,Opposite,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Arnout Boer</Name>
+<Connected>1</Connected>
+<VehFile>74_KESSELED952BC5.VEH</VehFile>
+<UpgradeCode>00000200 00000000 00000000 00000000</UpgradeCode>
+<VehName>Kessel Racing #74:LM</VehName>
+<Category>WEC 2023, GTE, Ferrari 488 GTE EVO</Category>
+<CarType>Ferrari 488 GTE EVO</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>74</CarNumber>
+<TeamName>Kessel Racing</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>2</Position>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="6" et="--.---" topspeed="212.61" fuel="0.200" fuelUsed="0.800" twfl="0.996" twfr="1.000" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="3" et="207.3401" s1="48.2399" s2="33.7257" s3="43.8717" topspeed="248.64" fuel="0.165" fuelUsed="0.035" twfl="0.980" twfr="0.976" twrl="0.980" twrr="0.980" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">125.8374</Lap>
+<Lap num="3" p="1" et="333.1799" s1="46.4520" s2="33.0794" s3="44.2491" topspeed="246.84" fuel="0.129" fuelUsed="0.871" twfl="0.961" twfr="0.957" twrl="0.965" twrr="0.969" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">123.7805</Lap>
+<Lap num="4" p="1" et="456.9600" s1="46.6443" s2="32.7877" s3="44.3155" topspeed="249.54" fuel="0.094" fuelUsed="0.035" twfl="0.945" twfr="0.882" twrl="0.949" twrr="0.949" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">123.7475</Lap>
+<Lap num="5" p="1" et="580.7000" s1="45.9854" s2="32.8284" s3="43.8502" topspeed="249.09" fuel="0.063" fuelUsed="0.031" twfl="0.925" twfr="0.859" twrl="0.933" twrr="0.937" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">122.6641</Lap>
+<Lap num="6" p="2" et="703.3601" topspeed="249.09" fuel="0.200" fuelUsed="-0.137" twfl="0.910" twfr="0.847" twrl="0.925" twrr="0.929" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<BestLapTime>122.6641</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>francois cevert#3284</Name>
+<Connected>1</Connected>
+<VehFile>397_23_AMV.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>AMV Custom Team 2023 #397</VehName>
+<Category>WEC 2023, GTE, Aston Martin Vantage AMR</Category>
+<CarType>Aston Martin Vantage AMR</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>44</CarNumber>
+<TeamName>Cevert Racing</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>3</Position>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="18" et="--.---" topspeed="213.06" fuel="0.208" fuelUsed="0.792" twfl="0.996" twfr="1.000" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="3" et="346.8999" s1="47.4930" s2="33.0470" s3="44.1904" topspeed="250.44" fuel="0.173" fuelUsed="0.827" twfl="0.976" twfr="0.984" twrl="0.980" twrr="0.980" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">124.7304</Lap>
+<Lap num="3" p="2" et="471.6399" s1="46.7612" s2="33.0488" s3="44.0199" topspeed="249.54" fuel="0.141" fuelUsed="0.031" twfl="0.961" twfr="0.969" twrl="0.969" twrr="0.969" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">123.8298</Lap>
+<Lap num="4" p="3" et="595.4600" s1="46.6541" s2="33.1741" s3="43.7094" topspeed="250.90" fuel="0.106" fuelUsed="0.035" twfl="0.945" twfr="0.953" twrl="0.953" twrr="0.953" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">123.5375</Lap>
+<Lap num="5" p="3" et="719.0000" s1="46.3447" s2="32.5940" s3="43.9418" topspeed="250.44" fuel="0.075" fuelUsed="0.031" twfl="0.925" twfr="0.937" twrl="0.937" twrr="0.941" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">122.8806</Lap>
+<BestLapTime>122.8806</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,ABS=2,AutoShift=3,Clutch,AutoLift,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Alexis Xeo</Name>
+<Connected>1</Connected>
+<VehFile>77_PROTONLAECAE80B.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Dempsey-Proton Racing #77:LM</VehName>
+<Category>WEC 2023, GTE, Porsche 911 RSR-19</Category>
+<CarType>Porsche 911 RSR-19</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>77</CarNumber>
+<TeamName>Dempsey-Proton Racing</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>4</Position>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="24" et="--.---" topspeed="211.71" fuel="0.102" fuelUsed="0.898" twfl="0.992" twfr="0.996" twrl="0.992" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="15" et="419.1399" topspeed="240.53" fuel="0.102" fuelUsed="0.898" twfl="0.961" twfr="0.953" twrl="0.914" twrr="0.918" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="3" p="1" et="517.6799" s1="46.7036" s2="33.0589" s3="43.8109" topspeed="247.29" fuel="0.067" fuelUsed="0.035" twfl="0.937" twfr="0.933" twrl="0.890" twrr="0.898" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">123.5734</Lap>
+<Lap num="4" p="4" et="641.2600" s1="46.0007" s2="33.0635" s3="45.7360" topspeed="245.04" fuel="0.035" fuelUsed="0.031" twfl="0.914" twfr="0.906" twrl="0.855" twrr="0.871" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">124.8002</Lap>
+<BestLapTime>123.5734</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=2,AutoShift=3,Clutch,AutoLift,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>bastien bouchentouf</Name>
+<Connected>1</Connected>
+<VehFile>56_REXY8A686597.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Project 1 - AO #56:LM</VehName>
+<Category>WEC 2023, GTE, Porsche 911 RSR-19</Category>
+<CarType>Porsche 911 RSR-19</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>56</CarNumber>
+<TeamName>Project 1 - AO</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>5</Position>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="25" et="--.---" topspeed="212.16" fuel="0.282" fuelUsed="0.718" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="3" et="421.4800" s1="47.0976" s2="33.4021" s3="44.1223" topspeed="245.94" fuel="0.247" fuelUsed="0.753" twfl="0.969" twfr="0.976" twrl="0.980" twrr="0.980" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">124.6219</Lap>
+<Lap num="3" p="5" et="546.1001" topspeed="240.53" fuel="0.282" fuelUsed="-0.035" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="4" p="7" et="654.5400" s1="46.6882" s2="33.3890" s3="44.6161" topspeed="244.59" fuel="0.251" fuelUsed="0.031" twfl="0.973" twfr="0.973" twrl="0.980" twrr="0.980" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">124.6932</Lap>
+<Lap num="5" p="6" et="779.2200" s1="46.3754" s2="33.2292" s3="44.7219" topspeed="244.59" fuel="0.220" fuelUsed="0.031" twfl="0.957" twfr="0.953" twrl="0.965" twrr="0.969" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">124.3265</Lap>
+<BestLapTime>124.3265</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>VINCE MAUFFROY</Name>
+<Connected>1</Connected>
+<VehFile>397_23_911GTE.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>911GTE Custom Team 2023 #397</VehName>
+<Category>WEC 2023, GTE, Porsche 911 RSR-19</Category>
+<CarType>Porsche 911 RSR-19</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>397</CarNumber>
+<TeamName>MERKO</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>6</Position>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="19" et="--.---" topspeed="209.90" fuel="0.420" fuelUsed="0.580" twfl="0.996" twfr="1.000" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="5" et="347.1001" s1="48.1037" s2="33.4246" s3="44.9451" topspeed="241.89" fuel="0.388" fuelUsed="0.612" twfl="0.984" twfr="0.984" twrl="0.984" twrr="0.984" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">126.4733</Lap>
+<Lap num="3" p="7" et="473.5601" s1="47.0148" s2="33.1905" s3="45.4614" topspeed="245.94" fuel="0.357" fuelUsed="0.031" twfl="0.969" twfr="0.973" twrl="0.973" twrr="0.976" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">125.6667</Lap>
+<Lap num="4" p="7" et="599.2400" s1="47.1058" s2="33.3232" s3="44.7478" topspeed="247.29" fuel="0.322" fuelUsed="0.035" twfl="0.957" twfr="0.961" twrl="0.961" twrr="0.965" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">125.1769</Lap>
+<Lap num="5" p="6" et="724.3999" s1="46.8042" s2="33.0842" s3="44.6307" topspeed="247.29" fuel="0.290" fuelUsed="0.031" twfl="0.945" twfr="0.945" twrl="0.949" twrr="0.953" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">124.5190</Lap>
+<BestLapTime>124.5190</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Adam Schrecengost</Name>
+<Connected>1</Connected>
+<VehFile>56_REXYWECCF8A67B9.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Project 1 - AO #56:FB</VehName>
+<Category>WEC 2023, GTE, Porsche 911 RSR-19</Category>
+<CarType>Porsche 911 RSR-19</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>56</CarNumber>
+<TeamName>Project 1 - AO</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>7</Position>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="11" et="--.---" topspeed="208.10" fuel="0.522" fuelUsed="0.478" twfl="0.996" twfr="1.000" twrl="0.996" twrr="1.000" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="4" et="270.7200" s1="48.3552" s2="33.8522" s3="45.6576" topspeed="245.94" fuel="0.486" fuelUsed="0.035" twfl="0.984" twfr="0.984" twrl="0.984" twrr="0.984" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">127.8650</Lap>
+<Lap num="3" p="7" et="398.5801" s1="47.7631" s2="33.5139" s3="45.3658" topspeed="247.74" fuel="0.451" fuelUsed="0.549" twfl="0.969" twfr="0.969" twrl="0.973" twrr="0.973" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">126.6427</Lap>
+<Lap num="4" p="10" et="525.2200" s1="47.8036" s2="33.3525" s3="44.9111" topspeed="245.94" fuel="0.416" fuelUsed="0.035" twfl="0.957" twfr="0.953" twrl="0.961" twrr="0.961" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">126.0673</Lap>
+<Lap num="5" p="10" et="651.2800" s1="46.9288" s2="33.2404" s3="45.2747" topspeed="245.94" fuel="0.380" fuelUsed="0.035" twfl="0.941" twfr="0.937" twrl="0.949" twrr="0.949" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">125.4438</Lap>
+<Lap num="6" p="8" et="776.7400" s1="47.6072" s2="33.3263" s3="44.9039" topspeed="248.19" fuel="0.345" fuelUsed="0.035" twfl="0.925" twfr="0.918" twrl="0.933" twrr="0.937" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">125.8375</Lap>
+<BestLapTime>125.4438</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>57_KESSELLC54EE96D.VEH</VehFile>
+<UpgradeCode>00000200 00000000 00000000 00000000</UpgradeCode>
+<VehName>Kessel Racing #57:LM</VehName>
+<Category>WEC 2023, GTE, Ferrari 488 GTE EVO</Category>
+<CarType>Ferrari 488 GTE EVO</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>57</CarNumber>
+<TeamName>Kessel Racing</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>8</Position>
+<ClassPosition>8</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="2" et="--.---" topspeed="209.45" fuel="0.992" fuelUsed="0.008" twfl="0.992" twfr="0.996" twrl="0.992" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="17" et="123.3471" topspeed="238.38" fuel="0.992" fuelUsed="0.008" twfl="0.976" twfr="0.980" twrl="0.973" twrr="0.976" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="3" p="12" et="526.9279" s1="48.8683" s2="34.1108" s3="45.5519" topspeed="247.74" fuel="0.961" fuelUsed="0.031" twfl="0.957" twfr="0.949" twrl="0.957" twrr="0.961" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">128.5311</Lap>
+<Lap num="4" p="11" et="655.4590" s1="47.4709" s2="33.2330" s3="45.0497" topspeed="249.09" fuel="0.925" fuelUsed="0.035" twfl="0.835" twfr="0.741" twrl="0.941" twrr="0.949" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">125.7535</Lap>
+<Lap num="5" p="8" et="781.2125" s1="60.7312" s2="34.1087" topspeed="248.19" fuel="1.000" fuelUsed="-0.075" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<BestLapTime>125.7535</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+<Swap startLap="1" endLap="1">Takeshi Kimura</Swap>
+<Swap startLap="2" endLap="5">Kacper Sidor</Swap>
+</Driver>
+<Driver>
+<Name>gaetano paziente</Name>
+<Connected>1</Connected>
+<VehFile>66_JMW36916B99.VEH</VehFile>
+<UpgradeCode>00000200 00000000 00000000 00000000</UpgradeCode>
+<VehName>JMW Motorsport #66:LM</VehName>
+<Category>WEC 2023, GTE, Ferrari 488 GTE EVO</Category>
+<CarType>Ferrari 488 GTE EVO</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>66</CarNumber>
+<TeamName>JMW Motorsport</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>9</Position>
+<ClassPosition>9</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="10" et="--.---" topspeed="193.69" fuel="0.365" fuelUsed="0.635" twfl="0.992" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="8" et="270.5400" s1="58.9830" s2="34.4716" s3="61.3110" topspeed="245.49" fuel="0.329" fuelUsed="0.035" twfl="0.973" twfr="0.965" twrl="0.965" twrr="0.855" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">154.7656</Lap>
+<Lap num="3" p="7" et="425.3000" s1="47.1901" s2="33.2705" s3="45.4895" topspeed="247.74" fuel="0.294" fuelUsed="0.706" twfl="0.953" twfr="0.949" twrl="0.933" twrr="0.839" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">125.9501</Lap>
+<Lap num="4" p="9" et="551.2600" topspeed="240.08" fuel="0.373" fuelUsed="-0.078" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="5" p="11" et="660.4377" topspeed="209.00" fuel="0.361" fuelUsed="0.012" twfl="0.937" twfr="0.910" twrl="0.910" twrr="0.788" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="6" p="11" et="751.9399" s1="50.2747" s2="33.3448" s3="45.5795" topspeed="247.29" fuel="0.325" fuelUsed="0.035" twfl="0.914" twfr="0.890" twrl="0.890" twrr="0.769" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">129.1990</Lap>
+<BestLapTime>125.9501</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">PlayerControl,ABS=2</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Atsadawut Jungwat</Name>
+<Connected>1</Connected>
+<VehFile>397_23_911GTE.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>911GTE Custom Team 2023 #397</VehName>
+<Category>WEC 2023, GTE, Porsche 911 RSR-19</Category>
+<CarType>Porsche 911 RSR-19</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>77</CarNumber>
+<TeamName>Yan Wang Racing Club COW</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>10</Position>
+<ClassPosition>10</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="22" et="--.---" topspeed="211.71" fuel="0.992" fuelUsed="0.008" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="14" et="397.2800" s1="93.3422" s2="36.7668" s3="45.4097" topspeed="245.94" fuel="0.957" fuelUsed="0.043" twfl="0.980" twfr="0.976" twrl="0.980" twrr="0.980" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">175.5187</Lap>
+<Lap num="3" p="11" et="572.8000" s1="47.0180" s2="34.0826" s3="44.9313" topspeed="246.39" fuel="0.922" fuelUsed="0.035" twfl="0.969" twfr="0.961" twrl="0.969" twrr="0.969" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">126.0320</Lap>
+<Lap num="4" p="12" et="698.8401" s1="47.1264" s2="33.6068" s3="45.3568" topspeed="245.94" fuel="0.886" fuelUsed="0.035" twfl="0.941" twfr="0.945" twrl="0.957" twrr="0.957" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">126.0900</Lap>
+<BestLapTime>126.0320</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Srecko Ples</Name>
+<Connected>1</Connected>
+<VehFile>56_REXY8A686597.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Project 1 - AO #56:LM</VehName>
+<Category>WEC 2023, GTE, Porsche 911 RSR-19</Category>
+<CarType>Porsche 911 RSR-19</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>56</CarNumber>
+<TeamName>Project 1 - AO</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>11</Position>
+<ClassPosition>11</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="27" et="--.---" topspeed="206.30" fuel="0.431" fuelUsed="0.569" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="14" et="677.0000" s1="48.3357" s2="34.3428" s3="45.1345" topspeed="247.29" fuel="0.400" fuelUsed="0.031" twfl="0.976" twfr="0.980" twrl="0.984" twrr="0.984" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">127.8130</Lap>
+<Lap num="3" p="11" et="804.8000" s1="58.3717" s2="34.0201" topspeed="238.73" fuel="0.439" fuelUsed="-0.039" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<BestLapTime>127.8130</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Nicolas Ferracci</Name>
+<Connected>1</Connected>
+<VehFile>88_PROTONL745C67A8.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition #88:LM</VehName>
+<Category>WEC 2023, GTE, Porsche 911 RSR-19</Category>
+<CarType>Porsche 911 RSR-19</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>88</CarNumber>
+<TeamName>Proton Competition</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>12</Position>
+<ClassPosition>12</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="17" et="--.---" topspeed="212.61" fuel="0.992" fuelUsed="0.008" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="7" et="312.1599" s1="49.3176" s2="36.3225" s3="45.7423" topspeed="237.83" fuel="0.961" fuelUsed="0.031" twfl="0.973" twfr="0.976" twrl="0.976" twrr="0.976" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">131.3825</Lap>
+<Lap num="3" p="10" et="443.5400" s1="47.3673" s2="34.1646" s3="46.5914" topspeed="240.53" fuel="0.925" fuelUsed="0.075" twfl="0.949" twfr="0.957" twrl="0.961" twrr="0.965" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">128.1233</Lap>
+<Lap num="4" p="14" et="571.6599" topspeed="238.28" fuel="0.992" fuelUsed="-0.067" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="5" p="13" et="803.1399" topspeed="209.00" fuel="0.992" fuelUsed="0.000" twfl="0.988" twfr="0.992" twrl="0.988" twrr="0.988" fcompound="2,Hard" rcompound="2,Hard" FL="2,Hard" FR="2,Hard" RL="2,Hard" RR="2,Hard">--.----</Lap>
+<BestLapTime>128.1233</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,ABS=2,Clutch</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Bryan Lagden</Name>
+<Connected>1</Connected>
+<VehFile>21_AFCORSEFDF53F44.VEH</VehFile>
+<UpgradeCode>00000200 00000000 00000000 00000000</UpgradeCode>
+<VehName>AF Corse #21:LM</VehName>
+<Category>WEC 2023, GTE, Ferrari 488 GTE EVO</Category>
+<CarType>Ferrari 488 GTE EVO</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>21</CarNumber>
+<TeamName>AF Corse</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>13</Position>
+<ClassPosition>13</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="23" et="--.---" topspeed="210.81" fuel="0.992" fuelUsed="0.008" twfl="0.976" twfr="0.957" twrl="0.992" twrr="0.992" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="9" et="400.8201" s1="49.3693" s2="37.0850" s3="45.7883" topspeed="247.29" fuel="0.957" fuelUsed="0.043" twfl="0.961" twfr="0.937" twrl="0.980" twrr="0.980" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">132.2426</Lap>
+<Lap num="3" p="13" et="533.0601" s1="48.0356" s2="33.7860" s3="46.7833" topspeed="246.39" fuel="0.922" fuelUsed="0.035" twfl="0.945" twfr="0.745" twrl="0.965" twrr="0.965" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">128.6049</Lap>
+<Lap num="4" p="15" et="661.6599" s1="47.4893" s2="33.5291" topspeed="247.29" fuel="1.000" fuelUsed="-0.078" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="5" p="15" et="791.9597" topspeed="215.76" fuel="0.098" fuelUsed="0.902" twfl="0.765" twfr="0.722" twrl="0.933" twrr="0.773" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<BestLapTime>128.6049</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>chris Valenza</Name>
+<Connected>1</Connected>
+<VehFile>98_THOR437E22AC.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>The Heart of Racing #98:LM</VehName>
+<Category>WEC 2023, GTE, Aston Martin Vantage AMR</Category>
+<CarType>Aston Martin Vantage AMR</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>98</CarNumber>
+<TeamName>The Heart of Racing</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>14</Position>
+<ClassPosition>14</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="24" et="--.---" topspeed="204.95" fuel="0.329" fuelUsed="0.671" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="13" et="454.4600" s1="58.4697" s2="38.2509" s3="46.1376" topspeed="247.74" fuel="0.298" fuelUsed="0.031" twfl="0.976" twfr="0.969" twrl="0.969" twrr="0.973" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">142.8582</Lap>
+<BestLapTime>142.8582</BestLapTime>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Thomas Rozay</Name>
+<Connected>1</Connected>
+<VehFile>21_AFCORSEFDF53F44.VEH</VehFile>
+<UpgradeCode>00000200 00000000 00000000 00000000</UpgradeCode>
+<VehName>AF Corse #21:LM</VehName>
+<Category>WEC 2023, GTE, Ferrari 488 GTE EVO</Category>
+<CarType>Ferrari 488 GTE EVO</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>21</CarNumber>
+<TeamName>AF Corse</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>15</Position>
+<ClassPosition>15</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="25" et="--.---" topspeed="203.15" fuel="0.365" fuelUsed="0.635" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="21" et="604.6001" topspeed="223.87" fuel="0.365" fuelUsed="0.000" twfl="0.984" twfr="0.984" twrl="0.984" twrr="0.984" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="3" p="17" et="701.8799" s1="50.5787" s2="50.3428" s3="46.5140" topspeed="240.08" fuel="0.329" fuelUsed="0.035" twfl="0.969" twfr="0.965" twrl="0.969" twrr="0.969" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">147.4355</Lap>
+<BestLapTime>147.4355</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>J Julmy</Name>
+<Connected>1</Connected>
+<VehFile>56_REXY8A686597.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Project 1 - AO #56:LM</VehName>
+<Category>WEC 2023, GTE, Porsche 911 RSR-19</Category>
+<CarType>Porsche 911 RSR-19</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>56</CarNumber>
+<TeamName>Project 1 - AO</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>16</Position>
+<ClassPosition>16</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="27" et="--.---" topspeed="205.85" fuel="0.992" fuelUsed="0.008" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="18" et="711.5200" s1="47.8269" s2="57.1829" s3="50.0115" topspeed="244.59" fuel="0.957" fuelUsed="0.035" twfl="0.941" twfr="0.976" twrl="0.961" twrr="0.953" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">155.0212</Lap>
+<BestLapTime>155.0212</BestLapTime>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Filippo Carollo</Name>
+<Connected>1</Connected>
+<VehFile>21_AFCORSEFDF53F44.VEH</VehFile>
+<UpgradeCode>00000200 00000000 00000000 00000000</UpgradeCode>
+<VehName>AF Corse #21:LM</VehName>
+<Category>WEC 2023, GTE, Ferrari 488 GTE EVO</Category>
+<CarType>Ferrari 488 GTE EVO</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>21</CarNumber>
+<TeamName>AF Corse</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>17</Position>
+<ClassPosition>17</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="13" et="--.---" topspeed="205.40" fuel="0.337" fuelUsed="0.663" twfl="0.996" twfr="0.996" twrl="0.992" twrr="0.992" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="7" et="279.5200" topspeed="232.88" fuel="0.341" fuelUsed="-0.004" twfl="0.929" twfr="0.929" twrl="0.984" twrr="0.984" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="3" p="17" et="394.7000" s1="49.0941" s2="34.3416" topspeed="235.13" fuel="0.349" fuelUsed="0.651" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="4" p="19" et="588.4453" topspeed="189.64" fuel="0.349" fuelUsed="0.000" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="5" p="19" et="668.7258" topspeed="208.55" fuel="0.337" fuelUsed="0.012" twfl="0.886" twfr="0.792" twrl="0.867" twrr="0.910" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl</ControlAndAids>
+<ControlAndAids startLap="3" endLap="5">PlayerControl,ABS=1</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Nando Lorris#4059</Name>
+<Connected>1</Connected>
+<VehFile>77_PROTONLAECAE80B.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Dempsey-Proton Racing #77:LM</VehName>
+<Category>WEC 2023, GTE, Porsche 911 RSR-19</Category>
+<CarType>Porsche 911 RSR-19</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>77</CarNumber>
+<TeamName>Dempsey-Proton Racing</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>18</Position>
+<ClassPosition>18</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="23" et="--.---" topspeed="212.16" fuel="0.153" fuelUsed="0.847" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="22" et="586.5200" s1="47.7239" s2="33.6250" topspeed="247.29" fuel="0.161" fuelUsed="-0.008" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="3" p="20" et="731.8242" topspeed="213.96" fuel="0.153" fuelUsed="0.008" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Isamu Kubo</Name>
+<Connected>1</Connected>
+<VehFile>911_PROTON8153440A.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition #911:LM</VehName>
+<Category>WEC 2023, GTE, Porsche 911 RSR-19</Category>
+<CarType>Porsche 911 RSR-19</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>911</CarNumber>
+<TeamName>Proton Competition</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>19</Position>
+<ClassPosition>19</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="26" et="--.---" topspeed="206.75" fuel="0.992" fuelUsed="0.008" twfl="0.996" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="24" et="638.1399" s1="55.6269" s2="34.2970" topspeed="245.49" fuel="1.000" fuelUsed="-0.008" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="3" p="21" et="771.5039" topspeed="211.71" fuel="0.992" fuelUsed="0.008" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Ruven Kandler</Name>
+<Connected>1</Connected>
+<VehFile>98_THOR437E22AC.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>The Heart of Racing #98:LM</VehName>
+<Category>WEC 2023, GTE, Aston Martin Vantage AMR</Category>
+<CarType>Aston Martin Vantage AMR</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>98</CarNumber>
+<TeamName>The Heart of Racing</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>20</Position>
+<ClassPosition>20</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="26" et="--.---" topspeed="199.09" fuel="0.992" fuelUsed="0.008" twfl="0.988" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Lap num="2" p="22" et="617.5400" topspeed="220.72" fuel="0.992" fuelUsed="0.000" twfl="0.976" twfr="0.976" twrl="0.973" twrr="0.969" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Nolann Claret</Name>
+<Connected>1</Connected>
+<VehFile>85_IRONDAM1563682E.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Dames #85:LM</VehName>
+<Category>WEC 2023, GTE, Porsche 911 RSR-19</Category>
+<CarType>Porsche 911 RSR-19</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>85</CarNumber>
+<TeamName>Iron Dames</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>21</Position>
+<ClassPosition>21</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="23" et="--.---" topspeed="213.51" fuel="0.404" fuelUsed="0.596" twfl="0.988" twfr="0.996" twrl="0.992" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Jerome Donnet</Name>
+<Connected>1</Connected>
+<VehFile>911_PROTON8153440A.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition #911:LM</VehName>
+<Category>WEC 2023, GTE, Porsche 911 RSR-19</Category>
+<CarType>Porsche 911 RSR-19</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>911</CarNumber>
+<TeamName>Proton Competition</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>22</Position>
+<ClassPosition>22</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Lap num="1" p="22" et="--.---" topspeed="209.90" fuel="0.992" fuelUsed="0.008" twfl="0.996" twfr="1.000" twrl="0.996" twrr="0.996" fcompound="0,Soft" rcompound="0,Soft" FL="0,Soft" FR="0,Soft" RL="0,Soft" RR="0,Soft">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Rico Rambo</Name>
+<Connected>1</Connected>
+<VehFile>72_TFSPORTECC3A2D4.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>TF Sport #72:LM</VehName>
+<Category>WEC 2023, GTE, Aston Martin Vantage AMR</Category>
+<CarType>Aston Martin Vantage AMR</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>72</CarNumber>
+<TeamName>TF Sport</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>23</Position>
+<ClassPosition>23</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Renato Schillaci</Name>
+<Connected>1</Connected>
+<VehFile>77_PROTONLAECAE80B.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Dempsey-Proton Racing #77:LM</VehName>
+<Category>WEC 2023, GTE, Porsche 911 RSR-19</Category>
+<CarType>Porsche 911 RSR-19</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>77</CarNumber>
+<TeamName>Dempsey-Proton Racing</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>24</Position>
+<ClassPosition>24</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>ilias kavalaris</Name>
+<Connected>1</Connected>
+<VehFile>55_GMB2DFFBF6F.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>GMB Motorsport #55:LM</VehName>
+<Category>WEC 2023, GTE, Aston Martin Vantage AMR</Category>
+<CarType>Aston Martin Vantage AMR</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>55</CarNumber>
+<TeamName>GMB Motorsport</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>25</Position>
+<ClassPosition>25</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>nael maguer</Name>
+<Connected>1</Connected>
+<VehFile>777_DSTATI5BFA7EF3.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>D&apos;station Racing #777:LM</VehName>
+<Category>WEC 2023, GTE, Aston Martin Vantage AMR</Category>
+<CarType>Aston Martin Vantage AMR</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>777</CarNumber>
+<TeamName>D&apos;station Racing</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>26</Position>
+<ClassPosition>26</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Thomas Grigs</Name>
+<Connected>1</Connected>
+<VehFile>77_PROTONLAECAE80B.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Dempsey-Proton Racing #77:LM</VehName>
+<Category>WEC 2023, GTE, Porsche 911 RSR-19</Category>
+<CarType>Porsche 911 RSR-19</CarType>
+<CarClass>GTE</CarClass>
+<CarNumber>77</CarNumber>
+<TeamName>Dempsey-Proton Racing</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>27</Position>
+<ClassPosition>27</ClassPosition>
+<LapRankIncludingDiscos>28</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DQ</FinishStatus>
+</Driver>
+</Practice1>
+</RaceResults>
+</rFactorXML>

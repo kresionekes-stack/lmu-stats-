@@ -1,0 +1,2027 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Multiplayer</Setting>
+<ServerName></ServerName>
+<ClientFuelVisible>3</ClientFuelVisible>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1765738877</DateTime>
+<TimeString>2025/12/14 20:01:17</TimeString>
+<TrackVenue>Autodromo Nazionale Monza</TrackVenue>
+<TrackCourse>Monza Curva Grande Circuit</TrackCourse>
+<TrackEvent>Monza Curva Grande Circuit</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\Monza_2023\1.21\layoutGrande.mas</TrackData>
+<TrackLength>5745.1</TrackLength>
+<GameVersion>1.2000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>60</RaceTime>
+<MechFailRate>0</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>McLaren_720S_LMGT3_Evo,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>2147483647</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Practice1>
+<DateTime>1765738879</DateTime>
+<TimeString>2025/12/14 20:01:19</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>19</Minutes>
+<Stream>
+<Score et="100.2">Maurice Holzaepfel(0) lap=0 point=1 t=-1.000 et=100.140</Score>
+<Incident et="105.0">Jakub Oleszak(14) reported contact (655.89) with Immovable</Incident>
+<Incident et="108.4">Jakub Oleszak(14) reported contact (841.39) with another vehicle Dean Makovic(9)</Incident>
+<Incident et="108.5">Dean Makovic(9) reported contact (769.95) with another vehicle Jakub Oleszak(14)</Incident>
+<Score et="109.4">Jakub Bozym(6) lap=0 point=1 t=-1.000 et=109.340</Score>
+<Score et="112.6">Harry Papa(10) lap=0 point=1 t=-1.000 et=112.560</Score>
+<TrackLimits Driver="Jakub Bozym" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="116.1">No Further Action</TrackLimits>
+<Score et="116.7">Dieu Maskass(2) lap=0 point=1 t=-1.000 et=116.640</Score>
+<Score et="116.9">william DAUTRX(3) lap=0 point=1 t=-1.000 et=116.780</Score>
+<TrackLimits Driver="Maurice Holzaepfel" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="118.8">No Further Action</TrackLimits>
+<Incident et="118.9">William Baek(21) reported contact (533.56) with Sign</Incident>
+<Incident et="118.9">William Baek(21) reported contact (525.74) with Sign</Incident>
+<Incident et="119.2">William Baek(21) reported contact (454.55) with Sign</Incident>
+<Incident et="120.8">William Baek(21) reported contact (101.98) with Sign</Incident>
+<Incident et="120.9">William Baek(21) reported contact (54.28) with Sign</Incident>
+<Incident et="120.9">William Baek(21) reported contact (130.43) with Sign</Incident>
+<Incident et="121.8">William Baek(21) reported contact (57.04) with Sign</Incident>
+<TrackLimits Driver="William Baek" ID="21" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="122.7">No Further Action</TrackLimits>
+<Incident et="123.5">Dieu Maskass(2) reported contact (236.32) with another vehicle william DAUTRX(3)</Incident>
+<Incident et="123.9">william DAUTRX(3) reported contact (109.90) with another vehicle Dieu Maskass(2)</Incident>
+<Incident et="124.8">William Baek(21) reported contact (128.96) with Sign</Incident>
+<Incident et="125.5">Jakub Bozym(6) reported contact (191.90) with Immovable</Incident>
+<Score et="127.4">Andrea Candido(7) lap=0 point=1 t=-1.000 et=127.360</Score>
+<TrackLimits Driver="Maurice Holzaepfel" ID="0" Lap="0" WarningPoints="0.5" CurrentPoints="0.5" Resolution="5" et="127.7">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="129.2">No Further Action</TrackLimits>
+<Score et="130.5">Kacper Sidor(8) lap=0 point=1 t=-1.000 et=130.498</Score>
+<TrackLimits Driver="Jakub Bozym" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="132.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Harry Papa" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="133.0">No Further Action</TrackLimits>
+<Incident et="133.3">Edoardo Inghingolo(25) reported contact (2165.06) with another vehicle Cherokee Sahagon(27)</Incident>
+<Incident et="133.4">Cherokee Sahagon(27) reported contact (2600.33) with another vehicle Edoardo Inghingolo(25)</Incident>
+<Sector et="133.9">Edoardo Inghingolo(25) reports new suspension damage</Sector>
+<Incident et="134.0">Luca Falcon(28) reported contact (2932.13) with another vehicle Edoardo Inghingolo(25)</Incident>
+<Incident et="134.0">Edoardo Inghingolo(25) reported contact (5025.12) with another vehicle Luca Falcon(28)</Incident>
+<Score et="134.2">LISANDRE ADRIANI(16) lap=0 point=1 t=-1.000 et=134.120</Score>
+<Incident et="136.0">Clement Dor(23) reported contact (515.67) with Wheel</Incident>
+<Incident et="136.0">William Baek(21) reported contact (365.74) with Wheel</Incident>
+<Incident et="136.0">William Baek(21) reported contact (499.84) with Wheel</Incident>
+<Incident et="136.3">William Baek(21) reported contact (144.46) with Immovable</Incident>
+<Score et="137.7">Maurice Holzaepfel(0) lap=0 point=2 t=-1.000 et=137.680</Score>
+<Score et="138.0">Lorenzo Melano(29) lap=0 point=1 t=-1.000 et=137.920</Score>
+<Score et="139.0">Cherokee Sahagon(27) lap=0 point=1 t=-1.000 et=138.826</Score>
+<Score et="139.0">Cherokee Sahagon(27) lap=0 point=2 t=-1.000 et=138.826</Score>
+<Score et="139.0">Cherokee Sahagon(27) lap=1 point=0 t=-1.000 et=138.826</Score>
+<Score et="139.4">Luca Falcon(28) lap=0 point=1 t=-1.000 et=139.281</Score>
+<Score et="139.4">Luca Falcon(28) lap=0 point=2 t=-1.000 et=139.281</Score>
+<Score et="139.4">Luca Falcon(28) lap=1 point=0 t=-1.000 et=139.281</Score>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="139.9">No Further Action</TrackLimits>
+<Score et="140.2">Marco Bassoli(5) lap=0 point=1 t=-1.000 et=140.160</Score>
+<Incident et="140.6">Clement Dor(23) reported contact (1218.70) with Immovable</Incident>
+<Score et="141.2">Kiril Bogdanov(11) lap=0 point=1 t=-1.000 et=141.160</Score>
+<TrackLimits Driver="LISANDRE ADRIANI" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="141.9">No Further Action</TrackLimits>
+<TrackLimits Driver="william DAUTRX" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="142.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Jakub Bozym" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="143.1">No Further Action</TrackLimits>
+<Score et="143.6">Marc Hungerbuehler(17) lap=0 point=1 t=-1.000 et=143.580</Score>
+<Score et="143.9">Edoardo Inghingolo(25) lap=0 point=1 t=-1.000 et=143.837</Score>
+<Score et="143.9">Edoardo Inghingolo(25) lap=0 point=2 t=-1.000 et=143.837</Score>
+<Score et="143.9">Edoardo Inghingolo(25) lap=1 point=0 t=-1.000 et=143.837</Score>
+<TrackLimits Driver="Dieu Maskass" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="144.0">No Further Action</TrackLimits>
+<Score et="144.2">William Baek(21) lap=0 point=1 t=-1.000 et=144.087</Score>
+<Score et="144.2">William Baek(21) lap=0 point=2 t=-1.000 et=144.087</Score>
+<Score et="144.2">William Baek(21) lap=1 point=0 t=-1.000 et=144.087</Score>
+<TrackLimits Driver="Paul Urquhart" ID="31" Lap="0" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="145.8">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="146.0">No Further Action</TrackLimits>
+<Score et="147.3">Cseri Akos(15) lap=0 point=1 t=-1.000 et=147.280</Score>
+<TrackLimits Driver="Pawel Brocki" ID="12" Lap="0" WarningPoints="2" CurrentPoints="2" Resolution="5" et="147.4">Invalid Lap Cut Track</TrackLimits>
+<Score et="148.0">Dean Makovic(9) lap=0 point=1 t=-1.000 et=147.900</Score>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="149.1">No Further Action</TrackLimits>
+<Score et="150.0">Bryan Lagden(24) lap=0 point=1 t=-1.000 et=149.840</Score>
+<Score et="151.4">I love having fun(18) lap=0 point=1 t=-1.000 et=151.320</Score>
+<Score et="153.5">Harry Papa(10) lap=0 point=2 t=-1.000 et=153.360</Score>
+<TrackLimits Driver="Andrea Candido" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="154.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Bryan Lagden" ID="24" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="155.3">No Further Action</TrackLimits>
+<Score et="156.4">william DAUTRX(3) lap=0 point=2 t=-1.000 et=156.280</Score>
+<Score et="157.7">Dieu Maskass(2) lap=0 point=2 t=-1.000 et=157.600</Score>
+<TrackLimits Driver="Lorenzo Melano" ID="29" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="157.8">No Further Action</TrackLimits>
+<Score et="159.8">Bryan Lagden(24) lap=0 point=2 t=-1.000 et=159.567</Score>
+<Score et="159.8">Bryan Lagden(24) lap=1 point=0 t=-1.000 et=159.567</Score>
+<TrackLimits Driver="Jaykumar Patil" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="161.7">No Further Action</TrackLimits>
+<Score et="162.9">Pawel Brocki(12) lap=0 point=1 t=-1.000 et=162.820</Score>
+<Score et="163.2">Paul Urquhart(31) lap=0 point=1 t=-1.000 et=163.140</Score>
+<TrackLimits Driver="Harry Papa" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="163.3">No Further Action</TrackLimits>
+<Score et="163.4">Clement Dor(23) lap=0 point=1 t=-1.000 et=163.300</Score>
+<Score et="165.2">Jakub Bozym(6) lap=0 point=2 t=-1.000 et=165.000</Score>
+<TrackLimits Driver="Dean Makovic" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="167.0">No Further Action</TrackLimits>
+<Incident et="167.1">Clement Dor(23) reported contact (168.53) with Immovable</Incident>
+<Score et="167.9">Andrea Candido(7) lap=0 point=2 t=-1.000 et=167.780</Score>
+<TrackLimits Driver="Kiril Bogdanov" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="168.6">No Further Action</TrackLimits>
+<Incident et="168.8">Luca Falcon(28) reported contact (305.27) with Sign</Incident>
+<Score et="168.8">Kacper Sidor(8) lap=0 point=2 t=-1.000 et=168.835</Score>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="169.7">No Further Action</TrackLimits>
+<Incident et="170.1">Luca Falcon(28) reported contact (1137.48) with Sign</Incident>
+<TrackLimits Driver="Pawel Brocki" ID="12" Lap="0" WarningPoints="0" CurrentPoints="2" Resolution="7" et="170.1">No Further Action</TrackLimits>
+<Score et="170.8">Jakub Oleszak(14) lap=0 point=1 t=-1.000 et=170.780</Score>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="171.5">No Further Action</TrackLimits>
+<Score et="174.5">Maurice Holzaepfel(0) lap=1 point=0 t=-1.000 et=174.440</Score>
+<TrackLimits Driver="Jakub Bozym" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="174.6">No Further Action</TrackLimits>
+<Score et="174.6">LISANDRE ADRIANI(16) lap=0 point=2 t=-1.000 et=174.560</Score>
+<TrackLimits Driver="Jakub Oleszak" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="176.3">No Further Action</TrackLimits>
+<Score et="176.8">Jaykumar Patil(20) lap=0 point=1 t=-1.000 et=176.740</Score>
+<Score et="178.0">Lorenzo Melano(29) lap=0 point=2 t=-1.000 et=177.920</Score>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="0" WarningPoints="2.75" CurrentPoints="2.75" Resolution="5" et="178.8">Invalid Lap Cut Track</TrackLimits>
+<Score et="178.8">Marco Bassoli(5) lap=0 point=2 t=-1.000 et=178.760</Score>
+<TrackLimits Driver="Jakub Oleszak" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="179.2">No Further Action</TrackLimits>
+<Incident et="179.9">LISANDRE ADRIANI(16) reported contact (2353.37) with Immovable</Incident>
+<Score et="181.3">Luca Falcon(28) lap=1 point=1 t=-1.000 et=181.200</Score>
+<Score et="181.6">Kiril Bogdanov(11) lap=0 point=2 t=-1.000 et=181.500</Score>
+<Score et="182.2">Marc Hungerbuehler(17) lap=0 point=2 t=-1.000 et=182.120</Score>
+<TrackLimits Driver="Jaykumar Patil" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="182.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Angelo Simonato" ID="30" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="182.6">No Further Action</TrackLimits>
+<Score et="186.0">Cseri Akos(15) lap=0 point=2 t=-1.000 et=185.900</Score>
+<Score et="186.5">Dean Makovic(9) lap=0 point=2 t=-1.000 et=186.400</Score>
+<TrackLimits Driver="Kiril Bogdanov" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="188.1">No Further Action</TrackLimits>
+<Incident et="188.4">Clement Dor(23) reported contact (165.81) with Immovable</Incident>
+<Score et="189.9">I love having fun(18) lap=0 point=2 t=-1.000 et=189.880</Score>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="190.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="0" WarningPoints="0" CurrentPoints="2.75" Resolution="7" et="190.7">No Further Action</TrackLimits>
+<Score et="191.5">Harry Papa(10) lap=1 point=0 t=-1.000 et=191.360</Score>
+<TrackLimits Driver="LISANDRE ADRIANI" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="191.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Lorenzo Melano" ID="29" Lap="0" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="191.9">Invalid Lap Cut Track</TrackLimits>
+<Incident et="192.1">Adrian Alonso#3315(26) reported contact (1793.94) with Immovable</Incident>
+<Incident et="193.5">Adrian Alonso#3315(26) reported contact (74.53) with Sign</Incident>
+<Incident et="193.7">Adrian Alonso#3315(26) reported contact (68.43) with Sign</Incident>
+<TrackLimits Driver="Kiril Bogdanov" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="193.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Adrian Alonso#3315" ID="26" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="193.8">No Further Action</TrackLimits>
+<Score et="193.8">william DAUTRX(3) lap=1 point=0 t=-1.000 et=193.640</Score>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="195.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="195.5">No Further Action</TrackLimits>
+<Score et="195.8">Dieu Maskass(2) lap=1 point=0 t=-1.000 et=195.660</Score>
+<Score et="196.2">Angelo Simonato(30) lap=0 point=1 t=-1.000 et=196.100</Score>
+<TrackLimits Driver="Adrian Alonso#3315" ID="26" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="196.6">No Further Action</TrackLimits>
+<Incident et="197.1">Edoardo Inghingolo(25) reported contact (49.43) with Wheel</Incident>
+<TrackLimits Driver="Jakub Oleszak" ID="14" Lap="0" WarningPoints="0.5" CurrentPoints="0.5" Resolution="5" et="198.0">Invalid Lap Cut Track</TrackLimits>
+<Sector et="199.3">William Baek(21) reports new suspension damage</Sector>
+<Sector et="199.4">Cherokee Sahagon(27) reports new suspension damage</Sector>
+<Incident et="199.4">William Baek(21) reported contact (1422.67) with another vehicle Cherokee Sahagon(27)</Incident>
+<Incident et="199.4">Cherokee Sahagon(27) reported contact (2152.53) with another vehicle William Baek(21)</Incident>
+<Score et="199.5">William Baek(21) lap=1 point=1 t=-1.000 et=199.400</Score>
+<Score et="199.6">Cherokee Sahagon(27) lap=1 point=1 t=-1.000 et=199.440</Score>
+<Incident et="199.9">Cherokee Sahagon(27) reported contact (395.40) with Immovable</Incident>
+<Incident et="200.2">Cherokee Sahagon(27) reported contact (2197.42) with Immovable</Incident>
+<Sector et="200.2">Cherokee Sahagon(27) reports new suspension damage</Sector>
+<Incident et="200.4">William Baek(21) reported contact (646.58) with Sign</Incident>
+<Sector et="200.4">Cherokee Sahagon(27) reports new suspension damage</Sector>
+<Incident et="200.4">William Baek(21) reported contact (181.25) with Sign</Incident>
+<Incident et="200.6">William Baek(21) reported contact (648.50) with Sign</Incident>
+<Sector Driver="Maurice Holzaepfel" ID="0" Sector="1" Class="GT3" et="201.2">Maurice Holzaepfel(0) set new best for sector 1</Sector>
+<Score et="201.2">Maurice Holzaepfel(0) lap=1 point=1 t=26.750 et=201.200</Score>
+<TrackLimits Driver="Cherokee Sahagon" ID="27" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="201.4">No Further Action</TrackLimits>
+<Sector et="202.5">Maurice Holzaepfel(0) reports new suspension damage</Sector>
+<Incident et="202.6">William Baek(21) reported contact (316.74) with Immovable</Incident>
+<Incident et="202.6">Maurice Holzaepfel(0) reported contact (2855.55) with another vehicle Cherokee Sahagon(27)</Incident>
+<Sector et="202.6">Cherokee Sahagon(27) reports new suspension damage</Sector>
+<Score et="202.6">Jakub Bozym(6) lap=1 point=0 t=-1.000 et=202.560</Score>
+<Incident et="202.7">Cherokee Sahagon(27) reported contact (2548.98) with another vehicle Maurice Holzaepfel(0)</Incident>
+<TrackLimits Driver="William Baek" ID="21" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="203.2">No Further Action</TrackLimits>
+<Score et="203.3">Pawel Brocki(12) lap=0 point=2 t=-1.000 et=203.220</Score>
+<TrackLimits Driver="Jaykumar Patil" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="203.3">No Further Action</TrackLimits>
+<Score et="203.7">Paul Urquhart(31) lap=0 point=2 t=-1.000 et=203.620</Score>
+<Sector et="204.0">William Baek(21) reports new suspension damage</Sector>
+<Incident et="204.1">William Baek(21) reported contact (3649.04) with another vehicle Cherokee Sahagon(27)</Incident>
+<Incident et="204.1">Cherokee Sahagon(27) reported contact (1430.33) with another vehicle William Baek(21)</Incident>
+<Incident et="204.4">Maurice Holzaepfel(0) reported contact (321.02) with Immovable</Incident>
+<Score et="205.1">Adrian Alonso#3315(26) lap=0 point=1 t=-1.000 et=204.988</Score>
+<Score et="205.1">Adrian Alonso#3315(26) lap=0 point=2 t=-1.000 et=204.988</Score>
+<Score et="205.1">Adrian Alonso#3315(26) lap=1 point=0 t=-1.000 et=204.988</Score>
+<Incident et="205.2">William Baek(21) reported contact (793.26) with another vehicle Cherokee Sahagon(27)</Incident>
+<Incident et="205.2">Cherokee Sahagon(27) reported contact (633.29) with another vehicle William Baek(21)</Incident>
+<Incident et="205.6">William Baek(21) reported contact (1119.64) with another vehicle Cherokee Sahagon(27)</Incident>
+<Incident et="205.6">Cherokee Sahagon(27) reported contact (931.14) with another vehicle William Baek(21)</Incident>
+<Score et="205.7">Andrea Candido(7) lap=1 point=0 t=-1.000 et=205.640</Score>
+<Incident et="206.1">Maurice Holzaepfel(0) reported contact (481.58) with Immovable</Incident>
+<Score et="206.2">Kacper Sidor(8) lap=1 point=0 t=-1.000 et=206.145</Score>
+<TrackLimits Driver="Maurice Holzaepfel" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="207.1">No Further Action</TrackLimits>
+<Score et="207.3">Clement Dor(23) lap=0 point=2 t=-1.000 et=207.200</Score>
+<Score et="208.1">Edoardo Inghingolo(25) lap=1 point=1 t=-1.000 et=208.000</Score>
+<Score et="208.6">Jakub Oleszak(14) lap=0 point=2 t=-1.000 et=208.560</Score>
+<Incident et="208.7">William Baek(21) reported contact (237.23) with Sign</Incident>
+<Score et="208.8">William Baek(21) lap=1 point=2 t=-1.000 et=208.716</Score>
+<Score et="208.8">William Baek(21) lap=2 point=0 t=-1.000 et=208.716</Score>
+<Score et="209.0">matheo roj(19) lap=0 point=1 t=-1.000 et=208.900</Score>
+<Score et="210.0">Cherokee Sahagon(27) lap=1 point=2 t=-1.000 et=209.877</Score>
+<Score et="210.0">Cherokee Sahagon(27) lap=2 point=0 t=-1.000 et=209.877</Score>
+<Score et="210.1">BM Garcia(32) lap=0 point=1 t=-1.000 et=209.980</Score>
+<Incident et="211.2">Clement Dor(23) reported contact (65.96) with Immovable</Incident>
+<Score et="212.0">Maurice Holzaepfel(0) lap=1 point=2 t=-1.000 et=211.582</Score>
+<Score et="212.0">Maurice Holzaepfel(0) lap=2 point=0 t=-1.000 et=211.582</Score>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="0" WarningPoints="0" CurrentPoints="2.75" Resolution="7" et="214.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Angelo Simonato" ID="30" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="215.1">No Further Action</TrackLimits>
+<Score et="215.8">Jaykumar Patil(20) lap=0 point=2 t=-1.000 et=215.720</Score>
+<Score et="216.2">Lorenzo Melano(29) lap=1 point=0 t=-1.000 et=216.160</Score>
+<Score et="216.4">Marco Bassoli(5) lap=1 point=0 t=-1.000 et=216.280</Score>
+<Score et="218.5">Harry Papa(10) lap=1 point=1 t=27.102 et=218.460</Score>
+<Score et="219.4">matheo roj(19) lap=0 point=2 t=-1.000 et=219.289</Score>
+<Score et="219.4">matheo roj(19) lap=1 point=0 t=-1.000 et=219.289</Score>
+<Score et="219.6">Luca Falcon(28) lap=1 point=2 t=-1.000 et=219.540</Score>
+<Score et="220.0">Kiril Bogdanov(11) lap=1 point=0 t=-1.000 et=219.880</Score>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="0" WarningPoints="0" CurrentPoints="2.75" Resolution="7" et="220.5">No Further Action</TrackLimits>
+<Score et="220.5">william DAUTRX(3) lap=1 point=1 t=26.774 et=220.400</Score>
+<TrackLimits Driver="Jakub Oleszak" ID="14" Lap="0" WarningPoints="0.75" CurrentPoints="1.25" Resolution="5" et="221.6">Invalid Lap Cut Track</TrackLimits>
+<Score et="222.0">LISANDRE ADRIANI(16) lap=1 point=0 t=-1.000 et=221.920</Score>
+<Score et="222.5">Marc Hungerbuehler(17) lap=1 point=0 t=-1.000 et=222.500</Score>
+<Score et="222.9">Cseri Akos(15) lap=1 point=0 t=-1.000 et=222.840</Score>
+<Score et="223.2">Dieu Maskass(2) lap=1 point=1 t=27.512 et=223.180</Score>
+<Score et="224.0">Dean Makovic(9) lap=1 point=0 t=-1.000 et=223.860</Score>
+<Score et="226.5">Bernd Hofer(22) lap=0 point=1 t=-1.000 et=226.500</Score>
+<TrackLimits Driver="Jaykumar Patil" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="227.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Edoardo Inghingolo" ID="25" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="227.7">No Further Action</TrackLimits>
+<Score et="227.8">I love having fun(18) lap=1 point=0 t=-1.000 et=227.760</Score>
+<Score et="229.6">Jakub Bozym(6) lap=1 point=1 t=27.042 et=229.600</Score>
+<TrackLimits Driver="BM Garcia" ID="32" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="230.4">No Further Action</TrackLimits>
+<Score et="232.6">Andrea Candido(7) lap=1 point=1 t=26.834 et=232.460</Score>
+<Score et="232.8">Kacper Sidor(8) lap=1 point=1 t=26.627 et=232.772</Score>
+<Sector Driver="Kacper Sidor" ID="8" Sector="1" Class="GT3" et="232.8">Kacper Sidor(8) set new best for sector 1</Sector>
+<TrackLimits Driver="Jakub Bozym" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="236.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Paul Urquhart" ID="31" Lap="0" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="236.8">No Further Action</TrackLimits>
+<Score et="242.7">Pawel Brocki(12) lap=1 point=0 t=-1.000 et=242.620</Score>
+<Score et="242.8">Paul Urquhart(31) lap=1 point=0 t=-1.000 et=242.720</Score>
+<Score et="243.0">Marco Bassoli(5) lap=1 point=1 t=26.692 et=242.960</Score>
+<Score et="243.2">Lorenzo Melano(29) lap=1 point=1 t=26.938 et=243.100</Score>
+<Score et="245.7">Jakub Oleszak(14) lap=1 point=0 t=-1.000 et=245.560</Score>
+<Score et="246.8">Kiril Bogdanov(11) lap=1 point=1 t=26.866 et=246.760</Score>
+<Score et="247.3">Edoardo Inghingolo(25) lap=1 point=2 t=-1.000 et=247.220</Score>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="248.9">No Further Action</TrackLimits>
+<Sector et="249.3">Cseri Akos(15) reports new suspension damage</Sector>
+<TrackLimits Driver="Dieu Maskass" ID="2" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="249.4">No Further Action</TrackLimits>
+<Incident et="249.4">Cseri Akos(15) reported contact (976.26) with another vehicle Dean Makovic(9)</Incident>
+<Score et="249.4">Marc Hungerbuehler(17) lap=1 point=1 t=26.796 et=249.300</Score>
+<Score et="249.4">LISANDRE ADRIANI(16) lap=1 point=1 t=27.406 et=249.340</Score>
+<Incident et="249.4">Dean Makovic(9) reported contact (1440.85) with another vehicle Cseri Akos(15)</Incident>
+<Score et="249.8">BM Garcia(32) lap=0 point=2 t=-1.000 et=249.640</Score>
+<Incident et="249.9">Cseri Akos(15) reported contact (748.79) with Immovable</Incident>
+<Score et="250.9">Dean Makovic(9) lap=1 point=1 t=26.993 et=250.840</Score>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="251.2">No Further Action</TrackLimits>
+<Sector et="251.7">Dean Makovic(9) reports new suspension damage</Sector>
+<Incident et="251.8">Dean Makovic(9) reported contact (3527.32) with Immovable</Incident>
+<Score et="252.8">Cseri Akos(15) lap=1 point=1 t=29.907 et=252.740</Score>
+<TrackLimits Driver="Andrea Candido" ID="7" Lap="1" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="252.9">Invalid Lap Cut Track</TrackLimits>
+<Incident et="253.4">Cseri Akos(15) reported contact (816.65) with Immovable</Incident>
+<Score et="253.4">Jaykumar Patil(20) lap=1 point=0 t=-1.000 et=253.340</Score>
+<Incident et="253.7">Dean Makovic(9) reported contact (597.70) with Sign</Incident>
+<Incident et="253.9">Dean Makovic(9) reported contact (370.14) with Sign</Incident>
+<Incident et="254.3">Dean Makovic(9) reported contact (1569.42) with Immovable</Incident>
+<Sector et="254.4">Dean Makovic(9) reports new suspension damage</Sector>
+<Score et="254.6">Angelo Simonato(30) lap=0 point=2 t=-1.000 et=254.380</Score>
+<Score et="254.6">I love having fun(18) lap=1 point=1 t=26.820 et=254.580</Score>
+<Incident et="255.9">Dean Makovic(9) reported contact (8838.64) with Immovable</Incident>
+<Incident et="256.0">Dean Makovic(9) reported contact (22.15) with Wheel</Incident>
+<TrackLimits Driver="Dean Makovic" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="256.2">No Further Action</TrackLimits>
+<Score et="256.3">Luca Falcon(28) lap=2 point=0 t=-1.000 et=256.240</Score>
+<TrackLimits Driver="Dean Makovic" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="257.1">No Further Action</TrackLimits>
+<Score et="257.3">William Baek(21) lap=2 point=1 t=-1.000 et=257.200</Score>
+<Sector Driver="Harry Papa" ID="10" Sector="2" Class="GT3" et="257.9">Harry Papa(10) set new best for sector 2</Sector>
+<Score et="257.9">Harry Papa(10) lap=1 point=2 t=66.484 et=257.840</Score>
+<Score et="258.0">Cseri Akos(15) lap=1 point=2 t=-1.000 et=257.917</Score>
+<Score et="258.0">Cseri Akos(15) lap=2 point=0 t=-1.000 et=257.917</Score>
+<Sector Driver="william DAUTRX" ID="3" Sector="2" Class="GT3" et="258.3">william DAUTRX(3) set new best for sector 2</Sector>
+<Score et="258.4">william DAUTRX(3) lap=1 point=2 t=64.592 et=258.220</Score>
+<TrackLimits Driver="Angelo Simonato" ID="30" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="260.6">No Further Action</TrackLimits>
+<TrackLimits Driver="I love having fun" ID="18" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="260.8">No Further Action</TrackLimits>
+<Incident et="260.9">Paul Urquhart(31) reported contact (210.46) with another vehicle Pawel Brocki(12)</Incident>
+<Incident et="260.9">Pawel Brocki(12) reported contact (478.76) with another vehicle Paul Urquhart(31)</Incident>
+<Score et="261.2">Dean Makovic(9) lap=1 point=2 t=-1.000 et=261.041</Score>
+<Score et="261.2">Dean Makovic(9) lap=2 point=0 t=-1.000 et=261.041</Score>
+<Score et="262.0">Dieu Maskass(2) lap=1 point=2 t=66.274 et=261.940</Score>
+<Incident et="262.2">Angelo Simonato(30) reported contact (737.16) with Immovable</Incident>
+<Sector et="262.3">Angelo Simonato(30) reports new suspension damage</Sector>
+<Incident et="262.4">Angelo Simonato(30) reported contact (1805.23) with Immovable</Incident>
+<Incident et="263.2">Angelo Simonato(30) reported contact (286.10) with Immovable</Incident>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="0" WarningPoints="0" CurrentPoints="2.75" Resolution="7" et="263.7">No Further Action</TrackLimits>
+<Score et="263.8">Clement Dor(23) lap=1 point=0 t=-1.000 et=263.680</Score>
+<Score et="264.5">Bernd Hofer(22) lap=0 point=2 t=-1.000 et=264.460</Score>
+<Score et="268.2">Jakub Bozym(6) lap=1 point=2 t=65.627 et=268.180</Score>
+<TrackLimits Driver="LISANDRE ADRIANI" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="269.1">No Further Action</TrackLimits>
+<TrackLimits Driver="William Baek" ID="21" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="269.7">No Further Action</TrackLimits>
+<Score et="270.0">Paul Urquhart(31) lap=1 point=1 t=27.233 et=269.960</Score>
+<Score et="270.0">Pawel Brocki(12) lap=1 point=1 t=27.391 et=270.000</Score>
+<Score et="270.5">Andrea Candido(7) lap=1 point=2 t=-1.000 et=270.400</Score>
+<Score et="271.1">Kacper Sidor(8) lap=1 point=2 t=64.989 et=271.134</Score>
+<Score et="272.1">Angelo Simonato(30) lap=1 point=0 t=-1.000 et=271.950</Score>
+<Score et="272.3">Jakub Oleszak(14) lap=1 point=1 t=26.716 et=272.280</Score>
+<Score et="275.6">Cherokee Sahagon(27) lap=2 point=1 t=-1.000 et=275.440</Score>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="275.7">No Further Action</TrackLimits>
+<Incident et="275.8">William Baek(21) reported contact (3125.93) with Immovable</Incident>
+<TrackLimits Driver="LISANDRE ADRIANI" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="276.0">No Further Action</TrackLimits>
+<TrackLimits Driver="William Baek" ID="21" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="276.8">No Further Action</TrackLimits>
+<Sector et="277.4">William Baek(21) reports new suspension damage</Sector>
+<TrackLimits Driver="Jakub Bozym" ID="6" Lap="1" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="279.2">Invalid Lap Cut Track</TrackLimits>
+<Score et="280.2">Jaykumar Patil(20) lap=1 point=1 t=26.845 et=280.180</Score>
+<Score et="281.2">Marco Bassoli(5) lap=1 point=2 t=64.914 et=281.180</Score>
+<Score et="281.6">Maurice Holzaepfel(0) lap=2 point=1 t=-1.000 et=281.600</Score>
+<Score et="282.6">Lorenzo Melano(29) lap=1 point=2 t=66.376 et=282.520</Score>
+<Score et="283.1">Luca Falcon(28) lap=2 point=1 t=26.747 et=282.980</Score>
+<TrackLimits Driver="Kacper Sidor" ID="8" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="283.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Andrea Candido" ID="7" Lap="1" WarningPoints="0.5" CurrentPoints="0.75" Resolution="5" et="283.5">Invalid Lap Cut Track</TrackLimits>
+<Score et="284.8">Edoardo Inghingolo(25) lap=2 point=0 t=-1.000 et=284.720</Score>
+<Score et="285.0">Kiril Bogdanov(11) lap=1 point=2 t=65.039 et=284.920</Score>
+<ChatMessage et="286.8">W Baek: Go Right</ChatMessage>
+<Score et="287.0">BM Garcia(32) lap=1 point=0 t=-1.000 et=286.860</Score>
+<TrackLimits Driver="Jaykumar Patil" ID="20" Lap="1" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="287.3">Invalid Lap Cut Track</TrackLimits>
+<Incident et="288.1">Dean Makovic(9) reported contact (1218.71) with another vehicle Angelo Simonato(30)</Incident>
+<Score et="288.1">Marc Hungerbuehler(17) lap=1 point=2 t=65.567 et=288.060</Score>
+<Incident et="288.1">Angelo Simonato(30) reported contact (1182.63) with another vehicle Dean Makovic(9)</Incident>
+<Incident et="288.4">Dean Makovic(9) reported contact (1264.18) with Immovable</Incident>
+<Incident et="289.0">Nik Haron(1) reported contact (717.46) with another vehicle Angelo Simonato(30)</Incident>
+<Incident et="289.0">Angelo Simonato(30) reported contact (374.09) with another vehicle Nik Haron(1)</Incident>
+<Sector et="289.1">Nik Haron(1) reports new suspension damage</Sector>
+<Incident et="289.1">Angelo Simonato(30) reported contact (1840.13) with another vehicle Nik Haron(1)</Incident>
+<TrackLimits Driver="Cherokee Sahagon" ID="27" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="289.7">No Further Action</TrackLimits>
+<Score et="290.1">LISANDRE ADRIANI(16) lap=1 point=2 t=68.157 et=290.080</Score>
+<TrackLimits Driver="Jakub Oleszak" ID="14" Lap="1" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="290.8">No Further Action</TrackLimits>
+<Incident et="291.2">Angelo Simonato(30) reported contact (2973.78) with Immovable</Incident>
+<Score et="294.0">I love having fun(18) lap=1 point=2 t=66.220 et=293.980</Score>
+<TrackLimits Driver="Kiril Bogdanov" ID="11" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="296.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Dean Makovic" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="296.4">No Further Action</TrackLimits>
+<Sector Driver="william DAUTRX" ID="3" Sector="3" Class="GT3" et="296.6">william DAUTRX(3) set new best for sector 3</Sector>
+<Score et="296.6">william DAUTRX(3) lap=2 point=0 t=102.819 et=296.460</Score>
+<Score et="296.8">Harry Papa(10) lap=2 point=0 t=105.364 et=296.720</Score>
+<Score et="297.6">Lorenzo Melano(29) lap=2 point=0 t=-1.000 et=297.525</Score>
+<Sector Driver="Dieu Maskass" ID="2" Sector="3" Class="GT3" et="299.9">Dieu Maskass(2) set new best for sector 3</Sector>
+<Score et="300.0">Dieu Maskass(2) lap=2 point=0 t=104.230 et=299.900</Score>
+<TrackLimits Driver="Jaykumar Patil" ID="20" Lap="1" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="301.2">No Further Action</TrackLimits>
+<Score et="301.9">Bernd Hofer(22) lap=1 point=0 t=-1.000 et=301.820</Score>
+<TrackLimits Driver="LISANDRE ADRIANI" ID="16" Lap="1" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="304.1">Invalid Lap Cut Track</TrackLimits>
+<Score et="305.8">Jakub Bozym(6) lap=2 point=0 t=-1.000 et=305.740</Score>
+<Score et="306.9">Cseri Akos(15) lap=2 point=1 t=-1.000 et=306.860</Score>
+<TrackLimits Driver="Jaykumar Patil" ID="20" Lap="1" WarningPoints="0.25" CurrentPoints="0.5" Resolution="5" et="307.5">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="I love having fun" ID="18" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="308.1">No Further Action</TrackLimits>
+<Incident et="308.3">Edoardo Inghingolo(25) reported contact (1643.08) with Immovable</Incident>
+<Incident et="308.6">Edoardo Inghingolo(25) reported contact (3221.19) with Immovable</Incident>
+<Sector et="308.6">Edoardo Inghingolo(25) reports new suspension damage</Sector>
+<Score et="308.8">Paul Urquhart(31) lap=1 point=2 t=66.042 et=308.760</Score>
+<Score et="309.1">Andrea Candido(7) lap=2 point=0 t=-1.000 et=309.060</Score>
+<Score et="309.7">Kacper Sidor(8) lap=2 point=0 t=103.534 et=309.679</Score>
+<Score et="311.1">Pawel Brocki(12) lap=1 point=2 t=68.392 et=311.000</Score>
+<Score et="312.6">samuel morini(33) lap=0 point=1 t=-1.000 et=312.560</Score>
+<Score et="313.7">BM Garcia(32) lap=1 point=1 t=26.717 et=313.580</Score>
+<Score et="313.8">Edoardo Inghingolo(25) lap=2 point=1 t=-1.000 et=313.785</Score>
+<Score et="313.8">Edoardo Inghingolo(25) lap=2 point=2 t=-1.000 et=313.785</Score>
+<Score et="313.8">Edoardo Inghingolo(25) lap=3 point=0 t=-1.000 et=313.785</Score>
+<TrackLimits Driver="Paul Urquhart" ID="31" Lap="1" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="314.6">No Further Action</TrackLimits>
+<Score et="315.4">Cherokee Sahagon(27) lap=2 point=2 t=-1.000 et=315.240</Score>
+<Score et="317.2">Jakub Oleszak(14) lap=1 point=2 t=71.469 et=317.040</Score>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="317.3">No Further Action</TrackLimits>
+<Score et="318.2">Jaykumar Patil(20) lap=1 point=2 t=-1.000 et=318.200</Score>
+<Sector Driver="Marco Bassoli" ID="5" Sector="3" Class="GT3" et="318.9">Marco Bassoli(5) set new best for sector 3</Sector>
+<Score et="318.9">Marco Bassoli(5) lap=2 point=0 t=102.524 et=318.800</Score>
+<Score et="319.0">Maurice Holzaepfel(0) lap=2 point=2 t=-1.000 et=319.000</Score>
+<Score et="321.6">Luca Falcon(28) lap=2 point=2 t=65.254 et=321.480</Score>
+<Sector Driver="Kiril Bogdanov" ID="11" Sector="3" Class="GT3" et="322.3">Kiril Bogdanov(11) set new best for sector 3</Sector>
+<Score et="322.4">Kiril Bogdanov(11) lap=2 point=0 t=102.347 et=322.240</Score>
+<Score et="323.4">william DAUTRX(3) lap=2 point=1 t=26.800 et=323.260</Score>
+<Score et="323.7">Harry Papa(10) lap=2 point=1 t=26.897 et=323.620</Score>
+<Score et="324.0">Dean Makovic(9) lap=2 point=1 t=-1.000 et=324.000</Score>
+<Score et="325.8">Marc Hungerbuehler(17) lap=2 point=0 t=103.271 et=325.780</Score>
+<TrackLimits Driver="Jakub Oleszak" ID="14" Lap="1" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="326.4">No Further Action</TrackLimits>
+<Score et="327.6">Dieu Maskass(2) lap=2 point=1 t=27.575 et=327.460</Score>
+<Score et="328.2">LISANDRE ADRIANI(16) lap=2 point=0 t=-1.000 et=328.200</Score>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="329.4">No Further Action</TrackLimits>
+<Incident et="330.9">william DAUTRX(3) reported contact (1388.26) with Immovable</Incident>
+<TrackLimits Driver="Jaykumar Patil" ID="20" Lap="1" WarningPoints="0.25" CurrentPoints="0.75" Resolution="5" et="331.0">Invalid Lap Cut Track</TrackLimits>
+<Score et="331.1">Bernd Hofer(22) lap=1 point=1 t=29.211 et=331.020</Score>
+<Score et="332.3">I love having fun(18) lap=2 point=0 t=104.515 et=332.260</Score>
+<TrackLimits Driver="BM Garcia" ID="32" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="332.7">No Further Action</TrackLimits>
+<Score et="332.8">Jakub Bozym(6) lap=2 point=1 t=27.015 et=332.760</Score>
+<TrackLimits Driver="samuel morini" ID="33" Lap="0" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="333.4">Invalid Lap Cut Track</TrackLimits>
+<Score et="333.6">william DAUTRX(3) lap=2 point=2 t=-1.000 et=333.487</Score>
+<Score et="333.6">william DAUTRX(3) lap=3 point=0 t=-1.000 et=333.487</Score>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="334.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Dieu Maskass" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="335.8">No Further Action</TrackLimits>
+<Score et="335.9">Andrea Candido(7) lap=2 point=1 t=26.828 et=335.900</Score>
+<Score et="336.4">Kacper Sidor(8) lap=2 point=1 t=26.724 et=336.403</Score>
+<TrackLimits Driver="Jakub Bozym" ID="6" Lap="2" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="339.4">No Further Action</TrackLimits>
+<Score et="339.8">Angelo Simonato(30) lap=1 point=1 t=-1.000 et=339.660</Score>
+<TrackLimits Driver="Harry Papa" ID="10" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="342.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Dean Makovic" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="345.4">No Further Action</TrackLimits>
+<Score et="345.6">Marco Bassoli(5) lap=2 point=1 t=26.779 et=345.580</Score>
+<Score et="346.4">Paul Urquhart(31) lap=2 point=0 t=103.549 et=346.280</Score>
+<Score et="346.8">Cseri Akos(15) lap=2 point=2 t=-1.000 et=346.800</Score>
+<Score et="349.2">Kiril Bogdanov(11) lap=2 point=1 t=26.823 et=349.060</Score>
+<Score et="349.3">Kacper Sidor(8) lap=2 point=2 t=-1.000 et=349.414</Score>
+<Score et="349.3">Kacper Sidor(8) lap=3 point=0 t=-1.000 et=349.414</Score>
+<Score et="350.0">Pawel Brocki(12) lap=2 point=0 t=107.250 et=349.860</Score>
+<Score et="358.2">BM Garcia(32) lap=1 point=2 t=65.130 et=351.980</Score>
+<Score et="358.2">samuel morini(33) lap=0 point=2 t=-1.000 et=352.240</Score>
+<Score et="358.2">Marc Hungerbuehler(17) lap=2 point=1 t=26.723 et=352.500</Score>
+<Score et="358.2">Cherokee Sahagon(27) lap=3 point=0 t=-1.000 et=352.720</Score>
+<Score et="358.2">Jakub Oleszak(14) lap=2 point=0 t=107.931 et=353.500</Score>
+<Score et="358.2">Jaykumar Patil(20) lap=2 point=0 t=-1.000 et=355.180</Score>
+<Score et="358.2">LISANDRE ADRIANI(16) lap=2 point=1 t=27.333 et=355.520</Score>
+<Score et="358.2">Maurice Holzaepfel(0) lap=3 point=0 t=-1.000 et=355.780</Score>
+<Score et="358.6">Luca Falcon(28) lap=3 point=0 t=102.290 et=358.520</Score>
+<Score et="359.1">I love having fun(18) lap=2 point=1 t=26.748 et=359.020</Score>
+<TrackLimits Driver="Angelo Simonato" ID="30" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="359.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Andrea Candido" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="361.0">No Further Action</TrackLimits>
+<TrackLimits Driver="LISANDRE ADRIANI" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="361.4">No Further Action</TrackLimits>
+<Score et="362.6">Harry Papa(10) lap=2 point=2 t=65.773 et=362.500</Score>
+<Score et="362.9">Dean Makovic(9) lap=2 point=2 t=-1.000 et=362.600</Score>
+<Incident et="363.1">Harry Papa(10) reported contact (1717.74) with another vehicle Dean Makovic(9)</Incident>
+<TrackLimits Driver="samuel morini" ID="33" Lap="0" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="364.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Marco Bassoli" ID="5" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="364.2">No Further Action</TrackLimits>
+<Incident et="365.4">Harry Papa(10) reported contact (2121.32) with another vehicle Dean Makovic(9)</Incident>
+<Score et="366.4">Dieu Maskass(2) lap=2 point=2 t=66.459 et=366.340</Score>
+<Score et="368.1">Edoardo Inghingolo(25) lap=3 point=1 t=-1.000 et=368.000</Score>
+<TrackLimits Driver="Angelo Simonato" ID="30" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="368.4">No Further Action</TrackLimits>
+<Score et="368.9">Bernd Hofer(22) lap=1 point=2 t=-1.000 et=368.780</Score>
+<TrackLimits Driver="Harry Papa" ID="10" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="369.1">No Further Action</TrackLimits>
+<Penalty Driver="Chicko Vernandez" ID="4" Penalty="Stop/Go" Time="10" Laps="0" Reason="Speeding In Pitlane" et="369.2">Chicko Vernandez received Stop/Go penalty, 10s, 0laps for Speeding In Pitlane. Result: penalties=1, 1st=Stop/Go,10s</Penalty>
+<Score et="371.2">Jakub Bozym(6) lap=2 point=2 t=65.379 et=371.120</Score>
+<TrackLimits Driver="Dean Makovic" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="372.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="373.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Dieu Maskass" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="373.1">No Further Action</TrackLimits>
+<Score et="373.2">Paul Urquhart(31) lap=2 point=1 t=26.827 et=373.100</Score>
+<TrackLimits Driver="Harry Papa" ID="10" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="374.2">No Further Action</TrackLimits>
+<Score et="374.5">Andrea Candido(7) lap=2 point=2 t=65.339 et=374.400</Score>
+<TrackLimits Driver="LISANDRE ADRIANI" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="375.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Kiril Bogdanov" ID="11" Lap="2" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="377.0">Invalid Lap Cut Track</TrackLimits>
+<Score et="377.0">Pawel Brocki(12) lap=2 point=1 t=27.097 et=376.960</Score>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="2" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="379.6">Invalid Lap Cut Track</TrackLimits>
+<Score et="379.8">Angelo Simonato(30) lap=1 point=2 t=-1.000 et=379.700</Score>
+<Score et="380.1">Cherokee Sahagon(27) lap=3 point=1 t=27.212 et=379.940</Score>
+<Score et="380.3">Jaykumar Patil(20) lap=2 point=1 t=-1.000 et=380.239</Score>
+<Score et="380.3">Jaykumar Patil(20) lap=2 point=2 t=-1.000 et=380.239</Score>
+<Score et="380.3">Jaykumar Patil(20) lap=3 point=0 t=-1.000 et=380.239</Score>
+<Score et="380.9">Adrian Alonso#3315(26) lap=1 point=1 t=-1.000 et=380.800</Score>
+<TrackLimits Driver="Jakub Oleszak" ID="14" Lap="2" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="381.2">No Further Action</TrackLimits>
+<Score et="382.3">Jakub Oleszak(14) lap=2 point=1 t=28.686 et=382.180</Score>
+<TrackLimits Driver="Jakub Bozym" ID="6" Lap="2" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="382.3">No Further Action</TrackLimits>
+<Score et="382.6">Maurice Holzaepfel(0) lap=3 point=1 t=26.726 et=382.500</Score>
+<Score et="383.6">Cseri Akos(15) lap=3 point=0 t=-1.000 et=383.600</Score>
+<Score et="384.0">Marco Bassoli(5) lap=2 point=2 t=65.081 et=383.880</Score>
+<TrackLimits Driver="Angelo Simonato" ID="30" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="384.9">No Further Action</TrackLimits>
+<Score et="385.4">Luca Falcon(28) lap=3 point=1 t=26.744 et=385.260</Score>
+<TrackLimits Driver="I love having fun" ID="18" Lap="2" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="387.5">Invalid Lap Cut Track</TrackLimits>
+<Score et="388.2">Kiril Bogdanov(11) lap=2 point=2 t=-1.000 et=388.140</Score>
+<TrackLimits Driver="Adrian Alonso#3315" ID="26" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="390.0">No Further Action</TrackLimits>
+<Score et="390.2">samuel morini(33) lap=1 point=0 t=-1.000 et=390.020</Score>
+<Score et="390.3">Marc Hungerbuehler(17) lap=2 point=2 t=-1.000 et=390.240</Score>
+<Score et="394.5">LISANDRE ADRIANI(16) lap=2 point=2 t=66.249 et=394.440</Score>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="395.9">No Further Action</TrackLimits>
+<Score et="397.2">Chicko Vernandez(4) lap=0 point=1 t=-1.000 et=397.200</Score>
+<Sector et="397.8">Cherokee Sahagon(27) reports new suspension damage</Sector>
+<Incident et="397.9">Cherokee Sahagon(27) reported contact (1822.67) with Immovable</Incident>
+<Score et="397.9">I love having fun(18) lap=2 point=2 t=-1.000 et=397.820</Score>
+<Sector et="398.1">Cherokee Sahagon(27) reports new suspension damage</Sector>
+<TrackLimits Driver="Kiril Bogdanov" ID="11" Lap="2" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="399.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="399.9">No Further Action</TrackLimits>
+<Incident et="399.9">Angelo Simonato(30) reported contact (586.70) with Immovable</Incident>
+<Score et="400.2">Dean Makovic(9) lap=3 point=0 t=-1.000 et=399.900</Score>
+<Score et="400.6">Cherokee Sahagon(27) lap=3 point=2 t=-1.000 et=400.445</Score>
+<Score et="400.6">Cherokee Sahagon(27) lap=4 point=0 t=-1.000 et=400.445</Score>
+<TrackLimits Driver="Maurice Holzaepfel" ID="0" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="401.5">No Further Action</TrackLimits>
+<Score et="401.5">Nik Haron(1) lap=0 point=1 t=-1.000 et=401.500</Score>
+<Score et="402.3">william DAUTRX(3) lap=3 point=1 t=-1.000 et=402.260</Score>
+<Sector et="402.9">I love having fun(18) reports new suspension damage</Sector>
+<Incident et="403.0">I love having fun(18) reported contact (6187.77) with Immovable</Incident>
+<Incident et="404.1">Angelo Simonato(30) reported contact (96.49) with Immovable</Incident>
+<TrackLimits Driver="LISANDRE ADRIANI" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="404.4">No Further Action</TrackLimits>
+<Score et="404.8">Dieu Maskass(2) lap=3 point=0 t=104.888 et=404.780</Score>
+<Score et="405.5">Angelo Simonato(30) lap=2 point=0 t=-1.000 et=405.394</Score>
+<Score et="406.0">Bernd Hofer(22) lap=2 point=0 t=-1.000 et=405.900</Score>
+<Score et="406.4">Edoardo Inghingolo(25) lap=3 point=2 t=-1.000 et=406.260</Score>
+<Score et="406.7">Harry Papa(10) lap=3 point=0 t=109.887 et=406.600</Score>
+<Score et="406.7">I love having fun(18) lap=3 point=0 t=-1.000 et=406.613</Score>
+<Score et="407.1">Kacper Sidor(8) lap=3 point=1 t=-1.000 et=407.127</Score>
+<TrackLimits Driver="Maurice Holzaepfel" ID="0" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="408.2">No Further Action</TrackLimits>
+<Score et="409.6">Jakub Bozym(6) lap=3 point=0 t=103.861 et=409.600</Score>
+<Score et="410.4">Cseri Akos(15) lap=3 point=1 t=26.768 et=410.380</Score>
+<Score et="411.4">Paul Urquhart(31) lap=2 point=2 t=64.980 et=411.260</Score>
+<Score et="411.6">Andrea Candido(7) lap=3 point=0 t=102.453 et=411.520</Score>
+<Score et="416.8">samuel morini(33) lap=1 point=1 t=26.766 et=416.800</Score>
+<Score et="417.0">Pawel Brocki(12) lap=2 point=2 t=66.999 et=416.860</Score>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="3" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="419.7">No Further Action</TrackLimits>
+<Score et="420.5">Maurice Holzaepfel(0) lap=3 point=2 t=64.604 et=420.380</Score>
+<Score et="420.8">Jakub Oleszak(14) lap=2 point=2 t=67.228 et=420.720</Score>
+<Score et="421.5">Marco Bassoli(5) lap=3 point=0 t=102.624 et=421.420</Score>
+<Score et="423.6">Luca Falcon(28) lap=3 point=2 t=64.989 et=423.500</Score>
+<TrackLimits Driver="Nik Haron" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="423.7">No Further Action</TrackLimits>
+<Score et="425.0">Adrian Alonso#3315(26) lap=1 point=2 t=-1.000 et=424.880</Score>
+<TrackLimits Driver="LISANDRE ADRIANI" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="425.1">No Further Action</TrackLimits>
+<Score et="425.3">Kiril Bogdanov(11) lap=3 point=0 t=-1.000 et=425.240</Score>
+<TrackLimits Driver="Maurice Holzaepfel" ID="0" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="426.2">No Further Action</TrackLimits>
+<Score et="426.9">Dean Makovic(9) lap=3 point=1 t=26.846 et=426.740</Score>
+<TrackLimits Driver="Kacper Sidor" ID="8" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="427.4">No Further Action</TrackLimits>
+<Score et="427.6">Marc Hungerbuehler(17) lap=3 point=0 t=-1.000 et=427.540</Score>
+<TrackLimits Driver="Nik Haron" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="428.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Jakub Oleszak" ID="14" Lap="2" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="429.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Adrian Alonso#3315" ID="26" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="430.0">No Further Action</TrackLimits>
+<Score et="432.5">Dieu Maskass(2) lap=3 point=1 t=27.689 et=432.460</Score>
+<Score et="432.8">LISANDRE ADRIANI(16) lap=3 point=0 t=104.451 et=432.640</Score>
+<Score et="432.8">Bernd Hofer(22) lap=2 point=1 t=26.797 et=432.700</Score>
+<TrackLimits Driver="Maurice Holzaepfel" ID="0" Lap="3" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="433.8">Invalid Lap Cut Track</TrackLimits>
+<Score et="433.9">Harry Papa(10) lap=3 point=1 t=27.185 et=433.800</Score>
+<Score et="435.7">Chicko Vernandez(4) lap=0 point=2 t=-1.000 et=435.640</Score>
+<Score et="436.6">Jakub Bozym(6) lap=3 point=1 t=26.991 et=436.600</Score>
+<Score et="438.3">Andrea Candido(7) lap=3 point=1 t=26.699 et=438.220</Score>
+<Score et="440.7">Nik Haron(1) lap=0 point=2 t=-1.000 et=440.680</Score>
+<Score et="441.0">william DAUTRX(3) lap=3 point=2 t=-1.000 et=440.920</Score>
+<TrackLimits Driver="Jakub Bozym" ID="6" Lap="3" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="443.1">No Further Action</TrackLimits>
+<Score et="443.6">Edoardo Inghingolo(25) lap=4 point=0 t=-1.000 et=443.580</Score>
+<Incident et="444.5">Chicko Vernandez(4) reported contact (2535.40) with Immovable</Incident>
+<Incident et="444.6">Chicko Vernandez(4) reported contact (1049.93) with Wheel</Incident>
+<Sector et="444.7">Chicko Vernandez(4) reports new suspension damage</Sector>
+<Incident et="445.5">Chicko Vernandez(4) reported contact (10.77) with Wing</Incident>
+<Incident et="445.7">Chicko Vernandez(4) reported contact (57.98) with Wing</Incident>
+<Incident et="445.7">Chicko Vernandez(4) reported contact (39.02) with Wing</Incident>
+<Incident et="446.9">Harry Papa(10) reported contact (2066.29) with Immovable</Incident>
+<TrackLimits Driver="Dean Makovic" ID="9" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="448.0">No Further Action</TrackLimits>
+<Incident et="448.1">Chicko Vernandez(4) reported contact (25.55) with Wing</Incident>
+<Score et="448.3">Marco Bassoli(5) lap=3 point=1 t=26.754 et=448.180</Score>
+<Score et="448.7">Paul Urquhart(31) lap=3 point=0 t=102.325 et=448.600</Score>
+<Incident et="448.7">Chicko Vernandez(4) reported contact (41.30) with Wing</Incident>
+<Incident et="448.8">Chicko Vernandez(4) reported contact (9.56) with Wing</Incident>
+<Score et="448.8">Cseri Akos(15) lap=3 point=2 t=65.049 et=448.660</Score>
+<Score et="449.1">Dieu Maskass(2) lap=3 point=2 t=-1.000 et=449.018</Score>
+<Score et="449.1">Dieu Maskass(2) lap=4 point=0 t=-1.000 et=449.018</Score>
+<TrackLimits Driver="william DAUTRX" ID="3" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="450.5">No Further Action</TrackLimits>
+<Sector et="451.1">Harry Papa(10) reports new suspension damage</Sector>
+<Incident et="451.1">Chicko Vernandez(4) reported contact (6.21) with Wing</Incident>
+<Incident et="451.1">Harry Papa(10) reported contact (3078.47) with Immovable</Incident>
+<TrackLimits Driver="Bernd Hofer" ID="22" Lap="2" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="451.2">No Further Action</TrackLimits>
+<Sector et="451.2">Harry Papa(10) reports new suspension damage</Sector>
+<Score et="451.4">Chicko Vernandez(4) lap=1 point=0 t=-1.000 et=451.344</Score>
+<TrackLimits Driver="Nik Haron" ID="1" Lap="0" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="451.6">Invalid Lap Cut Track</TrackLimits>
+<Score et="452.2">Kiril Bogdanov(11) lap=3 point=1 t=26.815 et=452.060</Score>
+<Score et="454.3">Marc Hungerbuehler(17) lap=3 point=1 t=26.698 et=454.240</Score>
+<Score et="455.2">samuel morini(33) lap=1 point=2 t=65.103 et=455.120</Score>
+<TrackLimits Driver="Jakub Oleszak" ID="14" Lap="2" WarningPoints="0.5" CurrentPoints="1.75" Resolution="5" et="455.2">Invalid Lap Cut Track</TrackLimits>
+<Score et="456.4">Pawel Brocki(12) lap=3 point=0 t=106.501 et=456.360</Score>
+<Score et="457.0">Maurice Holzaepfel(0) lap=4 point=0 t=-1.000 et=456.940</Score>
+<Score et="457.5">Jakub Oleszak(14) lap=3 point=0 t=-1.000 et=457.460</Score>
+<Score et="459.3">Paul Urquhart(31) lap=3 point=1 t=-1.000 et=458.672</Score>
+<Score et="459.3">Paul Urquhart(31) lap=3 point=2 t=-1.000 et=458.672</Score>
+<Score et="459.3">Paul Urquhart(31) lap=4 point=0 t=-1.000 et=458.672</Score>
+<Score et="459.6">Kacper Sidor(8) lap=3 point=2 t=-1.000 et=459.560</Score>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="3" WarningPoints="0.5" CurrentPoints="1" Resolution="5" et="459.7">Invalid Lap Cut Track</TrackLimits>
+<Score et="460.2">LISANDRE ADRIANI(16) lap=3 point=1 t=27.468 et=460.120</Score>
+<Score et="460.3">Luca Falcon(28) lap=4 point=0 t=101.682 et=460.200</Score>
+<Score et="461.1">Harry Papa(10) lap=3 point=2 t=-1.000 et=460.981</Score>
+<Score et="461.1">Harry Papa(10) lap=4 point=0 t=-1.000 et=460.981</Score>
+<Incident et="463.2">Jakub Bozym(6) reported contact (1746.02) with Immovable</Incident>
+<Score et="463.9">Adrian Alonso#3315(26) lap=2 point=0 t=-1.000 et=463.740</Score>
+<Incident et="464.4">Jakub Bozym(6) reported contact (537.21) with Immovable</Incident>
+<Score et="464.9">Dean Makovic(9) lap=3 point=2 t=64.788 et=464.680</Score>
+<Incident et="466.7">Jakub Bozym(6) reported contact (87.69) with Immovable</Incident>
+<TrackLimits Driver="Marco Bassoli" ID="5" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="467.2">No Further Action</TrackLimits>
+<Score et="468.2">I love having fun(18) lap=3 point=1 t=-1.000 et=468.080</Score>
+<TrackLimits Driver="Jakub Bozym" ID="6" Lap="3" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="468.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="8" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="469.2">No Further Action</TrackLimits>
+<Score et="470.8">Bernd Hofer(22) lap=2 point=2 t=64.813 et=470.720</Score>
+<Score et="470.8">Edoardo Inghingolo(25) lap=4 point=1 t=27.223 et=470.800</Score>
+<Score et="475.8">Angelo Simonato(30) lap=2 point=1 t=-1.000 et=475.760</Score>
+<Score et="476.3">Andrea Candido(7) lap=3 point=2 t=64.701 et=476.220</Score>
+<TrackLimits Driver="Jakub Bozym" ID="6" Lap="3" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="476.4">No Further Action</TrackLimits>
+<Score et="478.0">Nik Haron(1) lap=1 point=0 t=-1.000 et=477.940</Score>
+<TrackLimits Driver="Dean Makovic" ID="9" Lap="3" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="478.1">Invalid Lap Cut Track</TrackLimits>
+<Score et="478.6">william DAUTRX(3) lap=4 point=0 t=-1.000 et=478.560</Score>
+<Score et="483.4">Pawel Brocki(12) lap=3 point=1 t=26.984 et=483.340</Score>
+<Score et="483.6">Maurice Holzaepfel(0) lap=4 point=1 t=26.643 et=483.580</Score>
+<Score et="484.2">Jakub Oleszak(14) lap=3 point=1 t=-1.000 et=484.160</Score>
+<Score et="486.5">Cseri Akos(15) lap=4 point=0 t=-1.000 et=486.420</Score>
+<Score et="487.0">Marco Bassoli(5) lap=3 point=2 t=65.453 et=486.880</Score>
+<Score et="487.0">Luca Falcon(28) lap=4 point=1 t=26.706 et=486.900</Score>
+<TrackLimits Driver="I love having fun" ID="18" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="487.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Maurice Holzaepfel" ID="0" Lap="4" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="489.2">No Further Action</TrackLimits>
+<Score et="489.4">Jakub Bozym(6) lap=3 point=2 t=79.721 et=489.320</Score>
+<Score et="490.0">Kiril Bogdanov(11) lap=3 point=2 t=64.736 et=489.980</Score>
+<Score et="490.8">Adrian Alonso#3315(26) lap=2 point=1 t=26.883 et=490.620</Score>
+<Score et="492.2">Marc Hungerbuehler(17) lap=3 point=2 t=64.669 et=492.200</Score>
+<Score et="492.6">samuel morini(33) lap=2 point=0 t=-1.000 et=492.580</Score>
+<TrackLimits Driver="samuel morini" ID="33" Lap="2" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="493.9">No Further Action</TrackLimits>
+<Incident et="496.3">Jan Safaric(36) reported contact (739.67) with Immovable</Incident>
+<TrackLimits Driver="Angelo Simonato" ID="30" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="497.0">No Further Action</TrackLimits>
+<Score et="497.1">Kacper Sidor(8) lap=4 point=0 t=-1.000 et=497.091</Score>
+<Incident et="497.4">Jan Safaric(36) reported contact (355.64) with Immovable</Incident>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="498.1">No Further Action</TrackLimits>
+<Incident et="498.4">Jan Safaric(36) reported contact (373.80) with Immovable</Incident>
+<Score et="499.2">LISANDRE ADRIANI(16) lap=3 point=2 t=66.380 et=499.020</Score>
+<TrackLimits Driver="Jakub Bozym" ID="6" Lap="3" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="499.3">No Further Action</TrackLimits>
+<Incident et="499.4">Jan Safaric(36) reported contact (347.41) with Immovable</Incident>
+<Incident et="500.5">Jan Safaric(36) reported contact (315.99) with Immovable</Incident>
+<Incident et="501.5">Jan Safaric(36) reported contact (314.85) with Immovable</Incident>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="501.7">No Further Action</TrackLimits>
+<Score et="502.0">Dean Makovic(9) lap=4 point=0 t=-1.000 et=501.780</Score>
+<TrackLimits Driver="Angelo Simonato" ID="30" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="502.2">No Further Action</TrackLimits>
+<Incident et="502.5">Jan Safaric(36) reported contact (318.02) with Immovable</Incident>
+<Score et="502.6">Clement Dor(23) lap=1 point=1 t=-1.000 et=502.480</Score>
+<Incident et="503.5">Jan Safaric(36) reported contact (355.73) with Immovable</Incident>
+<TrackLimits Driver="Jakub Oleszak" ID="14" Lap="3" WarningPoints="0" CurrentPoints="1.75" Resolution="7" et="504.0">No Further Action</TrackLimits>
+<Incident et="504.5">Jan Safaric(36) reported contact (368.54) with Immovable</Incident>
+<Score et="504.8">Nik Haron(1) lap=1 point=1 t=26.872 et=504.800</Score>
+<Score et="505.4">william DAUTRX(3) lap=4 point=1 t=26.782 et=505.340</Score>
+<Score et="507.6">I love having fun(18) lap=3 point=2 t=-1.000 et=507.520</Score>
+<Score et="508.0">Bernd Hofer(22) lap=3 point=0 t=101.998 et=507.900</Score>
+<Score et="508.3">samuel morini(33) lap=2 point=1 t=-1.000 et=508.213</Score>
+<Score et="508.3">samuel morini(33) lap=2 point=2 t=-1.000 et=508.213</Score>
+<Score et="508.3">samuel morini(33) lap=3 point=0 t=-1.000 et=508.213</Score>
+<Score et="509.0">Edoardo Inghingolo(25) lap=4 point=2 t=65.415 et=509.000</Score>
+<TrackLimits Driver="LISANDRE ADRIANI" ID="16" Lap="3" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="509.2">No Further Action</TrackLimits>
+<TrackLimits Driver="william DAUTRX" ID="3" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="512.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Nik Haron" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="512.8">No Further Action</TrackLimits>
+<Score et="513.2">Andrea Candido(7) lap=4 point=0 t=101.608 et=513.140</Score>
+<Score et="513.3">Cseri Akos(15) lap=4 point=1 t=26.788 et=513.220</Score>
+<TrackLimits Driver="Luca Falcon" ID="28" Lap="4" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="513.9">Invalid Lap Cut Track</TrackLimits>
+<Score et="514.4">Angelo Simonato(30) lap=2 point=2 t=-1.000 et=514.340</Score>
+<Incident et="514.5">Nik Haron(1) reported contact (674.30) with Immovable</Incident>
+<Incident et="514.9">Nik Haron(1) reported contact (1258.73) with Immovable</Incident>
+<Incident et="517.9">Jakub Oleszak(14) reported contact (80.47) with another vehicle Pawel Brocki(12)</Incident>
+<Incident et="517.9">Pawel Brocki(12) reported contact (75.12) with another vehicle Jakub Oleszak(14)</Incident>
+<Sector Driver="Maurice Holzaepfel" ID="0" Sector="2" Class="GT3" et="521.3">Maurice Holzaepfel(0) set new best for sector 2</Sector>
+<Score et="521.4">Nik Haron(1) lap=1 point=2 t=-1.000 et=521.265</Score>
+<Score et="521.4">Nik Haron(1) lap=2 point=0 t=-1.000 et=521.265</Score>
+<Score et="521.4">Maurice Holzaepfel(0) lap=4 point=2 t=64.335 et=521.280</Score>
+<Score et="523.7">Jakub Oleszak(14) lap=3 point=2 t=-1.000 et=523.680</Score>
+<Score et="523.8">Pawel Brocki(12) lap=3 point=2 t=67.397 et=523.760</Score>
+<Score et="523.9">Kacper Sidor(8) lap=4 point=1 t=26.813 et=523.904</Score>
+<Score et="524.5">Marco Bassoli(5) lap=4 point=0 t=103.057 et=524.480</Score>
+<Score et="524.8">Luca Falcon(28) lap=4 point=2 t=-1.000 et=524.720</Score>
+<Score et="527.4">Jakub Bozym(6) lap=4 point=0 t=117.752 et=527.360</Score>
+<Score et="527.6">Kiril Bogdanov(11) lap=4 point=0 t=102.328 et=527.580</Score>
+<TrackLimits Driver="Maurice Holzaepfel" ID="0" Lap="4" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="527.7">No Further Action</TrackLimits>
+<Score et="528.8">Dean Makovic(9) lap=4 point=1 t=26.856 et=528.640</Score>
+<Score et="529.5">Marc Hungerbuehler(17) lap=4 point=0 t=101.878 et=529.420</Score>
+<TrackLimits Driver="Kacper Sidor" ID="8" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="529.7">No Further Action</TrackLimits>
+<Score et="529.8">Adrian Alonso#3315(26) lap=2 point=2 t=65.761 et=529.500</Score>
+<Score et="531.1">julien janssen(34) lap=0 point=1 t=-1.000 et=531.060</Score>
+<Incident et="532.7">Kacper Sidor(8) reported contact (544.36) with Immovable</Incident>
+<TrackLimits Driver="william DAUTRX" ID="3" Lap="4" WarningPoints="0.5" CurrentPoints="0.5" Resolution="5" et="533.7">Invalid Lap Cut Track</TrackLimits>
+<Score et="534.8">Bernd Hofer(22) lap=3 point=1 t=26.810 et=534.700</Score>
+<TrackLimits Driver="Jakub Oleszak" ID="14" Lap="3" WarningPoints="0.5" CurrentPoints="2.25" Resolution="5" et="536.5">Invalid Lap Cut Track</TrackLimits>
+<Score et="537.2">LISANDRE ADRIANI(16) lap=4 point=0 t=104.479 et=537.120</Score>
+<TrackLimits Driver="Luca Falcon" ID="28" Lap="4" WarningPoints="0.5" CurrentPoints="0.75" Resolution="5" et="537.7">Invalid Lap Cut Track</TrackLimits>
+<Score et="539.9">Andrea Candido(7) lap=4 point=1 t=26.740 et=539.880</Score>
+<Score et="542.0">Clement Dor(23) lap=1 point=2 t=-1.000 et=541.960</Score>
+<TrackLimits Driver="Bernd Hofer" ID="22" Lap="3" WarningPoints="0.25" CurrentPoints="0.5" Resolution="5" et="543.3">Invalid Lap Cut Track</TrackLimits>
+<Score et="544.0">william DAUTRX(3) lap=4 point=2 t=-1.000 et=543.820</Score>
+<TrackLimits Driver="I love having fun" ID="18" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="545.9">No Further Action</TrackLimits>
+<Score et="546.8">Edoardo Inghingolo(25) lap=5 point=0 t=103.198 et=546.780</Score>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="1" WarningPoints="0" CurrentPoints="2.75" Resolution="7" et="547.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="8" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="548.6">No Further Action</TrackLimits>
+<TrackLimits Driver="julien janssen" ID="34" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="550.4">No Further Action</TrackLimits>
+<Sector Driver="Cseri Akos" ID="15" Sector="2" Class="GT3" et="550.8">Cseri Akos(15) set new best for sector 2</Sector>
+<Score et="550.8">Cseri Akos(15) lap=4 point=2 t=64.299 et=550.720</Score>
+<Score et="551.4">Marco Bassoli(5) lap=4 point=1 t=26.843 et=551.320</Score>
+<Score et="551.6">Angelo Simonato(30) lap=3 point=0 t=-1.000 et=551.560</Score>
+<TrackLimits Driver="william DAUTRX" ID="3" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="553.3">No Further Action</TrackLimits>
+<Score et="554.4">Kiril Bogdanov(11) lap=4 point=1 t=26.691 et=554.260</Score>
+<Score et="554.6">Jakub Bozym(6) lap=4 point=1 t=27.185 et=554.540</Score>
+<Score et="555.4">I love having fun(18) lap=4 point=0 t=-1.000 et=555.320</Score>
+<Score et="556.2">Marc Hungerbuehler(17) lap=4 point=1 t=26.686 et=556.100</Score>
+<Sector et="557.6">Adrian Alonso#3315(26) reports new suspension damage</Sector>
+<Incident et="557.7">Adrian Alonso#3315(26) reported contact (2895.22) with Immovable</Incident>
+<Score et="558.6">Maurice Holzaepfel(0) lap=5 point=0 t=101.561 et=558.500</Score>
+<Score et="560.2">Jakub Oleszak(14) lap=4 point=0 t=-1.000 et=560.160</Score>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="4" WarningPoints="0" CurrentPoints="1" Resolution="7" et="561.9">No Further Action</TrackLimits>
+<Score et="562.6">Pawel Brocki(12) lap=4 point=0 t=106.139 et=562.500</Score>
+<Score et="563.2">Luca Falcon(28) lap=5 point=0 t=-1.000 et=563.040</Score>
+<Score et="564.6">LISANDRE ADRIANI(16) lap=4 point=1 t=27.374 et=564.500</Score>
+<Incident et="565.6">Kamil Wysocki(37) reported contact (1653.92) with Immovable</Incident>
+<Score et="566.7">Dean Makovic(9) lap=4 point=2 t=64.778 et=566.560</Score>
+<TrackLimits Driver="Andrea Candido" ID="7" Lap="4" WarningPoints="0.25" CurrentPoints="1" Resolution="5" et="566.7">Invalid Lap Cut Track</TrackLimits>
+<Score et="567.4">Adrian Alonso#3315(26) lap=3 point=0 t=-1.000 et=567.260</Score>
+<Score et="568.6">Jan Safaric(36) lap=0 point=1 t=-1.000 et=568.440</Score>
+<Incident et="570.5">Kamil Wysocki(37) reported contact (3008.24) with Immovable</Incident>
+<Score et="570.8">julien janssen(34) lap=0 point=2 t=-1.000 et=570.720</Score>
+<TrackLimits Driver="LISANDRE ADRIANI" ID="16" Lap="4" WarningPoints="0.5" CurrentPoints="0.75" Resolution="5" et="571.7">Invalid Lap Cut Track</TrackLimits>
+<Incident et="572.4">Kacper Sidor(8) reported contact (238.91) with Sign</Incident>
+<Score et="572.7">Bernd Hofer(22) lap=3 point=2 t=-1.000 et=572.600</Score>
+<Incident et="573.2">Kacper Sidor(8) reported contact (501.93) with Sign</Incident>
+<Incident et="573.2">Kacper Sidor(8) reported contact (501.93) with Sign</Incident>
+<Incident et="573.4">Kacper Sidor(8) reported contact (896.68) with Sign</Incident>
+<Score et="574.0">Edoardo Inghingolo(25) lap=5 point=1 t=27.171 et=573.940</Score>
+<Incident et="574.0">Kacper Sidor(8) reported contact (681.39) with Sign</Incident>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="4" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="574.9">No Further Action</TrackLimits>
+<Score et="577.5">Kacper Sidor(8) lap=4 point=2 t=-1.000 et=577.585</Score>
+<Score et="577.5">Kacper Sidor(8) lap=5 point=0 t=-1.000 et=577.585</Score>
+<Score et="577.5">Andrea Candido(7) lap=4 point=2 t=-1.000 et=577.660</Score>
+<Score et="577.5">Kamil Wysocki(37) lap=0 point=1 t=-1.000 et=577.821</Score>
+<Score et="577.5">Kamil Wysocki(37) lap=0 point=2 t=-1.000 et=577.821</Score>
+<Score et="577.5">Kamil Wysocki(37) lap=1 point=0 t=-1.000 et=577.821</Score>
+<Score et="578.5">Angelo Simonato(30) lap=3 point=1 t=26.833 et=578.400</Score>
+<Score et="579.6">Clement Dor(23) lap=2 point=0 t=-1.000 et=579.480</Score>
+<TrackLimits Driver="Dean Makovic" ID="9" Lap="4" WarningPoints="0.5" CurrentPoints="0.75" Resolution="5" et="579.6">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Kiril Bogdanov" ID="11" Lap="4" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="579.9">No Further Action</TrackLimits>
+<Incident et="580.9">Marc Hungerbuehler(17) reported contact (2995.20) with Immovable</Incident>
+<Score et="581.5">william DAUTRX(3) lap=5 point=0 t=-1.000 et=581.340</Score>
+<TrackLimits Driver="Bernd Hofer" ID="22" Lap="3" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="582.2">No Further Action</TrackLimits>
+<Incident et="582.5">Marc Hungerbuehler(17) reported contact (666.05) with Immovable</Incident>
+<Score et="582.5">I love having fun(18) lap=4 point=1 t=27.115 et=582.440</Score>
+<Score et="583.3">Antoine Freyermuth(38) lap=0 point=1 t=-1.000 et=583.300</Score>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="4" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="583.4">No Further Action</TrackLimits>
+<Score et="585.4">Maurice Holzaepfel(0) lap=5 point=1 t=26.745 et=585.240</Score>
+<Score et="587.0">Jakub Oleszak(14) lap=4 point=1 t=26.683 et=586.840</Score>
+<TrackLimits Driver="Jan Safaric" ID="36" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="587.5">No Further Action</TrackLimits>
+<Score et="587.8">Cseri Akos(15) lap=5 point=0 t=101.278 et=587.700</Score>
+<TrackLimits Driver="Andrea Candido" ID="7" Lap="4" WarningPoints="0" CurrentPoints="1" Resolution="7" et="588.6">No Further Action</TrackLimits>
+<Score et="595.5">Pawel Brocki(12) lap=4 point=1 t=26.983 et=589.480</Score>
+<Score et="595.5">Luca Falcon(28) lap=5 point=1 t=26.475 et=589.520</Score>
+<Score et="595.5">Marco Bassoli(5) lap=4 point=2 t=65.224 et=589.700</Score>
+<Score et="595.7">Kiril Bogdanov(11) lap=4 point=2 t=65.172 et=592.740</Score>
+<Score et="595.7">Jakub Bozym(6) lap=4 point=2 t=65.609 et=592.960</Score>
+<TrackLimits Driver="Angelo Simonato" ID="30" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="596.9">No Further Action</TrackLimits>
+<Score et="600.1">Deniz Schreiber(35) lap=0 point=1 t=-1.000 et=600.020</Score>
+<TrackLimits Driver="I love having fun" ID="18" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="600.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Marco Bassoli" ID="5" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="600.7">No Further Action</TrackLimits>
+<Score et="602.4">Marc Hungerbuehler(17) lap=4 point=2 t=72.900 et=602.320</Score>
+<TrackLimits Driver="Jakub Bozym" ID="6" Lap="4" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="602.8">No Further Action</TrackLimits>
+<Score et="603.1">LISANDRE ADRIANI(16) lap=4 point=2 t=-1.000 et=603.060</Score>
+<Score et="603.8">Dean Makovic(9) lap=5 point=0 t=-1.000 et=603.620</Score>
+<Incident et="604.1">Jakub Oleszak(14) reported contact (2251.57) with Immovable</Incident>
+<TrackLimits Driver="julien janssen" ID="34" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="604.4">No Further Action</TrackLimits>
+<Incident et="605.0">Jakub Oleszak(14) reported contact (20.10) with Wing</Incident>
+<Incident et="605.1">Jakub Oleszak(14) reported contact (10.10) with Wing</Incident>
+<Incident et="606.0">Jakub Oleszak(14) reported contact (26.30) with Wing</Incident>
+<Score et="606.2">Clement Dor(23) lap=2 point=1 t=26.690 et=606.180</Score>
+<Incident et="606.6">Jakub Oleszak(14) reported contact (18.88) with Wing</Incident>
+<Score et="607.3">Jan Safaric(36) lap=0 point=2 t=-1.000 et=607.280</Score>
+<Incident et="607.4">Jakub Oleszak(14) reported contact (3.20) with Wing</Incident>
+<Incident et="607.4">Jakub Oleszak(14) reported contact (5.06) with Wing</Incident>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="4" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="608.1">No Further Action</TrackLimits>
+<Incident et="608.2">Jakub Oleszak(14) reported contact (7.40) with Wing</Incident>
+<Score et="608.3">william DAUTRX(3) lap=5 point=1 t=26.796 et=608.140</Score>
+<Incident et="608.9">Jakub Oleszak(14) reported contact (8.39) with Wing</Incident>
+<Incident et="609.0">Jakub Oleszak(14) reported contact (2.57) with Wing</Incident>
+<Score et="609.2">julien janssen(34) lap=1 point=0 t=-1.000 et=609.000</Score>
+<TrackLimits Driver="LISANDRE ADRIANI" ID="16" Lap="4" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="609.4">No Further Action</TrackLimits>
+<Score et="609.8">Bernd Hofer(22) lap=4 point=0 t=-1.000 et=609.800</Score>
+<Incident et="610.4">Antoine Freyermuth(38) reported contact (1667.78) with Immovable</Incident>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="4" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="612.0">No Further Action</TrackLimits>
+<Score et="612.5">Edoardo Inghingolo(25) lap=5 point=2 t=65.660 et=612.440</Score>
+<TrackLimits Driver="Maurice Holzaepfel" ID="0" Lap="5" WarningPoints="0.5" CurrentPoints="0.75" Resolution="5" et="612.6">Invalid Lap Cut Track</TrackLimits>
+<Score et="614.5">Cseri Akos(15) lap=5 point=1 t=26.760 et=614.460</Score>
+<Score et="614.8">Andrea Candido(7) lap=5 point=0 t=-1.000 et=614.760</Score>
+<Score et="616.1">Antoine Freyermuth(38) lap=0 point=2 t=-1.000 et=615.981</Score>
+<Score et="616.1">Antoine Freyermuth(38) lap=1 point=0 t=-1.000 et=615.981</Score>
+<Score et="616.5">Angelo Simonato(30) lap=3 point=2 t=64.789 et=616.340</Score>
+<TrackLimits Driver="Jakub Oleszak" ID="14" Lap="4" WarningPoints="0" CurrentPoints="2.25" Resolution="7" et="616.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Jan Safaric" ID="36" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="618.8">No Further Action</TrackLimits>
+<Sector et="621.8">Cseri Akos(15) reports new suspension damage</Sector>
+<Incident et="621.8">Cseri Akos(15) reported contact (483.52) with Immovable</Incident>
+<Sector et="622.0">Cseri Akos(15) reports new suspension damage</Sector>
+<Score et="622.8">Maurice Holzaepfel(0) lap=5 point=2 t=-1.000 et=622.720</Score>
+<Incident et="623.9">Cseri Akos(15) reported contact (125.63) with Immovable</Incident>
+<TrackLimits Driver="Jakub Oleszak" ID="14" Lap="4" WarningPoints="0" CurrentPoints="2.25" Resolution="7" et="625.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Angelo Simonato" ID="30" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="625.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Edoardo Inghingolo" ID="25" Lap="5" WarningPoints="0.5" CurrentPoints="0.5" Resolution="5" et="626.0">Invalid Lap Cut Track</TrackLimits>
+<Score et="627.2">Marco Bassoli(5) lap=5 point=0 t=102.626 et=627.100</Score>
+<Score et="628.0">Luca Falcon(28) lap=5 point=2 t=64.906 et=627.940</Score>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="5" WarningPoints="0" CurrentPoints="1" Resolution="7" et="628.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Deniz Schreiber" ID="35" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="629.3">No Further Action</TrackLimits>
+<Score et="629.6">Pawel Brocki(12) lap=4 point=2 t=67.033 et=629.540</Score>
+<Score et="629.9">Kiril Bogdanov(11) lap=5 point=0 t=102.216 et=629.800</Score>
+<Score et="630.8">Dean Makovic(9) lap=5 point=1 t=26.847 et=630.460</Score>
+<Score et="630.8">Jakub Bozym(6) lap=5 point=0 t=103.315 et=630.680</Score>
+<Score et="631.2">I love having fun(18) lap=4 point=2 t=75.804 et=631.120</Score>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="5" WarningPoints="0" CurrentPoints="1" Resolution="7" et="633.7">No Further Action</TrackLimits>
+<TrackLimits Driver="LISANDRE ADRIANI" ID="16" Lap="4" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="635.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Maurice Holzaepfel" ID="0" Lap="5" WarningPoints="0.25" CurrentPoints="1" Resolution="5" et="636.0">Invalid Lap Cut Track</TrackLimits>
+<Score et="636.3">julien janssen(34) lap=1 point=1 t=27.249 et=636.240</Score>
+<Score et="636.5">Kamil Wysocki(37) lap=1 point=1 t=-1.000 et=636.420</Score>
+<Score et="636.6">Bernd Hofer(22) lap=4 point=1 t=26.760 et=636.560</Score>
+<Score et="637.6">Jakub Oleszak(14) lap=4 point=2 t=77.431 et=637.580</Score>
+<Incident et="638.3">Adrian Alonso#3315(26) reported contact (648.62) with Immovable</Incident>
+<Score et="640.7">Deniz Schreiber(35) lap=0 point=2 t=-1.000 et=640.620</Score>
+<Score et="641.6">Andrea Candido(7) lap=5 point=1 t=26.729 et=641.480</Score>
+<TrackLimits Driver="Dean Makovic" ID="9" Lap="5" WarningPoints="3.75" CurrentPoints="4.5" Resolution="5" et="641.8">Invalid Lap Cut Track</TrackLimits>
+<Score et="641.8">LISANDRE ADRIANI(16) lap=5 point=0 t=-1.000 et=641.800</Score>
+<Score et="643.0">Kacper Sidor(8) lap=5 point=1 t=-1.000 et=642.969</Score>
+<Score et="644.9">Clement Dor(23) lap=2 point=2 t=65.380 et=644.860</Score>
+<Score et="645.2">Jan Safaric(36) lap=1 point=0 t=-1.000 et=645.100</Score>
+<Score et="645.6">Marc Hungerbuehler(17) lap=5 point=0 t=-1.000 et=645.540</Score>
+<Score et="646.0">william DAUTRX(3) lap=5 point=2 t=64.561 et=645.900</Score>
+<TrackLimits Driver="Jakub Oleszak" ID="14" Lap="4" WarningPoints="1" CurrentPoints="3.25" Resolution="5" et="648.3">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="5" WarningPoints="0" CurrentPoints="1" Resolution="7" et="649.3">No Further Action</TrackLimits>
+<Score et="650.0">Edoardo Inghingolo(25) lap=6 point=0 t=-1.000 et=649.940</Score>
+<Score et="651.0">Luigi Caputi(41) lap=0 point=1 t=-1.000 et=651.160</Score>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="5" WarningPoints="0.25" CurrentPoints="0.5" Resolution="5" et="653.0">Invalid Lap Cut Track</TrackLimits>
+<Score et="653.7">Angelo Simonato(30) lap=4 point=0 t=102.082 et=653.640</Score>
+<Score et="654.0">Marco Bassoli(5) lap=5 point=1 t=26.792 et=653.900</Score>
+<TrackLimits Driver="william DAUTRX" ID="3" Lap="5" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="655.4">No Further Action</TrackLimits>
+<TrackLimits Driver="julien janssen" ID="34" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="655.5">No Further Action</TrackLimits>
+<Score et="656.6">Kiril Bogdanov(11) lap=5 point=1 t=26.795 et=656.580</Score>
+<Score et="657.8">Jakub Bozym(6) lap=5 point=1 t=27.117 et=657.800</Score>
+<Score et="659.4">Maurice Holzaepfel(0) lap=6 point=0 t=-1.000 et=659.320</Score>
+<Score et="659.6">Igor Djurovic(42) lap=0 point=1 t=-1.000 et=659.840</Score>
+<Sector et="661.6">julien janssen(34) reports new suspension damage</Sector>
+<Incident et="661.7">julien janssen(34) reported contact (5321.66) with Immovable</Incident>
+<TrackLimits Driver="I love having fun" ID="18" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="662.7">No Further Action</TrackLimits>
+<Incident et="662.9">julien janssen(34) reported contact (1172.46) with Immovable</Incident>
+<Score et="663.8">Cseri Akos(15) lap=5 point=2 t=75.971 et=663.680</Score>
+<Incident et="664.3">Antoine Freyermuth(38) reported contact (897.34) with Sign</Incident>
+<Incident et="664.3">Antoine Freyermuth(38) reported contact (729.86) with Sign</Incident>
+<Score et="664.4">Luca Falcon(28) lap=6 point=0 t=-1.000 et=664.321</Score>
+<Score et="664.4">Luca Falcon(28) lap=6 point=1 t=-1.000 et=664.321</Score>
+<Score et="664.4">Luca Falcon(28) lap=6 point=2 t=-1.000 et=664.321</Score>
+<Score et="664.4">Luca Falcon(28) lap=7 point=0 t=-1.000 et=664.321</Score>
+<TrackLimits Driver="julien janssen" ID="34" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="664.5">No Further Action</TrackLimits>
+<Incident et="664.6">Antoine Freyermuth(38) reported contact (855.29) with Sign</Incident>
+<Incident et="665.4">Antoine Freyermuth(38) reported contact (475.09) with Sign</Incident>
+<Sector et="666.1">Jakub Oleszak(14) reports new suspension damage</Sector>
+<Incident et="666.2">Jakub Oleszak(14) reported contact (1760.44) with Immovable</Incident>
+<TrackLimits Driver="Andrea Candido" ID="7" Lap="5" WarningPoints="0" CurrentPoints="1" Resolution="7" et="666.7">No Further Action</TrackLimits>
+<Score et="667.0">Dean Makovic(9) lap=5 point=2 t=-1.000 et=666.840</Score>
+<TrackLimits Driver="Antoine Freyermuth" ID="38" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="667.2">No Further Action</TrackLimits>
+<Score et="667.4">julien janssen(34) lap=1 point=2 t=-1.000 et=667.286</Score>
+<Score et="667.4">julien janssen(34) lap=2 point=0 t=-1.000 et=667.286</Score>
+<Score et="668.2">Pawel Brocki(12) lap=5 point=0 t=105.530 et=668.040</Score>
+<Score et="669.4">LISANDRE ADRIANI(16) lap=5 point=1 t=27.442 et=669.240</Score>
+<Score et="669.4">I love having fun(18) lap=5 point=0 t=114.009 et=669.320</Score>
+<TrackLimits Driver="Igor Djurovic" ID="42" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="669.4">No Further Action</TrackLimits>
+<Incident et="671.1">Antoine Freyermuth(38) reported contact (1342.86) with Immovable</Incident>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="5" WarningPoints="0" CurrentPoints="1" Resolution="7" et="671.5">No Further Action</TrackLimits>
+<Score et="672.2">Jan Safaric(36) lap=1 point=1 t=27.007 et=672.100</Score>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="5" WarningPoints="0" CurrentPoints="1" Resolution="7" et="675.4">No Further Action</TrackLimits>
+<Score et="675.6">Bernd Hofer(22) lap=4 point=2 t=65.721 et=675.520</Score>
+<TrackLimits Driver="Jakub Oleszak" ID="14" Lap="4" WarningPoints="0" CurrentPoints="3.25" Resolution="7" et="675.7">No Further Action</TrackLimits>
+<Score et="676.0">Antoine Freyermuth(38) lap=1 point=1 t=-1.000 et=675.915</Score>
+<Score et="676.0">Antoine Freyermuth(38) lap=1 point=2 t=-1.000 et=675.915</Score>
+<Score et="676.0">Antoine Freyermuth(38) lap=2 point=0 t=-1.000 et=675.915</Score>
+<Score et="677.0">Savero Robinson(43) lap=0 point=1 t=-1.000 et=676.900</Score>
+<TrackLimits Driver="Luigi Caputi" ID="41" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="677.3">No Further Action</TrackLimits>
+<TrackLimits Driver="LISANDRE ADRIANI" ID="16" Lap="5" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="677.4">No Further Action</TrackLimits>
+<Score et="677.4">Kamil Wysocki(37) lap=1 point=2 t=-1.000 et=677.320</Score>
+<Score et="679.7">Andrea Candido(7) lap=5 point=2 t=64.920 et=679.680</Score>
+<Score et="679.8">Deniz Schreiber(35) lap=1 point=0 t=-1.000 et=679.760</Score>
+<Score et="680.5">Angelo Simonato(30) lap=4 point=1 t=26.812 et=680.460</Score>
+<Score et="681.3">Kacper Sidor(8) lap=5 point=2 t=-1.000 et=681.310</Score>
+<Score et="682.3">Clement Dor(23) lap=3 point=0 t=102.785 et=682.280</Score>
+<TrackLimits Driver="Bernd Hofer" ID="22" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="682.9">No Further Action</TrackLimits>
+<Score et="683.2">william DAUTRX(3) lap=6 point=0 t=101.806 et=683.140</Score>
+<Sector et="683.3">Jakub Oleszak(14) reports new suspension damage</Sector>
+<Incident et="683.4">Jakub Oleszak(14) reported contact (3950.26) with Immovable</Incident>
+<TrackLimits Driver="Dean Makovic" ID="9" Lap="5" WarningPoints="0" CurrentPoints="4.5" Resolution="7" et="683.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Jan Safaric" ID="36" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="684.0">No Further Action</TrackLimits>
+<Incident et="684.2">Angelo Simonato(30) reported contact (535.22) with Sign</Incident>
+<Incident et="684.5">Jakub Oleszak(14) reported contact (1035.87) with Immovable</Incident>
+<Score et="686.1">Maurice Holzaepfel(0) lap=6 point=1 t=26.702 et=686.020</Score>
+<Score et="689.7">Luigi Caputi(41) lap=0 point=2 t=-1.000 et=689.740</Score>
+<Score et="690.7">Adrian Alonso#3315(26) lap=3 point=1 t=-1.000 et=690.540</Score>
+<TrackLimits Driver="Andrea Candido" ID="7" Lap="5" WarningPoints="0" CurrentPoints="1" Resolution="7" et="690.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Kamil Wysocki" ID="37" Lap="1" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="692.0">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Angelo Simonato" ID="30" Lap="4" WarningPoints="4.25" CurrentPoints="4.25" Resolution="5" et="692.1">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Jakub Oleszak" ID="14" Lap="4" WarningPoints="0" CurrentPoints="3.25" Resolution="7" et="692.4">No Further Action</TrackLimits>
+<Score et="692.4">Marco Bassoli(5) lap=5 point=2 t=65.241 et=692.340</Score>
+<TrackLimits Driver="Maurice Holzaepfel" ID="0" Lap="6" WarningPoints="0" CurrentPoints="1" Resolution="7" et="692.8">No Further Action</TrackLimits>
+<Sector et="693.9">Dean Makovic(9) reports new suspension damage</Sector>
+<Sector et="693.9">Dean Makovic(9) reports new suspension damage</Sector>
+<Incident et="694.0">Dean Makovic(9) reported contact (10491.24) with Immovable</Incident>
+<Score et="694.4">Kiril Bogdanov(11) lap=5 point=2 t=64.452 et=694.240</Score>
+<Incident et="694.9">Dean Makovic(9) reported contact (35.60) with Wheel</Incident>
+<Score et="695.4">Pawel Brocki(12) lap=5 point=1 t=27.273 et=695.300</Score>
+<Score et="696.0">Jakub Bozym(6) lap=5 point=2 t=65.263 et=695.940</Score>
+<Score et="696.5">I love having fun(18) lap=5 point=1 t=27.006 et=696.340</Score>
+<Score et="697.1">Dean Makovic(9) lap=6 point=0 t=-1.000 et=696.959</Score>
+<TrackLimits Driver="Angelo Simonato" ID="30" Lap="4" WarningPoints="0" CurrentPoints="4.25" Resolution="7" et="697.7">No Further Action</TrackLimits>
+<Score et="699.6">Igor Djurovic(42) lap=0 point=2 t=-1.000 et=699.640</Score>
+<Score et="700.7">Jakub Oleszak(14) lap=5 point=0 t=-1.000 et=700.640</Score>
+<Score et="701.5">Cseri Akos(15) lap=6 point=0 t=113.711 et=701.420</Score>
+<Score et="706.5">Deniz Schreiber(35) lap=1 point=1 t=26.648 et=706.420</Score>
+<TrackLimits Driver="Jakub Bozym" ID="6" Lap="5" WarningPoints="0.75" CurrentPoints="1" Resolution="5" et="707.0">Invalid Lap Cut Track</TrackLimits>
+<Score et="707.7">I love having fun(18) lap=5 point=2 t=-1.000 et=707.611</Score>
+<Score et="707.7">I love having fun(18) lap=6 point=0 t=-1.000 et=707.611</Score>
+<Score et="707.9">LISANDRE ADRIANI(16) lap=5 point=2 t=66.037 et=707.840</Score>
+<TrackLimits Driver="Igor Djurovic" ID="42" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="709.2">No Further Action</TrackLimits>
+<Score et="710.0">william DAUTRX(3) lap=6 point=1 t=26.810 et=709.960</Score>
+<TrackLimits Driver="Adrian Alonso#3315" ID="26" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="714.1">No Further Action</TrackLimits>
+<Score et="715.7">Kamil Wysocki(37) lap=2 point=0 t=-1.000 et=715.660</Score>
+<Score et="716.4">Luca Falcon(28) lap=7 point=1 t=-1.000 et=716.280</Score>
+<Score et="716.5">Bernd Hofer(22) lap=5 point=0 t=-1.000 et=716.420</Score>
+<Score et="717.2">Andrea Candido(7) lap=6 point=0 t=102.354 et=717.100</Score>
+<TrackLimits Driver="LISANDRE ADRIANI" ID="16" Lap="5" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="717.5">No Further Action</TrackLimits>
+<Score et="717.7">Angelo Simonato(30) lap=4 point=2 t=-1.000 et=717.660</Score>
+<Score et="718.5">Jan Safaric(36) lap=1 point=2 t=73.364 et=718.460</Score>
+<Score et="718.7">Kacper Sidor(8) lap=6 point=0 t=-1.000 et=718.695</Score>
+<Score et="718.9">Savero Robinson(43) lap=0 point=2 t=-1.000 et=718.900</Score>
+<Score et="720.1">Edoardo Inghingolo(25) lap=6 point=1 t=-1.000 et=720.019</Score>
+<Score et="720.1">Edoardo Inghingolo(25) lap=6 point=2 t=-1.000 et=720.019</Score>
+<Score et="720.1">Edoardo Inghingolo(25) lap=7 point=0 t=-1.000 et=720.019</Score>
+<Sector et="721.4">Dean Makovic(9) reports new suspension damage</Sector>
+<Incident et="721.5">Dean Makovic(9) reported contact (695.90) with another vehicle Bernd Hofer(22)</Incident>
+<Incident et="721.6">Dean Makovic(9) reported contact (917.30) with another vehicle Bernd Hofer(22)</Incident>
+<Sector et="721.6">Dean Makovic(9) reports new suspension damage</Sector>
+<Sector et="722.0">Dean Makovic(9) reports new suspension damage</Sector>
+<Incident et="722.1">Dean Makovic(9) reported contact (2794.26) with Immovable</Incident>
+<TrackLimits Driver="julien janssen" ID="34" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="723.3">No Further Action</TrackLimits>
+<Sector Driver="Maurice Holzaepfel" ID="0" Sector="2" Class="GT3" et="723.4">Maurice Holzaepfel(0) set new best for sector 2</Sector>
+<Score et="723.4">Maurice Holzaepfel(0) lap=6 point=2 t=64.010 et=723.340</Score>
+<Sector Driver="Maurice Holzaepfel" ID="0" Sector="3" Class="GT3" et="725.4">Maurice Holzaepfel(0) set new best for sector 3</Sector>
+<Sector Driver="Andrea Candido" ID="7" Sector="3" Class="GT3" et="725.4">Andrea Candido(7) set new best for sector 3</Sector>
+<Sector Driver="Luca Falcon" ID="28" Sector="3" Class="GT3" et="725.4">Luca Falcon(28) set new best for sector 3</Sector>
+<TrackLimits Driver="Angelo Simonato" ID="30" Lap="4" WarningPoints="0" CurrentPoints="4.25" Resolution="7" et="726.6">No Further Action</TrackLimits>
+<Score et="727.2">Luigi Caputi(41) lap=1 point=0 t=-1.000 et=727.180</Score>
+<Score et="728.4">Cseri Akos(15) lap=6 point=1 t=26.972 et=728.380</Score>
+<Score et="729.5">Marco Bassoli(5) lap=6 point=0 t=102.321 et=729.420</Score>
+<Penalty Driver="Marco Bassoli" ID="5" Penalty="Stop/Go" Time="100" Laps="0" Reason="Limite di energia superato." et="731.2">Marco Bassoli received Stop/Go penalty, 100s, 0laps for Limite di energia superato.. Result: penalties=1, 1st=Stop/Go,100s</Penalty>
+<TrackLimits Driver="Angelo Simonato" ID="30" Lap="4" WarningPoints="0" CurrentPoints="4.25" Resolution="7" et="731.3">No Further Action</TrackLimits>
+<Score et="731.4">Kiril Bogdanov(11) lap=6 point=0 t=101.452 et=731.240</Score>
+<Score et="733.2">Jakub Bozym(6) lap=6 point=0 t=-1.000 et=733.140</Score>
+<Score et="733.5">Adrian Alonso#3315(26) lap=3 point=2 t=-1.000 et=733.320</Score>
+<TrackLimits Driver="william DAUTRX" ID="3" Lap="6" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="735.3">No Further Action</TrackLimits>
+<Score et="735.4">Pawel Brocki(12) lap=5 point=2 t=67.278 et=735.320</Score>
+<Score et="737.7">julien janssen(34) lap=2 point=1 t=-1.000 et=737.640</Score>
+<Score et="737.9">Igor Djurovic(42) lap=1 point=0 t=-1.000 et=737.820</Score>
+<Sector et="739.0">Antoine Freyermuth(38) reports new suspension damage</Sector>
+<Incident et="739.0">Antoine Freyermuth(38) reported contact (2461.36) with Immovable</Incident>
+<Sector et="740.4">Kamil Wysocki(37) reports new suspension damage</Sector>
+<Incident et="740.5">Kamil Wysocki(37) reported contact (3294.29) with Immovable</Incident>
+<Sector et="740.5">Kamil Wysocki(37) reports new suspension damage</Sector>
+<TrackLimits Driver="Pawel Brocki" ID="12" Lap="5" WarningPoints="0" CurrentPoints="2" Resolution="7" et="741.4">No Further Action</TrackLimits>
+<Incident et="742.5">Antoine Freyermuth(38) reported contact (2526.14) with Immovable</Incident>
+<Incident et="743.3">Antoine Freyermuth(38) reported contact (899.14) with Immovable</Incident>
+<Score et="744.0">Andrea Candido(7) lap=6 point=1 t=-1.000 et=743.880</Score>
+<Score et="744.2">Deniz Schreiber(35) lap=1 point=2 t=64.324 et=744.100</Score>
+<Score et="745.0">Cseri Akos(15) lap=6 point=2 t=-1.000 et=744.893</Score>
+<Score et="745.0">Cseri Akos(15) lap=7 point=0 t=-1.000 et=744.893</Score>
+<TrackLimits Driver="Andrea Candido" ID="7" Lap="6" WarningPoints="0.5" CurrentPoints="1.5" Resolution="5" et="745.1">Invalid Lap Cut Track</TrackLimits>
+<Incident et="745.4">Antoine Freyermuth(38) reported contact (175.47) with Immovable</Incident>
+<Score et="745.4">Kacper Sidor(8) lap=6 point=1 t=26.736 et=745.431</Score>
+<Score et="745.9">LISANDRE ADRIANI(16) lap=6 point=0 t=104.010 et=745.820</Score>
+<Incident et="746.0">Antoine Freyermuth(38) reported contact (635.17) with Immovable</Incident>
+<Score et="746.6">Kamil Wysocki(37) lap=2 point=1 t=-1.000 et=746.508</Score>
+<Score et="746.6">Kamil Wysocki(37) lap=2 point=2 t=-1.000 et=746.508</Score>
+<Score et="746.6">Kamil Wysocki(37) lap=3 point=0 t=-1.000 et=746.508</Score>
+<Score et="748.2">william DAUTRX(3) lap=6 point=2 t=64.862 et=748.000</Score>
+<Score et="750.6">Antoine Freyermuth(38) lap=2 point=1 t=-1.000 et=750.452</Score>
+<Score et="750.6">Antoine Freyermuth(38) lap=2 point=2 t=-1.000 et=750.452</Score>
+<Score et="750.6">Antoine Freyermuth(38) lap=3 point=0 t=-1.000 et=750.452</Score>
+<Score et="751.3">Marco Bassoli(5) lap=6 point=1 t=-1.000 et=751.239</Score>
+<Score et="751.3">Marco Bassoli(5) lap=6 point=2 t=-1.000 et=751.239</Score>
+<Score et="751.3">Marco Bassoli(5) lap=7 point=0 t=-1.000 et=751.239</Score>
+<Score et="754.3">Luigi Caputi(41) lap=1 point=1 t=27.039 et=754.220</Score>
+<Score et="754.4">Luca Falcon(28) lap=7 point=2 t=-1.000 et=754.300</Score>
+<Score et="756.6">LISANDRE ADRIANI(16) lap=6 point=1 t=-1.000 et=756.575</Score>
+<Score et="756.6">LISANDRE ADRIANI(16) lap=6 point=2 t=-1.000 et=756.575</Score>
+<Score et="756.6">LISANDRE ADRIANI(16) lap=7 point=0 t=-1.000 et=756.575</Score>
+<Score et="757.8">Savero Robinson(43) lap=1 point=0 t=-1.000 et=757.660</Score>
+<Score et="758.2">Kiril Bogdanov(11) lap=6 point=1 t=26.790 et=758.040</Score>
+<Score et="758.3">Kacper Sidor(8) lap=6 point=2 t=-1.000 et=758.431</Score>
+<Score et="758.3">Kacper Sidor(8) lap=7 point=0 t=-1.000 et=758.431</Score>
+<Score et="758.4">Angelo Simonato(30) lap=5 point=0 t=-1.000 et=758.740</Score>
+<Score et="761.2">Jan Safaric(36) lap=2 point=0 t=-1.000 et=759.598</Score>
+<Score et="761.2">Maurice Holzaepfel(0) lap=7 point=0 t=100.590 et=759.920</Score>
+<Score et="761.2">Jakub Bozym(6) lap=6 point=1 t=27.165 et=760.300</Score>
+<TrackLimits Driver="Andrea Candido" ID="7" Lap="6" WarningPoints="0" CurrentPoints="1.5" Resolution="7" et="762.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Luca Falcon" ID="28" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="763.5">No Further Action</TrackLimits>
+<Score et="764.9">Igor Djurovic(42) lap=1 point=1 t=27.003 et=764.820</Score>
+<TrackLimits Driver="Jakub Bozym" ID="6" Lap="6" WarningPoints="0" CurrentPoints="1" Resolution="7" et="767.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Adrian Alonso#3315" ID="26" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="771.4">No Further Action</TrackLimits>
+<Score et="772.3">Adrian Alonso#3315(26) lap=4 point=0 t=-1.000 et=772.120</Score>
+<TrackLimits Driver="Luigi Caputi" ID="41" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="773.4">No Further Action</TrackLimits>
+<Score et="773.8">Pawel Brocki(12) lap=6 point=0 t=105.586 et=773.620</Score>
+<Score et="776.2">Dean Makovic(9) lap=6 point=1 t=-1.000 et=776.060</Score>
+<Score et="776.6">julien janssen(34) lap=2 point=2 t=-1.000 et=776.420</Score>
+<Score et="777.6">Jakub Bozym(6) lap=6 point=2 t=-1.000 et=777.507</Score>
+<Score et="777.6">Jakub Bozym(6) lap=7 point=0 t=-1.000 et=777.507</Score>
+<Score et="780.8">Edoardo Inghingolo(25) lap=7 point=1 t=-1.000 et=780.740</Score>
+<Score et="781.8">Deniz Schreiber(35) lap=2 point=0 t=101.925 et=781.700</Score>
+<Score et="782.6">Andrea Candido(7) lap=6 point=2 t=-1.000 et=782.520</Score>
+<Score et="784.6">Savero Robinson(43) lap=1 point=1 t=26.918 et=784.580</Score>
+<Score et="785.8">Angelo Simonato(30) lap=5 point=1 t=-1.000 et=785.680</Score>
+<TrackLimits Driver="Kiril Bogdanov" ID="11" Lap="6" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="786.0">No Further Action</TrackLimits>
+<Score et="786.7">Maurice Holzaepfel(0) lap=7 point=1 t=26.732 et=786.640</Score>
+<TrackLimits Driver="Andrea Candido" ID="7" Lap="6" WarningPoints="0" CurrentPoints="1.5" Resolution="7" et="788.5">No Further Action</TrackLimits>
+<Score et="789.9">Dean Makovic(9) lap=6 point=2 t=-1.000 et=789.850</Score>
+<Score et="789.9">Dean Makovic(9) lap=7 point=0 t=-1.000 et=789.850</Score>
+<Score et="790.6">william DAUTRX(3) lap=7 point=0 t=-1.000 et=790.480</Score>
+<Score et="790.9">Luca Falcon(28) lap=8 point=0 t=-1.000 et=790.860</Score>
+<TrackLimits Driver="Edoardo Inghingolo" ID="25" Lap="7" WarningPoints="2.75" CurrentPoints="2.75" Resolution="5" et="791.8">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Angelo Simonato" ID="30" Lap="5" WarningPoints="0" CurrentPoints="4.25" Resolution="7" et="792.6">No Further Action</TrackLimits>
+<Score et="793.4">Luigi Caputi(41) lap=1 point=2 t=66.086 et=793.280</Score>
+<Score et="796.7">Kiril Bogdanov(11) lap=6 point=2 t=65.360 et=796.600</Score>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="3" WarningPoints="0" CurrentPoints="2.75" Resolution="7" et="797.6">No Further Action</TrackLimits>
+<Score et="797.6">Antoine Freyermuth(38) lap=3 point=1 t=-1.000 et=797.580</Score>
+<Score et="799.3">Adrian Alonso#3315(26) lap=4 point=1 t=27.033 et=799.160</Score>
+<Incident et="800.4">Cseri Akos(15) reported contact (168.11) with another vehicle Pawel Brocki(12)</Incident>
+<Incident et="800.4">Pawel Brocki(12) reported contact (173.81) with another vehicle Cseri Akos(15)</Incident>
+<Score et="800.8">Cseri Akos(15) lap=7 point=1 t=-1.000 et=800.660</Score>
+<Score et="800.8">Pawel Brocki(12) lap=6 point=1 t=27.072 et=800.700</Score>
+<TrackLimits Driver="Luigi Caputi" ID="41" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="802.9">No Further Action</TrackLimits>
+<Score et="804.0">Igor Djurovic(42) lap=1 point=2 t=66.097 et=803.900</Score>
+<Score et="807.6">Kacper Sidor(8) lap=7 point=1 t=-1.000 et=807.584</Score>
+<Score et="808.4">Deniz Schreiber(35) lap=2 point=1 t=26.627 et=808.320</Score>
+<TrackLimits Driver="Savero Robinson" ID="43" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="808.6">No Further Action</TrackLimits>
+<Score et="814.2">julien janssen(34) lap=3 point=0 t=-1.000 et=814.180</Score>
+<Score et="817.6">Luca Falcon(28) lap=8 point=1 t=26.637 et=817.500</Score>
+<Score et="818.8">Edoardo Inghingolo(25) lap=7 point=2 t=-1.000 et=818.620</Score>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="820.5">No Further Action</TrackLimits>
+<Score et="820.6">Andrea Candido(7) lap=7 point=0 t=-1.000 et=820.580</Score>
+<Score et="820.8">Clement Dor(23) lap=3 point=1 t=138.399 et=820.660</Score>
+<Score et="822.0">Kamil Wysocki(37) lap=3 point=1 t=-1.000 et=821.880</Score>
+<Score et="823.4">Savero Robinson(43) lap=1 point=2 t=65.668 et=823.320</Score>
+<Sector Driver="Maurice Holzaepfel" ID="0" Sector="2" Class="GT3" et="823.9">Maurice Holzaepfel(0) set new best for sector 2</Sector>
+<Score et="824.0">Maurice Holzaepfel(0) lap=7 point=2 t=63.982 et=823.900</Score>
+<Score et="824.8">Angelo Simonato(30) lap=5 point=2 t=-1.000 et=824.740</Score>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="825.5">No Further Action</TrackLimits>
+<Score et="827.2">Marco Bassoli(5) lap=7 point=1 t=-1.000 et=827.100</Score>
+<TrackLimits Driver="Adrian Alonso#3315" ID="26" Lap="4" WarningPoints="0.5" CurrentPoints="0.5" Resolution="5" et="828.9">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Edoardo Inghingolo" ID="25" Lap="7" WarningPoints="0" CurrentPoints="2.75" Resolution="7" et="830.0">No Further Action</TrackLimits>
+<Score et="830.6">Luigi Caputi(41) lap=2 point=0 t=103.242 et=830.440</Score>
+<TrackLimits Driver="Angelo Simonato" ID="30" Lap="5" WarningPoints="0" CurrentPoints="4.25" Resolution="7" et="830.7">No Further Action</TrackLimits>
+<Score et="833.8">Kiril Bogdanov(11) lap=7 point=0 t=102.492 et=833.740</Score>
+<Score et="836.9">Antoine Freyermuth(38) lap=3 point=2 t=-1.000 et=836.840</Score>
+<Score et="839.2">Adrian Alonso#3315(26) lap=4 point=2 t=-1.000 et=839.120</Score>
+<Score et="839.9">Cseri Akos(15) lap=7 point=2 t=-1.000 et=839.880</Score>
+<Score et="840.9">julien janssen(34) lap=3 point=1 t=26.711 et=840.880</Score>
+<Score et="841.7">Igor Djurovic(42) lap=2 point=0 t=103.809 et=841.620</Score>
+<Score et="842.4">Enzo Pereira#8025(39) lap=0 point=1 t=-1.000 et=842.280</Score>
+<Score et="842.4">Pawel Brocki(12) lap=6 point=2 t=68.669 et=842.280</Score>
+<Score et="844.6">Dean Makovic(9) lap=7 point=1 t=-1.000 et=844.440</Score>
+<Score et="846.1">Deniz Schreiber(35) lap=2 point=2 t=64.364 et=846.060</Score>
+<Score et="847.4">Andrea Candido(7) lap=7 point=1 t=26.701 et=847.280</Score>
+<TrackLimits Driver="Adrian Alonso#3315" ID="26" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="848.8">No Further Action</TrackLimits>
+<Score et="848.9">Kacper Sidor(8) lap=7 point=2 t=-1.000 et=848.860</Score>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="7" WarningPoints="0.75" CurrentPoints="0.75" Resolution="5" et="851.1">Invalid Lap Cut Track</TrackLimits>
+<Score et="855.2">Luca Falcon(28) lap=8 point=2 t=64.240 et=855.100</Score>
+<Score et="856.6">Edoardo Inghingolo(25) lap=8 point=0 t=-1.000 et=856.520</Score>
+<Score et="857.4">Luigi Caputi(41) lap=2 point=1 t=26.893 et=857.320</Score>
+<Incident et="857.9">Angelo Simonato(30) reported contact (1628.63) with Immovable</Incident>
+<Score et="860.1">Clement Dor(23) lap=3 point=2 t=177.707 et=859.980</Score>
+<Score et="860.7">Kiril Bogdanov(11) lap=7 point=1 t=26.791 et=860.520</Score>
+<Score et="860.8">Savero Robinson(43) lap=2 point=0 t=103.045 et=860.700</Score>
+<TrackLimits Driver="Kamil Wysocki" ID="37" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="860.8">No Further Action</TrackLimits>
+<Score et="860.8">Maurice Holzaepfel(0) lap=8 point=0 t=100.865 et=860.780</Score>
+<TrackLimits Driver="Angelo Simonato" ID="30" Lap="5" WarningPoints="0" CurrentPoints="4.25" Resolution="7" et="862.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Dean Makovic" ID="9" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="863.0">No Further Action</TrackLimits>
+<Score et="863.7">Angelo Simonato(30) lap=6 point=0 t=-1.000 et=863.640</Score>
+<TrackLimits Driver="Luca Falcon" ID="28" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="864.4">No Further Action</TrackLimits>
+<Score et="865.4">william DAUTRX(3) lap=7 point=1 t=-1.000 et=865.260</Score>
+<Score et="865.9">Marco Bassoli(5) lap=7 point=2 t=-1.000 et=865.880</Score>
+<Score et="868.8">Igor Djurovic(42) lap=2 point=1 t=27.076 et=868.700</Score>
+<Sector et="871.1">Marco Bassoli(5) reports new suspension damage</Sector>
+<Incident et="871.2">Marco Bassoli(5) reported contact (3581.04) with Immovable</Incident>
+<Score et="875.1">Antoine Freyermuth(38) lap=4 point=0 t=-1.000 et=875.080</Score>
+<TrackLimits Driver="Luigi Caputi" ID="41" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="876.2">No Further Action</TrackLimits>
+<Score et="877.3">Cseri Akos(15) lap=8 point=0 t=-1.000 et=877.160</Score>
+<Score et="877.3">Adrian Alonso#3315(26) lap=5 point=0 t=-1.000 et=877.060</Score>
+<TrackLimits Driver="Marco Bassoli" ID="5" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="879.2">No Further Action</TrackLimits>
+<Score et="879.8">julien janssen(34) lap=3 point=2 t=65.533 et=879.700</Score>
+<Score et="880.2">Marc Hungerbuehler(17) lap=5 point=1 t=-1.000 et=880.000</Score>
+<Score et="880.2">Enzo Pereira#8025(39) lap=0 point=2 t=-1.000 et=880.160</Score>
+<Score et="880.4">Pawel Brocki(12) lap=7 point=0 t=106.770 et=880.380</Score>
+<Incident et="881.0">Marco Bassoli(5) reported contact (638.68) with Immovable</Incident>
+<Score et="881.4">Kamil Wysocki(37) lap=3 point=2 t=-1.000 et=881.340</Score>
+<Score et="882.9">Deniz Schreiber(35) lap=3 point=0 t=101.128 et=882.820</Score>
+<Score et="883.2">Edoardo Inghingolo(25) lap=8 point=1 t=26.638 et=883.160</Score>
+<Sector et="884.9">Savero Robinson(43) reports new suspension damage</Sector>
+<Sector et="885.0">Savero Robinson(43) reports new suspension damage</Sector>
+<Incident et="885.0">Savero Robinson(43) reported contact (6007.14) with Immovable</Incident>
+<Score et="885.2">Andrea Candido(7) lap=7 point=2 t=64.605 et=885.180</Score>
+<Sector et="885.5">Angelo Simonato(30) reports new suspension damage</Sector>
+<Incident et="885.6">Angelo Simonato(30) reported contact (3711.65) with Immovable</Incident>
+<Sector et="885.7">Angelo Simonato(30) reports new suspension damage</Sector>
+<Score et="886.6">Kacper Sidor(8) lap=8 point=0 t=-1.000 et=886.566</Score>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="5" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="887.1">Invalid Lap Cut Track</TrackLimits>
+<Score et="887.5">Dean Makovic(9) lap=7 point=2 t=-1.000 et=887.460</Score>
+<Score et="887.7">Maurice Holzaepfel(0) lap=8 point=1 t=26.851 et=887.620</Score>
+<TrackLimits Driver="Kiril Bogdanov" ID="11" Lap="7" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="888.0">No Further Action</TrackLimits>
+<Incident et="889.2">Angelo Simonato(30) reported contact (4781.81) with Immovable</Incident>
+<TrackLimits Driver="Enzo Pereira#8025" ID="39" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="889.9">No Further Action</TrackLimits>
+<Score et="891.6">Savero Robinson(43) lap=2 point=1 t=-1.000 et=891.502</Score>
+<Score et="891.6">Savero Robinson(43) lap=2 point=2 t=-1.000 et=891.502</Score>
+<Score et="891.6">Savero Robinson(43) lap=3 point=0 t=-1.000 et=891.502</Score>
+<Score et="892.0">Luca Falcon(28) lap=9 point=0 t=101.066 et=891.940</Score>
+<TrackLimits Driver="Maurice Holzaepfel" ID="0" Lap="8" WarningPoints="0" CurrentPoints="1" Resolution="7" et="893.3">No Further Action</TrackLimits>
+<Score et="895.4">Luigi Caputi(41) lap=2 point=2 t=64.823 et=895.260</Score>
+<Score et="897.6">Marco Bassoli(5) lap=8 point=0 t=-1.000 et=897.542</Score>
+<Score et="897.8">Clement Dor(23) lap=4 point=0 t=215.526 et=897.800</Score>
+<TrackLimits Driver="Andrea Candido" ID="7" Lap="7" WarningPoints="0" CurrentPoints="1.5" Resolution="7" et="898.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="5" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="898.6">No Further Action</TrackLimits>
+<Score et="899.0">Kiril Bogdanov(11) lap=7 point=2 t=65.092 et=898.820</Score>
+<Sector et="899.3">Antoine Freyermuth(38) reports new suspension damage</Sector>
+<Incident et="899.4">Antoine Freyermuth(38) reported contact (2955.38) with Immovable</Incident>
+<Sector et="899.5">Antoine Freyermuth(38) reports new suspension damage</Sector>
+<Incident et="900.2">Antoine Freyermuth(38) reported contact (746.02) with Immovable</Incident>
+<Score et="903.3">Angelo Simonato(30) lap=6 point=1 t=-1.000 et=903.209</Score>
+<Score et="903.3">Angelo Simonato(30) lap=6 point=2 t=-1.000 et=903.209</Score>
+<Score et="903.3">Angelo Simonato(30) lap=7 point=0 t=-1.000 et=903.209</Score>
+<Score et="903.9">Cseri Akos(15) lap=8 point=1 t=26.657 et=903.820</Score>
+<Score et="905.2">Adrian Alonso#3315(26) lap=5 point=1 t=27.845 et=904.900</Score>
+<Score et="907.2">Igor Djurovic(42) lap=2 point=2 t=65.499 et=907.120</Score>
+<Score et="907.6">Pawel Brocki(12) lap=7 point=1 t=27.097 et=907.480</Score>
+<Score et="909.6">Deniz Schreiber(35) lap=3 point=1 t=26.654 et=909.480</Score>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="8" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="911.4">No Further Action</TrackLimits>
+<Score et="911.6">Antoine Freyermuth(38) lap=4 point=1 t=-1.000 et=911.564</Score>
+<Score et="911.6">Antoine Freyermuth(38) lap=4 point=2 t=-1.000 et=911.564</Score>
+<Score et="911.6">Antoine Freyermuth(38) lap=5 point=0 t=-1.000 et=911.564</Score>
+<Score et="913.3">Kacper Sidor(8) lap=8 point=1 t=26.771 et=913.337</Score>
+<Score et="913.5">william DAUTRX(3) lap=7 point=2 t=-1.000 et=913.460</Score>
+<TrackLimits Driver="Maurice Holzaepfel" ID="0" Lap="8" WarningPoints="0.5" CurrentPoints="1.5" Resolution="5" et="914.9">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="8" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="916.5">No Further Action</TrackLimits>
+<Score et="917.3">julien janssen(34) lap=4 point=0 t=103.089 et=917.260</Score>
+<Score et="917.6">Enzo Pereira#8025(39) lap=1 point=0 t=-1.000 et=917.480</Score>
+<Score et="918.0">Marc Hungerbuehler(17) lap=5 point=2 t=-1.000 et=917.920</Score>
+<Score et="918.7">Luca Falcon(28) lap=9 point=1 t=26.652 et=918.580</Score>
+<Score et="921.0">Kamil Wysocki(37) lap=4 point=0 t=-1.000 et=920.920</Score>
+<Score et="921.2">Edoardo Inghingolo(25) lap=8 point=2 t=64.653 et=921.160</Score>
+<Score et="922.5">Andrea Candido(7) lap=8 point=0 t=101.859 et=922.440</Score>
+<Score et="924.6">Clement Dor(23) lap=4 point=1 t=26.725 et=924.520</Score>
+<Score et="924.8">Maurice Holzaepfel(0) lap=8 point=2 t=-1.000 et=924.700</Score>
+<Score et="925.1">Dean Makovic(9) lap=8 point=0 t=-1.000 et=924.960</Score>
+<TrackLimits Driver="Adrian Alonso#3315" ID="26" Lap="5" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="926.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="5" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="927.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="4" WarningPoints="0" CurrentPoints="2.75" Resolution="7" et="931.5">No Further Action</TrackLimits>
+<Score et="932.6">Luigi Caputi(41) lap=3 point=0 t=102.009 et=932.440</Score>
+<Sector et="934.7">Deniz Schreiber(35) reports new suspension damage</Sector>
+<Incident et="934.8">Deniz Schreiber(35) reported contact (2198.90) with Immovable</Incident>
+<Incident et="935.5">Enzo Pereira#8025(39) reported contact (203.72) with another vehicle julien janssen(34)</Incident>
+<Incident et="935.5">julien janssen(34) reported contact (92.44) with another vehicle Enzo Pereira#8025(39)</Incident>
+<Incident et="935.8">Deniz Schreiber(35) reported contact (41.85) with Immovable</Incident>
+<Score et="936.2">Kiril Bogdanov(11) lap=8 point=0 t=102.309 et=936.040</Score>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="8" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="937.9">No Further Action</TrackLimits>
+<Incident et="938.0">julien janssen(34) reported contact (91.70) with another vehicle Enzo Pereira#8025(39)</Incident>
+<Score et="939.2">Savero Robinson(43) lap=3 point=1 t=-1.000 et=939.080</Score>
+<TrackLimits Driver="Luca Falcon" ID="28" Lap="9" WarningPoints="0" CurrentPoints="0" Resolution="7" et="939.3">No Further Action</TrackLimits>
+<Score et="943.6">Adrian Alonso#3315(26) lap=5 point=2 t=66.359 et=943.400</Score>
+<Score et="944.0">Enzo Pereira#8025(39) lap=1 point=1 t=26.497 et=943.980</Score>
+<Score et="944.2">julien janssen(34) lap=4 point=1 t=26.801 et=944.060</Score>
+<Score et="944.5">Igor Djurovic(42) lap=3 point=0 t=102.858 et=944.480</Score>
+<Score et="945.0">Luigi Caputi(41) lap=3 point=1 t=-1.000 et=944.716</Score>
+<Score et="945.0">Luigi Caputi(41) lap=3 point=2 t=-1.000 et=944.716</Score>
+<Score et="945.0">Luigi Caputi(41) lap=4 point=0 t=-1.000 et=944.716</Score>
+<Score et="947.0">Pawel Brocki(12) lap=7 point=2 t=66.525 et=946.920</Score>
+<TrackLimits Driver="Adrian Alonso#3315" ID="26" Lap="5" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="948.1">No Further Action</TrackLimits>
+<Score et="948.6">Kamil Wysocki(37) lap=4 point=1 t=27.585 et=948.520</Score>
+<Score et="949.2">Andrea Candido(7) lap=8 point=1 t=26.696 et=949.140</Score>
+<Sector et="950.4">Adrian Alonso#3315(26) reports new suspension damage</Sector>
+<Incident et="950.5">Adrian Alonso#3315(26) reported contact (2477.70) with Immovable</Incident>
+<Score et="950.6">LISANDRE ADRIANI(16) lap=7 point=1 t=-1.000 et=950.480</Score>
+<Score et="951.8">Dean Makovic(9) lap=8 point=1 t=26.766 et=951.720</Score>
+<Score et="952.1">Kacper Sidor(8) lap=8 point=2 t=65.552 et=952.118</Score>
+<Score et="952.4">Cseri Akos(15) lap=8 point=2 t=75.153 et=952.320</Score>
+<Score et="952.8">william DAUTRX(3) lap=8 point=0 t=-1.000 et=952.640</Score>
+<TrackLimits Driver="Pawel Brocki" ID="12" Lap="7" WarningPoints="0" CurrentPoints="2" Resolution="7" et="953.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Deniz Schreiber" ID="35" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="953.6">No Further Action</TrackLimits>
+<Sector et="954.8">Kamil Wysocki(37) reports new suspension damage</Sector>
+<Incident et="954.9">Kamil Wysocki(37) reported contact (5082.67) with Immovable</Incident>
+<Score et="955.0">Marc Hungerbuehler(17) lap=6 point=0 t=-1.000 et=954.940</Score>
+<TrackLimits Driver="LISANDRE ADRIANI" ID="16" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="956.1">No Further Action</TrackLimits>
+<Score et="956.7">Luca Falcon(28) lap=9 point=2 t=64.711 et=956.640</Score>
+<Score et="957.0">Adrian Alonso#3315(26) lap=6 point=0 t=-1.000 et=956.894</Score>
+<Score et="958.4">Edoardo Inghingolo(25) lap=9 point=0 t=101.759 et=958.280</Score>
+<Score et="960.2">Kamil Wysocki(37) lap=4 point=2 t=-1.000 et=960.060</Score>
+<Score et="960.2">Kamil Wysocki(37) lap=5 point=0 t=-1.000 et=960.060</Score>
+<Score et="961.4">Maurice Holzaepfel(0) lap=9 point=0 t=-1.000 et=961.260</Score>
+<Score et="962.9">Deniz Schreiber(35) lap=3 point=2 t=-1.000 et=962.846</Score>
+<Score et="962.9">Deniz Schreiber(35) lap=4 point=0 t=-1.000 et=962.846</Score>
+<Score et="963.0">Kiril Bogdanov(11) lap=8 point=1 t=26.850 et=962.900</Score>
+<Score et="963.0">Clement Dor(23) lap=4 point=2 t=65.191 et=962.980</Score>
+<TrackLimits Driver="Enzo Pereira#8025" ID="39" Lap="1" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="970.8">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="julien janssen" ID="34" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="971.0">No Further Action</TrackLimits>
+<Score et="971.6">Igor Djurovic(42) lap=3 point=1 t=27.092 et=971.560</Score>
+<Score et="977.6">Savero Robinson(43) lap=3 point=2 t=-1.000 et=977.540</Score>
+<Score et="979.6">william DAUTRX(3) lap=8 point=1 t=26.841 et=979.480</Score>
+<Score et="981.4">Enzo Pereira#8025(39) lap=1 point=2 t=-1.000 et=981.380</Score>
+<Score et="981.7">Marc Hungerbuehler(17) lap=6 point=1 t=26.686 et=981.620</Score>
+<Score et="985.0">Edoardo Inghingolo(25) lap=9 point=1 t=26.576 et=984.860</Score>
+<Score et="985.8">Pawel Brocki(12) lap=8 point=0 t=105.309 et=985.700</Score>
+<Score et="987.3">Andrea Candido(7) lap=8 point=2 t=64.829 et=987.280</Score>
+<Score et="988.0">julien janssen(34) lap=4 point=2 t=70.657 et=987.920</Score>
+<Score et="988.0">Maurice Holzaepfel(0) lap=9 point=1 t=26.695 et=987.960</Score>
+<Score et="989.2">LISANDRE ADRIANI(16) lap=7 point=2 t=-1.000 et=989.100</Score>
+<Score et="989.2">Kacper Sidor(8) lap=9 point=0 t=102.666 et=989.231</Score>
+<Score et="989.4">Dean Makovic(9) lap=8 point=2 t=64.352 et=989.320</Score>
+<Score et="989.6">Cseri Akos(15) lap=9 point=0 t=112.410 et=989.580</Score>
+<Score et="993.4">Luca Falcon(28) lap=10 point=0 t=101.391 et=993.320</Score>
+<TrackLimits Driver="LISANDRE ADRIANI" ID="16" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="996.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Dean Makovic" ID="9" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="998.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Andrea Candido" ID="7" Lap="8" WarningPoints="0" CurrentPoints="1.5" Resolution="7" et="998.8">No Further Action</TrackLimits>
+<TrackLimits Driver="william DAUTRX" ID="3" Lap="8" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="999.9">No Further Action</TrackLimits>
+<Score et="1000.3">Clement Dor(23) lap=5 point=0 t=102.445 et=1000.240</Score>
+<Score et="1000.8">Kiril Bogdanov(11) lap=8 point=2 t=64.683 et=1000.720</Score>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="6" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1002.2">No Further Action</TrackLimits>
+<Score et="1010.0">Igor Djurovic(42) lap=3 point=2 t=65.429 et=1009.900</Score>
+<Sector et="1011.9">Maurice Holzaepfel(0) reports new suspension damage</Sector>
+<Sector et="1011.9">Edoardo Inghingolo(25) reports new suspension damage</Sector>
+<Incident et="1012.0">Maurice Holzaepfel(0) reported contact (4974.33) with another vehicle Edoardo Inghingolo(25)</Incident>
+<Incident et="1012.0">Edoardo Inghingolo(25) reported contact (4895.77) with another vehicle Maurice Holzaepfel(0)</Incident>
+<Score et="1014.4">Pawel Brocki(12) lap=8 point=1 t=28.663 et=1014.360</Score>
+<Incident et="1015.1">Maurice Holzaepfel(0) reported contact (382.73) with Immovable</Incident>
+<Score et="1015.2">Savero Robinson(43) lap=4 point=0 t=-1.000 et=1015.200</Score>
+<Score et="1015.9">Kacper Sidor(8) lap=9 point=1 t=26.693 et=1015.924</Score>
+<Incident et="1016.0">Maurice Holzaepfel(0) reported contact (299.14) with Immovable</Incident>
+<Score et="1016.2">Cseri Akos(15) lap=9 point=1 t=26.519 et=1016.100</Score>
+<Score et="1017.2">william DAUTRX(3) lap=8 point=2 t=64.376 et=1017.020</Score>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="5" WarningPoints="0" CurrentPoints="2.75" Resolution="7" et="1018.4">No Further Action</TrackLimits>
+<Score et="1018.5">Enzo Pereira#8025(39) lap=2 point=0 t=-1.000 et=1018.360</Score>
+<Score et="1019.8">Marc Hungerbuehler(17) lap=6 point=2 t=64.832 et=1019.760</Score>
+<Score et="1020.0">Edoardo Inghingolo(25) lap=9 point=2 t=-1.000 et=1019.927</Score>
+<Score et="1020.0">Edoardo Inghingolo(25) lap=10 point=0 t=-1.000 et=1019.927</Score>
+<Score et="1020.0">Luca Falcon(28) lap=10 point=1 t=26.667 et=1020.000</Score>
+<Score et="1020.8">Maurice Holzaepfel(0) lap=9 point=2 t=-1.000 et=1020.399</Score>
+<Score et="1020.8">Maurice Holzaepfel(0) lap=10 point=0 t=-1.000 et=1020.399</Score>
+<Score et="1024.9">Andrea Candido(7) lap=9 point=0 t=102.410 et=1024.860</Score>
+<Score et="1025.5">julien janssen(34) lap=5 point=0 t=108.162 et=1025.420</Score>
+<Score et="1026.5">Dean Makovic(9) lap=9 point=0 t=101.415 et=1026.380</Score>
+<Score et="1027.6">LISANDRE ADRIANI(16) lap=8 point=0 t=-1.000 et=1027.560</Score>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="6" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1029.2">No Further Action</TrackLimits>
+<Incident et="1029.4">Kacper Sidor(8) reported contact (195.00) with another vehicle Cseri Akos(15)</Incident>
+<Incident et="1029.4">Cseri Akos(15) reported contact (127.54) with another vehicle Kacper Sidor(8)</Incident>
+<Incident et="1030.2">Cseri Akos(15) reported contact (488.99) with Immovable</Incident>
+<Incident et="1030.2">Kacper Sidor(8) reported contact (1226.03) with Immovable</Incident>
+<TrackLimits Driver="Kacper Sidor" ID="8" Lap="9" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1032.5">No Further Action</TrackLimits>
+<Incident et="1033.8">Cseri Akos(15) reported contact (1821.14) with Immovable</Incident>
+<Score et="1037.8">Kiril Bogdanov(11) lap=9 point=0 t=101.589 et=1037.640</Score>
+<Score et="1039.7">Cseri Akos(15) lap=9 point=2 t=-1.000 et=1039.651</Score>
+<Score et="1039.7">Cseri Akos(15) lap=10 point=0 t=-1.000 et=1039.651</Score>
+<Score et="1042.1">Savero Robinson(43) lap=4 point=1 t=26.878 et=1042.080</Score>
+<Score et="1042.3">Clement Dor(23) lap=5 point=1 t=42.016 et=1042.260</Score>
+<Score et="1045.2">Enzo Pereira#8025(39) lap=2 point=1 t=26.729 et=1045.100</Score>
+<Score et="1045.6">Orlando Alfonso(44) lap=0 point=1 t=-1.000 et=1045.620</Score>
+<Sector Driver="william DAUTRX" ID="3" Sector="2" Class="GT3" et="1046.9">william DAUTRX(3) set new best for sector 2</Sector>
+<Sector Driver="william DAUTRX" ID="3" Sector="3" Class="GT3" et="1046.9">william DAUTRX(3) set new best for sector 3</Sector>
+<Sector Driver="Andrea Candido" ID="7" Sector="3" Class="GT3" et="1046.9">Andrea Candido(7) set new best for sector 3</Sector>
+<Sector Driver="Kiril Bogdanov" ID="11" Sector="3" Class="GT3" et="1046.9">Kiril Bogdanov(11) set new best for sector 3</Sector>
+<Sector Driver="Cseri Akos" ID="15" Sector="2" Class="GT3" et="1046.9">Cseri Akos(15) set new best for sector 2</Sector>
+<Sector Driver="Luca Falcon" ID="28" Sector="3" Class="GT3" et="1046.9">Luca Falcon(28) set new best for sector 3</Sector>
+<Score et="1047.1">Igor Djurovic(42) lap=4 point=0 t=102.565 et=1047.040</Score>
+<Score et="1051.6">Andrea Candido(7) lap=9 point=1 t=26.672 et=1051.520</Score>
+<Score et="1052.2">julien janssen(34) lap=5 point=1 t=26.611 et=1052.040</Score>
+<Score et="1053.2">Dean Makovic(9) lap=9 point=1 t=26.752 et=1053.120</Score>
+<Score et="1054.2">william DAUTRX(3) lap=9 point=0 t=-1.000 et=1054.040</Score>
+<Score et="1054.4">Pawel Brocki(12) lap=8 point=2 t=68.674 et=1054.380</Score>
+<Score et="1054.5">LISANDRE ADRIANI(16) lap=8 point=1 t=26.858 et=1054.420</Score>
+<Score et="1056.1">Kacper Sidor(8) lap=9 point=2 t=66.901 et=1056.133</Score>
+<Score et="1056.8">Marc Hungerbuehler(17) lap=7 point=0 t=101.840 et=1056.780</Score>
+<TrackLimits Driver="william DAUTRX" ID="3" Lap="9" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1057.0">No Further Action</TrackLimits>
+<Score et="1057.8">Igor Djurovic(42) lap=4 point=1 t=-1.000 et=1057.743</Score>
+<Score et="1057.8">Igor Djurovic(42) lap=4 point=2 t=-1.000 et=1057.743</Score>
+<Score et="1057.8">Igor Djurovic(42) lap=5 point=0 t=-1.000 et=1057.743</Score>
+<Score et="1058.2">Luca Falcon(28) lap=10 point=2 t=64.833 et=1058.160</Score>
+<TrackLimits Driver="Andrea Candido" ID="7" Lap="9" WarningPoints="0" CurrentPoints="1.5" Resolution="7" et="1060.5">No Further Action</TrackLimits>
+<Incident et="1060.9">Enzo Pereira#8025(39) reported contact (4940.91) with Immovable</Incident>
+<Incident et="1062.1">Enzo Pereira#8025(39) reported contact (22.88) with Wing</Incident>
+<Incident et="1062.1">Enzo Pereira#8025(39) reported contact (14.91) with Wing</Incident>
+<Score et="1062.9">william DAUTRX(3) lap=9 point=1 t=-1.000 et=1062.789</Score>
+<Score et="1062.9">william DAUTRX(3) lap=9 point=2 t=-1.000 et=1062.789</Score>
+<Score et="1062.9">william DAUTRX(3) lap=10 point=0 t=-1.000 et=1062.789</Score>
+<Score et="1063.3">Enzo Pereira#8025(39) lap=2 point=2 t=-1.000 et=1063.232</Score>
+<Score et="1063.3">Enzo Pereira#8025(39) lap=3 point=0 t=-1.000 et=1063.232</Score>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="5" WarningPoints="0" CurrentPoints="2.75" Resolution="7" et="1064.0">No Further Action</TrackLimits>
+<Score et="1064.5">Kiril Bogdanov(11) lap=9 point=1 t=26.780 et=1064.420</Score>
+<Sector et="1067.7">Zoltan SS Szabo(50) reports new suspension damage</Sector>
+<Sector et="1067.7">samuel morini(33) reports new suspension damage</Sector>
+<Incident et="1067.8">Zoltan SS Szabo(50) reported contact (2381.41) with another vehicle samuel morini(33)</Incident>
+<Incident et="1067.8">samuel morini(33) reported contact (2374.33) with another vehicle Zoltan SS Szabo(50)</Incident>
+<TrackLimits Driver="Savero Robinson" ID="43" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1067.9">No Further Action</TrackLimits>
+<Incident et="1068.0">Zoltan SS Szabo(50) reported contact (328.58) with Immovable</Incident>
+<Incident et="1068.4">samuel morini(33) reported contact (1361.73) with Immovable</Incident>
+<Incident et="1068.6">Zoltan SS Szabo(50) reported contact (1056.10) with another vehicle samuel morini(33)</Incident>
+<Incident et="1068.7">samuel morini(33) reported contact (719.07) with another vehicle Zoltan SS Szabo(50)</Incident>
+<Penalty Driver="Zoltan SS Szabo" ID="50" Penalty="Stop/Go" Time="10" Laps="0" Reason="Speeding In Pitlane" et="1069.4">Zoltan SS Szabo received Stop/Go penalty, 10s, 0laps for Speeding In Pitlane. Result: penalties=1, 1st=Stop/Go,10s</Penalty>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="5" WarningPoints="0.5" CurrentPoints="3.25" Resolution="5" et="1070.5">Invalid Lap Cut Track</TrackLimits>
+<ChatMessage et="1071.5">L ADRIANI: Slowing to pit</ChatMessage>
+<TrackLimits Driver="FlaDar Pizzio" ID="47" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1073.0">No Further Action</TrackLimits>
+<Score et="1074.2">Zoltan SS Szabo(50) lap=0 point=1 t=-1.000 et=1074.171</Score>
+<Score et="1074.2">Zoltan SS Szabo(50) lap=0 point=2 t=-1.000 et=1074.171</Score>
+<Score et="1074.2">Zoltan SS Szabo(50) lap=1 point=0 t=-1.000 et=1074.171</Score>
+<Score et="1077.2">LISANDRE ADRIANI(16) lap=8 point=2 t=-1.000 et=1077.074</Score>
+<Score et="1077.2">LISANDRE ADRIANI(16) lap=9 point=0 t=-1.000 et=1077.074</Score>
+<Score et="1077.8">Jaykumar Patil(20) lap=3 point=1 t=-1.000 et=1077.720</Score>
+<Score et="1080.3">Savero Robinson(43) lap=4 point=2 t=65.016 et=1080.220</Score>
+<Score et="1080.4">Clement Dor(23) lap=5 point=2 t=-1.000 et=1080.340</Score>
+<Incident et="1082.8">Savero Robinson(43) reported contact (954.73) with another vehicle Clement Dor(23)</Incident>
+<Incident et="1082.8">Clement Dor(23) reported contact (965.92) with another vehicle Savero Robinson(43)</Incident>
+<Score et="1083.5">Marc Hungerbuehler(17) lap=7 point=1 t=26.695 et=1083.460</Score>
+<Score et="1084.4">Orlando Alfonso(44) lap=0 point=2 t=-1.000 et=1084.240</Score>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="5" WarningPoints="0" CurrentPoints="3.25" Resolution="7" et="1085.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="5" WarningPoints="0" CurrentPoints="3.25" Resolution="7" et="1086.7">No Further Action</TrackLimits>
+<Score et="1089.6">Andrea Candido(7) lap=9 point=2 t=64.656 et=1089.500</Score>
+<Score et="1090.8">julien janssen(34) lap=5 point=2 t=65.313 et=1090.740</Score>
+<Score et="1091.0">Dean Makovic(9) lap=9 point=2 t=64.490 et=1090.860</Score>
+<TrackLimits Driver="Don Bautista" ID="51" Lap="0" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="1092.4">Invalid Lap Cut Track</TrackLimits>
+<Score et="1092.8">Pawel Brocki(12) lap=9 point=0 t=107.056 et=1092.760</Score>
+<Penalty Driver="Zoltan SS Szabo" ID="50" Penalty="Stop/Go" Time="10" Laps="0" Reason="Speeding In Pitlane" et="1093.1">Zoltan SS Szabo received Stop/Go penalty, 10s, 0laps for Speeding In Pitlane. Result: penalties=2, 1st=Stop/Go,10s</Penalty>
+<Score et="1094.6">Cseri Akos(15) lap=10 point=1 t=-1.000 et=1094.580</Score>
+<Score et="1095.2">Luca Falcon(28) lap=11 point=0 t=101.786 et=1095.100</Score>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="5" WarningPoints="0" CurrentPoints="3.25" Resolution="7" et="1096.2">No Further Action</TrackLimits>
+<Incident et="1096.4">julien janssen(34) reported contact (708.49) with another vehicle Dean Makovic(9)</Incident>
+<Incident et="1096.4">Dean Makovic(9) reported contact (563.10) with another vehicle julien janssen(34)</Incident>
+<TrackLimits Driver="Orlando Alfonso" ID="44" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1096.8">No Further Action</TrackLimits>
+<Score et="1098.9">FlaDar Pizzio(47) lap=0 point=1 t=-1.000 et=1099.140</Score>
+<Score et="1099.6">Kacper Sidor(8) lap=10 point=0 t=-1.000 et=1099.548</Score>
+<Score et="1099.6">Savero Robinson(43) lap=5 point=0 t=-1.000 et=1099.520</Score>
+<TrackLimits Driver="Dean Makovic" ID="9" Lap="9" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1100.6">No Further Action</TrackLimits>
+<Score et="1102.2">Kiril Bogdanov(11) lap=9 point=2 t=64.532 et=1102.160</Score>
+<Score et="1104.2">Andrea Candido(7) lap=10 point=0 t=-1.000 et=1104.068</Score>
+<TrackLimits Driver="Jaykumar Patil" ID="20" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1104.5">No Further Action</TrackLimits>
+<Incident et="1106.5">Dean Makovic(9) reported contact (4722.44) with Immovable</Incident>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="5" WarningPoints="0" CurrentPoints="3.25" Resolution="7" et="1106.9">No Further Action</TrackLimits>
+<Incident et="1108.5">Dean Makovic(9) reported contact (568.35) with Immovable</Incident>
+<Incident et="1108.6">Dean Makovic(9) reported contact (870.03) with Immovable</Incident>
+<Incident et="1110.0">Dean Makovic(9) reported contact (202.47) with Immovable</Incident>
+<Incident et="1110.2">Dean Makovic(9) reported contact (1485.71) with Immovable</Incident>
+<TrackLimits Driver="Dean Makovic" ID="9" Lap="9" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1111.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Kiril Bogdanov" ID="11" Lap="9" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1113.5">No Further Action</TrackLimits>
+<Incident et="1113.8">Dean Makovic(9) reported contact (1899.22) with Immovable</Incident>
+<Incident et="1115.2">Dean Makovic(9) reported contact (63.13) with Immovable</Incident>
+<Score et="1116.1">Don Bautista(51) lap=0 point=1 t=-1.000 et=1116.320</Score>
+<Score et="1118.0">Jaykumar Patil(20) lap=3 point=2 t=-1.000 et=1118.000</Score>
+<TrackLimits Driver="Dean Makovic" ID="9" Lap="9" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1118.3">No Further Action</TrackLimits>
+<Score et="1119.7">Pawel Brocki(12) lap=9 point=1 t=26.848 et=1119.600</Score>
+<Score et="1121.2">Dean Makovic(9) lap=10 point=0 t=-1.000 et=1121.015</Score>
+<Score et="1121.2">Bora Keles(48) lap=0 point=1 t=-1.000 et=1121.060</Score>
+<Score et="1121.2">Zoltan SS Szabo(50) lap=1 point=1 t=-1.000 et=1121.120</Score>
+<Incident et="1121.2">Zoltan SS Szabo(50) reported contact (1067.45) with another vehicle Bora Keles(48)</Incident>
+<Incident et="1121.2">Bora Keles(48) reported contact (1238.51) with another vehicle Zoltan SS Szabo(50)</Incident>
+<Score et="1121.4">Marc Hungerbuehler(17) lap=7 point=2 t=64.618 et=1121.380</Score>
+<Score et="1121.9">Luca Falcon(28) lap=11 point=1 t=26.705 et=1121.820</Score>
+<Incident et="1122.5">Zoltan SS Szabo(50) reported contact (473.71) with another vehicle Bora Keles(48)</Incident>
+<Incident et="1122.5">Bora Keles(48) reported contact (461.67) with another vehicle Zoltan SS Szabo(50)</Incident>
+<Incident et="1123.5">Zoltan SS Szabo(50) reported contact (225.29) with another vehicle Bora Keles(48)</Incident>
+<Incident et="1123.5">Bora Keles(48) reported contact (238.61) with another vehicle Zoltan SS Szabo(50)</Incident>
+<Score et="1123.8">Orlando Alfonso(44) lap=1 point=0 t=-1.000 et=1123.740</Score>
+<Score et="1124.6">g dias#6135(49) lap=0 point=1 t=-1.000 et=1124.680</Score>
+<TrackLimits Driver="Don Bautista" ID="51" Lap="0" WarningPoints="1.25" CurrentPoints="1.5" Resolution="5" et="1125.4">Invalid Lap Cut Track</TrackLimits>
+<Score et="1126.6">Andrew Tengokami(45) lap=0 point=1 t=-1.000 et=1126.440</Score>
+<TrackLimits Driver="Bora Keles" ID="48" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1127.1">No Further Action</TrackLimits>
+<Incident et="1127.2">Luca Falcon(28) reported contact (706.09) with another vehicle Bora Keles(48)</Incident>
+<Incident et="1127.3">Bora Keles(48) reported contact (616.20) with another vehicle Luca Falcon(28)</Incident>
+<Score et="1128.3">julien janssen(34) lap=6 point=0 t=102.780 et=1128.200</Score>
+<Incident et="1128.4">Luca Falcon(28) reported contact (468.60) with another vehicle Bora Keles(48)</Incident>
+<Incident et="1128.4">Bora Keles(48) reported contact (728.46) with another vehicle Luca Falcon(28)</Incident>
+<Incident et="1128.5">Bora Keles(48) reported contact (728.46) with another vehicle Luca Falcon(28)</Incident>
+<TrackLimits Driver="Jaykumar Patil" ID="20" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1129.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Zoltan SS Szabo" ID="50" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1129.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Bora Keles" ID="48" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1130.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Luca Falcon" ID="28" Lap="11" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1131.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Marc Hungerbuehler" ID="17" Lap="7" WarningPoints="0.5" CurrentPoints="0.75" Resolution="5" et="1132.2">Invalid Lap Cut Track</TrackLimits>
+<Score et="1132.4">Cseri Akos(15) lap=10 point=2 t=-1.000 et=1132.340</Score>
+<Incident et="1136.0">Zoltan SS Szabo(50) reported contact (2250.01) with another vehicle Luca Falcon(28)</Incident>
+<Incident et="1136.1">Luca Falcon(28) reported contact (1802.95) with another vehicle Zoltan SS Szabo(50)</Incident>
+<Sector et="1137.7">Zoltan SS Szabo(50) reports new suspension damage</Sector>
+<Score et="1137.8">FlaDar Pizzio(47) lap=0 point=2 t=-1.000 et=1137.840</Score>
+<Incident et="1137.8">Zoltan SS Szabo(50) reported contact (5378.15) with Immovable</Incident>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="5" WarningPoints="0" CurrentPoints="3.25" Resolution="7" et="1138.4">No Further Action</TrackLimits>
+<Incident et="1138.5">Zoltan SS Szabo(50) reported contact (628.97) with Immovable</Incident>
+<Score et="1139.1">Marc Hungerbuehler(17) lap=8 point=0 t=-1.000 et=1139.015</Score>
+<Score et="1139.3">Kiril Bogdanov(11) lap=10 point=0 t=101.589 et=1139.220</Score>
+<Score et="1141.6">Jaykumar Patil(20) lap=4 point=0 t=-1.000 et=1141.525</Score>
+<TrackLimits Driver="Cseri Akos" ID="15" Lap="10" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1141.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Zoltan SS Szabo" ID="50" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1142.0">No Further Action</TrackLimits>
+<Score et="1144.0">Clement Dor(23) lap=6 point=0 t=-1.000 et=1143.900</Score>
+<TrackLimits Driver="Bora Keles" ID="48" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1146.2">No Further Action</TrackLimits>
+<Score et="1146.4">bruno fumaca(46) lap=0 point=1 t=-1.000 et=1146.320</Score>
+<Incident et="1146.5">Bora Keles(48) reported contact (1277.98) with Immovable</Incident>
+<Incident et="1147.6">Bora Keles(48) reported contact (112.19) with Immovable</Incident>
+<Incident et="1147.6">Bora Keles(48) reported contact (518.47) with Immovable</Incident>
+<Score et="1148.6">Kiril Bogdanov(11) lap=10 point=1 t=-1.000 et=1148.100</Score>
+<Score et="1148.6">Kiril Bogdanov(11) lap=10 point=2 t=-1.000 et=1148.100</Score>
+<Score et="1148.6">Kiril Bogdanov(11) lap=11 point=0 t=-1.000 et=1148.100</Score>
+<TrackLimits Driver="FlaDar Pizzio" ID="47" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1149.4">No Further Action</TrackLimits>
+<Score et="1150.8">Orlando Alfonso(44) lap=1 point=1 t=26.985 et=1150.720</Score>
+<TrackLimits Driver="g dias#6135" ID="49" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1150.9">No Further Action</TrackLimits>
+<TrackLimits Driver="bruno fumaca" ID="46" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1152.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="6" WarningPoints="0" CurrentPoints="3.25" Resolution="7" et="1152.8">No Further Action</TrackLimits>
+<Score et="1154.5">Don Bautista(51) lap=0 point=2 t=-1.000 et=1154.560</Score>
+<Score et="1155.0">julien janssen(34) lap=6 point=1 t=26.686 et=1154.880</Score>
+<Sector et="1156.6">Clement Dor(23) reports new suspension damage</Sector>
+<Incident et="1156.7">Clement Dor(23) reported contact (349.61) with Immovable</Incident>
+<Incident et="1157.4">Clement Dor(23) reported contact (1724.94) with Immovable</Incident>
+<Incident et="1157.9">Bora Keles(48) reported contact (49.46) with Sign</Incident>
+<Sector et="1158.9">Clement Dor(23) reports new suspension damage</Sector>
+<Incident et="1159.0">Clement Dor(23) reported contact (2357.21) with Immovable</Incident>
+<Incident et="1159.4">Clement Dor(23) reported contact (538.20) with Sign</Incident>
+<Incident et="1160.2">Clement Dor(23) reported contact (502.02) with Sign</Incident>
+<Incident et="1160.2">Clement Dor(23) reported contact (500.39) with Sign</Incident>
+<Score et="1160.3">Pawel Brocki(12) lap=9 point=2 t=67.526 et=1160.280</Score>
+<Sector et="1160.9">Clement Dor(23) reports new suspension damage</Sector>
+<Incident et="1160.9">Clement Dor(23) reported contact (3352.84) with Sign</Incident>
+<Score et="1161.2">FlaDar Pizzio(47) lap=1 point=0 t=-1.000 et=1161.233</Score>
+<Sector et="1161.4">Luca Falcon(28) reports new suspension damage</Sector>
+<Incident et="1161.5">Luca Falcon(28) reported contact (2632.99) with Immovable</Incident>
+<Incident et="1161.7">Clement Dor(23) reported contact (1628.35) with Immovable</Incident>
+<Incident et="1161.7">Clement Dor(23) reported contact (55.20) with Wing</Incident>
+<Incident et="1162.0">Clement Dor(23) reported contact (1885.39) with Immovable</Incident>
+<Incident et="1162.2">Luca Falcon(28) reported contact (707.93) with Immovable</Incident>
+<Score et="1162.3">Luca Falcon(28) lap=11 point=2 t=67.084 et=1162.200</Score>
+<Incident et="1163.0">Clement Dor(23) reported contact (6871.96) with Immovable</Incident>
+<Incident et="1163.4">Luca Falcon(28) reported contact (799.13) with Immovable</Incident>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="6" WarningPoints="0" CurrentPoints="3.25" Resolution="7" et="1163.4">No Further Action</TrackLimits>
+<Score et="1163.9">Bora Keles(48) lap=0 point=2 t=-1.000 et=1163.756</Score>
+<Score et="1163.9">Bora Keles(48) lap=1 point=0 t=-1.000 et=1163.756</Score>
+<Score et="1164.4">g dias#6135(49) lap=0 point=2 t=-1.000 et=1164.400</Score>
+<Incident et="1164.6">Clement Dor(23) reported contact (248.20) with Immovable</Incident>
+<Incident et="1164.8">Clement Dor(23) reported contact (941.14) with Immovable</Incident>
+<Incident et="1165.1">Clement Dor(23) reported contact (1717.70) with Immovable</Incident>
+<Incident et="1165.1">Clement Dor(23) reported contact (1717.70) with Immovable</Incident>
+<TrackLimits Driver="Luca Falcon" ID="28" Lap="11" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1166.1">No Further Action</TrackLimits>
+<Incident et="1166.2">Clement Dor(23) reported contact (619.36) with Immovable</Incident>
+<Incident et="1166.3">Clement Dor(23) reported contact (2835.03) with Immovable</Incident>
+<Sector et="1166.8">Luca Falcon(28) reports new suspension damage</Sector>
+<Incident et="1166.8">Clement Dor(23) reported contact (2061.07) with Immovable</Incident>
+<Incident et="1166.9">Luca Falcon(28) reported contact (5041.96) with Immovable</Incident>
+<Sector et="1166.9">Luca Falcon(28) reports new suspension damage</Sector>
+<Incident et="1167.0">Luca Falcon(28) reported contact (6.85) with Wing</Incident>
+<Incident et="1167.0">Luca Falcon(28) reported contact (215.12) with Wing</Incident>
+<TrackLimits Driver="Pawel Brocki" ID="12" Lap="9" WarningPoints="0" CurrentPoints="2" Resolution="7" et="1167.4">No Further Action</TrackLimits>
+<Score et="1168.4">Zoltan SS Szabo(50) lap=1 point=2 t=-1.000 et=1168.380</Score>
+<Incident et="1168.7">Luca Falcon(28) reported contact (1623.17) with Immovable</Incident>
+<TrackLimits Driver="Clement Dor" ID="23" Lap="6" WarningPoints="0" CurrentPoints="3.25" Resolution="7" et="1168.9">No Further Action</TrackLimits>
+<Score et="1169.2">Cseri Akos(15) lap=11 point=0 t=-1.000 et=1169.080</Score>
+<TrackLimits Driver="Orlando Alfonso" ID="44" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1169.3">No Further Action</TrackLimits>
+<Incident et="1169.5">Luca Falcon(28) reported contact (2706.17) with Immovable</Incident>
+</Stream>
+<MostLapsCompleted>11</MostLapsCompleted>
+<Driver>
+<Name>Luca Falcon</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>ce390b00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>70</CarNumber>
+<TeamName>Inception Racing</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>1</Position>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Lap num="1" p="26" et="--.---" topspeed="145.94" fuel="0.710" fuelUsed="-0.001" ve="0.200" veUsed="0.800" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="4" et="139.2808" topspeed="266.21" fuel="0.114" fuelUsed="0.596" ve="0.161" veUsed="0.039" twfl="0.992" twfr="0.996" twrl="0.984" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="3" p="1" et="256.2400" s1="26.7469" s2="38.5075" s3="37.0356" topspeed="275.22" fuel="0.090" fuelUsed="0.618" ve="0.122" veUsed="0.878" twfl="0.988" twfr="0.988" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.2900</Lap>
+<Lap num="4" p="1" et="358.5200" s1="26.7442" s2="38.2446" s3="36.6929" topspeed="275.22" fuel="0.063" fuelUsed="0.027" ve="0.082" veUsed="0.039" twfl="0.980" twfr="0.984" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.6817</Lap>
+<Lap num="5" p="3" et="460.2000" s1="26.7065" topspeed="275.22" fuel="0.035" fuelUsed="0.027" ve="0.043" veUsed="0.039" twfl="0.973" twfr="0.976" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="6" p="4" et="563.0400" s1="26.4749" s2="38.4313" topspeed="279.72" fuel="0.710" fuelUsed="-0.675" ve="0.200" veUsed="-0.157" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="7" p="4" et="664.3206" topspeed="0.00" fuel="0.710" fuelUsed="0.000" ve="0.200" veUsed="0.000" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="8" p="5" et="664.3206" topspeed="267.56" fuel="0.114" fuelUsed="0.596" ve="0.161" veUsed="0.039" twfl="0.957" twfr="0.965" twrl="0.957" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="9" p="2" et="790.8601" s1="26.6368" s2="37.6028" s3="36.8268" topspeed="276.12" fuel="0.090" fuelUsed="0.024" ve="0.122" veUsed="0.039" twfl="0.949" twfr="0.961" twrl="0.953" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.0665</Lap>
+<Lap num="10" p="2" et="891.9399" s1="26.6523" s2="38.0588" s3="36.6797" topspeed="276.12" fuel="0.063" fuelUsed="0.027" ve="0.082" veUsed="0.039" twfl="0.941" twfr="0.953" twrl="0.949" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.3907</Lap>
+<Lap num="11" p="1" et="993.3201" s1="26.6666" s2="38.1667" s3="36.9523" topspeed="275.22" fuel="0.039" fuelUsed="0.024" ve="0.043" veUsed="0.039" twfl="0.933" twfr="0.949" twrl="0.945" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.7856</Lap>
+<BestLapTime>101.0665</BestLapTime>
+<Laps>11</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+<ControlAndAids startLap="7" endLap="7">UnknownControl</ControlAndAids>
+<ControlAndAids startLap="8" endLap="11">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Deniz Schreiber</Name>
+<Connected>1</Connected>
+<VehFile>397_25_AMV.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>AMR GT3 Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Aston Martin Vantage AMR LMGT3</Category>
+<CarType>Aston Martin Vantage AMR LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>007</CarNumber>
+<TeamName>SRT-MOTORSPORT #1</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>2</Position>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Lap num="1" p="27" et="--.---" topspeed="267.56" fuel="0.216" fuelUsed="0.501" ve="0.302" veUsed="0.698" twfl="0.992" twfr="0.992" twrl="0.996" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="8" et="679.7600" s1="26.6479" s2="37.6762" s3="37.6006" topspeed="276.57" fuel="0.188" fuelUsed="0.027" ve="0.259" veUsed="0.043" twfl="0.988" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.9247</Lap>
+<Lap num="3" p="2" et="781.7000" s1="26.6273" s2="37.7366" s3="36.7641" topspeed="276.57" fuel="0.161" fuelUsed="0.027" ve="0.220" veUsed="0.039" twfl="0.980" twfr="0.984" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.1279</Lap>
+<Lap num="4" p="3" et="882.8201" s1="26.6543" topspeed="276.12" fuel="0.718" fuelUsed="-0.557" ve="0.341" veUsed="-0.122" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>101.1279</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Cseri Akos</Name>
+<Connected>1</Connected>
+<VehFile>90_25_MANT767D59F8.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>Manthey 2025 #90:LM</VehName>
+<Category>WEC 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>90</CarNumber>
+<TeamName>Manthey</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>3</Position>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Lap num="1" p="19" et="--.---" topspeed="256.75" fuel="0.376" fuelUsed="0.359" ve="0.514" veUsed="0.486" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="19" et="222.8401" s1="29.9073" topspeed="279.27" fuel="0.733" fuelUsed="-0.357" ve="0.549" veUsed="-0.035" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="3" p="17" et="257.9170" topspeed="264.41" fuel="0.376" fuelUsed="0.357" ve="0.514" veUsed="0.035" twfl="0.984" twfr="0.980" twrl="0.965" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="4" p="15" et="383.6001" s1="26.7676" s2="38.2815" topspeed="275.67" fuel="0.349" fuelUsed="0.027" ve="0.475" veUsed="0.039" twfl="0.976" twfr="0.976" twrl="0.961" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="5" p="1" et="486.4199" s1="26.7884" s2="37.5101" s3="36.9794" topspeed="276.12" fuel="0.322" fuelUsed="0.027" ve="0.435" veUsed="0.039" twfl="0.973" twfr="0.973" twrl="0.953" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.2779</Lap>
+<Lap num="6" p="1" et="587.7000" s1="26.7603" s2="49.2103" s3="37.7401" topspeed="276.12" fuel="0.294" fuelUsed="0.027" ve="0.396" veUsed="0.039" twfl="0.965" twfr="0.969" twrl="0.945" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">113.7106</Lap>
+<Lap num="7" p="1" et="701.4199" s1="26.9720" topspeed="273.42" fuel="0.733" fuelUsed="-0.439" ve="0.549" veUsed="-0.153" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="8" p="2" et="744.8931" topspeed="259.90" fuel="0.376" fuelUsed="0.357" ve="0.510" veUsed="0.039" twfl="0.961" twfr="0.961" twrl="0.937" twrr="0.937" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="9" p="4" et="877.1599" s1="26.6568" s2="48.4958" s3="37.2571" topspeed="275.67" fuel="0.349" fuelUsed="0.027" ve="0.471" veUsed="0.039" twfl="0.945" twfr="0.945" twrl="0.878" twrr="0.918" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">112.4097</Lap>
+<Lap num="10" p="4" et="989.5801" s1="26.5189" topspeed="279.27" fuel="0.733" fuelUsed="-0.384" ve="0.549" veUsed="-0.078" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="11" p="3" et="1039.6506" topspeed="265.31" fuel="0.376" fuelUsed="0.357" ve="0.510" veUsed="0.039" twfl="0.937" twfr="0.941" twrl="0.867" twrr="0.906" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>101.2779</BestLapTime>
+<Laps>11</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="11">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Kiril Bogdanov</Name>
+<Connected>1</Connected>
+<VehFile>85_25_IRON71169233.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Dames 2025 #85:LM</VehName>
+<Category>WEC 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>85</CarNumber>
+<TeamName>Iron Dames</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>4</Position>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Lap num="1" p="16" et="--.---" topspeed="253.15" fuel="0.706" fuelUsed="0.029" ve="0.961" veUsed="0.039" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="1" et="219.8799" s1="26.8661" s2="38.1725" s3="37.3087" topspeed="275.67" fuel="0.678" fuelUsed="0.027" ve="0.922" veUsed="0.039" twfl="0.992" twfr="0.996" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.3473</Lap>
+<Lap num="3" p="2" et="322.2400" s1="26.8226" topspeed="275.67" fuel="0.651" fuelUsed="0.027" ve="0.886" veUsed="0.035" twfl="0.988" twfr="0.992" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="4" p="4" et="425.2400" s1="26.8148" s2="37.9214" s3="37.5923" topspeed="275.67" fuel="0.624" fuelUsed="0.027" ve="0.843" veUsed="0.043" twfl="0.984" twfr="0.988" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.3285</Lap>
+<Lap num="5" p="7" et="527.5801" s1="26.6907" s2="38.4816" s3="37.0437" topspeed="275.67" fuel="0.596" fuelUsed="0.027" ve="0.808" veUsed="0.035" twfl="0.976" twfr="0.980" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.2161</Lap>
+<Lap num="6" p="2" et="629.8000" s1="26.7953" s2="37.6570" s3="36.9999" topspeed="275.67" fuel="0.569" fuelUsed="0.027" ve="0.769" veUsed="0.039" twfl="0.973" twfr="0.976" twrl="0.973" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.4523</Lap>
+<Lap num="7" p="3" et="731.2400" s1="26.7898" s2="38.5699" s3="37.1319" topspeed="275.67" fuel="0.541" fuelUsed="0.027" ve="0.729" veUsed="0.039" twfl="0.965" twfr="0.973" twrl="0.969" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.4916</Lap>
+<Lap num="8" p="5" et="833.7400" s1="26.7907" s2="38.3013" s3="37.2172" topspeed="275.67" fuel="0.514" fuelUsed="0.027" ve="0.690" veUsed="0.039" twfl="0.961" twfr="0.969" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.3092</Lap>
+<Lap num="9" p="6" et="936.0400" s1="26.8497" s2="37.8336" s3="36.9053" topspeed="275.67" fuel="0.486" fuelUsed="0.027" ve="0.651" veUsed="0.039" twfl="0.953" twfr="0.965" twrl="0.961" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.5886</Lap>
+<Lap num="10" p="4" et="1037.6399" s1="26.7800" s2="37.7517" s3="37.0574" topspeed="276.12" fuel="0.455" fuelUsed="0.031" ve="0.612" veUsed="0.039" twfl="0.949" twfr="0.957" twrl="0.957" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.5891</Lap>
+<Lap num="11" p="4" et="1139.2200" topspeed="231.98" fuel="0.733" fuelUsed="-0.278" ve="1.000" veUsed="-0.388" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>101.4523</BestLapTime>
+<Laps>11</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="11">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Bernd Hofer</Name>
+<Connected>1</Connected>
+<VehFile>21_25_AFCO72EE38BF.VEH</VehFile>
+<UpgradeCode>ce390b00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Vista AF Corse 2025 #21:LM</VehName>
+<Category>WEC 2025, GT3, Ferrari 296 LMGT3</Category>
+<CarType>Ferrari 296 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>21</CarNumber>
+<TeamName>Vista AF Corse</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>5</Position>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Lap num="1" p="28" et="--.---" topspeed="261.26" fuel="0.137" fuelUsed="0.613" ve="0.180" veUsed="0.820" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="23" et="301.8201" s1="29.2115" topspeed="263.96" fuel="0.110" fuelUsed="0.027" ve="0.141" veUsed="0.039" twfl="0.988" twfr="0.988" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="3" p="2" et="405.8999" s1="26.7971" s2="38.0159" s3="37.1848" topspeed="276.57" fuel="0.082" fuelUsed="0.027" ve="0.102" veUsed="0.039" twfl="0.980" twfr="0.984" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.9978</Lap>
+<Lap num="4" p="6" et="507.8999" s1="26.8101" topspeed="277.02" fuel="0.055" fuelUsed="0.027" ve="0.063" veUsed="0.039" twfl="0.976" twfr="0.980" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="5" p="7" et="609.8000" s1="26.7603" s2="38.9612" topspeed="277.92" fuel="0.027" fuelUsed="0.027" ve="0.024" veUsed="0.039" twfl="0.969" twfr="0.976" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<BestLapTime>101.9978</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Clement Dor</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRON3680959B.VEH</VehFile>
+<UpgradeCode>ce390b00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>60</CarNumber>
+<TeamName>Iron Lynx</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>6</Position>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Lap num="1" p="26" et="--.---" topspeed="248.19" fuel="0.224" fuelUsed="0.568" ve="0.969" veUsed="0.031" twfl="0.976" twfr="1.000" twrl="0.969" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<Lap num="2" p="22" et="263.6799" topspeed="265.31" fuel="0.220" fuelUsed="0.572" ve="0.961" veUsed="0.039" twfl="0.973" twfr="0.996" twrl="0.957" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="3" p="10" et="579.4800" s1="26.6904" s2="38.6893" s3="37.4052" topspeed="276.57" fuel="0.188" fuelUsed="0.031" ve="0.922" veUsed="0.039" twfl="0.965" twfr="0.992" twrl="0.953" twrr="0.933" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.7849</Lap>
+<Lap num="4" p="12" et="682.2800" s1="138.3986" s2="39.3085" s3="37.8184" topspeed="260.80" fuel="0.157" fuelUsed="0.031" ve="0.882" veUsed="0.039" twfl="0.957" twfr="0.988" twrl="0.945" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">215.5255</Lap>
+<Lap num="5" p="11" et="897.8000" s1="26.7247" s2="38.4659" s3="37.2548" topspeed="276.57" fuel="0.129" fuelUsed="0.027" ve="0.843" veUsed="0.039" twfl="0.953" twfr="0.984" twrl="0.941" twrr="0.922" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.4454</Lap>
+<Lap num="6" p="7" et="1000.2400" s1="42.0161" topspeed="264.86" fuel="0.102" fuelUsed="0.027" ve="0.804" veUsed="0.039" twfl="0.925" twfr="0.969" twrl="0.918" twrr="0.882" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>102.4454</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>ce390b00 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>59</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>7</Position>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Lap num="1" p="12" et="--.---" topspeed="267.56" fuel="0.188" fuelUsed="0.520" ve="0.263" veUsed="0.037" twfl="0.996" twfr="0.996" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="2" et="206.1448" s1="26.6272" s2="38.3618" s3="38.5450" topspeed="277.07" fuel="0.161" fuelUsed="0.027" ve="0.224" veUsed="0.039" twfl="0.988" twfr="0.992" twrl="0.984" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.5340</Lap>
+<Lap num="3" p="5" et="309.6788" s1="26.7245" topspeed="276.21" fuel="0.710" fuelUsed="-0.549" ve="0.298" veUsed="-0.075" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="4" p="7" et="349.4142" topspeed="256.75" fuel="0.184" fuelUsed="0.524" ve="0.263" veUsed="0.037" twfl="0.965" twfr="0.980" twrl="0.910" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="5" p="10" et="497.0913" s1="26.8130" topspeed="274.05" fuel="0.710" fuelUsed="-0.525" ve="0.298" veUsed="-0.035" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="6" p="14" et="577.5851" topspeed="267.56" fuel="0.184" fuelUsed="0.524" ve="0.263" veUsed="0.037" twfl="0.996" twfr="0.996" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="7" p="14" et="718.6952" s1="26.7357" topspeed="275.44" fuel="0.710" fuelUsed="-0.525" ve="0.298" veUsed="-0.035" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="8" p="17" et="758.4315" topspeed="267.56" fuel="0.184" fuelUsed="0.524" ve="0.263" veUsed="0.037" twfl="0.980" twfr="0.988" twrl="0.949" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="9" p="11" et="886.5656" s1="26.7711" s2="38.7809" s3="37.1136" topspeed="275.34" fuel="0.161" fuelUsed="0.024" ve="0.224" veUsed="0.039" twfl="0.976" twfr="0.988" twrl="0.945" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.6657</Lap>
+<Lap num="10" p="11" et="989.2313" s1="26.6928" s2="40.2086" topspeed="275.72" fuel="0.137" fuelUsed="0.024" ve="0.184" veUsed="0.039" twfl="0.973" twfr="0.980" twrl="0.937" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<BestLapTime>102.6657</BestLapTime>
+<Laps>10</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="10">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+<Swap startLap="1" endLap="1">James Cottingham</Swap>
+<Swap startLap="2" endLap="10">Kacper Sidor</Swap>
+</Driver>
+<Driver>
+<Name>julien janssen</Name>
+<Connected>1</Connected>
+<VehFile>23_25_UNIT907820FF.VEH</VehFile>
+<UpgradeCode>ce390b00 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #23:ELMS</VehName>
+<Category>ELMS 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>23</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>8</Position>
+<ClassPosition>8</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Lap num="1" p="24" et="--.---" topspeed="267.11" fuel="0.678" fuelUsed="0.030" ve="0.961" veUsed="0.039" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="24" et="609.0000" s1="27.2486" topspeed="272.52" fuel="0.710" fuelUsed="-0.031" ve="1.000" veUsed="-0.039" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="3" p="24" et="667.2856" topspeed="267.56" fuel="0.204" fuelUsed="0.506" ve="0.290" veUsed="0.710" twfl="0.984" twfr="0.984" twrl="0.980" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="4" p="13" et="814.1799" s1="26.7112" s2="38.8215" s3="37.5558" topspeed="275.67" fuel="0.176" fuelUsed="0.027" ve="0.247" veUsed="0.043" twfl="0.980" twfr="0.980" twrl="0.976" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.0886</Lap>
+<Lap num="5" p="15" et="917.2600" s1="26.8014" s2="43.8552" s3="37.5055" topspeed="274.32" fuel="0.149" fuelUsed="0.027" ve="0.208" veUsed="0.039" twfl="0.969" twfr="0.976" twrl="0.973" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">108.1620</Lap>
+<Lap num="6" p="10" et="1025.4199" s1="26.6106" s2="38.7028" s3="37.4664" topspeed="276.57" fuel="0.122" fuelUsed="0.027" ve="0.169" veUsed="0.039" twfl="0.965" twfr="0.973" twrl="0.969" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.7798</Lap>
+<BestLapTime>102.7798</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">PlayerControl,ABS=2,AutoShift=3,Braking=1,Clutch,AutoLift,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Savero Robinson</Name>
+<Connected>1</Connected>
+<VehFile>51_25_AFCODD49435F.VEH</VehFile>
+<UpgradeCode>ce390b00 00000000 00000000 00000000</UpgradeCode>
+<VehName>AF Corse 2025 #51:ELMS</VehName>
+<Category>ELMS 2025, GT3, Ferrari 296 LMGT3</Category>
+<CarType>Ferrari 296 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>51</CarNumber>
+<TeamName>AF Corse</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>9</Position>
+<ClassPosition>9</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Lap num="1" p="29" et="--.---" topspeed="264.86" fuel="0.220" fuelUsed="0.530" ve="0.294" veUsed="0.706" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="13" et="757.6599" s1="26.9185" s2="38.7493" s3="37.3771" topspeed="276.12" fuel="0.192" fuelUsed="0.558" ve="0.255" veUsed="0.745" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.0448</Lap>
+<Lap num="3" p="13" et="860.7000" topspeed="274.32" fuel="0.749" fuelUsed="-0.557" ve="0.329" veUsed="-0.075" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="4" p="14" et="891.5017" topspeed="257.20" fuel="0.220" fuelUsed="0.529" ve="0.290" veUsed="0.039" twfl="0.922" twfr="0.969" twrl="0.890" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="5" p="12" et="1015.2000" s1="26.8781" s2="38.1382" topspeed="276.12" fuel="0.749" fuelUsed="-0.529" ve="0.329" veUsed="-0.039" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>103.0448</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Jakub Bozym</Name>
+<Connected>1</Connected>
+<VehFile>31_25_WRT_B619D040.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>The Bend Team WRT 2025 #31:LM</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>31</CarNumber>
+<TeamName>The Bend Team WRT</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>10</Position>
+<ClassPosition>10</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Lap num="1" p="9" et="--.---" topspeed="254.95" fuel="0.714" fuelUsed="0.028" ve="0.961" veUsed="0.039" twfl="0.992" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="11" et="202.5601" s1="27.0422" s2="38.5851" topspeed="272.07" fuel="0.686" fuelUsed="0.027" ve="0.925" veUsed="0.035" twfl="0.984" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="3" p="8" et="305.7400" s1="27.0150" s2="38.3637" s3="38.4821" topspeed="273.42" fuel="0.663" fuelUsed="0.024" ve="0.886" veUsed="0.039" twfl="0.976" twfr="0.984" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.8609</Lap>
+<Lap num="4" p="9" et="409.6001" s1="26.9912" s2="52.7300" s3="38.0306" topspeed="273.87" fuel="0.631" fuelUsed="0.031" ve="0.847" veUsed="0.039" twfl="0.957" twfr="0.976" twrl="0.953" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">117.7518</Lap>
+<Lap num="5" p="11" et="527.3601" s1="27.1846" s2="38.4247" s3="37.7060" topspeed="272.52" fuel="0.604" fuelUsed="0.027" ve="0.808" veUsed="0.039" twfl="0.949" twfr="0.973" twrl="0.949" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.3153</Lap>
+<Lap num="6" p="13" et="630.6799" s1="27.1173" s2="38.1460" topspeed="270.71" fuel="0.576" fuelUsed="0.027" ve="0.769" veUsed="0.039" twfl="0.941" twfr="0.969" twrl="0.945" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="7" p="13" et="733.1399" s1="27.1653" topspeed="270.26" fuel="0.741" fuelUsed="-0.165" ve="1.000" veUsed="-0.231" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>103.3153</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Pawel Brocki</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>ce390b00 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>59</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>11</Position>
+<ClassPosition>11</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Lap num="1" p="22" et="--.---" topspeed="251.35" fuel="0.682" fuelUsed="0.026" ve="0.965" veUsed="0.035" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="10" et="242.6201" s1="27.3906" s2="41.0015" s3="38.8577" topspeed="273.87" fuel="0.659" fuelUsed="0.024" ve="0.925" veUsed="0.039" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">107.2497</Lap>
+<Lap num="3" p="14" et="349.8601" s1="27.0971" s2="39.9014" s3="39.5020" topspeed="272.97" fuel="0.631" fuelUsed="0.027" ve="0.890" veUsed="0.035" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">106.5006</Lap>
+<Lap num="4" p="14" et="456.3601" s1="26.9844" s2="40.4129" s3="38.7422" topspeed="273.42" fuel="0.608" fuelUsed="0.024" ve="0.851" veUsed="0.039" twfl="0.988" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">106.1395</Lap>
+<Lap num="5" p="16" et="562.5000" s1="26.9827" s2="40.0505" s3="38.4969" topspeed="272.97" fuel="0.584" fuelUsed="0.024" ve="0.816" veUsed="0.035" twfl="0.984" twfr="0.984" twrl="0.988" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.5301</Lap>
+<Lap num="6" p="16" et="668.0400" s1="27.2734" s2="40.0045" s3="38.3082" topspeed="273.87" fuel="0.557" fuelUsed="0.027" ve="0.776" veUsed="0.039" twfl="0.980" twfr="0.980" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.5860</Lap>
+<Lap num="7" p="20" et="773.6201" s1="27.0724" s2="41.5967" s3="38.1007" topspeed="275.22" fuel="0.533" fuelUsed="0.024" ve="0.741" veUsed="0.035" twfl="0.976" twfr="0.980" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">106.7698</Lap>
+<Lap num="8" p="19" et="880.3799" s1="27.0966" s2="39.4288" s3="38.7838" topspeed="273.42" fuel="0.506" fuelUsed="0.027" ve="0.702" veUsed="0.039" twfl="0.973" twfr="0.976" twrl="0.980" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.3092</Lap>
+<Lap num="9" p="15" et="985.7000" s1="28.6632" s2="40.0110" s3="38.3815" topspeed="270.26" fuel="0.482" fuelUsed="0.024" ve="0.667" veUsed="0.035" twfl="0.969" twfr="0.973" twrl="0.976" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">107.0557</Lap>
+<BestLapTime>105.3092</BestLapTime>
+<Laps>9</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="9">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Jan Safaric</Name>
+<Connected>1</Connected>
+<VehFile>92_25_MANT9651C55B.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>Manthey 1st Phorm 2025 #92:LM</VehName>
+<Category>WEC 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>92</CarNumber>
+<TeamName>Manthey 1st Phorm</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>12</Position>
+<ClassPosition>12</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Lap num="1" p="26" et="--.---" topspeed="264.86" fuel="0.706" fuelUsed="0.029" ve="0.957" veUsed="0.043" twfl="0.992" twfr="0.992" twrl="0.914" twrr="0.914" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="25" et="645.1001" s1="27.0073" s2="46.3571" topspeed="273.42" fuel="0.733" fuelUsed="-0.027" ve="1.000" veUsed="-0.043" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,ABS=2,AutoShift=3,Clutch,AutoLift,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Zoltan SS Szabo</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>77</CarNumber>
+<TeamName>Proton Competition</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>13</Position>
+<ClassPosition>13</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Lap num="1" p="27" et="--.---" topspeed="117.11" fuel="0.729" fuelUsed="0.001" ve="1.000" veUsed="0.000" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Orlando Alfonso</Name>
+<Connected>1</Connected>
+<VehFile>92_25_MANT9651C55B.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>Manthey 1st Phorm 2025 #92:LM</VehName>
+<Category>WEC 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>92</CarNumber>
+<TeamName>Manthey 1st Phorm</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>14</Position>
+<ClassPosition>14</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Lap num="1" p="18" et="--.---" topspeed="252.70" fuel="0.706" fuelUsed="0.029" ve="0.961" veUsed="0.039" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Bora Keles</Name>
+<Connected>1</Connected>
+<VehFile>92_25_MANT9651C55B.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>Manthey 1st Phorm 2025 #92:LM</VehName>
+<Category>WEC 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>92</CarNumber>
+<TeamName>Manthey 1st Phorm</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>15</Position>
+<ClassPosition>15</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Lap num="1" p="16" et="--.---" topspeed="259.00" fuel="0.733" fuelUsed="0.002" ve="0.380" veUsed="0.620" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>FlaDar Pizzio</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>ce390b00 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>59</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>16</Position>
+<ClassPosition>16</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Lap num="1" p="15" et="--.---" topspeed="249.99" fuel="0.710" fuelUsed="-0.001" ve="1.000" veUsed="0.000" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,ABS=2,Clutch,Opposite,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Don Bautista</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRON3680959B.VEH</VehFile>
+<UpgradeCode>ce390b00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>60</CarNumber>
+<TeamName>Iron Lynx</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>17</Position>
+<ClassPosition>17</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>g dias#6135</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>77</CarNumber>
+<TeamName>Proton Competition</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>18</Position>
+<ClassPosition>18</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>bruno fumaca</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITDF975F11.VEH</VehFile>
+<UpgradeCode>ce390b00 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:WEC</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>59</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>19</Position>
+<ClassPosition>19</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Andrew Tengokami</Name>
+<Connected>1</Connected>
+<VehFile>10_25_RSLM3C7CA220.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>Racing Spirit of Léman 2025 #10:LM</VehName>
+<Category>WEC 2025, GT3, Aston Martin Vantage AMR LMGT3</Category>
+<CarType>Aston Martin Vantage AMR LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>10</CarNumber>
+<TeamName>Racing Spirit of Léman</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>20</Position>
+<ClassPosition>20</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Ricardo Barbosa#6114</Name>
+<Connected>1</Connected>
+<VehFile>60_25_PROTA8B000C7.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #60:ELMS</VehName>
+<Category>ELMS 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>60</CarNumber>
+<TeamName>Proton Competition</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>21</Position>
+<ClassPosition>21</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>jorge gutierrez#5948</Name>
+<Connected>1</Connected>
+<VehFile>60_25_PROTA8B000C7.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #60:ELMS</VehName>
+<Category>ELMS 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>60</CarNumber>
+<TeamName>Proton Competition</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>22</Position>
+<ClassPosition>22</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+</Driver>
+<Driver>
+<Name>Justin Hoffmann#8020</Name>
+<Connected>1</Connected>
+<VehFile>88_25_PROTEFF5EDCF.VEH</VehFile>
+<UpgradeCode>e79c0500 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #88:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>88</CarNumber>
+<TeamName>Proton Competition</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>23</Position>
+<ClassPosition>23</ClassPosition>
+<LapRankIncludingDiscos>24</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+</Driver>
+</Practice1>
+</RaceResults>
+</rFactorXML>
