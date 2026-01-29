@@ -1,0 +1,1427 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Multiplayer</Setting>
+<ServerName></ServerName>
+<ClientFuelVisible>3</ClientFuelVisible>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1766346036</DateTime>
+<TimeString>2025/12/21 20:40:36</TimeString>
+<TrackVenue>Circuit de la Sarthe</TrackVenue>
+<TrackCourse>Circuit de la Sarthe</TrackCourse>
+<TrackEvent>24 Heures du Mans</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\LeMans_2023\1.21\layoutLeMans.mas</TrackData>
+<TrackLength>13624.0</TrackLength>
+<GameVersion>1.2000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>20</RaceTime>
+<MechFailRate>0</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>McLaren_720S_LMGT3_Evo,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>63</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Race>
+<DateTime>1766346742</DateTime>
+<TimeString>2025/12/21 20:52:22</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>20</Minutes>
+<Stream>
+<Incident et="74.3">Francisco Zimpel(5) reported contact (263.86) with Immovable</Incident>
+<Incident et="177.7">poldi henzi(4) reported contact (280.83) with another vehicle saca corchos(8)</Incident>
+<Incident et="177.9">saca corchos(8) reported contact (271.67) with another vehicle poldi henzi(4)</Incident>
+<Incident et="178.1">saca corchos(8) reported contact (367.38) with another vehicle poldi henzi(4)</Incident>
+<Incident et="178.5">poldi henzi(4) reported contact (317.29) with another vehicle saca corchos(8)</Incident>
+<Incident et="178.9">poldi henzi(4) reported contact (335.72) with another vehicle saca corchos(8)</Incident>
+<Incident et="192.3">Andreas Kaupert(17) reported contact (347.51) with another vehicle O Cook(16)</Incident>
+<TrackLimits Driver="poldi henzi" ID="4" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="193.5">No Further Action</TrackLimits>
+<Incident et="196.5">O Cook(16) reported contact (500.23) with another vehicle Karlo Bokan(18)</Incident>
+<Incident et="196.5">Karlo Bokan(18) reported contact (420.73) with another vehicle O Cook(16)</Incident>
+<Sector et="198.0">Francisco Zimpel(5) reports new suspension damage</Sector>
+<Incident et="198.1">Mohamed AlKhalifa(2) reported contact (230.70) with another vehicle Francisco Zimpel(5)</Incident>
+<Incident et="198.1">Francisco Zimpel(5) reported contact (635.01) with another vehicle Mohamed AlKhalifa(2)</Incident>
+<Sector et="199.7">O Cook(16) reports new suspension damage</Sector>
+<Incident et="199.8">O Cook(16) reported contact (3929.53) with Immovable</Incident>
+<TrackLimits Driver="wati plouf" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="201.6">No Further Action</TrackLimits>
+<Incident et="204.8">Andreas Kaupert(17) reported contact (13.81) with Post</Incident>
+<Incident et="204.9">Andreas Kaupert(17) reported contact (58.10) with Post</Incident>
+<TrackLimits Driver="James May#5379" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="206.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Andreas Kaupert" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="206.7">No Further Action</TrackLimits>
+<Incident et="206.7">Mohamed AlKhalifa(2) reported contact (31.76) with Post</Incident>
+<Incident et="206.8">Mohamed AlKhalifa(2) reported contact (32.63) with Post</Incident>
+<Incident et="206.8">Mohamed AlKhalifa(2) reported contact (93.37) with Post</Incident>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="207.3">No Further Action</TrackLimits>
+<TrackLimits Driver="O Cook" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="207.4">No Further Action</TrackLimits>
+<Incident et="208.6">wati plouf(13) reported contact (16.96) with Post</Incident>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="208.7">No Further Action</TrackLimits>
+<TrackLimits Driver="saca corchos" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="209.4">No Further Action</TrackLimits>
+<Incident et="210.4">Abdullah Sipahi(11) reported contact (34.20) with Post</Incident>
+<Incident et="210.4">Abdullah Sipahi(11) reported contact (36.28) with Post</Incident>
+<Incident et="216.0">Zac Donohue(7) reported contact (80.54) with Post</Incident>
+<Incident et="216.1">Zac Donohue(7) reported contact (115.10) with Post</Incident>
+<Incident et="216.1">Zac Donohue(7) reported contact (201.33) with Post</Incident>
+<TrackLimits Driver="poldi henzi" ID="4" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="217.8">No Further Action</TrackLimits>
+<Incident et="220.3">Mohamed AlKhalifa(2) reported contact (56.13) with Post</Incident>
+<Incident et="220.4">Mohamed AlKhalifa(2) reported contact (21.35) with Post</Incident>
+<Incident et="220.4">Mohamed AlKhalifa(2) reported contact (377.59) with Post</Incident>
+<Incident et="220.4">Mohamed AlKhalifa(2) reported contact (23.56) with Post</Incident>
+<Incident et="220.5">Mohamed AlKhalifa(2) reported contact (391.23) with Post</Incident>
+<Incident et="221.0">Andreas Kaupert(17) reported contact (52.23) with Post</Incident>
+<Incident et="221.0">Andreas Kaupert(17) reported contact (71.13) with Post</Incident>
+<Incident et="221.2">Andreas Kaupert(17) reported contact (116.71) with Post</Incident>
+<Incident et="221.4">Andreas Kaupert(17) reported contact (385.18) with Post</Incident>
+<Incident et="221.4">Andreas Kaupert(17) reported contact (340.56) with Post</Incident>
+<Incident et="222.5">Frank Felton(0) reported contact (18.07) with Post</Incident>
+<Sector Driver="Abdullah Sipahi" ID="11" Sector="1" Class="GT3" et="222.7">Abdullah Sipahi(11) set new best for sector 1</Sector>
+<Score et="222.7">Abdullah Sipahi(11) lap=0 point=1 t=41.996 et=222.620</Score>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="223.0">No Further Action</TrackLimits>
+<Score et="223.6">James May#5379(14) lap=0 point=1 t=42.748 et=223.380</Score>
+<Score et="224.2">Max Tartin(3) lap=0 point=1 t=43.542 et=224.180</Score>
+<Incident et="224.7">Abdullah Sipahi(11) reported contact (67.88) with Post</Incident>
+<Incident et="224.7">Abdullah Sipahi(11) reported contact (69.64) with Post</Incident>
+<Incident et="225.0">scott hunter(15) reported contact (234.16) with Post</Incident>
+<Score et="225.2">L Nihoul Vandoren(1) lap=0 point=1 t=44.546 et=225.180</Score>
+<Score et="225.6">mat mcfly(20) lap=0 point=1 t=44.905 et=225.540</Score>
+<Score et="226.0">Karlo Bokan(18) lap=0 point=1 t=45.327 et=225.960</Score>
+<Incident et="227.4">mat mcfly(20) reported contact (5.67) with Post</Incident>
+<Score et="227.5">Andreas Kaupert(17) lap=0 point=1 t=46.809 et=227.440</Score>
+<Score et="227.9">Mohamed AlKhalifa(2) lap=0 point=1 t=47.099 et=227.740</Score>
+<Score et="228.9">Frank Felton(0) lap=0 point=1 t=48.155 et=228.780</Score>
+<TrackLimits Driver="Abdullah Sipahi" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="228.9">No Further Action</TrackLimits>
+<Score et="229.2">Zac Donohue(7) lap=0 point=1 t=48.364 et=229.000</Score>
+<Score et="229.2">wati plouf(13) lap=0 point=1 t=48.552 et=229.180</Score>
+<TrackLimits Driver="mat mcfly" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="229.6">No Further Action</TrackLimits>
+<Score et="229.8">saca corchos(8) lap=0 point=1 t=48.914 et=229.540</Score>
+<Incident et="230.2">Mohamed AlKhalifa(2) reported contact (409.37) with Post</Incident>
+<Incident et="230.3">Mohamed AlKhalifa(2) reported contact (222.26) with Post</Incident>
+<Score et="230.4">scott hunter(15) lap=0 point=1 t=49.607 et=230.240</Score>
+<Score et="230.4">Francisco Zimpel(5) lap=0 point=1 t=49.613 et=230.240</Score>
+<Incident et="230.6">Andreas Kaupert(17) reported contact (97.33) with Post</Incident>
+<Incident et="230.7">scott hunter(15) reported contact (585.70) with another vehicle Francisco Zimpel(5)</Incident>
+<Incident et="230.8">Francisco Zimpel(5) reported contact (298.02) with another vehicle scott hunter(15)</Incident>
+<TrackLimits Driver="scott hunter" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="232.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="232.5">No Further Action</TrackLimits>
+<Score et="232.7">O Cook(16) lap=0 point=1 t=51.997 et=232.620</Score>
+<TrackLimits Driver="Frank Felton" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="233.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="233.3">No Further Action</TrackLimits>
+<TrackLimits Driver="wati plouf" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="233.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="234.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Andreas Kaupert" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="235.4">No Further Action</TrackLimits>
+<Score et="239.2">poldi henzi(4) lap=0 point=1 t=58.493 et=239.120</Score>
+<Score et="244.8">Kacper Sidor(12) lap=0 point=1 t=64.163 et=244.786</Score>
+<Sector et="247.6">Francisco Zimpel(5) reports new suspension damage</Sector>
+<TrackLimits Driver="Sieradz Wisniewski" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="247.7">No Further Action</TrackLimits>
+<Incident et="247.7">Francisco Zimpel(5) reported contact (236.66) with Immovable</Incident>
+<Score et="248.4">Tami Karvainen(10) lap=0 point=1 t=67.656 et=248.280</Score>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="249.6">No Further Action</TrackLimits>
+<Incident et="256.3">Abdullah Sipahi(11) reported contact (57.47) with Post</Incident>
+<TrackLimits Driver="Abdullah Sipahi" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="258.1">No Further Action</TrackLimits>
+<Incident et="260.0">Max Tartin(3) reported contact (249.06) with Post</Incident>
+<Incident et="260.1">Max Tartin(3) reported contact (56.52) with Post</Incident>
+<Sector et="261.3">Frank Felton(0) reports new suspension damage</Sector>
+<Incident et="261.4">Frank Felton(0) reported contact (4232.24) with another vehicle Francisco Zimpel(5)</Incident>
+<Sector et="261.4">Francisco Zimpel(5) reports new suspension damage</Sector>
+<Incident et="261.5">Francisco Zimpel(5) reported contact (3768.66) with another vehicle Frank Felton(0)</Incident>
+<Sector et="262.5">Frank Felton(0) reports new suspension damage</Sector>
+<Incident et="262.6">Frank Felton(0) reported contact (3005.85) with Immovable</Incident>
+<Incident et="263.4">wati plouf(13) reported contact (216.02) with Post</Incident>
+<Incident et="263.4">wati plouf(13) reported contact (217.55) with Post</Incident>
+<TrackLimits Driver="saca corchos" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="264.5">No Further Action</TrackLimits>
+<Incident et="264.8">Mohamed AlKhalifa(2) reported contact (377.46) with another vehicle wati plouf(13)</Incident>
+<Score et="266.2">Sieradz Wisniewski(6) lap=0 point=1 t=85.470 et=266.100</Score>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="266.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="268.0">No Further Action</TrackLimits>
+<TrackLimits Driver="wati plouf" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="268.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Frank Felton" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="268.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="0" WarningPoints="0.5" CurrentPoints="0.5" Resolution="4" et="268.4">Warning</TrackLimits>
+<TrackLimits Driver="O Cook" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="272.5">No Further Action</TrackLimits>
+<Incident et="280.3">Frank Felton(0) reported contact (496.23) with Immovable</Incident>
+<TrackLimits Driver="Frank Felton" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="282.0">No Further Action</TrackLimits>
+<Sector et="291.7">scott hunter(15) reports new suspension damage</Sector>
+<Incident et="291.8">scott hunter(15) reported contact (2362.41) with another vehicle Francisco Zimpel(5)</Incident>
+<Incident et="291.9">Francisco Zimpel(5) reported contact (1952.24) with another vehicle scott hunter(15)</Incident>
+<Incident et="293.7">Francisco Zimpel(5) reported contact (1092.54) with Immovable</Incident>
+<Incident et="293.8">Francisco Zimpel(5) reported contact (1334.48) with Immovable</Incident>
+<TrackLimits Driver="Karlo Bokan" ID="18" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="295.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="295.9">No Further Action</TrackLimits>
+<Incident et="296.5">O Cook(16) reported contact (16.45) with Immovable</Incident>
+<Incident et="298.2">Francisco Zimpel(5) reported contact (1109.98) with Immovable</Incident>
+<TrackLimits Driver="saca corchos" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="298.4">No Further Action</TrackLimits>
+<TrackLimits Driver="O Cook" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="298.9">No Further Action</TrackLimits>
+<Incident et="299.0">Francisco Zimpel(5) reported contact (978.45) with Immovable</Incident>
+<Incident et="299.1">saca corchos(8) reported contact (153.56) with Post</Incident>
+<Incident et="299.2">saca corchos(8) reported contact (145.20) with Post</Incident>
+<TrackLimits Driver="wati plouf" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="299.6">No Further Action</TrackLimits>
+<TrackLimits Driver="saca corchos" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="300.8">No Further Action</TrackLimits>
+<Incident et="301.6">Francisco Zimpel(5) reported contact (232.09) with Immovable</Incident>
+<Incident et="302.0">Francisco Zimpel(5) reported contact (506.47) with Immovable</Incident>
+<TrackLimits Driver="Sieradz Wisniewski" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="302.0">No Further Action</TrackLimits>
+<Incident et="302.7">Francisco Zimpel(5) reported contact (624.27) with Immovable</Incident>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="303.6">No Further Action</TrackLimits>
+<TrackLimits Driver="wati plouf" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="303.9">No Further Action</TrackLimits>
+<Incident et="304.0">Zac Donohue(7) reported contact (630.93) with another vehicle Mohamed AlKhalifa(2)</Incident>
+<Incident et="304.0">Mohamed AlKhalifa(2) reported contact (88.77) with another vehicle Zac Donohue(7)</Incident>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="304.1">No Further Action</TrackLimits>
+<Incident et="307.2">Mohamed AlKhalifa(2) reported contact (1319.76) with Immovable</Incident>
+<TrackLimits Driver="scott hunter" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="307.7">No Further Action</TrackLimits>
+<TrackLimits Driver="poldi henzi" ID="4" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="308.1">No Further Action</TrackLimits>
+<Incident et="308.2">Mohamed AlKhalifa(2) reported contact (806.16) with Immovable</Incident>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="310.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="311.6">No Further Action</TrackLimits>
+<TrackLimits Driver="poldi henzi" ID="4" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="311.9">No Further Action</TrackLimits>
+<Sector Driver="Abdullah Sipahi" ID="11" Sector="2" Class="GT3" et="317.9">Abdullah Sipahi(11) set new best for sector 2</Sector>
+<Score et="317.9">Abdullah Sipahi(11) lap=0 point=2 t=137.159 et=317.800</Score>
+<Sector Driver="James May#5379" ID="14" Sector="2" Class="GT3" et="318.6">James May#5379(14) set new best for sector 2</Sector>
+<Score et="318.6">James May#5379(14) lap=0 point=2 t=137.804 et=318.440</Score>
+<Score et="320.2">Max Tartin(3) lap=0 point=2 t=139.474 et=320.100</Score>
+<Score et="322.0">L Nihoul Vandoren(1) lap=0 point=2 t=141.333 et=321.960</Score>
+<Score et="323.2">mat mcfly(20) lap=0 point=2 t=142.431 et=323.060</Score>
+<Incident et="323.6">mat mcfly(20) reported contact (30.21) with Post</Incident>
+<Incident et="323.6">mat mcfly(20) reported contact (16.63) with Post</Incident>
+<Score et="325.0">Andreas Kaupert(17) lap=0 point=2 t=144.272 et=324.900</Score>
+<Incident et="326.0">Zac Donohue(7) reported contact (2245.75) with another vehicle saca corchos(8)</Incident>
+<Incident et="326.1">saca corchos(8) reported contact (2692.25) with another vehicle Zac Donohue(7)</Incident>
+<Score et="328.4">saca corchos(8) lap=0 point=2 t=147.509 et=328.140</Score>
+<Incident et="329.0">Zac Donohue(7) reported contact (15.84) with Post</Incident>
+<Incident et="329.0">Zac Donohue(7) reported contact (5.88) with Post</Incident>
+<Incident et="329.0">Zac Donohue(7) reported contact (81.13) with Post</Incident>
+<Score et="329.2">Zac Donohue(7) lap=0 point=2 t=148.176 et=328.800</Score>
+<Score et="329.2">wati plouf(13) lap=0 point=2 t=148.503 et=329.140</Score>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="331.1">No Further Action</TrackLimits>
+<Score et="332.1">Frank Felton(0) lap=0 point=2 t=151.396 et=332.020</Score>
+<Score et="332.7">O Cook(16) lap=0 point=2 t=151.941 et=332.580</Score>
+<Score et="333.0">scott hunter(15) lap=0 point=2 t=152.243 et=332.880</Score>
+<ChatMessage et="334.0">s corchos: w</ChatMessage>
+<Score et="337.5">poldi henzi(4) lap=0 point=2 t=156.814 et=337.440</Score>
+<Score et="342.3">Mohamed AlKhalifa(2) lap=0 point=2 t=-1.000 et=342.200</Score>
+<TrackLimits Driver="poldi henzi" ID="4" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="343.0">No Further Action</TrackLimits>
+<Score et="343.2">Francisco Zimpel(5) lap=0 point=2 t=162.293 et=342.920</Score>
+<Score et="343.7">Kacper Sidor(12) lap=0 point=2 t=163.038 et=343.660</Score>
+<Score et="344.8">Tami Karvainen(10) lap=0 point=2 t=164.096 et=344.720</Score>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="348.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="349.0">No Further Action</TrackLimits>
+<Incident et="361.2">Francisco Zimpel(5) reported contact (188.26) with Immovable</Incident>
+<Incident et="361.3">Francisco Zimpel(5) reported contact (706.08) with Immovable</Incident>
+<Incident et="361.4">Francisco Zimpel(5) reported contact (995.20) with Immovable</Incident>
+<Incident et="361.4">Francisco Zimpel(5) reported contact (1580.91) with Immovable</Incident>
+<Incident et="362.0">wati plouf(13) reported contact (306.45) with another vehicle Zac Donohue(7)</Incident>
+<Incident et="362.1">Zac Donohue(7) reported contact (403.67) with another vehicle wati plouf(13)</Incident>
+<Sector et="362.8">saca corchos(8) reports new suspension damage</Sector>
+<Score et="362.8">Sieradz Wisniewski(6) lap=0 point=2 t=182.089 et=362.720</Score>
+<Incident et="362.9">saca corchos(8) reported contact (4489.02) with Immovable</Incident>
+<Incident et="363.1">Francisco Zimpel(5) reported contact (7.23) with Post</Incident>
+<Incident et="363.1">Francisco Zimpel(5) reported contact (7.88) with Post</Incident>
+<Incident et="363.2">Francisco Zimpel(5) reported contact (2809.52) with Immovable</Incident>
+<Sector et="363.2">Francisco Zimpel(5) reports new suspension damage</Sector>
+<Incident et="363.4">Francisco Zimpel(5) reported contact (61.12) with Post</Incident>
+<Sector et="363.4">wati plouf(13) reports new suspension damage</Sector>
+<Incident et="363.5">wati plouf(13) reported contact (2451.71) with another vehicle saca corchos(8)</Incident>
+<Incident et="363.5">Francisco Zimpel(5) reported contact (19.41) with Post</Incident>
+<Incident et="363.5">Francisco Zimpel(5) reported contact (47.26) with Post</Incident>
+<Incident et="363.6">saca corchos(8) reported contact (2487.67) with another vehicle wati plouf(13)</Incident>
+<Sector et="363.7">Zac Donohue(7) reports new suspension damage</Sector>
+<Sector et="363.8">Zac Donohue(7) reports new suspension damage</Sector>
+<Incident et="363.8">Zac Donohue(7) reported contact (364.89) with Immovable</Incident>
+<Incident et="363.9">Francisco Zimpel(5) reported contact (7.40) with Post</Incident>
+<Incident et="363.9">Francisco Zimpel(5) reported contact (15.30) with Post</Incident>
+<Incident et="364.4">Francisco Zimpel(5) reported contact (45.85) with Post</Incident>
+<Incident et="364.5">wati plouf(13) reported contact (911.51) with another vehicle Zac Donohue(7)</Incident>
+<Incident et="364.5">saca corchos(8) reported contact (522.77) with another vehicle wati plouf(13)</Incident>
+<Incident et="364.6">Zac Donohue(7) reported contact (486.37) with another vehicle wati plouf(13)</Incident>
+<Incident et="364.6">wati plouf(13) reported contact (135.65) with another vehicle saca corchos(8)</Incident>
+<Incident et="365.5">Francisco Zimpel(5) reported contact (3.38) with Post</Incident>
+<Incident et="365.5">saca corchos(8) reported contact (2446.95) with Immovable</Incident>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="366.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Frank Felton" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="366.4">No Further Action</TrackLimits>
+<TrackLimits Driver="O Cook" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="366.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="367.1">No Further Action</TrackLimits>
+<Incident et="367.6">Francisco Zimpel(5) reported contact (2233.35) with Immovable</Incident>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="369.8">No Further Action</TrackLimits>
+<TrackLimits Driver="wati plouf" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="370.7">No Further Action</TrackLimits>
+<TrackLimits Driver="wati plouf" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="374.5">No Further Action</TrackLimits>
+<TrackLimits Driver="saca corchos" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="377.9">No Further Action</TrackLimits>
+<TrackLimits Driver="saca corchos" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="383.7">No Further Action</TrackLimits>
+<Sector et="384.0">Mohamed AlKhalifa(2) reports new suspension damage</Sector>
+<TrackLimits Driver="wati plouf" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="384.0">No Further Action</TrackLimits>
+<Incident et="384.1">Mohamed AlKhalifa(2) reported contact (2425.62) with Immovable</Incident>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="385.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="389.6">No Further Action</TrackLimits>
+<TrackLimits Driver="saca corchos" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="390.3">No Further Action</TrackLimits>
+<ChatMessage et="396.2">K Bokan: fucking disconect</ChatMessage>
+<Incident et="408.2">Max Tartin(3) reported contact (30.33) with Post</Incident>
+<Incident et="408.3">Max Tartin(3) reported contact (31.03) with Post</Incident>
+<Incident et="413.8">Karlo Bokan(18) reported contact (74.94) with Post</Incident>
+<TrackLimits Driver="Andreas Kaupert" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="416.3">No Further Action</TrackLimits>
+<TrackLimits Driver="scott hunter" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="417.3">No Further Action</TrackLimits>
+<Incident et="419.4">Tami Karvainen(10) reported contact (82.28) with another vehicle saca corchos(8)</Incident>
+<Incident et="419.5">saca corchos(8) reported contact (194.85) with another vehicle Tami Karvainen(10)</Incident>
+<Incident et="420.5">Tami Karvainen(10) reported contact (858.90) with another vehicle saca corchos(8)</Incident>
+<Incident et="420.7">saca corchos(8) reported contact (553.16) with another vehicle Tami Karvainen(10)</Incident>
+<Incident et="422.7">saca corchos(8) reported contact (3.49) with Post</Incident>
+<Sector et="422.8">saca corchos(8) reports new suspension damage</Sector>
+<Incident et="422.8">saca corchos(8) reported contact (4534.54) with Immovable</Incident>
+<Incident et="422.8">saca corchos(8) reported contact (4.89) with Post</Incident>
+<Incident et="423.0">saca corchos(8) reported contact (25.39) with Post</Incident>
+<Incident et="423.5">Karlo Bokan(18) reported contact (184.70) with Post</Incident>
+<TrackLimits Driver="saca corchos" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="424.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="426.0">No Further Action</TrackLimits>
+<TrackLimits Driver="scott hunter" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="426.9">No Further Action</TrackLimits>
+<Incident et="427.1">Mohamed AlKhalifa(2) reported contact (35.91) with Immovable</Incident>
+<Sector Driver="Abdullah Sipahi" ID="11" Sector="3" Class="GT3" et="428.7">Abdullah Sipahi(11) set new best for sector 3</Sector>
+<Score et="428.7">Abdullah Sipahi(11) lap=1 point=0 t=247.968 et=428.600</Score>
+<Score et="429.8">James May#5379(14) lap=1 point=0 t=248.988 et=429.620</Score>
+<TrackLimits Driver="wati plouf" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="430.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="431.5">No Further Action</TrackLimits>
+<Score et="431.5">Max Tartin(3) lap=1 point=0 t=250.827 et=431.460</Score>
+<Score et="435.6">Karlo Bokan(18) lap=0 point=1 t=-1.000 et=435.580</Score>
+<Score et="437.0">L Nihoul Vandoren(1) lap=1 point=0 t=256.316 et=436.940</Score>
+<Incident et="437.3">saca corchos(8) reported contact (21.93) with Post</Incident>
+<Incident et="437.5">saca corchos(8) reported contact (34.51) with Post</Incident>
+<Score et="437.8">mat mcfly(20) lap=1 point=0 t=257.096 et=437.720</Score>
+<Score et="438.8">Andreas Kaupert(17) lap=1 point=0 t=258.023 et=438.660</Score>
+<TrackLimits Driver="saca corchos" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="439.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Frank Felton" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="442.6">No Further Action</TrackLimits>
+<TrackLimits Driver="scott hunter" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="446.1">No Further Action</TrackLimits>
+<TrackLimits Driver="James May#5379" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="448.7">No Further Action</TrackLimits>
+<Score et="449.0">O Cook(16) lap=1 point=0 t=268.374 et=449.000</Score>
+<Score et="450.6">scott hunter(15) lap=1 point=0 t=269.819 et=450.460</Score>
+<TrackLimits Driver="Frank Felton" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="450.7">No Further Action</TrackLimits>
+<Score et="450.8">Zac Donohue(7) lap=1 point=0 t=270.042 et=450.680</Score>
+<Score et="452.2">wati plouf(13) lap=1 point=0 t=271.549 et=452.180</Score>
+<Score et="456.6">poldi henzi(4) lap=1 point=0 t=275.960 et=456.600</Score>
+<Score et="456.9">Frank Felton(0) lap=1 point=0 t=276.152 et=456.780</Score>
+<Score et="457.1">Kacper Sidor(12) lap=1 point=0 t=276.478 et=457.100</Score>
+<TrackLimits Driver="Andreas Kaupert" ID="17" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="458.3">No Further Action</TrackLimits>
+<TrackLimits Driver="saca corchos" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="460.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Tami Karvainen" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="460.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="461.6">No Further Action</TrackLimits>
+<Score et="462.2">Tami Karvainen(10) lap=1 point=0 t=281.425 et=462.060</Score>
+<TrackLimits Driver="saca corchos" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="466.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="0" WarningPoints="0.75" CurrentPoints="1.25" Resolution="4" et="466.9">Warning</TrackLimits>
+<Sector Driver="Abdullah Sipahi" ID="11" Sector="1" Class="GT3" et="467.0">Abdullah Sipahi(11) set new best for sector 1</Sector>
+<Score et="467.0">Abdullah Sipahi(11) lap=1 point=1 t=38.355 et=466.960</Score>
+<Score et="467.8">Mohamed AlKhalifa(2) lap=1 point=0 t=-1.000 et=467.700</Score>
+<Score et="468.5">James May#5379(14) lap=1 point=1 t=38.675 et=468.300</Score>
+<TrackLimits Driver="scott hunter" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="469.7">No Further Action</TrackLimits>
+<Score et="470.6">Max Tartin(3) lap=1 point=1 t=39.064 et=470.520</Score>
+<TrackLimits Driver="James May#5379" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="472.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="472.6">No Further Action</TrackLimits>
+<TrackLimits Driver="wati plouf" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="472.9">No Further Action</TrackLimits>
+<TrackLimits Driver="saca corchos" ID="8" Lap="0" WarningPoints="2.5" CurrentPoints="2.5" Resolution="4" et="474.9">Warning</TrackLimits>
+<Score et="476.6">Sieradz Wisniewski(6) lap=1 point=0 t=295.802 et=476.440</Score>
+<Score et="476.7">L Nihoul Vandoren(1) lap=1 point=1 t=39.685 et=476.640</Score>
+<Score et="476.8">saca corchos(8) lap=1 point=0 t=-1.000 et=476.500</Score>
+<TrackLimits Driver="Kacper Sidor" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="476.9">No Further Action</TrackLimits>
+<Score et="477.0">mat mcfly(20) lap=1 point=1 t=39.152 et=476.880</Score>
+<Score et="478.5">Andreas Kaupert(17) lap=1 point=1 t=39.751 et=478.400</Score>
+<TrackLimits Driver="L Nihoul Vandoren" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="479.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="1" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="482.5">No Further Action</TrackLimits>
+<Incident et="485.0">wati plouf(13) reported contact (4550.89) with Immovable</Incident>
+<Incident et="487.0">wati plouf(13) reported contact (42.95) with Post</Incident>
+<Score et="488.5">O Cook(16) lap=1 point=1 t=39.480 et=488.480</Score>
+<ChatMessage et="488.8">Z Donohue: hunter you fucking suck</ChatMessage>
+<Score et="489.6">scott hunter(15) lap=1 point=1 t=39.007 et=489.460</Score>
+<Score et="491.5">Francisco Zimpel(5) lap=1 point=0 t=310.732 et=491.360</Score>
+<TrackLimits Driver="O Cook" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="492.5">No Further Action</TrackLimits>
+<TrackLimits Driver="wati plouf" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="492.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="493.0">No Further Action</TrackLimits>
+<TrackLimits Driver="scott hunter" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="494.4">No Further Action</TrackLimits>
+<Score et="497.4">poldi henzi(4) lap=1 point=1 t=40.756 et=497.340</Score>
+<Score et="497.6">Kacper Sidor(12) lap=1 point=1 t=40.523 et=497.623</Score>
+<TrackLimits Driver="wati plouf" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="498.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Sieradz Wisniewski" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="498.1">No Further Action</TrackLimits>
+<Score et="501.2">Tami Karvainen(10) lap=1 point=1 t=39.082 et=501.140</Score>
+<Score et="504.6">wati plouf(13) lap=1 point=1 t=52.366 et=504.540</Score>
+<TrackLimits Driver="Karlo Bokan" ID="18" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="507.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Abdullah Sipahi" ID="11" Lap="1" WarningPoints="0.5" CurrentPoints="0.5" Resolution="4" et="507.8">Warning</TrackLimits>
+<TrackLimits Driver="wati plouf" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="508.6">No Further Action</TrackLimits>
+<Score et="510.3">Mohamed AlKhalifa(2) lap=1 point=1 t=42.444 et=510.140</Score>
+<Score et="514.6">Zac Donohue(7) lap=1 point=1 t=63.756 et=514.440</Score>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="1" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="514.7">No Further Action</TrackLimits>
+<Score et="515.9">Sieradz Wisniewski(6) lap=1 point=1 t=39.358 et=515.800</Score>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="518.8">No Further Action</TrackLimits>
+<TrackLimits Driver="O Cook" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="525.4">No Further Action</TrackLimits>
+<TrackLimits Driver="scott hunter" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="528.8">No Further Action</TrackLimits>
+<Score et="532.9">Karlo Bokan(18) lap=0 point=2 t=-1.000 et=532.800</Score>
+<TrackLimits Driver="Kacper Sidor" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="533.5">No Further Action</TrackLimits>
+<Score et="536.7">Francisco Zimpel(5) lap=1 point=1 t=45.040 et=536.400</Score>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="541.2">No Further Action</TrackLimits>
+<TrackLimits Driver="wati plouf" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="544.8">No Further Action</TrackLimits>
+<Incident et="546.7">Francisco Zimpel(5) reported contact (677.68) with Immovable</Incident>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="548.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="1" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="550.6">No Further Action</TrackLimits>
+<Sector et="551.7">Sieradz Wisniewski(6) reports new suspension damage</Sector>
+<Incident et="551.8">Sieradz Wisniewski(6) reported contact (1401.97) with Immovable</Incident>
+<Incident et="552.5">Francisco Zimpel(5) reported contact (1774.95) with Immovable</Incident>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="552.7">No Further Action</TrackLimits>
+<Score et="553.2">saca corchos(8) lap=1 point=1 t=76.401 et=552.920</Score>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="554.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Sieradz Wisniewski" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="554.8">No Further Action</TrackLimits>
+<TrackLimits Driver="saca corchos" ID="8" Lap="1" WarningPoints="0" CurrentPoints="2.5" Resolution="7" et="558.6">No Further Action</TrackLimits>
+<Score et="562.3">Abdullah Sipahi(11) lap=1 point=2 t=-1.000 et=562.220</Score>
+<Score et="563.6">James May#5379(14) lap=1 point=2 t=133.792 et=563.420</Score>
+<Score et="567.2">Max Tartin(3) lap=1 point=2 t=135.518 et=566.980</Score>
+<Incident et="569.6">Francisco Zimpel(5) reported contact (1596.18) with Immovable</Incident>
+<Incident et="571.0">Francisco Zimpel(5) reported contact (160.62) with Post</Incident>
+<Incident et="571.2">Francisco Zimpel(5) reported contact (3655.98) with Immovable</Incident>
+<Incident et="571.2">Francisco Zimpel(5) reported contact (135.70) with Post</Incident>
+<TrackLimits Driver="saca corchos" ID="8" Lap="1" WarningPoints="0" CurrentPoints="2.5" Resolution="7" et="572.0">No Further Action</TrackLimits>
+<Incident et="572.5">Francisco Zimpel(5) reported contact (8.93) with Post</Incident>
+<Incident et="572.6">Francisco Zimpel(5) reported contact (15.87) with Post</Incident>
+<Incident et="572.6">Francisco Zimpel(5) reported contact (102.75) with Post</Incident>
+<Score et="573.3">L Nihoul Vandoren(1) lap=1 point=2 t=136.253 et=573.200</Score>
+<Incident et="573.7">Francisco Zimpel(5) reported contact (98.92) with Immovable</Incident>
+<Incident et="573.7">Francisco Zimpel(5) reported contact (219.73) with Immovable</Incident>
+<Score et="573.7">mat mcfly(20) lap=1 point=2 t=135.916 et=573.640</Score>
+<Incident et="574.8">Francisco Zimpel(5) reported contact (5007.55) with Immovable</Incident>
+<Score et="576.0">Andreas Kaupert(17) lap=1 point=2 t=137.278 et=575.940</Score>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="583.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="1" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="583.8">No Further Action</TrackLimits>
+<Score et="585.3">scott hunter(15) lap=1 point=2 t=134.766 et=585.220</Score>
+<TrackLimits Driver="Sieradz Wisniewski" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="585.9">No Further Action</TrackLimits>
+<Score et="587.0">O Cook(16) lap=1 point=2 t=137.872 et=586.880</Score>
+<TrackLimits Driver="James May#5379" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="588.4">No Further Action</TrackLimits>
+<Incident et="589.4">saca corchos(8) reported contact (760.20) with Immovable</Incident>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="589.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="1" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="590.3">No Further Action</TrackLimits>
+<TrackLimits Driver="saca corchos" ID="8" Lap="1" WarningPoints="0" CurrentPoints="2.5" Resolution="7" et="590.9">No Further Action</TrackLimits>
+<TrackLimits Driver="O Cook" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="591.4">No Further Action</TrackLimits>
+<Score et="594.4">Kacper Sidor(12) lap=1 point=2 t=137.314 et=594.415</Score>
+<TrackLimits Driver="saca corchos" ID="8" Lap="1" WarningPoints="0" CurrentPoints="2.5" Resolution="7" et="595.1">No Further Action</TrackLimits>
+<Score et="595.7">poldi henzi(4) lap=1 point=2 t=139.043 et=595.640</Score>
+<Score et="596.3">Tami Karvainen(10) lap=1 point=2 t=134.219 et=596.280</Score>
+<TrackLimits Driver="James May#5379" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="599.3">No Further Action</TrackLimits>
+<Score et="605.0">wati plouf(13) lap=1 point=2 t=152.679 et=604.860</Score>
+<Score et="612.4">Zac Donohue(7) lap=1 point=2 t=161.582 et=612.260</Score>
+<Incident et="612.8">Francisco Zimpel(5) reported contact (507.93) with Immovable</Incident>
+<Score et="613.7">Sieradz Wisniewski(6) lap=1 point=2 t=137.213 et=613.640</Score>
+<Score et="614.2">Mohamed AlKhalifa(2) lap=1 point=2 t=146.368 et=614.060</Score>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="614.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Karlo Bokan" ID="18" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="618.0">No Further Action</TrackLimits>
+<Incident et="632.7">Francisco Zimpel(5) reported contact (754.70) with Immovable</Incident>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="634.3">No Further Action</TrackLimits>
+<TrackLimits Driver="O Cook" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="635.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Sieradz Wisniewski" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="638.5">No Further Action</TrackLimits>
+<Incident et="642.4">Francisco Zimpel(5) reported contact (638.68) with Immovable</Incident>
+<TrackLimits Driver="poldi henzi" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="643.9">No Further Action</TrackLimits>
+<Incident et="644.3">Francisco Zimpel(5) reported contact (4032.99) with Immovable</Incident>
+<Incident et="645.3">Francisco Zimpel(5) reported contact (361.82) with Immovable</Incident>
+<Score et="645.8">Karlo Bokan(18) lap=1 point=0 t=-1.000 et=645.660</Score>
+<TrackLimits Driver="wati plouf" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="646.3">No Further Action</TrackLimits>
+<Incident et="646.8">Francisco Zimpel(5) reported contact (48.83) with Post</Incident>
+<Incident et="646.9">Francisco Zimpel(5) reported contact (1543.04) with Immovable</Incident>
+<Incident et="647.0">Francisco Zimpel(5) reported contact (72.45) with Post</Incident>
+<Incident et="648.7">Francisco Zimpel(5) reported contact (676.37) with Immovable</Incident>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="649.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Sieradz Wisniewski" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="650.2">No Further Action</TrackLimits>
+<Incident et="651.4">Francisco Zimpel(5) reported contact (1381.83) with another vehicle saca corchos(8)</Incident>
+<Incident et="651.4">Francisco Zimpel(5) reported contact (9.13) with Wing</Incident>
+<Incident et="651.5">saca corchos(8) reported contact (302.87) with another vehicle Francisco Zimpel(5)</Incident>
+<Incident et="651.5">saca corchos(8) reported contact (435.13) with another vehicle Francisco Zimpel(5)</Incident>
+<TrackLimits Driver="Abdullah Sipahi" ID="11" Lap="1" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="651.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="652.0">No Further Action</TrackLimits>
+<Incident et="652.1">saca corchos(8) reported contact (351.20) with Immovable</Incident>
+<Incident et="652.1">saca corchos(8) reported contact (772.52) with Immovable</Incident>
+<Incident et="653.9">saca corchos(8) reported contact (264.15) with Immovable</Incident>
+<Incident et="653.9">saca corchos(8) reported contact (792.35) with Immovable</Incident>
+<Incident et="655.1">saca corchos(8) reported contact (1029.91) with Immovable</Incident>
+<Incident et="655.2">Francisco Zimpel(5) reported contact (394.22) with Immovable</Incident>
+<Incident et="655.7">Francisco Zimpel(5) reported contact (835.73) with Immovable</Incident>
+<Incident et="656.3">saca corchos(8) reported contact (226.86) with Immovable</Incident>
+<Incident et="656.4">saca corchos(8) reported contact (815.37) with Immovable</Incident>
+<Incident et="657.2">Francisco Zimpel(5) reported contact (1299.11) with Immovable</Incident>
+<TrackLimits Driver="saca corchos" ID="8" Lap="1" WarningPoints="0" CurrentPoints="2.5" Resolution="7" et="657.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="657.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="661.9">No Further Action</TrackLimits>
+<Incident et="662.2">Abdullah Sipahi(11) reported contact (15.27) with Post</Incident>
+<Incident et="662.2">Abdullah Sipahi(11) reported contact (55.79) with Post</Incident>
+<TrackLimits Driver="saca corchos" ID="8" Lap="1" WarningPoints="0" CurrentPoints="2.5" Resolution="7" et="663.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Francisco Zimpel" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="663.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Karlo Bokan" ID="18" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="663.7">No Further Action</TrackLimits>
+<Score et="663.7">saca corchos(8) lap=1 point=2 t=187.020 et=663.520</Score>
+<Incident et="664.0">O Cook(16) reported contact (79.79) with Immovable</Incident>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="1" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="664.2">No Further Action</TrackLimits>
+<TrackLimits Driver="O Cook" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="665.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Abdullah Sipahi" ID="11" Lap="1" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="668.7">No Further Action</TrackLimits>
+<Score et="672.9">Abdullah Sipahi(11) lap=2 point=0 t=-1.000 et=672.840</Score>
+<TrackLimits Driver="scott hunter" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="675.2">No Further Action</TrackLimits>
+<Score et="678.2">Max Tartin(3) lap=2 point=0 t=246.589 et=678.040</Score>
+<Score et="679.1">James May#5379(14) lap=2 point=0 t=249.173 et=678.800</Score>
+<Sector et="682.2">wati plouf(13) reports new suspension damage</Sector>
+<Incident et="682.2">wati plouf(13) reported contact (675.80) with Immovable</Incident>
+<TrackLimits Driver="wati plouf" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="684.1">No Further Action</TrackLimits>
+<Score et="684.4">Karlo Bokan(18) lap=1 point=1 t=38.708 et=684.380</Score>
+<Score et="687.3">mat mcfly(20) lap=2 point=0 t=249.478 et=687.200</Score>
+<Score et="688.3">L Nihoul Vandoren(1) lap=2 point=0 t=251.275 et=688.220</Score>
+<Score et="689.4">Andreas Kaupert(17) lap=2 point=0 t=250.654 et=689.300</Score>
+<TrackLimits Driver="O Cook" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="695.9">No Further Action</TrackLimits>
+<Score et="699.3">scott hunter(15) lap=2 point=0 t=248.750 et=699.200</Score>
+<Score et="700.3">O Cook(16) lap=2 point=0 t=251.178 et=700.180</Score>
+<Score et="705.7">Kacper Sidor(12) lap=2 point=0 t=248.578 et=705.679</Score>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="706.4">No Further Action</TrackLimits>
+<Sector Driver="Tami Karvainen" ID="10" Sector="3" Class="GT3" et="706.9">Tami Karvainen(10) set new best for sector 3</Sector>
+<Score et="706.9">Tami Karvainen(10) lap=2 point=0 t=244.786 et=706.840</Score>
+<Score et="711.0">poldi henzi(4) lap=2 point=0 t=254.259 et=710.860</Score>
+<Sector Driver="Abdullah Sipahi" ID="11" Sector="1" Class="GT3" et="711.1">Abdullah Sipahi(11) set new best for sector 1</Sector>
+<Score et="711.2">Abdullah Sipahi(11) lap=2 point=1 t=38.170 et=711.020</Score>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="1" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="711.3">No Further Action</TrackLimits>
+<TrackLimits Driver="saca corchos" ID="8" Lap="1" WarningPoints="0" CurrentPoints="2.5" Resolution="7" et="711.7">No Further Action</TrackLimits>
+<Score et="716.8">Max Tartin(3) lap=2 point=1 t=38.640 et=716.680</Score>
+<Score et="717.5">James May#5379(14) lap=2 point=1 t=38.542 et=717.340</Score>
+<TrackLimits Driver="O Cook" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="719.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="720.9">No Further Action</TrackLimits>
+<TrackLimits Driver="James May#5379" ID="14" Lap="2" WarningPoints="0.5" CurrentPoints="0.5" Resolution="4" et="723.6">Warning</TrackLimits>
+<Score et="724.6">wati plouf(13) lap=2 point=0 t=272.405 et=724.580</Score>
+<Score et="726.0">mat mcfly(20) lap=2 point=1 t=38.671 et=725.880</Score>
+<Score et="727.0">Sieradz Wisniewski(6) lap=2 point=0 t=250.554 et=726.980</Score>
+<Score et="727.7">L Nihoul Vandoren(1) lap=2 point=1 t=39.408 et=727.640</Score>
+<Score et="728.6">Andreas Kaupert(17) lap=2 point=1 t=39.183 et=728.500</Score>
+<Score et="729.2">Zac Donohue(7) lap=2 point=0 t=278.364 et=729.040</Score>
+<TrackLimits Driver="Tami Karvainen" ID="10" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="729.5">No Further Action</TrackLimits>
+<TrackLimits Driver="mat mcfly" ID="20" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="729.9">No Further Action</TrackLimits>
+<Incident et="732.1">Mohamed AlKhalifa(2) reported contact (133.42) with Immovable</Incident>
+<TrackLimits Driver="Andreas Kaupert" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="732.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="1" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="734.0">No Further Action</TrackLimits>
+<Incident et="736.4">saca corchos(8) reported contact (28.65) with Post</Incident>
+<Incident et="736.6">saca corchos(8) reported contact (19.03) with Post</Incident>
+<Incident et="736.7">saca corchos(8) reported contact (75.35) with Post</Incident>
+<Incident et="737.0">saca corchos(8) reported contact (30.74) with Post</Incident>
+<Score et="737.9">Mohamed AlKhalifa(2) lap=2 point=0 t=270.057 et=737.740</Score>
+<TrackLimits Driver="saca corchos" ID="8" Lap="1" WarningPoints="0" CurrentPoints="2.5" Resolution="7" et="739.0">No Further Action</TrackLimits>
+<Score et="739.2">scott hunter(15) lap=2 point=1 t=39.925 et=739.120</Score>
+<Score et="739.4">O Cook(16) lap=2 point=1 t=39.154 et=739.340</Score>
+<TrackLimits Driver="scott hunter" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="743.3">No Further Action</TrackLimits>
+<Score et="744.3">Kacper Sidor(12) lap=2 point=1 t=38.635 et=744.314</Score>
+<Score et="747.3">Tami Karvainen(10) lap=2 point=1 t=40.386 et=747.220</Score>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="748.2">No Further Action</TrackLimits>
+<Score et="750.9">poldi henzi(4) lap=2 point=1 t=40.006 et=750.860</Score>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="2" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="757.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Andreas Kaupert" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="762.7">No Further Action</TrackLimits>
+<Score et="766.2">Sieradz Wisniewski(6) lap=2 point=1 t=39.139 et=766.120</Score>
+<Score et="768.6">Zac Donohue(7) lap=2 point=1 t=39.388 et=768.420</Score>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="770.8">No Further Action</TrackLimits>
+<TrackLimits Driver="O Cook" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="779.1">No Further Action</TrackLimits>
+<Score et="780.4">Mohamed AlKhalifa(2) lap=2 point=1 t=42.559 et=780.300</Score>
+<Score et="780.5">Karlo Bokan(18) lap=1 point=2 t=134.723 et=780.380</Score>
+<TrackLimits Driver="Karlo Bokan" ID="18" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="784.1">No Further Action</TrackLimits>
+<TrackLimits Driver="poldi henzi" ID="4" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="786.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Andreas Kaupert" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="798.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Sieradz Wisniewski" ID="6" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="802.2">No Further Action</TrackLimits>
+<Sector Driver="Abdullah Sipahi" ID="11" Sector="2" Class="GT3" et="805.6">Abdullah Sipahi(11) set new best for sector 2</Sector>
+<Score et="805.6">Abdullah Sipahi(11) lap=2 point=2 t=132.735 et=805.580</Score>
+<Score et="812.2">Max Tartin(3) lap=2 point=2 t=134.147 et=812.200</Score>
+<Score et="812.8">James May#5379(14) lap=2 point=2 t=-1.000 et=812.580</Score>
+<TrackLimits Driver="James May#5379" ID="14" Lap="2" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="817.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="2" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="820.0">No Further Action</TrackLimits>
+<Score et="820.3">saca corchos(8) lap=2 point=0 t=343.539 et=820.040</Score>
+<Score et="823.1">mat mcfly(20) lap=2 point=2 t=135.795 et=823.000</Score>
+<TrackLimits Driver="poldi henzi" ID="4" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="823.3">No Further Action</TrackLimits>
+<Score et="824.6">L Nihoul Vandoren(1) lap=2 point=2 t=136.234 et=824.460</Score>
+<Score et="825.2">Andreas Kaupert(17) lap=2 point=2 t=135.763 et=825.080</Score>
+<Score et="835.0">scott hunter(15) lap=2 point=2 t=135.682 et=834.880</Score>
+<Score et="837.4">O Cook(16) lap=2 point=2 t=137.174 et=837.360</Score>
+<Incident et="837.6">O Cook(16) reported contact (115.23) with Post</Incident>
+<Incident et="837.6">O Cook(16) reported contact (142.20) with Post</Incident>
+<Score et="840.4">Kacper Sidor(12) lap=2 point=2 t=134.722 et=840.401</Score>
+<Score et="842.4">Tami Karvainen(10) lap=2 point=2 t=135.496 et=842.340</Score>
+<Sector et="842.5">Zac Donohue(7) reports new suspension damage</Sector>
+<Incident et="842.6">Zac Donohue(7) reported contact (4780.71) with Immovable</Incident>
+<TrackLimits Driver="O Cook" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="842.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="843.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Tami Karvainen" ID="10" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="844.6">No Further Action</TrackLimits>
+<Score et="848.4">poldi henzi(4) lap=2 point=2 t=137.529 et=848.380</Score>
+<TrackLimits Driver="wati plouf" ID="13" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="848.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="2" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="860.9">No Further Action</TrackLimits>
+<Score et="863.2">Sieradz Wisniewski(6) lap=2 point=2 t=136.117 et=863.100</Score>
+<Score et="864.3">wati plouf(13) lap=2 point=1 t=139.692 et=864.280</Score>
+<Score et="870.6">Zac Donohue(7) lap=2 point=2 t=141.339 et=870.380</Score>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="872.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Karlo Bokan" ID="18" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="875.7">No Further Action</TrackLimits>
+<Score et="885.7">Mohamed AlKhalifa(2) lap=2 point=2 t=147.852 et=885.600</Score>
+<Incident et="885.8">Mohamed AlKhalifa(2) reported contact (174.98) with Post</Incident>
+<Incident et="885.9">Mohamed AlKhalifa(2) reported contact (73.67) with Post</Incident>
+<Incident et="886.3">Mohamed AlKhalifa(2) reported contact (149.16) with Post</Incident>
+<Incident et="886.3">Mohamed AlKhalifa(2) reported contact (23.40) with Post</Incident>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="2" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="887.9">No Further Action</TrackLimits>
+<TrackLimits Driver="wati plouf" ID="13" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="899.9">No Further Action</TrackLimits>
+<Score et="904.9">Karlo Bokan(18) lap=2 point=0 t=251.826 et=897.500</Score>
+<TrackLimits Driver="O Cook" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="911.8">No Further Action</TrackLimits>
+<Incident et="914.7">O Cook(16) reported contact (487.29) with Immovable</Incident>
+<Incident et="915.7">Kacper Sidor(12) reported contact (119.61) with Immovable</Incident>
+<TrackLimits Driver="O Cook" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="916.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Karlo Bokan" ID="18" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="916.8">No Further Action</TrackLimits>
+<Incident et="917.1">Tami Karvainen(10) reported contact (44.85) with Immovable</Incident>
+<TrackLimits Driver="Kacper Sidor" ID="12" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="918.1">No Further Action</TrackLimits>
+<Score et="918.1">Abdullah Sipahi(11) lap=3 point=0 t=245.225 et=918.060</Score>
+<TrackLimits Driver="Tami Karvainen" ID="10" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="919.2">No Further Action</TrackLimits>
+<Score et="923.3">Max Tartin(3) lap=3 point=0 t=245.215 et=923.260</Score>
+<Score et="924.7">James May#5379(14) lap=3 point=0 t=-1.000 et=924.480</Score>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="2" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="926.3">No Further Action</TrackLimits>
+<Incident et="928.8">Mohamed AlKhalifa(2) reported contact (1953.91) with Immovable</Incident>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="2" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="933.3">No Further Action</TrackLimits>
+<Score et="936.6">Karlo Bokan(18) lap=2 point=1 t=38.997 et=936.480</Score>
+<Score et="936.6">mat mcfly(20) lap=3 point=0 t=249.315 et=936.520</Score>
+<Score et="938.8">L Nihoul Vandoren(1) lap=3 point=0 t=250.479 et=938.700</Score>
+<TrackLimits Driver="James May#5379" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="939.0">No Further Action</TrackLimits>
+<Incident et="939.7">James May#5379(14) reported contact (39.24) with Post</Incident>
+<Incident et="939.8">James May#5379(14) reported contact (39.12) with Post</Incident>
+<Score et="940.0">Andreas Kaupert(17) lap=3 point=0 t=250.576 et=939.880</Score>
+<Incident et="941.3">O Cook(16) reported contact (18.59) with Post</Incident>
+<Incident et="941.5">O Cook(16) reported contact (46.83) with Post</Incident>
+<TrackLimits Driver="James May#5379" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="942.1">No Further Action</TrackLimits>
+<TrackLimits Driver="O Cook" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="946.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="946.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Tami Karvainen" ID="10" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="948.4">No Further Action</TrackLimits>
+<Score et="948.5">scott hunter(15) lap=3 point=0 t=249.306 et=948.500</Score>
+<Score et="950.9">O Cook(16) lap=3 point=0 t=250.682 et=950.860</Score>
+<Score et="951.9">Kacper Sidor(12) lap=3 point=0 t=246.226 et=951.905</Score>
+<Sector Driver="Tami Karvainen" ID="10" Sector="3" Class="GT3" et="952.5">Tami Karvainen(10) set new best for sector 3</Sector>
+<Score et="952.6">Tami Karvainen(10) lap=3 point=0 t=245.627 et=952.460</Score>
+<TrackLimits Driver="mat mcfly" ID="20" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="955.7">No Further Action</TrackLimits>
+<Score et="956.4">Abdullah Sipahi(11) lap=3 point=1 t=38.264 et=956.340</Score>
+<Score et="959.8">wati plouf(13) lap=2 point=2 t=235.047 et=959.640</Score>
+<Score et="961.9">poldi henzi(4) lap=3 point=0 t=251.007 et=961.860</Score>
+<Score et="962.2">Max Tartin(3) lap=3 point=1 t=38.768 et=962.040</Score>
+<Score et="963.2">James May#5379(14) lap=3 point=1 t=38.536 et=963.000</Score>
+<TrackLimits Driver="James May#5379" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="965.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Max Tartin" ID="3" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="966.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="966.7">No Further Action</TrackLimits>
+<TrackLimits Driver="scott hunter" ID="15" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="970.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Tami Karvainen" ID="10" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="971.7">No Further Action</TrackLimits>
+<Score et="975.2">mat mcfly(20) lap=3 point=1 t=38.585 et=975.100</Score>
+<Score et="975.4">Sieradz Wisniewski(6) lap=3 point=0 t=248.270 et=975.260</Score>
+<Score et="977.8">L Nihoul Vandoren(1) lap=3 point=1 t=39.094 et=977.800</Score>
+<Score et="979.2">Andreas Kaupert(17) lap=3 point=1 t=39.185 et=979.060</Score>
+<TrackLimits Driver="poldi henzi" ID="4" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="980.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Andreas Kaupert" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="981.4">No Further Action</TrackLimits>
+<TrackLimits Driver="L Nihoul Vandoren" ID="1" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="981.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="2" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="985.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="985.7">No Further Action</TrackLimits>
+<Score et="988.0">scott hunter(15) lap=3 point=1 t=39.476 et=987.980</Score>
+<Score et="989.8">O Cook(16) lap=3 point=1 t=38.914 et=989.780</Score>
+<Score et="990.4">Zac Donohue(7) lap=3 point=0 t=261.256 et=990.300</Score>
+<Score et="990.6">Kacper Sidor(12) lap=3 point=1 t=38.649 et=990.554</Score>
+<Score et="991.0">Tami Karvainen(10) lap=3 point=1 t=38.499 et=990.960</Score>
+<TrackLimits Driver="scott hunter" ID="15" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="991.9">No Further Action</TrackLimits>
+<TrackLimits Driver="O Cook" ID="16" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="994.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Abdullah Sipahi" ID="11" Lap="3" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="994.7">No Further Action</TrackLimits>
+<Score et="1001.3">poldi henzi(4) lap=3 point=1 t=39.402 et=1001.260</Score>
+<TrackLimits Driver="poldi henzi" ID="4" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1003.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Karlo Bokan" ID="18" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1005.2">No Further Action</TrackLimits>
+<TrackLimits Driver="wati plouf" ID="13" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1007.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1012.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="2" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="1012.8">No Further Action</TrackLimits>
+<Score et="1013.8">Sieradz Wisniewski(6) lap=3 point=1 t=38.453 et=1013.720</Score>
+<TrackLimits Driver="saca corchos" ID="8" Lap="2" WarningPoints="0" CurrentPoints="2.5" Resolution="7" et="1014.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Andreas Kaupert" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1014.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="2" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="1021.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Tami Karvainen" ID="10" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1025.3">No Further Action</TrackLimits>
+<TrackLimits Driver="O Cook" ID="16" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1029.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="2" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="1030.1">No Further Action</TrackLimits>
+<Score et="1030.7">Zac Donohue(7) lap=3 point=1 t=40.262 et=1030.560</Score>
+<Score et="1033.4">Karlo Bokan(18) lap=2 point=2 t=135.740 et=1033.240</Score>
+<Incident et="1034.9">wati plouf(13) reported contact (612.08) with Immovable</Incident>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1035.1">No Further Action</TrackLimits>
+<Score et="1035.7">saca corchos(8) lap=2 point=1 t=215.431 et=1035.480</Score>
+<TrackLimits Driver="wati plouf" ID="13" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1037.1">No Further Action</TrackLimits>
+<Score et="1037.6">Mohamed AlKhalifa(2) lap=3 point=0 t=299.659 et=1037.400</Score>
+<TrackLimits Driver="poldi henzi" ID="4" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1037.6">No Further Action</TrackLimits>
+<TrackLimits Driver="saca corchos" ID="8" Lap="2" WarningPoints="0" CurrentPoints="2.5" Resolution="7" et="1039.9">No Further Action</TrackLimits>
+<TrackLimits Driver="wati plouf" ID="13" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1040.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Sieradz Wisniewski" ID="6" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1049.0">No Further Action</TrackLimits>
+<TrackLimits Driver="wati plouf" ID="13" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1049.8">No Further Action</TrackLimits>
+<Score et="1053.6">Abdullah Sipahi(11) lap=3 point=2 t=135.376 et=1053.440</Score>
+<Incident et="1056.2">Max Tartin(3) reported contact (1632.96) with another vehicle James May#5379(14)</Incident>
+<Incident et="1056.3">James May#5379(14) reported contact (1732.52) with another vehicle Max Tartin(3)</Incident>
+<Score et="1057.0">Max Tartin(3) lap=3 point=2 t=133.745 et=1057.000</Score>
+<Sector Driver="James May#5379" ID="14" Sector="2" Class="GT3" et="1057.4">James May#5379(14) set new best for sector 2</Sector>
+<Score et="1057.4">James May#5379(14) lap=3 point=2 t=132.791 et=1057.260</Score>
+<Incident et="1058.2">Mohamed AlKhalifa(2) reported contact (54.25) with Post</Incident>
+<Incident et="1058.3">Mohamed AlKhalifa(2) reported contact (52.05) with Post</Incident>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="3" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="1059.7">No Further Action</TrackLimits>
+<Score et="1071.5">mat mcfly(20) lap=3 point=2 t=134.936 et=1071.460</Score>
+<TrackLimits Driver="saca corchos" ID="8" Lap="2" WarningPoints="0" CurrentPoints="2.5" Resolution="7" et="1072.0">No Further Action</TrackLimits>
+<TrackLimits Driver="wati plouf" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1072.4">No Further Action</TrackLimits>
+<Score et="1072.4">wati plouf(13) lap=3 point=0 t=-1.000 et=1072.340</Score>
+<Score et="1074.6">L Nihoul Vandoren(1) lap=3 point=2 t=135.696 et=1074.400</Score>
+<Sector et="1074.9">Mohamed AlKhalifa(2) reports new suspension damage</Sector>
+<Incident et="1075.0">Mohamed AlKhalifa(2) reported contact (1112.40) with Immovable</Incident>
+<Sector et="1075.0">Mohamed AlKhalifa(2) reports new suspension damage</Sector>
+<Score et="1075.8">Andreas Kaupert(17) lap=3 point=2 t=135.754 et=1075.640</Score>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="3" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="1077.0">No Further Action</TrackLimits>
+<Score et="1080.2">Mohamed AlKhalifa(2) lap=3 point=1 t=42.613 et=1080.020</Score>
+<TrackLimits Driver="Andreas Kaupert" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1080.4">No Further Action</TrackLimits>
+<TrackLimits Driver="James May#5379" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1083.3">No Further Action</TrackLimits>
+<Score et="1084.6">scott hunter(15) lap=3 point=2 t=136.068 et=1084.580</Score>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="3" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="1085.1">No Further Action</TrackLimits>
+<Score et="1086.0">Tami Karvainen(10) lap=3 point=2 t=133.490 et=1085.960</Score>
+<Score et="1086.8">Kacper Sidor(12) lap=3 point=2 t=134.904 et=1086.809</Score>
+<Score et="1088.4">O Cook(16) lap=3 point=2 t=137.491 et=1088.360</Score>
+<TrackLimits Driver="wati plouf" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1090.9">No Further Action</TrackLimits>
+<TrackLimits Driver="wati plouf" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1094.7">No Further Action</TrackLimits>
+<Incident et="1095.6">wati plouf(13) reported contact (83.69) with Post</Incident>
+<Score et="1098.6">poldi henzi(4) lap=3 point=2 t=136.684 et=1098.540</Score>
+<TrackLimits Driver="saca corchos" ID="8" Lap="2" WarningPoints="0" CurrentPoints="2.5" Resolution="7" et="1105.8">No Further Action</TrackLimits>
+<Score et="1110.4">Sieradz Wisniewski(6) lap=3 point=2 t=135.019 et=1110.280</Score>
+<Score et="1111.8">wati plouf(13) lap=3 point=1 t=39.410 et=1111.740</Score>
+<TrackLimits Driver="Sieradz Wisniewski" ID="6" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1114.9">No Further Action</TrackLimits>
+<TrackLimits Driver="wati plouf" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1114.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="3" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="1119.9">No Further Action</TrackLimits>
+<Sector et="1123.8">Andreas Kaupert(17) reports new suspension damage</Sector>
+<Incident et="1123.8">Andreas Kaupert(17) reported contact (1427.63) with Immovable</Incident>
+<TrackLimits Driver="Andreas Kaupert" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1125.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Karlo Bokan" ID="18" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1126.2">No Further Action</TrackLimits>
+<Score et="1131.2">Zac Donohue(7) lap=3 point=2 t=140.796 et=1131.100</Score>
+<Score et="1133.0">saca corchos(8) lap=2 point=2 t=312.785 et=1132.840</Score>
+<Score et="1146.4">Karlo Bokan(18) lap=3 point=0 t=248.884 et=1146.380</Score>
+<Incident et="1148.5">mat mcfly(20) reported contact (153.62) with Immovable</Incident>
+<TrackLimits Driver="Sieradz Wisniewski" ID="6" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1150.6">No Further Action</TrackLimits>
+<TrackLimits Driver="mat mcfly" ID="20" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1150.8">No Further Action</TrackLimits>
+<TrackLimits Driver="wati plouf" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1152.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="3" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="1160.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Karlo Bokan" ID="18" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1164.0">No Further Action</TrackLimits>
+<Score et="1164.4">Abdullah Sipahi(11) lap=4 point=0 t=246.225 et=1164.300</Score>
+<ChatMessage et="1166.1">Z Donohue: s junter you sucl</ChatMessage>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1168.2">No Further Action</TrackLimits>
+<Score et="1169.0">Max Tartin(3) lap=4 point=0 t=245.684 et=1168.940</Score>
+<Score et="1170.3">James May#5379(14) lap=4 point=0 t=245.667 et=1170.140</Score>
+<TrackLimits Driver="Andreas Kaupert" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1171.3">No Further Action</TrackLimits>
+<TrackLimits Driver="scott hunter" ID="15" Lap="3" WarningPoints="0.5" CurrentPoints="0.5" Resolution="4" et="1178.4">Warning</TrackLimits>
+<TrackLimits Driver="Tami Karvainen" ID="10" Lap="3" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="1178.5">Warning</TrackLimits>
+<TrackLimits Driver="L Nihoul Vandoren" ID="1" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1178.9">No Further Action</TrackLimits>
+<TrackLimits Driver="O Cook" ID="16" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1180.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1183.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Abdullah Sipahi" ID="11" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1183.3">No Further Action</TrackLimits>
+<Score et="1183.8">Mohamed AlKhalifa(2) lap=3 point=2 t=146.341 et=1183.740</Score>
+<TrackLimits Driver="L Nihoul Vandoren" ID="1" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1184.0">No Further Action</TrackLimits>
+<Score et="1185.5">Karlo Bokan(18) lap=3 point=1 t=39.025 et=1185.400</Score>
+<Score et="1185.5">mat mcfly(20) lap=4 point=0 t=248.903 et=1185.420</Score>
+<TrackLimits Driver="Abdullah Sipahi" ID="11" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1185.8">No Further Action</TrackLimits>
+<TrackLimits Driver="wati plouf" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1187.8">No Further Action</TrackLimits>
+<Score et="1188.6">L Nihoul Vandoren(1) lap=4 point=0 t=249.826 et=1188.520</Score>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="3" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="1189.6">No Further Action</TrackLimits>
+<TrackLimits Driver="scott hunter" ID="15" Lap="3" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1190.0">No Further Action</TrackLimits>
+<Score et="1195.2">Andreas Kaupert(17) lap=4 point=0 t=255.239 et=1195.120</Score>
+<TrackLimits Driver="Sieradz Wisniewski" ID="6" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1197.0">No Further Action</TrackLimits>
+<Incident et="1197.0">Max Tartin(3) reported contact (406.18) with Post</Incident>
+<Incident et="1197.1">Max Tartin(3) reported contact (415.56) with Post</Incident>
+<Score et="1197.5">scott hunter(15) lap=4 point=0 t=-1.000 et=1197.460</Score>
+<Score et="1197.8">Tami Karvainen(10) lap=4 point=0 t=-1.000 et=1197.660</Score>
+<Score et="1198.4">Kacper Sidor(12) lap=4 point=0 t=246.502 et=1198.407</Score>
+<Score et="1202.4">O Cook(16) lap=4 point=0 t=251.459 et=1202.320</Score>
+<Score et="1202.6">Abdullah Sipahi(11) lap=4 point=1 t=38.259 et=1202.560</Score>
+<TrackLimits Driver="mat mcfly" ID="20" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1204.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Max Tartin" ID="3" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1206.7">No Further Action</TrackLimits>
+<Incident et="1208.2">saca corchos(8) reported contact (108.18) with Post</Incident>
+<Score et="1208.8">James May#5379(14) lap=4 point=1 t=38.547 et=1208.680</Score>
+<Score et="1211.5">wati plouf(13) lap=3 point=2 t=139.102 et=1211.440</Score>
+<Score et="1211.6">poldi henzi(4) lap=4 point=0 t=249.743 et=1211.600</Score>
+<TrackLimits Driver="James May#5379" ID="14" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1212.9">No Further Action</TrackLimits>
+<Score et="1213.5">Max Tartin(3) lap=4 point=1 t=44.436 et=1213.380</Score>
+<TrackLimits Driver="wati plouf" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1213.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Tami Karvainen" ID="10" Lap="4" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1215.5">No Further Action</TrackLimits>
+<TrackLimits Driver="wati plouf" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1216.2">No Further Action</TrackLimits>
+<TrackLimits Driver="scott hunter" ID="15" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1220.0">No Further Action</TrackLimits>
+<TrackLimits Driver="O Cook" ID="16" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1221.6">No Further Action</TrackLimits>
+<Score et="1224.2">Sieradz Wisniewski(6) lap=4 point=0 t=248.884 et=1224.140</Score>
+<Score et="1224.6">mat mcfly(20) lap=4 point=1 t=39.146 et=1224.560</Score>
+<TrackLimits Driver="mat mcfly" ID="20" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1226.9">No Further Action</TrackLimits>
+<Score et="1228.1">L Nihoul Vandoren(1) lap=4 point=1 t=39.534 et=1228.060</Score>
+<Score et="1235.9">Andreas Kaupert(17) lap=4 point=1 t=40.658 et=1235.780</Score>
+<Score et="1236.2">Tami Karvainen(10) lap=4 point=1 t=38.346 et=1236.020</Score>
+<Score et="1237.2">scott hunter(15) lap=4 point=1 t=39.665 et=1237.120</Score>
+<Score et="1237.6">Kacper Sidor(12) lap=4 point=1 t=39.217 et=1237.624</Score>
+<TrackLimits Driver="Abdullah Sipahi" ID="11" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1238.0">No Further Action</TrackLimits>
+<TrackLimits Driver="scott hunter" ID="15" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1241.3">No Further Action</TrackLimits>
+<Score et="1241.6">O Cook(16) lap=4 point=1 t=39.105 et=1241.440</Score>
+<TrackLimits Driver="O Cook" ID="16" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1245.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Sieradz Wisniewski" ID="6" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1245.8">No Further Action</TrackLimits>
+<Score et="1248.7">saca corchos(8) lap=3 point=0 t=428.342 et=1248.400</Score>
+<Score et="1250.9">Zac Donohue(7) lap=4 point=0 t=260.433 et=1250.720</Score>
+<Score et="1251.2">poldi henzi(4) lap=4 point=1 t=39.595 et=1251.200</Score>
+<Score et="1262.9">Sieradz Wisniewski(6) lap=4 point=1 t=38.684 et=1262.820</Score>
+<TrackLimits Driver="Tami Karvainen" ID="10" Lap="4" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1271.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1273.0">No Further Action</TrackLimits>
+<TrackLimits Driver="scott hunter" ID="15" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1273.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="12" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1274.3">No Further Action</TrackLimits>
+<TrackLimits Driver="O Cook" ID="16" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1280.1">No Further Action</TrackLimits>
+<Score et="1282.0">Karlo Bokan(18) lap=3 point=2 t=135.523 et=1281.900</Score>
+<TrackLimits Driver="Karlo Bokan" ID="18" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1285.8">No Further Action</TrackLimits>
+<Incident et="1288.0">Zac Donohue(7) reported contact (1095.86) with Immovable</Incident>
+<Incident et="1288.9">Zac Donohue(7) reported contact (340.22) with Immovable</Incident>
+<Score et="1289.5">saca corchos(8) lap=3 point=1 t=40.823 et=1289.220</Score>
+<Incident et="1289.9">Zac Donohue(7) reported contact (638.86) with Immovable</Incident>
+<Incident et="1294.1">Zac Donohue(7) reported contact (150.79) with Immovable</Incident>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1296.0">No Further Action</TrackLimits>
+<Score et="1297.6">Abdullah Sipahi(11) lap=4 point=2 t=133.231 et=1297.520</Score>
+<TrackLimits Driver="Sieradz Wisniewski" ID="6" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1302.1">No Further Action</TrackLimits>
+<Score et="1304.1">James May#5379(14) lap=4 point=2 t=133.791 et=1303.920</Score>
+<Score et="1304.6">Zac Donohue(7) lap=4 point=1 t=53.705 et=1304.440</Score>
+<TrackLimits Driver="Andreas Kaupert" ID="17" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1305.7">No Further Action</TrackLimits>
+<TrackLimits Driver="James May#5379" ID="14" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1308.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="3" WarningPoints="0.5" CurrentPoints="1.75" Resolution="4" et="1308.5">Warning</TrackLimits>
+<Score et="1309.5">Max Tartin(3) lap=4 point=2 t=140.477 et=1309.420</Score>
+<Score et="1309.9">Mohamed AlKhalifa(2) lap=4 point=0 t=-1.000 et=1309.780</Score>
+<TrackLimits Driver="Kacper Sidor" ID="12" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1311.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Max Tartin" ID="3" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1311.7">No Further Action</TrackLimits>
+<Score et="1321.4">mat mcfly(20) lap=4 point=2 t=135.894 et=1321.320</Score>
+<Score et="1325.4">L Nihoul Vandoren(1) lap=4 point=2 t=136.829 et=1325.360</Score>
+<TrackLimits Driver="saca corchos" ID="8" Lap="3" WarningPoints="0" CurrentPoints="2.5" Resolution="7" et="1326.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="4" WarningPoints="0" CurrentPoints="1.75" Resolution="7" et="1330.5">No Further Action</TrackLimits>
+<Score et="1331.4">Tami Karvainen(10) lap=4 point=2 t=133.641 et=1331.320</Score>
+<Score et="1334.0">scott hunter(15) lap=4 point=2 t=136.482 et=1333.940</Score>
+<Score et="1334.8">Andreas Kaupert(17) lap=4 point=2 t=139.586 et=1334.700</Score>
+<Score et="1335.8">Kacper Sidor(12) lap=4 point=2 t=137.373 et=1335.780</Score>
+<TrackLimits Driver="scott hunter" ID="15" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1336.2">No Further Action</TrackLimits>
+<Score et="1339.0">O Cook(16) lap=4 point=2 t=136.658 et=1338.980</Score>
+<TrackLimits Driver="Andreas Kaupert" ID="17" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1339.4">No Further Action</TrackLimits>
+<TrackLimits Driver="O Cook" ID="16" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1344.0">No Further Action</TrackLimits>
+<Score et="1348.2">poldi henzi(4) lap=4 point=2 t=136.582 et=1348.180</Score>
+<Score et="1353.4">Mohamed AlKhalifa(2) lap=4 point=1 t=43.503 et=1353.280</Score>
+<TrackLimits Driver="wati plouf" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1356.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="4" WarningPoints="0" CurrentPoints="1.75" Resolution="7" et="1357.8">No Further Action</TrackLimits>
+<TrackLimits Driver="scott hunter" ID="15" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1358.9">No Further Action</TrackLimits>
+<TrackLimits Driver="saca corchos" ID="8" Lap="3" WarningPoints="0" CurrentPoints="2.5" Resolution="7" et="1360.3">No Further Action</TrackLimits>
+<Score et="1364.3">Sieradz Wisniewski(6) lap=4 point=2 t=140.079 et=1364.220</Score>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1378.9">No Further Action</TrackLimits>
+<Score et="1387.8">saca corchos(8) lap=3 point=2 t=139.120 et=1387.520</Score>
+<Score et="1388.9">wati plouf(13) lap=4 point=0 t=316.448 et=1388.780</Score>
+<Incident et="1389.7">Mohamed AlKhalifa(2) reported contact (28.35) with Post</Incident>
+<Incident et="1389.7">Mohamed AlKhalifa(2) reported contact (87.91) with Post</Incident>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="4" WarningPoints="0" CurrentPoints="1.75" Resolution="7" et="1393.8">No Further Action</TrackLimits>
+<TrackLimits Driver="poldi henzi" ID="4" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1395.2">No Further Action</TrackLimits>
+<Score et="1405.8">Zac Donohue(7) lap=4 point=2 t=154.880 et=1405.600</Score>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1407.9">No Further Action</TrackLimits>
+<Score et="1408.4">Checkered for Abdullah Sipahi, laps=5/2147483647, endET=1408.260010/1380.622559, crossedAfterTime=0</Score>
+<Score et="1408.4">Abdullah Sipahi(11) lap=5 point=0 t=243.978 et=1408.260</Score>
+<Score et="1415.8">James May#5379(14) lap=5 point=0 t=245.486 et=1415.620</Score>
+<TrackLimits Driver="Kacper Sidor" ID="12" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1423.3">No Further Action</TrackLimits>
+<Score et="1423.8">Max Tartin(3) lap=5 point=0 t=254.803 et=1423.760</Score>
+<TrackLimits Driver="Kacper Sidor" ID="12" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1425.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Andreas Kaupert" ID="17" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1426.8">No Further Action</TrackLimits>
+<TrackLimits Driver="scott hunter" ID="15" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1427.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Mohamed AlKhalifa" ID="2" Lap="4" WarningPoints="0" CurrentPoints="1.75" Resolution="7" et="1432.5">No Further Action</TrackLimits>
+<Score et="1434.6">mat mcfly(20) lap=5 point=0 t=249.040 et=1434.460</Score>
+<Score et="1435.2">wati plouf(13) lap=4 point=1 t=46.420 et=1435.200</Score>
+<Score et="1440.1">L Nihoul Vandoren(1) lap=5 point=0 t=251.462 et=1440.000</Score>
+<Sector Driver="Tami Karvainen" ID="10" Sector="3" Class="GT3" et="1441.5">Tami Karvainen(10) set new best for sector 3</Sector>
+<Score et="1441.5">Tami Karvainen(10) lap=5 point=0 t=243.755 et=1441.420</Score>
+<Score et="1447.2">scott hunter(15) lap=5 point=0 t=249.674 et=1447.140</Score>
+<Score et="1447.5">Kacper Sidor(12) lap=5 point=0 t=249.127 et=1447.534</Score>
+<TrackLimits Driver="O Cook" ID="16" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1450.1">No Further Action</TrackLimits>
+<Score et="1451.2">Andreas Kaupert(17) lap=5 point=0 t=255.967 et=1451.100</Score>
+<Incident et="1453.9">Zac Donohue(7) reported contact (5402.64) with Immovable</Incident>
+<Score et="1454.3">O Cook(16) lap=5 point=0 t=251.915 et=1454.240</Score>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1455.2">No Further Action</TrackLimits>
+<Incident et="1455.7">Zac Donohue(7) reported contact (1960.94) with Immovable</Incident>
+<Score et="1457.7">Mohamed AlKhalifa(2) lap=4 point=2 t=147.935 et=1457.720</Score>
+<Incident et="1458.4">Zac Donohue(7) reported contact (5.06) with Post</Incident>
+<TrackLimits Driver="Zac Donohue" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1459.3">No Further Action</TrackLimits>
+</Stream>
+<FormationAndStart>1</FormationAndStart>
+<MostLapsCompleted>5</MostLapsCompleted>
+<Driver>
+<Name>Tami Karvainen</Name>
+<Connected>1</Connected>
+<VehFile>88_24_PROT935AB9F2.VEH</VehFile>
+<UpgradeCode>84900400 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #88:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>11</CarNumber>
+<TeamName>Proton Racing 2024 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>18</GridPos>
+<Position>6</Position>
+<ClassGridPos>18</ClassGridPos>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="14" et="180.6225" s1="67.6560" s2="96.4397" s3="117.3294" topspeed="282.43" fuel="0.353" fuelUsed="0.147" ve="0.439" veUsed="0.561" twfl="0.961" twfr="0.957" twrl="0.953" twrr="0.925" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">281.4252</Lap>
+<Lap num="2" p="10" et="462.0601" s1="39.0823" s2="95.1371" s3="110.5660" topspeed="282.88" fuel="0.294" fuelUsed="0.059" ve="0.349" veUsed="0.090" twfl="0.949" twfr="0.949" twrl="0.945" twrr="0.918" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">244.7855</Lap>
+<Lap num="3" p="10" et="706.8401" s1="40.3860" s2="95.1096" s3="110.1311" topspeed="282.88" fuel="0.239" fuelUsed="0.055" ve="0.255" veUsed="0.094" twfl="0.937" twfr="0.937" twrl="0.937" twrr="0.910" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">245.6267</Lap>
+<Lap num="4" p="8" et="952.4600" s1="38.4992" s2="94.9911" topspeed="285.13" fuel="0.180" fuelUsed="0.059" ve="0.161" veUsed="0.094" twfl="0.925" twfr="0.925" twrl="0.929" twrr="0.902" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="5" p="6" et="1197.6599" s1="38.3458" s2="95.2949" s3="110.1144" topspeed="282.88" fuel="0.122" fuelUsed="0.059" ve="0.071" veUsed="0.090" twfl="0.906" twfr="0.914" twrl="0.922" twrr="0.894" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">243.7551</Lap>
+<BestLapTime>243.7551</BestLapTime>
+<FinishTime>1260.7974</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Abdullah Sipahi</Name>
+<Connected>1</Connected>
+<VehFile>60_25_PROTA8B000C7.VEH</VehFile>
+<UpgradeCode>84900400 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #60:ELMS</VehName>
+<Category>ELMS 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>12</CarNumber>
+<TeamName>Proton Competition 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>1</GridPos>
+<Position>1</Position>
+<ClassGridPos>1</ClassGridPos>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="1" et="180.6225" s1="41.9961" s2="95.1626" s3="110.8090" topspeed="285.58" fuel="0.325" fuelUsed="0.175" ve="0.451" veUsed="0.098" twfl="0.984" twfr="0.984" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">247.9677</Lap>
+<Lap num="2" p="1" et="428.6001" s1="38.3551" topspeed="285.58" fuel="0.259" fuelUsed="0.067" ve="0.357" veUsed="0.094" twfl="0.973" twfr="0.973" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="3" p="1" et="672.8401" s1="38.1702" s2="94.5646" s3="112.4897" topspeed="285.13" fuel="0.192" fuelUsed="0.067" ve="0.263" veUsed="0.094" twfl="0.961" twfr="0.961" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">245.2245</Lap>
+<Lap num="4" p="1" et="918.0601" s1="38.2640" s2="97.1116" s3="110.8492" topspeed="285.13" fuel="0.129" fuelUsed="0.063" ve="0.169" veUsed="0.094" twfl="0.949" twfr="0.949" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">246.2249</Lap>
+<Lap num="5" p="1" et="1164.3000" s1="38.2589" s2="94.9720" s3="110.7467" topspeed="285.58" fuel="0.063" fuelUsed="0.067" ve="0.075" veUsed="0.094" twfl="0.937" twfr="0.937" twrl="0.957" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">243.9777</Lap>
+<BestLapTime>243.9777</BestLapTime>
+<FinishTime>1227.6375</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Max Tartin</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRONC4D9EC57.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:EC2</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>4</CarNumber>
+<TeamName>Iron Lynx 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>4</GridPos>
+<Position>3</Position>
+<ClassGridPos>4</ClassGridPos>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="3" et="180.6225" s1="43.5416" s2="95.9322" s3="111.3530" topspeed="284.23" fuel="0.349" fuelUsed="0.151" ve="0.439" veUsed="0.102" twfl="0.976" twfr="0.980" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">250.8268</Lap>
+<Lap num="2" p="2" et="431.4600" s1="39.0644" s2="96.4538" s3="111.0710" topspeed="284.23" fuel="0.278" fuelUsed="0.071" ve="0.345" veUsed="0.094" twfl="0.969" twfr="0.973" twrl="0.976" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">246.5891</Lap>
+<Lap num="3" p="2" et="678.0400" s1="38.6398" s2="95.5076" s3="111.0679" topspeed="284.68" fuel="0.208" fuelUsed="0.071" ve="0.251" veUsed="0.094" twfl="0.961" twfr="0.965" twrl="0.969" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">245.2153</Lap>
+<Lap num="4" p="2" et="923.2600" s1="38.7681" s2="94.9771" s3="111.9385" topspeed="284.68" fuel="0.141" fuelUsed="0.067" ve="0.153" veUsed="0.098" twfl="0.953" twfr="0.957" twrl="0.965" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">245.6837</Lap>
+<Lap num="5" p="3" et="1168.9399" s1="44.4362" s2="96.0405" s3="114.3264" topspeed="284.23" fuel="0.071" fuelUsed="0.071" ve="0.063" veUsed="0.090" twfl="0.945" twfr="0.953" twrl="0.957" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">254.8031</Lap>
+<BestLapTime>245.2153</BestLapTime>
+<FinishTime>1243.1375</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,ABS=2,AutoShift=3,Clutch,AutoLift,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>James May#5379</Name>
+<Connected>1</Connected>
+<VehFile>21_25_AFCO72EE38BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Vista AF Corse 2025 #21:LM</VehName>
+<Category>WEC 2025, GT3, Ferrari 296 LMGT3</Category>
+<CarType>Ferrari 296 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>15</CarNumber>
+<TeamName>Vista AF Corse 2025 #21</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>2</GridPos>
+<Position>2</Position>
+<ClassGridPos>2</ClassGridPos>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="2" et="180.6225" s1="42.7478" s2="95.0558" s3="111.1841" topspeed="286.48" fuel="0.349" fuelUsed="0.151" ve="0.471" veUsed="0.098" twfl="0.992" twfr="0.992" twrl="0.976" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">248.9878</Lap>
+<Lap num="2" p="3" et="429.6201" s1="38.6748" s2="95.1174" s3="115.3808" topspeed="286.03" fuel="0.282" fuelUsed="0.067" ve="0.373" veUsed="0.098" twfl="0.980" twfr="0.980" twrl="0.969" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">249.1730</Lap>
+<Lap num="3" p="3" et="678.8000" s1="38.5417" topspeed="288.28" fuel="0.216" fuelUsed="0.067" ve="0.278" veUsed="0.094" twfl="0.973" twfr="0.973" twrl="0.965" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="4" p="3" et="924.4800" s1="38.5356" s2="94.2557" s3="112.8754" topspeed="286.48" fuel="0.153" fuelUsed="0.063" ve="0.184" veUsed="0.094" twfl="0.961" twfr="0.961" twrl="0.957" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">245.6667</Lap>
+<Lap num="5" p="2" et="1170.1399" s1="38.5472" s2="95.2438" s3="111.6951" topspeed="285.58" fuel="0.086" fuelUsed="0.067" ve="0.086" veUsed="0.098" twfl="0.953" twfr="0.953" twrl="0.949" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">245.4861</Lap>
+<BestLapTime>245.4861</BestLapTime>
+<FinishTime>1234.9976</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>13</CarNumber>
+<TeamName>United Autosports 2025 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>3</GridPos>
+<Position>8</Position>
+<ClassGridPos>3</ClassGridPos>
+<ClassPosition>8</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="13" et="180.6225" s1="64.1635" s2="98.8743" s3="113.4402" topspeed="284.40" fuel="0.416" fuelUsed="0.301" ve="0.573" veUsed="0.087" twfl="0.969" twfr="0.922" twrl="0.953" twrr="0.906" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">276.4780</Lap>
+<Lap num="2" p="9" et="457.1005" s1="40.5229" s2="96.7912" s3="111.2642" topspeed="287.60" fuel="0.353" fuelUsed="0.063" ve="0.482" veUsed="0.090" twfl="0.965" twfr="0.914" twrl="0.949" twrr="0.902" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">248.5782</Lap>
+<Lap num="3" p="9" et="705.6787" s1="38.6352" s2="96.0868" s3="111.5040" topspeed="284.87" fuel="0.294" fuelUsed="0.059" ve="0.392" veUsed="0.090" twfl="0.957" twfr="0.906" twrl="0.941" twrr="0.894" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">246.2260</Lap>
+<Lap num="4" p="9" et="951.9047" s1="38.6490" s2="96.2553" s3="111.5981" topspeed="286.53" fuel="0.235" fuelUsed="0.059" ve="0.306" veUsed="0.086" twfl="0.949" twfr="0.902" twrl="0.937" twrr="0.890" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">246.5024</Lap>
+<Lap num="5" p="8" et="1198.4071" s1="39.2173" s2="98.1556" s3="111.7542" topspeed="287.83" fuel="0.176" fuelUsed="0.059" ve="0.216" veUsed="0.090" twfl="0.945" twfr="0.894" twrl="0.933" twrr="0.882" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">249.1271</Lap>
+<BestLapTime>246.2260</BestLapTime>
+<FinishTime>1266.9117</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Sieradz Wisniewski</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>7</CarNumber>
+<TeamName>United Autosports 2025 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>14</GridPos>
+<Position>12</Position>
+<ClassGridPos>14</ClassGridPos>
+<ClassPosition>12</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="17" et="180.6225" s1="85.4703" s2="96.6187" s3="113.7128" topspeed="283.78" fuel="0.290" fuelUsed="0.210" ve="0.400" veUsed="0.600" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">295.8019</Lap>
+<Lap num="2" p="13" et="476.4399" s1="39.3581" s2="97.8550" s3="113.3408" topspeed="284.23" fuel="0.231" fuelUsed="0.059" ve="0.314" veUsed="0.086" twfl="0.984" twfr="0.984" twrl="0.988" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">250.5540</Lap>
+<Lap num="3" p="12" et="726.9800" s1="39.1394" s2="96.9777" s3="112.1533" topspeed="282.88" fuel="0.173" fuelUsed="0.059" ve="0.220" veUsed="0.094" twfl="0.976" twfr="0.976" twrl="0.980" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">248.2703</Lap>
+<Lap num="4" p="12" et="975.2600" s1="38.4531" s2="96.5655" s3="113.8655" topspeed="282.88" fuel="0.114" fuelUsed="0.059" ve="0.129" veUsed="0.090" twfl="0.965" twfr="0.969" twrl="0.941" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">248.8840</Lap>
+<BestLapTime>248.2703</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>scott hunter</Name>
+<Connected>1</Connected>
+<VehFile>60_25_PROTA8B000C7.VEH</VehFile>
+<UpgradeCode>84900400 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #60:ELMS</VehName>
+<Category>ELMS 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>16</CarNumber>
+<TeamName>Proton Competition 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>20</GridPos>
+<Position>7</Position>
+<ClassGridPos>20</ClassGridPos>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="8" et="180.6225" s1="49.6071" s2="102.6358" s3="117.5760" topspeed="283.78" fuel="0.318" fuelUsed="0.182" ve="0.439" veUsed="0.110" twfl="0.984" twfr="0.984" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">269.8190</Lap>
+<Lap num="2" p="7" et="450.4600" s1="39.0075" s2="95.7585" s3="113.9841" topspeed="284.68" fuel="0.251" fuelUsed="0.067" ve="0.349" veUsed="0.090" twfl="0.969" twfr="0.973" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">248.7501</Lap>
+<Lap num="3" p="7" et="699.2000" s1="39.9251" s2="95.7567" s3="113.6246" topspeed="283.78" fuel="0.184" fuelUsed="0.067" ve="0.255" veUsed="0.094" twfl="0.961" twfr="0.961" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">249.3064</Lap>
+<Lap num="4" p="7" et="948.5000" s1="39.4760" s2="96.5925" topspeed="283.78" fuel="0.122" fuelUsed="0.063" ve="0.161" veUsed="0.094" twfl="0.945" twfr="0.945" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="5" p="7" et="1197.4600" s1="39.6654" s2="96.8165" s3="113.1924" topspeed="283.33" fuel="0.055" fuelUsed="0.067" ve="0.067" veUsed="0.094" twfl="0.929" twfr="0.929" twrl="0.969" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">249.6743</Lap>
+<BestLapTime>248.7501</BestLapTime>
+<FinishTime>1266.5174</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,ABS=2,Opposite</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Karlo Bokan</Name>
+<Connected>1</Connected>
+<VehFile>87_25_AKKOA15D50DC.VEH</VehFile>
+<UpgradeCode>84900400 00000000 00000000 00000000</UpgradeCode>
+<VehName>Akkodis ASP Team 2025 #87:LM</VehName>
+<Category>WEC 2025, GT3, Lexus RCF LMGT3</Category>
+<CarType>Lexus RCF LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>19</CarNumber>
+<TeamName>Akkodis ASP Team 2025 #87</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>5</GridPos>
+<Position>17</Position>
+<ClassGridPos>5</ClassGridPos>
+<ClassPosition>17</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="18" et="180.6225" s1="45.3268" topspeed="282.88" fuel="0.694" fuelUsed="-0.194" ve="0.471" veUsed="0.090" twfl="0.984" twfr="0.988" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="17" et="645.6599" s1="38.7075" s2="96.0158" s3="117.1025" topspeed="282.88" fuel="0.624" fuelUsed="0.071" ve="0.380" veUsed="0.090" twfl="0.969" twfr="0.976" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">251.8259</Lap>
+<Lap num="3" p="16" et="897.5000" s1="38.9967" s2="96.7437" s3="113.1439" topspeed="282.88" fuel="0.557" fuelUsed="0.067" ve="0.294" veUsed="0.086" twfl="0.953" twfr="0.965" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">248.8843</Lap>
+<BestLapTime>248.8843</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+<ControlAndAids startLap="1" endLap="3">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>mat mcfly</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>21</CarNumber>
+<TeamName>United Autosports 2025 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>6</GridPos>
+<Position>4</Position>
+<ClassGridPos>6</ClassGridPos>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="5" et="180.6225" s1="44.9050" s2="97.5265" s3="114.6643" topspeed="287.38" fuel="0.329" fuelUsed="0.171" ve="0.455" veUsed="0.094" twfl="0.988" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">257.0957</Lap>
+<Lap num="2" p="4" et="437.7200" s1="39.1516" s2="96.7649" s3="113.5613" topspeed="287.38" fuel="0.271" fuelUsed="0.059" ve="0.369" veUsed="0.086" twfl="0.980" twfr="0.980" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">249.4778</Lap>
+<Lap num="3" p="4" et="687.2000" s1="38.6714" s2="97.1240" s3="113.5194" topspeed="284.23" fuel="0.212" fuelUsed="0.059" ve="0.278" veUsed="0.090" twfl="0.976" twfr="0.976" twrl="0.984" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">249.3149</Lap>
+<Lap num="4" p="4" et="936.5200" s1="38.5849" s2="96.3510" s3="113.9672" topspeed="284.68" fuel="0.153" fuelUsed="0.059" ve="0.192" veUsed="0.086" twfl="0.969" twfr="0.969" twrl="0.980" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">248.9031</Lap>
+<Lap num="5" p="4" et="1185.4199" s1="39.1460" s2="96.7476" s3="113.1462" topspeed="285.13" fuel="0.094" fuelUsed="0.059" ve="0.102" veUsed="0.090" twfl="0.965" twfr="0.965" twrl="0.976" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">249.0398</Lap>
+<BestLapTime>248.9031</BestLapTime>
+<FinishTime>1253.8375</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>poldi henzi</Name>
+<Connected>1</Connected>
+<VehFile>46_25_WRT_874F6E78.VEH</VehFile>
+<UpgradeCode>84900400 00000000 00000000 00000000</UpgradeCode>
+<VehName>Team WRT 2025 #46:LM</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>5</CarNumber>
+<TeamName>Team WRT 2025 #46</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>13</GridPos>
+<Position>11</Position>
+<ClassGridPos>13</ClassGridPos>
+<ClassPosition>11</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="12" et="180.6225" s1="58.4927" s2="98.3210" s3="119.1459" topspeed="281.52" fuel="0.333" fuelUsed="0.167" ve="0.471" veUsed="0.098" twfl="0.996" twfr="0.996" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">275.9596</Lap>
+<Lap num="2" p="11" et="456.6001" s1="40.7564" s2="98.2866" s3="115.2158" topspeed="281.52" fuel="0.271" fuelUsed="0.063" ve="0.380" veUsed="0.090" twfl="0.988" twfr="0.992" twrl="0.988" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">254.2588</Lap>
+<Lap num="3" p="11" et="710.8601" s1="40.0056" s2="97.5233" s3="113.4780" topspeed="281.98" fuel="0.208" fuelUsed="0.063" ve="0.286" veUsed="0.094" twfl="0.984" twfr="0.988" twrl="0.984" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">251.0068</Lap>
+<Lap num="4" p="11" et="961.8601" s1="39.4025" s2="97.2812" s3="113.0597" topspeed="281.98" fuel="0.141" fuelUsed="0.067" ve="0.196" veUsed="0.090" twfl="0.980" twfr="0.980" twrl="0.980" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">249.7434</Lap>
+<BestLapTime>249.7434</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>L Nihoul Vandoren</Name>
+<Connected>1</Connected>
+<VehFile>85_25_IRON71169233.VEH</VehFile>
+<UpgradeCode>84900400 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Dames 2025 #85:LM</VehName>
+<Category>WEC 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>2</CarNumber>
+<TeamName>Iron Dames 2025 #85</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>7</GridPos>
+<Position>5</Position>
+<ClassGridPos>7</ClassGridPos>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="4" et="180.6225" s1="44.5464" s2="96.7870" s3="114.9828" topspeed="284.23" fuel="0.647" fuelUsed="-0.147" ve="0.898" veUsed="0.102" twfl="0.976" twfr="0.980" twrl="0.957" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">256.3162</Lap>
+<Lap num="2" p="5" et="436.9399" s1="39.6848" s2="96.5683" s3="115.0216" topspeed="284.68" fuel="0.576" fuelUsed="0.071" ve="0.800" veUsed="0.098" twfl="0.969" twfr="0.973" twrl="0.953" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">251.2747</Lap>
+<Lap num="3" p="5" et="688.2200" s1="39.4078" s2="96.8262" s3="114.2452" topspeed="284.68" fuel="0.510" fuelUsed="0.067" ve="0.702" veUsed="0.098" twfl="0.961" twfr="0.965" twrl="0.945" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">250.4792</Lap>
+<Lap num="4" p="5" et="938.7000" s1="39.0939" s2="96.6022" s3="114.1302" topspeed="284.68" fuel="0.443" fuelUsed="0.067" ve="0.604" veUsed="0.098" twfl="0.953" twfr="0.957" twrl="0.941" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">249.8263</Lap>
+<Lap num="5" p="5" et="1188.5200" s1="39.5341" s2="97.2950" s3="114.6327" topspeed="284.68" fuel="0.376" fuelUsed="0.067" ve="0.510" veUsed="0.094" twfl="0.945" twfr="0.953" twrl="0.937" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">251.4618</Lap>
+<BestLapTime>249.8263</BestLapTime>
+<FinishTime>1259.3775</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,ABS=2,Braking=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Andreas Kaupert</Name>
+<Connected>1</Connected>
+<VehFile>397_25_911GT3R.VEH</VehFile>
+<UpgradeCode>84900400 00000000 00000000 00000000</UpgradeCode>
+<VehName>911GT3R Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>18</CarNumber>
+<TeamName>zeebra racing germany ZEEBRA RACING GERMANY</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>9</GridPos>
+<Position>9</Position>
+<ClassGridPos>9</ClassGridPos>
+<ClassPosition>9</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="6" et="180.6225" s1="46.8090" s2="97.4635" s3="113.7505" topspeed="283.78" fuel="0.380" fuelUsed="0.120" ve="0.525" veUsed="0.106" twfl="0.988" twfr="0.988" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">258.0230</Lap>
+<Lap num="2" p="6" et="438.6599" s1="39.7505" s2="97.5274" s3="113.3757" topspeed="284.23" fuel="0.314" fuelUsed="0.067" ve="0.435" veUsed="0.090" twfl="0.980" twfr="0.980" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">250.6537</Lap>
+<Lap num="3" p="6" et="689.3000" s1="39.1828" s2="96.5805" s3="114.8125" topspeed="284.68" fuel="0.251" fuelUsed="0.063" ve="0.345" veUsed="0.090" twfl="0.969" twfr="0.969" twrl="0.980" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">250.5758</Lap>
+<Lap num="4" p="6" et="939.8799" s1="39.1846" s2="96.5697" s3="119.4844" topspeed="284.68" fuel="0.188" fuelUsed="0.063" ve="0.255" veUsed="0.090" twfl="0.957" twfr="0.957" twrl="0.973" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">255.2387</Lap>
+<Lap num="5" p="9" et="1195.1201" s1="40.6578" s2="98.9279" s3="116.3811" topspeed="274.32" fuel="0.125" fuelUsed="0.063" ve="0.165" veUsed="0.090" twfl="0.945" twfr="0.945" twrl="0.969" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">255.9668</Lap>
+<BestLapTime>250.5758</BestLapTime>
+<FinishTime>1270.4776</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>O Cook</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>17</CarNumber>
+<TeamName>Inception Racing 2024 #70</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>8</GridPos>
+<Position>10</Position>
+<ClassGridPos>8</ClassGridPos>
+<ClassPosition>10</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="7" et="180.6225" s1="51.9969" s2="99.9439" s3="116.4335" topspeed="269.36" fuel="0.400" fuelUsed="0.100" ve="0.553" veUsed="0.106" twfl="0.980" twfr="0.988" twrl="0.969" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">268.3744</Lap>
+<Lap num="2" p="8" et="449.0000" s1="39.4796" s2="98.3921" s3="113.3065" topspeed="271.16" fuel="0.341" fuelUsed="0.059" ve="0.463" veUsed="0.090" twfl="0.973" twfr="0.980" twrl="0.965" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">251.1783</Lap>
+<Lap num="3" p="8" et="700.1799" s1="39.1544" s2="98.0194" s3="113.5081" topspeed="272.97" fuel="0.282" fuelUsed="0.059" ve="0.373" veUsed="0.090" twfl="0.961" twfr="0.969" twrl="0.957" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">250.6819</Lap>
+<Lap num="4" p="10" et="950.8601" s1="38.9142" s2="98.5770" s3="113.9681" topspeed="273.42" fuel="0.224" fuelUsed="0.059" ve="0.286" veUsed="0.086" twfl="0.949" twfr="0.957" twrl="0.949" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">251.4593</Lap>
+<Lap num="5" p="10" et="1202.3201" s1="39.1046" s2="97.5538" s3="115.2562" topspeed="270.71" fuel="0.161" fuelUsed="0.063" ve="0.196" veUsed="0.090" twfl="0.937" twfr="0.945" twrl="0.945" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">251.9147</Lap>
+<BestLapTime>250.6819</BestLapTime>
+<FinishTime>1273.6175</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Zac Donohue</Name>
+<Connected>1</Connected>
+<VehFile>95_25_UNIT382AB771.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #95:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>8</CarNumber>
+<TeamName>United Autosports 2025 #95</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>15</GridPos>
+<Position>13</Position>
+<ClassGridPos>15</ClassGridPos>
+<ClassPosition>13</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="9" et="180.6225" s1="48.3640" s2="99.8119" s3="121.8663" topspeed="285.58" fuel="0.471" fuelUsed="0.029" ve="0.651" veUsed="0.098" twfl="0.980" twfr="0.980" twrl="0.984" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">270.0421</Lap>
+<Lap num="2" p="14" et="450.6799" s1="63.7561" s2="97.8257" s3="116.7820" topspeed="278.37" fuel="0.408" fuelUsed="0.063" ve="0.557" veUsed="0.094" twfl="0.949" twfr="0.961" twrl="0.957" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">278.3639</Lap>
+<Lap num="3" p="13" et="729.0400" s1="39.3879" s2="101.9506" s3="119.9178" topspeed="278.82" fuel="0.345" fuelUsed="0.063" ve="0.459" veUsed="0.098" twfl="0.918" twfr="0.937" twrl="0.945" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">261.2563</Lap>
+<Lap num="4" p="13" et="990.3000" s1="40.2617" s2="100.5345" s3="119.6372" topspeed="269.81" fuel="0.278" fuelUsed="0.067" ve="0.365" veUsed="0.094" twfl="0.875" twfr="0.914" twrl="0.937" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">260.4334</Lap>
+<BestLapTime>260.4334</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=2,AutoShift=3,Clutch,AutoLift,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Mohamed AlKhalifa</Name>
+<Connected>1</Connected>
+<VehFile>92_25_MANT6E267DC3.VEH</VehFile>
+<UpgradeCode>84900400 00000000 00000000 00000000</UpgradeCode>
+<VehName>Manthey 1st Phorm 2025 #92:WEC</VehName>
+<Category>WEC 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>3</CarNumber>
+<TeamName>Manthey 1st Phorm 2025 #92</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>11</GridPos>
+<Position>14</Position>
+<ClassGridPos>11</ClassGridPos>
+<ClassPosition>14</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="15" et="180.6225" s1="47.0992" topspeed="281.98" fuel="0.639" fuelUsed="-0.139" ve="0.890" veUsed="0.110" twfl="0.675" twfr="0.804" twrl="0.945" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="15" et="467.7000" s1="42.4436" s2="103.9242" s3="123.6891" topspeed="268.46" fuel="0.565" fuelUsed="0.075" ve="0.784" veUsed="0.106" twfl="0.549" twfr="0.718" twrl="0.933" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">270.0569</Lap>
+<Lap num="3" p="14" et="737.7400" s1="42.5585" s2="105.2935" s3="151.8065" topspeed="268.46" fuel="0.490" fuelUsed="0.075" ve="0.682" veUsed="0.102" twfl="0.396" twfr="0.616" twrl="0.878" twrr="0.910" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">299.6586</Lap>
+<Lap num="4" p="14" et="1037.3999" s1="42.6133" s2="103.7278" topspeed="260.35" fuel="0.416" fuelUsed="0.075" ve="0.576" veUsed="0.106" twfl="0.267" twfr="0.545" twrl="0.871" twrr="0.906" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>270.0569</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=2,Braking=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>wati plouf</Name>
+<Connected>1</Connected>
+<VehFile>397_24_BMW.VEH</VehFile>
+<UpgradeCode>84900400 00000000 00000000 00000000</UpgradeCode>
+<VehName>BMW GT3 Custom Team #397</VehName>
+<Category>WEC 2024, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>14</CarNumber>
+<TeamName>BANANA l RACING</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>19</GridPos>
+<Position>15</Position>
+<ClassGridPos>19</ClassGridPos>
+<ClassPosition>15</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="10" et="180.6225" s1="48.5516" s2="99.9516" s3="123.0460" topspeed="284.68" fuel="0.286" fuelUsed="0.214" ve="0.404" veUsed="0.106" twfl="0.953" twfr="0.973" twrl="0.906" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">271.5493</Lap>
+<Lap num="2" p="12" et="452.1799" s1="52.3657" s2="100.3135" s3="119.7260" topspeed="267.56" fuel="0.220" fuelUsed="0.067" ve="0.306" veUsed="0.098" twfl="0.922" twfr="0.941" twrl="0.894" twrr="0.937" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">272.4053</Lap>
+<Lap num="3" p="15" et="724.5801" s1="139.6923" s2="95.3552" topspeed="282.43" fuel="0.157" fuelUsed="0.063" ve="0.212" veUsed="0.094" twfl="0.898" twfr="0.914" twrl="0.886" twrr="0.925" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="4" p="15" et="1072.3401" s1="39.4095" s2="99.6929" s3="177.3457" topspeed="280.17" fuel="0.098" fuelUsed="0.059" ve="0.133" veUsed="0.078" twfl="0.843" twfr="0.890" twrl="0.831" twrr="0.902" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">316.4481</Lap>
+<BestLapTime>271.5493</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Frank Felton</Name>
+<Connected>1</Connected>
+<VehFile>60_24_IRONDCDFC07B.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2024 #60:LM</VehName>
+<Category>WEC 2024, GT3, Lamborghini Huracan LMGT3 Evo2</Category>
+<CarType>Lamborghini Huracan LMGT3 Evo2</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>1</CarNumber>
+<TeamName>Iron Lynx 2024 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>12</GridPos>
+<Position>19</Position>
+<ClassGridPos>12</ClassGridPos>
+<ClassPosition>19</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="12" et="180.6225" s1="48.1549" s2="103.2408" s3="124.7561" topspeed="273.87" fuel="0.420" fuelUsed="0.080" ve="0.455" veUsed="0.094" twfl="0.988" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">276.1517</Lap>
+<BestLapTime>276.1517</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Francisco Zimpel</Name>
+<Connected>1</Connected>
+<VehFile>46_24_WRT_C8F1B81C.VEH</VehFile>
+<UpgradeCode>84900400 00000000 00000000 00000000</UpgradeCode>
+<VehName>Team WRT 2024 #46:LM</VehName>
+<Category>WEC 2024, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>6</CarNumber>
+<TeamName>Team WRT 2024 #46</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>10</GridPos>
+<Position>18</Position>
+<ClassGridPos>10</ClassGridPos>
+<ClassPosition>18</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="18" et="180.6225" s1="49.6133" s2="112.6794" s3="148.4388" topspeed="278.82" fuel="0.631" fuelUsed="-0.131" ve="0.890" veUsed="0.110" twfl="0.831" twfr="0.843" twrl="0.796" twrr="0.761" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">310.7315</Lap>
+<BestLapTime>310.7315</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>saca corchos</Name>
+<Connected>1</Connected>
+<VehFile>31_25_WRT_B619D040.VEH</VehFile>
+<UpgradeCode>84900400 00000000 00000000 00000000</UpgradeCode>
+<VehName>The Bend Team WRT 2025 #31:LM</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>9</CarNumber>
+<TeamName>The Bend Team WRT 2025 #31</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>16</GridPos>
+<Position>16</Position>
+<ClassGridPos>16</ClassGridPos>
+<ClassPosition>16</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="16" et="180.6225" s1="48.9144" s2="98.5950" topspeed="283.33" fuel="0.392" fuelUsed="0.108" ve="0.549" veUsed="0.102" twfl="0.925" twfr="0.969" twrl="0.886" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<Lap num="2" p="16" et="476.5000" s1="76.4011" s2="110.6193" s3="156.5186" topspeed="251.80" fuel="0.400" fuelUsed="-0.008" ve="0.565" veUsed="-0.016" twfl="0.737" twfr="0.596" twrl="0.882" twrr="0.933" fcompound="1,Wet" rcompound="0,Medium" FL="0,Medium" FR="1,Wet" RL="0,Medium" RR="0,Medium" pit="1">343.5390</Lap>
+<Lap num="3" p="17" et="820.0400" s1="215.4311" s2="97.3542" s3="115.5569" topspeed="280.62" fuel="0.396" fuelUsed="0.004" ve="0.561" veUsed="0.004" twfl="0.725" twfr="0.976" twrl="0.875" twrr="0.925" fcompound="1,Wet" rcompound="0,Medium" FL="0,Medium" FR="1,Wet" RL="0,Medium" RR="0,Medium">428.3422</Lap>
+<BestLapTime>343.5390</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>2</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Steering=1,Clutch,Opposite,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Intra Vinyl</Name>
+<Connected>1</Connected>
+<VehFile>397_25_911GT3R.VEH</VehFile>
+<UpgradeCode>84900400 00000000 00000000 00000000</UpgradeCode>
+<VehName>911GT3R Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>20</CarNumber>
+<TeamName>My Lovely Mr.Singing Club ----P1----</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>21</GridPos>
+<Position>20</Position>
+<ClassGridPos>21</ClassGridPos>
+<ClassPosition>20</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+</Driver>
+<Driver>
+<Name>marquee b</Name>
+<Connected>1</Connected>
+<VehFile>61_25_IRON5F647A80.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #61:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>10</CarNumber>
+<TeamName>Iron Lynx 2025 #61</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>17</GridPos>
+<Position>21</Position>
+<ClassGridPos>17</ClassGridPos>
+<ClassPosition>21</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+</Driver>
+</Race>
+</RaceResults>
+</rFactorXML>

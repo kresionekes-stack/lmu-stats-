@@ -1,0 +1,1386 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Multiplayer</Setting>
+<ServerName></ServerName>
+<ClientFuelVisible>3</ClientFuelVisible>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1766697626</DateTime>
+<TimeString>2025/12/25 22:20:26</TimeString>
+<TrackVenue>Sebring International Raceway</TrackVenue>
+<TrackCourse>Sebring International Raceway</TrackCourse>
+<TrackEvent>1000 Miles of Sebring</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\Sebring_2023\1.21\layoutSebring.mas</TrackData>
+<TrackLength>5820.3</TrackLength>
+<GameVersion>1.2000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>20</RaceTime>
+<MechFailRate>0</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>Ford_Mustang_LMGT3,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>63</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Race>
+<DateTime>1766698220</DateTime>
+<TimeString>2025/12/25 22:30:20</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>20</Minutes>
+<Stream>
+<ChatMessage et="12.9">J Pedraza: gl guys</ChatMessage>
+<ChatMessage et="20.7">M Pudu: gl</ChatMessage>
+<Incident et="76.2">Kacper Sidor(19) reported contact (21.86) with Cone</Incident>
+<Incident et="77.4">Kacper Sidor(19) reported contact (364.78) with another vehicle Andrew Hazard(14)</Incident>
+<Incident et="77.4">Andrew Hazard(14) reported contact (352.88) with another vehicle Kacper Sidor(19)</Incident>
+<Incident et="78.9">Kacper Sidor(19) reported contact (6.13) with another vehicle Andrew Hazard(14)</Incident>
+<Incident et="79.2">Kacper Sidor(19) reported contact (26.72) with another vehicle Andrew Hazard(14)</Incident>
+<Incident et="79.2">Kacper Sidor(19) reported contact (26.72) with another vehicle Andrew Hazard(14)</Incident>
+<Incident et="80.3">Andrew Hazard(14) reported contact (4.02) with another vehicle Kacper Sidor(19)</Incident>
+<Incident et="80.3">Andrew Hazard(14) reported contact (7.58) with another vehicle Kacper Sidor(19)</Incident>
+<Incident et="80.4">Andrew Hazard(14) reported contact (34.44) with another vehicle Kacper Sidor(19)</Incident>
+<Penalty Driver="John Pedraza" ID="4" Penalty="Time" Time="10" Laps="0" Reason="Erratic driving" et="99.2">John Pedraza received Time penalty, 10s, 0laps for Erratic driving. Result: penalties=1, 1st=Time,10s</Penalty>
+<Penalty Driver="Suwahas Kariyakarawanage" ID="18" Penalty="Drive Thru" Time="0" Laps="0" Reason="Speeding" et="99.2">Suwahas Kariyakarawanage received Drive Thru penalty, 0s, 0laps for Speeding. Result: penalties=1, 1st=Drive Thru,0s</Penalty>
+<Incident et="107.8">Marvin Lomoth(7) reported contact (335.28) with Immovable</Incident>
+<Incident et="107.8">Vladimir Shupletsov(8) reported contact (87.96) with Immovable</Incident>
+<TrackLimits Driver="Vladimir Shupletsov" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="109.7">No Further Action</TrackLimits>
+<Incident et="110.7">Matt K(3) reported contact (86.74) with another vehicle Samuel Silva#7451(17)</Incident>
+<Incident et="110.7">Matt K(3) reported contact (117.19) with another vehicle Samuel Silva#7451(17)</Incident>
+<Incident et="110.7">Samuel Silva#7451(17) reported contact (84.07) with another vehicle Matt K(3)</Incident>
+<Incident et="110.7">Samuel Silva#7451(17) reported contact (179.96) with another vehicle Matt K(3)</Incident>
+<TrackLimits Driver="Marvin Lomoth" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="111.4">No Further Action</TrackLimits>
+<Incident et="113.7">Jake Ashton(5) reported contact (598.00) with another vehicle Toth Gergo(11)</Incident>
+<Incident et="113.7">Toth Gergo(11) reported contact (638.01) with another vehicle Jake Ashton(5)</Incident>
+<Incident et="115.9">Kacper Sidor(19) reported contact (95.44) with another vehicle Andrew Hazard(14)</Incident>
+<Incident et="115.9">Andrew Hazard(14) reported contact (97.77) with another vehicle Kacper Sidor(19)</Incident>
+<TrackLimits Driver="Matt K" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="117.8">No Further Action</TrackLimits>
+<Incident et="120.5">Adrian Bedia(13) reported contact (263.13) with another vehicle Eduardo Roca(2)</Incident>
+<Incident et="120.5">Eduardo Roca(2) reported contact (423.14) with another vehicle Adrian Bedia(13)</Incident>
+<Incident et="122.2">Toth Gergo(11) reported contact (1588.74) with another vehicle Valtteri Bottas#8625(6)</Incident>
+<Incident et="122.2">Valtteri Bottas#8625(6) reported contact (1436.50) with another vehicle Toth Gergo(11)</Incident>
+<Incident et="124.0">Adrian Bedia(13) reported contact (138.90) with another vehicle Eduardo Roca(2)</Incident>
+<Incident et="124.0">Eduardo Roca(2) reported contact (34.04) with another vehicle Adrian Bedia(13)</Incident>
+<Incident et="124.0">Eduardo Roca(2) reported contact (239.29) with another vehicle Adrian Bedia(13)</Incident>
+<Incident et="126.5">Vladimir Shupletsov(8) reported contact (780.75) with another vehicle Suwahas Kariyakarawanage(18)</Incident>
+<Incident et="126.5">Suwahas Kariyakarawanage(18) reported contact (611.53) with another vehicle Vladimir Shupletsov(8)</Incident>
+<Incident et="127.3">Jake Ashton(5) reported contact (1332.87) with another vehicle Toth Gergo(11)</Incident>
+<Incident et="127.3">Toth Gergo(11) reported contact (687.99) with another vehicle Jake Ashton(5)</Incident>
+<Incident et="127.9">Vladimir Shupletsov(8) reported contact (168.58) with another vehicle Suwahas Kariyakarawanage(18)</Incident>
+<TrackLimits Driver="Valtteri Bottas#8625" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="129.3">No Further Action</TrackLimits>
+<Incident et="148.8">Francis Savere(10) reported contact (1669.37) with another vehicle Vladimir Shupletsov(8)</Incident>
+<Incident et="148.8">Vladimir Shupletsov(8) reported contact (1625.82) with another vehicle Francis Savere(10)</Incident>
+<Sector et="148.9">Vladimir Shupletsov(8) reports new suspension damage</Sector>
+<Incident et="149.1">Vladimir Shupletsov(8) reported contact (129.23) with another vehicle John Pedraza(4)</Incident>
+<Incident et="149.1">Vladimir Shupletsov(8) reported contact (276.99) with another vehicle John Pedraza(4)</Incident>
+<Incident et="149.1">John Pedraza(4) reported contact (231.52) with another vehicle Vladimir Shupletsov(8)</Incident>
+<Incident et="149.4">John Pedraza(4) reported contact (243.91) with another vehicle Vladimir Shupletsov(8)</Incident>
+<Incident et="149.5">Vladimir Shupletsov(8) reported contact (260.66) with another vehicle John Pedraza(4)</Incident>
+<TrackLimits Driver="Toth Gergo" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="149.7">No Further Action</TrackLimits>
+<Incident et="149.7">John Pedraza(4) reported contact (448.26) with another vehicle Suwahas Kariyakarawanage(18)</Incident>
+<Incident et="149.8">Suwahas Kariyakarawanage(18) reported contact (354.31) with another vehicle John Pedraza(4)</Incident>
+<TrackLimits Driver="Adrian Bedia" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="150.0">No Further Action</TrackLimits>
+<Sector Driver="Gabin ITIER" ID="9" Sector="1" Class="GT3" et="150.1">Gabin ITIER(9) set new best for sector 1</Sector>
+<Score et="150.1">Gabin ITIER(9) lap=0 point=1 t=50.823 et=150.020</Score>
+<Incident et="150.8">John Pedraza(4) reported contact (527.68) with another vehicle Vladimir Shupletsov(8)</Incident>
+<Score et="150.8">Maggus Pudu(1) lap=0 point=1 t=51.536 et=150.720</Score>
+<Incident et="150.8">Vladimir Shupletsov(8) reported contact (665.35) with another vehicle John Pedraza(4)</Incident>
+<Incident et="151.1">Francis Savere(10) reported contact (1092.69) with another vehicle Vladimir Shupletsov(8)</Incident>
+<Incident et="151.1">Vladimir Shupletsov(8) reported contact (1044.72) with another vehicle Francis Savere(10)</Incident>
+<Incident et="151.5">Vladimir Shupletsov(8) reported contact (817.30) with another vehicle Valtteri Bottas#8625(6)</Incident>
+<Incident et="151.5">Valtteri Bottas#8625(6) reported contact (823.82) with another vehicle Vladimir Shupletsov(8)</Incident>
+<Score et="152.0">Samuel Silva#7451(17) lap=0 point=1 t=52.591 et=151.780</Score>
+<Score et="152.3">Eryk Kanarski(20) lap=0 point=1 t=53.025 et=152.220</Score>
+<TrackLimits Driver="Rogerio Ignacio" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="152.6">No Further Action</TrackLimits>
+<Score et="153.1">Eduardo Roca(2) lap=0 point=1 t=53.833 et=153.020</Score>
+<TrackLimits Driver="Matt K" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="153.2">No Further Action</TrackLimits>
+<Score et="153.6">Adrian Bedia(13) lap=0 point=1 t=54.392 et=153.580</Score>
+<Score et="154.6">Matt K(3) lap=0 point=1 t=55.252 et=154.440</Score>
+<Score et="154.8">Rogerio Ignacio(15) lap=0 point=1 t=55.425 et=154.620</Score>
+<Incident et="155.8">Francis Savere(10) reported contact (330.87) with another vehicle Suwahas Kariyakarawanage(18)</Incident>
+<TrackLimits Driver="Francis Savere" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="155.8">No Further Action</TrackLimits>
+<Incident et="155.8">Suwahas Kariyakarawanage(18) reported contact (439.68) with another vehicle Francis Savere(10)</Incident>
+<Score et="156.1">Vladimir Shupletsov(8) lap=0 point=1 t=56.847 et=156.040</Score>
+<Score et="156.4">Valtteri Bottas#8625(6) lap=0 point=1 t=57.161 et=156.360</Score>
+<Incident et="156.5">Valtteri Bottas#8625(6) reported contact (427.51) with another vehicle John Pedraza(4)</Incident>
+<Incident et="156.6">John Pedraza(4) reported contact (272.97) with another vehicle Valtteri Bottas#8625(6)</Incident>
+<Score et="156.6">John Pedraza(4) lap=0 point=1 t=-1.000 et=156.440</Score>
+<Score et="156.8">Suwahas Kariyakarawanage(18) lap=0 point=1 t=-1.000 et=156.720</Score>
+<Score et="156.8">Jake Ashton(5) lap=0 point=1 t=57.568 et=156.760</Score>
+<Score et="157.0">Francis Savere(10) lap=0 point=1 t=57.816 et=157.000</Score>
+<Score et="157.6">Marvin Lomoth(7) lap=0 point=1 t=58.341 et=157.540</Score>
+<Score et="158.2">Ignacio Valenzuela(12) lap=0 point=1 t=58.824 et=158.020</Score>
+<Score et="158.7">Lukas Moschitz(16) lap=0 point=1 t=59.495 et=158.680</Score>
+<TrackLimits Driver="Toth Gergo" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="168.5">No Further Action</TrackLimits>
+<Score et="169.7">Toth Gergo(11) lap=0 point=1 t=70.431 et=169.620</Score>
+<Incident et="174.0">John Pedraza(4) reported contact (128.07) with another vehicle Francis Savere(10)</Incident>
+<Incident et="174.0">Francis Savere(10) reported contact (23.61) with another vehicle John Pedraza(4)</Incident>
+<Incident et="174.2">Francis Savere(10) reported contact (63.52) with another vehicle John Pedraza(4)</Incident>
+<TrackLimits Driver="Francis Savere" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="179.2">No Further Action</TrackLimits>
+<Sector Driver="Gabin ITIER" ID="9" Sector="2" Class="GT3" et="183.0">Gabin ITIER(9) set new best for sector 2</Sector>
+<Score et="183.0">Gabin ITIER(9) lap=0 point=2 t=83.782 et=182.980</Score>
+<Incident et="183.8">Francis Savere(10) reported contact (1000.95) with Immovable</Incident>
+<Score et="183.8">Maggus Pudu(1) lap=0 point=2 t=84.511 et=183.700</Score>
+<Incident et="184.2">Andrew Hazard(14) reported contact (910.76) with another vehicle Simon Vozarik(0)</Incident>
+<Incident et="184.2">Simon Vozarik(0) reported contact (913.18) with another vehicle Andrew Hazard(14)</Incident>
+<Incident et="185.0">Francis Savere(10) reported contact (176.68) with Immovable</Incident>
+<Score et="185.2">Samuel Silva#7451(17) lap=0 point=2 t=85.740 et=184.940</Score>
+<Score et="185.2">Eryk Kanarski(20) lap=0 point=2 t=86.004 et=185.200</Score>
+<Score et="186.4">Eduardo Roca(2) lap=0 point=2 t=87.136 et=186.320</Score>
+<TrackLimits Driver="Francis Savere" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="186.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Simon Vozarik" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="186.8">No Further Action</TrackLimits>
+<Score et="187.2">Adrian Bedia(13) lap=0 point=2 t=87.889 et=187.080</Score>
+<Score et="187.8">Matt K(3) lap=0 point=2 t=88.532 et=187.720</Score>
+<Score et="188.0">Simon Vozarik(0) lap=0 point=1 t=88.676 et=187.860</Score>
+<Score et="188.5">Rogerio Ignacio(15) lap=0 point=2 t=89.107 et=188.300</Score>
+<Score et="189.6">Kacper Sidor(19) lap=0 point=1 t=90.389 et=189.571</Score>
+<Score et="190.0">Vladimir Shupletsov(8) lap=0 point=2 t=90.687 et=189.880</Score>
+<Score et="190.0">Valtteri Bottas#8625(6) lap=0 point=2 t=90.770 et=189.960</Score>
+<TrackLimits Driver="Andrew Hazard" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="190.1">No Further Action</TrackLimits>
+<Score et="190.4">Suwahas Kariyakarawanage(18) lap=0 point=2 t=-1.000 et=190.360</Score>
+<Score et="191.2">Jake Ashton(5) lap=0 point=2 t=91.863 et=191.060</Score>
+<Score et="191.7">John Pedraza(4) lap=0 point=2 t=-1.000 et=191.680</Score>
+<Score et="192.8">Marvin Lomoth(7) lap=0 point=2 t=93.608 et=192.800</Score>
+<Score et="193.2">Ignacio Valenzuela(12) lap=0 point=2 t=93.793 et=192.980</Score>
+<Score et="194.0">Lukas Moschitz(16) lap=0 point=2 t=94.757 et=193.940</Score>
+<Score et="195.3">Andrew Hazard(14) lap=0 point=1 t=96.093 et=195.280</Score>
+<TrackLimits Driver="Gabin ITIER" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="196.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Eduardo Roca" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="200.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Marvin Lomoth" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="200.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Adrian Bedia" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="201.1">No Further Action</TrackLimits>
+<Score et="201.3">Francis Savere(10) lap=0 point=2 t=102.083 et=201.280</Score>
+<Score et="203.4">Toth Gergo(11) lap=0 point=2 t=104.092 et=203.280</Score>
+<TrackLimits Driver="Suwahas Kariyakarawanage" ID="18" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="204.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Eduardo Roca" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="205.3">No Further Action</TrackLimits>
+<Incident et="205.8">Valtteri Bottas#8625(6) reported contact (246.64) with another vehicle Vladimir Shupletsov(8)</Incident>
+<Incident et="205.8">Vladimir Shupletsov(8) reported contact (280.70) with another vehicle Valtteri Bottas#8625(6)</Incident>
+<TrackLimits Driver="Lukas Moschitz" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="209.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Toth Gergo" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="209.6">No Further Action</TrackLimits>
+<Incident et="212.3">Suwahas Kariyakarawanage(18) reported contact (346.19) with another vehicle Valtteri Bottas#8625(6)</Incident>
+<Incident et="212.3">Valtteri Bottas#8625(6) reported contact (294.23) with another vehicle Suwahas Kariyakarawanage(18)</Incident>
+<TrackLimits Driver="Lukas Moschitz" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="214.3">No Further Action</TrackLimits>
+<Score et="221.3">Simon Vozarik(0) lap=0 point=2 t=121.998 et=221.200</Score>
+<Score et="222.9">Kacper Sidor(19) lap=0 point=2 t=123.683 et=222.866</Score>
+<Incident et="226.1">John Pedraza(4) reported contact (462.48) with Immovable</Incident>
+<Sector Driver="Gabin ITIER" ID="9" Sector="3" Class="GT3" et="227.5">Gabin ITIER(9) set new best for sector 3</Sector>
+<Score et="227.6">Gabin ITIER(9) lap=1 point=0 t=128.294 et=227.480</Score>
+<Sector Driver="Maggus Pudu" ID="1" Sector="3" Class="GT3" et="228.0">Maggus Pudu(1) set new best for sector 3</Sector>
+<Score et="228.0">Maggus Pudu(1) lap=1 point=0 t=128.799 et=228.000</Score>
+<TrackLimits Driver="John Pedraza" ID="4" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="228.2">No Further Action</TrackLimits>
+<Score et="229.3">Andrew Hazard(14) lap=0 point=2 t=130.024 et=229.220</Score>
+<Score et="229.8">Samuel Silva#7451(17) lap=1 point=0 t=130.439 et=229.640</Score>
+<Score et="230.0">Eryk Kanarski(20) lap=1 point=0 t=130.685 et=229.880</Score>
+<Score et="231.3">Eduardo Roca(2) lap=1 point=0 t=132.005 et=231.200</Score>
+<Score et="232.0">Adrian Bedia(13) lap=1 point=0 t=132.714 et=231.900</Score>
+<Score et="232.3">Matt K(3) lap=1 point=0 t=133.012 et=232.200</Score>
+<TrackLimits Driver="Rogerio Ignacio" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="233.6">No Further Action</TrackLimits>
+<Score et="235.8">Valtteri Bottas#8625(6) lap=1 point=0 t=136.559 et=235.760</Score>
+<Incident et="236.0">Eryk Kanarski(20) reported contact (1864.65) with another vehicle Samuel Silva#7451(17)</Incident>
+<Incident et="236.1">Samuel Silva#7451(17) reported contact (1958.19) with another vehicle Eryk Kanarski(20)</Incident>
+<Score et="236.4">Vladimir Shupletsov(8) lap=1 point=0 t=137.135 et=236.320</Score>
+<Score et="236.8">Jake Ashton(5) lap=1 point=0 t=137.534 et=236.720</Score>
+<Score et="237.2">John Pedraza(4) lap=1 point=0 t=-1.000 et=237.060</Score>
+<Score et="237.2">Suwahas Kariyakarawanage(18) lap=1 point=0 t=-1.000 et=237.120</Score>
+<Score et="238.9">Marvin Lomoth(7) lap=1 point=0 t=139.634 et=238.820</Score>
+<Score et="239.1">Ignacio Valenzuela(12) lap=1 point=0 t=139.715 et=238.900</Score>
+<Incident et="239.7">Marvin Lomoth(7) reported contact (134.71) with another vehicle Ignacio Valenzuela(12)</Incident>
+<Incident et="239.7">Ignacio Valenzuela(12) reported contact (181.57) with another vehicle Marvin Lomoth(7)</Incident>
+<Score et="241.7">Rogerio Ignacio(15) lap=1 point=0 t=142.299 et=241.500</Score>
+<Score et="246.3">Francis Savere(10) lap=1 point=0 t=147.026 et=246.220</Score>
+<Score et="247.4">Lukas Moschitz(16) lap=1 point=0 t=148.127 et=247.320</Score>
+<Score et="248.2">Toth Gergo(11) lap=1 point=0 t=148.926 et=248.120</Score>
+<TrackLimits Driver="Marvin Lomoth" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="253.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Marvin Lomoth" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="262.0">No Further Action</TrackLimits>
+<TrackLimits Driver="John Pedraza" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="266.2">No Further Action</TrackLimits>
+<Score et="267.0">Simon Vozarik(0) lap=1 point=0 t=167.772 et=266.960</Score>
+<Score et="267.4">Kacper Sidor(19) lap=1 point=0 t=168.244 et=267.426</Score>
+<Sector Driver="Gabin ITIER" ID="9" Sector="1" Class="GT3" et="273.9">Gabin ITIER(9) set new best for sector 1</Sector>
+<Score et="273.9">Gabin ITIER(9) lap=1 point=1 t=46.389 et=273.880</Score>
+<Score et="274.6">Maggus Pudu(1) lap=1 point=1 t=46.548 et=274.540</Score>
+<Score et="274.9">Andrew Hazard(14) lap=1 point=0 t=175.587 et=274.780</Score>
+<TrackLimits Driver="Adrian Bedia" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="275.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Lukas Moschitz" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="277.1">No Further Action</TrackLimits>
+<Score et="277.3">Samuel Silva#7451(17) lap=1 point=1 t=47.378 et=277.000</Score>
+<Score et="277.4">Eryk Kanarski(20) lap=1 point=1 t=47.438 et=277.320</Score>
+<TrackLimits Driver="Eduardo Roca" ID="2" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="277.5">No Further Action</TrackLimits>
+<Score et="278.6">Eduardo Roca(2) lap=1 point=1 t=47.356 et=278.560</Score>
+<Score et="279.0">Adrian Bedia(13) lap=1 point=1 t=47.099 et=279.000</Score>
+<Score et="279.6">Matt K(3) lap=1 point=1 t=47.216 et=279.420</Score>
+<TrackLimits Driver="Jake Ashton" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="282.1">No Further Action</TrackLimits>
+<Score et="282.8">Valtteri Bottas#8625(6) lap=1 point=1 t=46.889 et=282.640</Score>
+<Score et="283.3">Vladimir Shupletsov(8) lap=1 point=1 t=46.875 et=283.200</Score>
+<TrackLimits Driver="Marvin Lomoth" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="285.0">No Further Action</TrackLimits>
+<Score et="285.0">John Pedraza(4) lap=1 point=1 t=47.921 et=284.980</Score>
+<Score et="285.5">Jake Ashton(5) lap=1 point=1 t=48.764 et=285.480</Score>
+<Score et="286.0">Suwahas Kariyakarawanage(18) lap=1 point=1 t=48.778 et=285.900</Score>
+<TrackLimits Driver="Rogerio Ignacio" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="286.6">No Further Action</TrackLimits>
+<Score et="286.8">Ignacio Valenzuela(12) lap=1 point=1 t=47.735 et=286.640</Score>
+<Score et="288.4">Marvin Lomoth(7) lap=1 point=1 t=49.481 et=288.300</Score>
+<Score et="289.9">Rogerio Ignacio(15) lap=1 point=1 t=48.249 et=289.740</Score>
+<Incident et="290.8">Kacper Sidor(19) reported contact (1018.19) with another vehicle Simon Vozarik(0)</Incident>
+<Incident et="290.9">Simon Vozarik(0) reported contact (923.61) with another vehicle Kacper Sidor(19)</Incident>
+<Score et="293.0">Francis Savere(10) lap=1 point=1 t=46.721 et=292.940</Score>
+<TrackLimits Driver="Toth Gergo" ID="11" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="293.8">No Further Action</TrackLimits>
+<Score et="295.6">Toth Gergo(11) lap=1 point=1 t=47.396 et=295.520</Score>
+<TrackLimits Driver="Simon Vozarik" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="297.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Simon Vozarik" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="302.6">No Further Action</TrackLimits>
+<Incident et="302.7">Eduardo Roca(2) reported contact (133.77) with another vehicle Adrian Bedia(13)</Incident>
+<Incident et="302.7">Adrian Bedia(13) reported contact (258.28) with another vehicle Eduardo Roca(2)</Incident>
+<Incident et="302.7">Eduardo Roca(2) reported contact (325.31) with another vehicle Adrian Bedia(13)</Incident>
+<ChatMessage et="306.4">K Sidor: sorry</ChatMessage>
+<Incident et="306.4">Eduardo Roca(2) reported contact (1130.23) with another vehicle Matt K(3)</Incident>
+<Incident et="306.4">Matt K(3) reported contact (659.33) with another vehicle Eduardo Roca(2)</Incident>
+<Sector Driver="Gabin ITIER" ID="9" Sector="2" Class="GT3" et="306.6">Gabin ITIER(9) set new best for sector 2</Sector>
+<Score et="306.6">Gabin ITIER(9) lap=1 point=2 t=79.094 et=306.580</Score>
+<Score et="307.0">Lukas Moschitz(16) lap=1 point=1 t=59.585 et=306.900</Score>
+<Score et="307.8">Maggus Pudu(1) lap=1 point=2 t=79.693 et=307.680</Score>
+<Score et="310.2">Samuel Silva#7451(17) lap=1 point=2 t=80.400 et=310.040</Score>
+<Score et="310.5">Eryk Kanarski(20) lap=1 point=2 t=80.557 et=310.440</Score>
+<Score et="314.0">Matt K(3) lap=1 point=2 t=81.653 et=313.860</Score>
+<Score et="314.5">Eduardo Roca(2) lap=1 point=2 t=83.199 et=314.400</Score>
+<Score et="315.0">Adrian Bedia(13) lap=1 point=2 t=83.011 et=314.920</Score>
+<Score et="316.5">Valtteri Bottas#8625(6) lap=1 point=2 t=80.659 et=316.420</Score>
+<Score et="316.6">Vladimir Shupletsov(8) lap=1 point=2 t=80.258 et=316.580</Score>
+<Score et="316.9">Kacper Sidor(19) lap=1 point=1 t=49.489 et=316.916</Score>
+<Score et="318.6">John Pedraza(4) lap=1 point=2 t=81.506 et=318.560</Score>
+<Score et="319.2">Jake Ashton(5) lap=1 point=2 t=82.465 et=319.200</Score>
+<Score et="319.8">Suwahas Kariyakarawanage(18) lap=1 point=2 t=82.384 et=319.520</Score>
+<Score et="320.2">Ignacio Valenzuela(12) lap=1 point=2 t=81.012 et=319.920</Score>
+<Score et="322.4">Andrew Hazard(14) lap=1 point=1 t=47.513 et=322.300</Score>
+<Score et="322.7">Marvin Lomoth(7) lap=1 point=2 t=83.841 et=322.660</Score>
+<Score et="323.2">Rogerio Ignacio(15) lap=1 point=2 t=81.585 et=323.080</Score>
+<Sector Driver="Francis Savere" ID="10" Sector="2" Class="GT3" et="325.6">Francis Savere(10) set new best for sector 2</Sector>
+<Score et="325.6">Francis Savere(10) lap=1 point=2 t=79.389 et=325.600</Score>
+<Score et="326.2">Simon Vozarik(0) lap=1 point=1 t=59.200 et=326.160</Score>
+<Score et="329.2">Toth Gergo(11) lap=1 point=2 t=80.960 et=329.080</Score>
+<TrackLimits Driver="Ignacio Valenzuela" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="332.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Suwahas Kariyakarawanage" ID="18" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="333.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Rogerio Ignacio" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="337.0">No Further Action</TrackLimits>
+<Incident et="339.2">Andrew Hazard(14) reported contact (2020.93) with Immovable</Incident>
+<Score et="340.4">Lukas Moschitz(16) lap=1 point=2 t=92.968 et=340.280</Score>
+<Incident et="340.7">Andrew Hazard(14) reported contact (145.21) with Immovable</Incident>
+<Incident et="343.1">Andrew Hazard(14) reported contact (14.29) with Immovable</Incident>
+<Incident et="343.3">Andrew Hazard(14) reported contact (63.44) with Immovable</Incident>
+<TrackLimits Driver="Andrew Hazard" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="348.9">No Further Action</TrackLimits>
+<Score et="350.3">Kacper Sidor(19) lap=1 point=2 t=82.835 et=350.261</Score>
+<Score et="351.2">Gabin ITIER(9) lap=2 point=0 t=123.537 et=351.020</Score>
+<Score et="352.0">Maggus Pudu(1) lap=2 point=0 t=123.999 et=352.000</Score>
+<Score et="355.3">Eryk Kanarski(20) lap=2 point=0 t=125.334 et=355.220</Score>
+<Score et="355.4">Samuel Silva#7451(17) lap=2 point=0 t=125.460 et=355.100</Score>
+<Score et="358.5">Matt K(3) lap=2 point=0 t=126.186 et=358.380</Score>
+<Score et="359.4">Eduardo Roca(2) lap=2 point=0 t=128.136 et=359.340</Score>
+<Sector et="359.6">Rogerio Ignacio(15) reports new suspension damage</Sector>
+<Incident et="359.6">Rogerio Ignacio(15) reported contact (3378.73) with Immovable</Incident>
+<Score et="359.6">Simon Vozarik(0) lap=1 point=2 t=92.625 et=359.580</Score>
+<Sector et="359.7">Rogerio Ignacio(15) reports new suspension damage</Sector>
+<Score et="360.2">Adrian Bedia(13) lap=2 point=0 t=128.109 et=360.020</Score>
+<Sector et="360.8">Rogerio Ignacio(15) reports new suspension damage</Sector>
+<Incident et="360.9">Rogerio Ignacio(15) reported contact (3940.82) with Immovable</Incident>
+<Score et="361.1">Valtteri Bottas#8625(6) lap=2 point=0 t=125.320 et=361.080</Score>
+<TrackLimits Driver="Rogerio Ignacio" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="361.4">No Further Action</TrackLimits>
+<Score et="361.9">Vladimir Shupletsov(8) lap=2 point=0 t=125.467 et=361.800</Score>
+<Score et="363.4">John Pedraza(4) lap=2 point=0 t=126.336 et=363.380</Score>
+<Score et="363.8">Jake Ashton(5) lap=2 point=0 t=127.044 et=363.780</Score>
+<Score et="364.0">Suwahas Kariyakarawanage(18) lap=2 point=0 t=126.790 et=363.920</Score>
+<TrackLimits Driver="Kacper Sidor" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="365.1">No Further Action</TrackLimits>
+<Score et="365.3">Ignacio Valenzuela(12) lap=2 point=0 t=126.188 et=365.100</Score>
+<Score et="368.2">Marvin Lomoth(7) lap=2 point=0 t=129.345 et=368.180</Score>
+<Score et="369.1">Andrew Hazard(14) lap=1 point=2 t=94.231 et=369.020</Score>
+<Incident et="369.3">Rogerio Ignacio(15) reported contact (108.93) with Cone</Incident>
+<Incident et="369.4">Rogerio Ignacio(15) reported contact (458.64) with Cone</Incident>
+<Incident et="370.2">Rogerio Ignacio(15) reported contact (4494.85) with Immovable</Incident>
+<Incident et="370.5">Rogerio Ignacio(15) reported contact (39.15) with Cone</Incident>
+<Incident et="370.6">Rogerio Ignacio(15) reported contact (95.90) with Cone</Incident>
+<Score et="370.6">Francis Savere(10) lap=2 point=0 t=124.286 et=370.500</Score>
+<Incident et="370.7">Rogerio Ignacio(15) reported contact (732.58) with Cone</Incident>
+<Incident et="370.7">Rogerio Ignacio(15) reported contact (813.32) with Cone</Incident>
+<Incident et="371.5">Gabin ITIER(9) reported contact (214.75) with Immovable</Incident>
+<TrackLimits Driver="Simon Vozarik" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="371.9">No Further Action</TrackLimits>
+<Incident et="373.9">Rogerio Ignacio(15) reported contact (165.59) with Cone</Incident>
+<Score et="374.1">Toth Gergo(11) lap=2 point=0 t=125.883 et=374.000</Score>
+<Incident et="374.8">Rogerio Ignacio(15) reported contact (144.16) with Cone</Incident>
+<TrackLimits Driver="Gabin ITIER" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="375.0">No Further Action</TrackLimits>
+<Incident et="375.9">Rogerio Ignacio(15) reported contact (170.12) with Cone</Incident>
+<Incident et="377.9">Rogerio Ignacio(15) reported contact (11.24) with Cone</Incident>
+<Incident et="378.9">Rogerio Ignacio(15) reported contact (12.23) with Cone</Incident>
+<Incident et="379.8">Rogerio Ignacio(15) reported contact (13.02) with Cone</Incident>
+<Incident et="380.8">Rogerio Ignacio(15) reported contact (11.07) with Cone</Incident>
+<Incident et="381.4">Rogerio Ignacio(15) reported contact (12.38) with Cone</Incident>
+<Incident et="382.7">Rogerio Ignacio(15) reported contact (11.37) with Cone</Incident>
+<Incident et="384.1">Rogerio Ignacio(15) reported contact (11.25) with Cone</Incident>
+<Score et="385.6">Lukas Moschitz(16) lap=2 point=0 t=138.213 et=385.540</Score>
+<Incident et="385.7">Rogerio Ignacio(15) reported contact (11.54) with Cone</Incident>
+<Incident et="386.2">Rogerio Ignacio(15) reported contact (11.25) with Cone</Incident>
+<Incident et="387.3">John Pedraza(4) reported contact (732.22) with Immovable</Incident>
+<Incident et="387.6">Rogerio Ignacio(15) reported contact (11.55) with Cone</Incident>
+<Incident et="389.1">Rogerio Ignacio(15) reported contact (11.76) with Cone</Incident>
+<Incident et="389.8">Rogerio Ignacio(15) reported contact (17.83) with Cone</Incident>
+<Incident et="390.3">Rogerio Ignacio(15) reported contact (40.97) with Cone</Incident>
+<TrackLimits Driver="Marvin Lomoth" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="390.9">No Further Action</TrackLimits>
+<Incident et="391.4">Rogerio Ignacio(15) reported contact (127.45) with Cone</Incident>
+<Incident et="391.6">John Pedraza(4) reported contact (55.95) with Immovable</Incident>
+<Incident et="392.7">Rogerio Ignacio(15) reported contact (16.73) with Cone</Incident>
+<Incident et="392.9">Rogerio Ignacio(15) reported contact (16.21) with Cone</Incident>
+<TrackLimits Driver="Rogerio Ignacio" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="393.2">No Further Action</TrackLimits>
+<Score et="395.6">Kacper Sidor(19) lap=2 point=0 t=128.193 et=395.619</Score>
+<Incident et="397.4">Simon Vozarik(0) reported contact (2166.94) with Immovable</Incident>
+<TrackLimits Driver="Simon Vozarik" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="398.0">No Further Action</TrackLimits>
+<Score et="398.2">Gabin ITIER(9) lap=2 point=1 t=46.981 et=398.000</Score>
+<Score et="398.8">Maggus Pudu(1) lap=2 point=1 t=46.730 et=398.720</Score>
+<Score et="401.7">Eryk Kanarski(20) lap=2 point=1 t=46.442 et=401.660</Score>
+<Incident et="402.4">Vladimir Shupletsov(8) reported contact (1358.81) with another vehicle Valtteri Bottas#8625(6)</Incident>
+<Incident et="402.4">Valtteri Bottas#8625(6) reported contact (1332.41) with another vehicle Vladimir Shupletsov(8)</Incident>
+<Score et="402.6">Rogerio Ignacio(15) lap=2 point=0 t=160.911 et=402.400</Score>
+<Score et="402.7">Samuel Silva#7451(17) lap=2 point=1 t=47.355 et=402.440</Score>
+<Score et="405.8">Matt K(3) lap=2 point=1 t=47.317 et=405.700</Score>
+<Incident et="405.9">Suwahas Kariyakarawanage(18) reported contact (303.91) with another vehicle Ignacio Valenzuela(12)</Incident>
+<Incident et="406.0">Ignacio Valenzuela(12) reported contact (462.17) with another vehicle Suwahas Kariyakarawanage(18)</Incident>
+<Score et="406.4">Eduardo Roca(2) lap=2 point=1 t=46.982 et=406.320</Score>
+<Score et="407.0">Adrian Bedia(13) lap=2 point=1 t=46.826 et=406.840</Score>
+<Score et="409.3">Valtteri Bottas#8625(6) lap=2 point=1 t=48.146 et=409.220</Score>
+<Score et="409.7">Vladimir Shupletsov(8) lap=2 point=1 t=47.797 et=409.600</Score>
+<Score et="411.2">Jake Ashton(5) lap=2 point=1 t=47.336 et=411.100</Score>
+<TrackLimits Driver="Suwahas Kariyakarawanage" ID="18" Lap="2" WarningPoints="0.5" CurrentPoints="0.5" Resolution="4" et="411.9">Warning</TrackLimits>
+<Score et="412.2">Suwahas Kariyakarawanage(18) lap=2 point=1 t=-1.000 et=412.140</Score>
+<Score et="412.8">Ignacio Valenzuela(12) lap=2 point=1 t=47.612 et=412.700</Score>
+<Score et="413.4">Simon Vozarik(0) lap=2 point=0 t=146.375 et=413.340</Score>
+<Score et="414.8">Andrew Hazard(14) lap=2 point=0 t=139.987 et=414.760</Score>
+<Score et="416.9">Marvin Lomoth(7) lap=2 point=1 t=48.626 et=416.800</Score>
+<Score et="417.0">Francis Savere(10) lap=2 point=1 t=46.414 et=416.920</Score>
+<Score et="421.0">Toth Gergo(11) lap=2 point=1 t=46.960 et=420.960</Score>
+<TrackLimits Driver="Kacper Sidor" ID="19" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="424.5">No Further Action</TrackLimits>
+<Score et="431.0">Gabin ITIER(9) lap=2 point=2 t=79.947 et=430.960</Score>
+<Score et="431.8">Maggus Pudu(1) lap=2 point=2 t=79.739 et=431.720</Score>
+<Score et="433.0">Lukas Moschitz(16) lap=2 point=1 t=47.396 et=432.920</Score>
+<TrackLimits Driver="Rogerio Ignacio" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="433.3">No Further Action</TrackLimits>
+<Score et="434.5">Eryk Kanarski(20) lap=2 point=2 t=79.176 et=434.380</Score>
+<Score et="435.8">Samuel Silva#7451(17) lap=2 point=2 t=80.516 et=435.600</Score>
+<Score et="439.2">Matt K(3) lap=2 point=2 t=80.657 et=439.040</Score>
+<Score et="439.7">Eduardo Roca(2) lap=2 point=2 t=80.265 et=439.600</Score>
+<Score et="440.2">Adrian Bedia(13) lap=2 point=2 t=80.170 et=440.180</Score>
+<Score et="442.3">Valtteri Bottas#8625(6) lap=2 point=2 t=84.882 et=445.960</Score>
+<Score et="443.2">Vladimir Shupletsov(8) lap=2 point=2 t=81.262 et=443.060</Score>
+<Score et="444.4">Jake Ashton(5) lap=2 point=2 t=80.534 et=444.300</Score>
+<Score et="444.8">Kacper Sidor(19) lap=2 point=1 t=49.136 et=444.755</Score>
+<Score et="446.0">Suwahas Kariyakarawanage(18) lap=2 point=2 t=-1.000 et=445.360</Score>
+<Score et="446.3">Ignacio Valenzuela(12) lap=2 point=2 t=80.949 et=446.040</Score>
+<TrackLimits Driver="Maggus Pudu" ID="1" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="449.3">No Further Action</TrackLimits>
+<Score et="449.8">Francis Savere(10) lap=2 point=2 t=79.233 et=449.740</Score>
+<Score et="450.8">Marvin Lomoth(7) lap=2 point=2 t=82.553 et=450.720</Score>
+<TrackLimits Driver="Eduardo Roca" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="453.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Adrian Bedia" ID="13" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="454.8">No Further Action</TrackLimits>
+<Score et="455.8">Toth Gergo(11) lap=2 point=2 t=81.719 et=455.720</Score>
+<Incident et="462.0">Suwahas Kariyakarawanage(18) reported contact (45.62) with Cone</Incident>
+<TrackLimits Driver="Valtteri Bottas#8625" ID="6" Lap="2" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="462.5">Warning</TrackLimits>
+<Score et="463.4">Simon Vozarik(0) lap=2 point=1 t=50.009 et=463.340</Score>
+<Score et="463.8">Andrew Hazard(14) lap=2 point=1 t=48.846 et=463.620</Score>
+<TrackLimits Driver="Toth Gergo" ID="11" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="464.6">No Further Action</TrackLimits>
+<Score et="465.4">Rogerio Ignacio(15) lap=2 point=1 t=62.764 et=465.160</Score>
+<Incident et="466.7">Gabin ITIER(9) reported contact (1958.19) with Immovable</Incident>
+<Score et="467.0">Lukas Moschitz(16) lap=2 point=2 t=81.436 et=466.960</Score>
+<Incident et="468.4">Gabin ITIER(9) reported contact (2487.71) with Immovable</Incident>
+<TrackLimits Driver="Gabin ITIER" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="468.7">No Further Action</TrackLimits>
+<Score et="476.8">Maggus Pudu(1) lap=3 point=0 t=124.748 et=476.740</Score>
+<Score et="478.1">Kacper Sidor(19) lap=2 point=2 t=82.465 et=478.084</Score>
+<Score et="478.9">Eryk Kanarski(20) lap=3 point=0 t=123.642 et=478.860</Score>
+<Score et="480.6">Samuel Silva#7451(17) lap=3 point=0 t=125.370 et=480.460</Score>
+<Sector et="482.0">Jake Ashton(5) reports new suspension damage</Sector>
+<Sector et="482.0">Gabin ITIER(9) reports new suspension damage</Sector>
+<Incident et="482.0">Gabin ITIER(9) reported contact (1353.72) with another vehicle Jake Ashton(5)</Incident>
+<Incident et="482.0">Jake Ashton(5) reported contact (2664.83) with another vehicle Gabin ITIER(9)</Incident>
+<Sector et="483.1">Valtteri Bottas#8625(6) reports new suspension damage</Sector>
+<Incident et="483.2">Valtteri Bottas#8625(6) reported contact (1762.38) with another vehicle Gabin ITIER(9)</Incident>
+<Incident et="483.5">Gabin ITIER(9) reported contact (2453.51) with another vehicle Valtteri Bottas#8625(6)</Incident>
+<Score et="483.6">Matt K(3) lap=3 point=0 t=125.083 et=483.480</Score>
+<Score et="484.5">Eduardo Roca(2) lap=3 point=0 t=125.089 et=484.420</Score>
+<Score et="485.2">Adrian Bedia(13) lap=3 point=0 t=125.097 et=485.120</Score>
+<Incident et="486.2">Valtteri Bottas#8625(6) reported contact (8.65) with Cone</Incident>
+<Incident et="486.5">Valtteri Bottas#8625(6) reported contact (5.97) with Cone</Incident>
+<Score et="487.8">Vladimir Shupletsov(8) lap=3 point=0 t=125.948 et=487.740</Score>
+<TrackLimits Driver="Valtteri Bottas#8625" ID="6" Lap="2" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="487.9">No Further Action</TrackLimits>
+<Score et="490.2">Jake Ashton(5) lap=3 point=0 t=126.381 et=490.160</Score>
+<Incident et="491.0">Valtteri Bottas#8625(6) reported contact (44.67) with Cone</Incident>
+<Incident et="491.1">Valtteri Bottas#8625(6) reported contact (60.17) with Cone</Incident>
+<Incident et="491.4">Valtteri Bottas#8625(6) reported contact (110.02) with Cone</Incident>
+<Incident et="491.8">Valtteri Bottas#8625(6) reported contact (112.47) with Cone</Incident>
+<Incident et="492.1">Matt K(3) reported contact (23.53) with Immovable</Incident>
+<Incident et="492.1">Matt K(3) reported contact (78.42) with Immovable</Incident>
+<Incident et="492.2">Matt K(3) reported contact (364.16) with Immovable</Incident>
+<TrackLimits Driver="Gabin ITIER" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="492.8">No Further Action</TrackLimits>
+<Score et="492.8">Ignacio Valenzuela(12) lap=3 point=0 t=127.439 et=492.540</Score>
+<Incident et="493.2">Valtteri Bottas#8625(6) reported contact (7.02) with Cone</Incident>
+<Incident et="493.2">Valtteri Bottas#8625(6) reported contact (176.84) with Cone</Incident>
+<TrackLimits Driver="Matt K" ID="3" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="494.0">No Further Action</TrackLimits>
+<Score et="494.5">Francis Savere(10) lap=3 point=0 t=123.941 et=494.440</Score>
+<Penalty et="494.7">Suwahas Kariyakarawanage served 1st Drive Thru penalty, result: penalties=0, 1st=Drive Thru,0s</Penalty>
+<Penalty Driver="Suwahas Kariyakarawanage" ID="18" Penalty="Stop/Go" Time="10" Laps="0" Reason="Speeding In Pitlane" et="494.7">Suwahas Kariyakarawanage received Stop/Go penalty, 10s, 0laps for Speeding In Pitlane. Result: penalties=1, 1st=Stop/Go,10s</Penalty>
+<Score et="496.4">Marvin Lomoth(7) lap=3 point=0 t=128.194 et=496.360</Score>
+<Score et="496.9">Simon Vozarik(0) lap=2 point=2 t=83.472 et=496.820</Score>
+<Score et="497.8">Andrew Hazard(14) lap=2 point=2 t=82.938 et=497.700</Score>
+<Score et="500.1">Valtteri Bottas#8625(6) lap=3 point=0 t=-1.000 et=500.220</Score>
+<Score et="501.4">Toth Gergo(11) lap=3 point=0 t=127.273 et=501.280</Score>
+<Score et="506.8">Gabin ITIER(9) lap=3 point=0 t=155.586 et=506.600</Score>
+<Score et="510.3">Rogerio Ignacio(15) lap=2 point=2 t=107.697 et=510.100</Score>
+<Score et="512.2">Lukas Moschitz(16) lap=3 point=0 t=126.575 et=512.100</Score>
+<TrackLimits Driver="Eduardo Roca" ID="2" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="512.6">No Further Action</TrackLimits>
+<Score et="518.7">Suwahas Kariyakarawanage(18) lap=3 point=0 t=-1.000 et=518.540</Score>
+<Score et="523.1">Kacper Sidor(19) lap=3 point=0 t=127.477 et=523.096</Score>
+<Score et="524.5">Maggus Pudu(1) lap=3 point=1 t=47.714 et=524.460</Score>
+<Score et="525.6">Eryk Kanarski(20) lap=3 point=1 t=46.670 et=525.520</Score>
+<Score et="527.4">Samuel Silva#7451(17) lap=3 point=1 t=46.616 et=527.080</Score>
+<TrackLimits Driver="Marvin Lomoth" ID="7" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="528.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Toth Gergo" ID="11" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="530.3">No Further Action</TrackLimits>
+<Score et="530.9">Matt K(3) lap=3 point=1 t=47.298 et=530.780</Score>
+<Score et="531.4">Eduardo Roca(2) lap=3 point=1 t=46.899 et=531.320</Score>
+<Score et="532.0">Adrian Bedia(13) lap=3 point=1 t=46.764 et=531.880</Score>
+<Incident et="532.6">Lukas Moschitz(16) reported contact (193.46) with Immovable</Incident>
+<Incident et="534.0">Simon Vozarik(0) reported contact (3469.69) with Immovable</Incident>
+<TrackLimits Driver="Simon Vozarik" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="534.9">No Further Action</TrackLimits>
+<Score et="535.4">Vladimir Shupletsov(8) lap=3 point=1 t=47.532 et=535.280</Score>
+<Score et="537.4">Jake Ashton(5) lap=3 point=1 t=47.183 et=537.340</Score>
+<Score et="539.6">Ignacio Valenzuela(12) lap=3 point=1 t=46.856 et=539.400</Score>
+<Score et="540.9">Francis Savere(10) lap=3 point=1 t=46.407 et=540.860</Score>
+<Score et="543.2">Andrew Hazard(14) lap=3 point=0 t=128.352 et=543.120</Score>
+<Score et="548.4">Marvin Lomoth(7) lap=3 point=1 t=52.013 et=548.380</Score>
+<TrackLimits Driver="Toth Gergo" ID="11" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="548.7">No Further Action</TrackLimits>
+<Score et="548.8">Valtteri Bottas#8625(6) lap=3 point=1 t=48.628 et=548.840</Score>
+<Score et="549.4">Toth Gergo(11) lap=3 point=1 t=48.071 et=549.340</Score>
+<Score et="554.5">Gabin ITIER(9) lap=3 point=1 t=47.852 et=554.460</Score>
+<Score et="557.6">Maggus Pudu(1) lap=3 point=2 t=80.823 et=557.560</Score>
+<TrackLimits Driver="Lukas Moschitz" ID="16" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="558.4">No Further Action</TrackLimits>
+<Score et="558.4">Eryk Kanarski(20) lap=3 point=2 t=79.495 et=558.340</Score>
+<Score et="559.9">Lukas Moschitz(16) lap=3 point=1 t=47.704 et=559.820</Score>
+<Score et="560.1">Samuel Silva#7451(17) lap=3 point=2 t=79.498 et=559.960</Score>
+<Score et="564.0">Matt K(3) lap=3 point=2 t=80.384 et=563.860</Score>
+<Score et="564.6">Eduardo Roca(2) lap=3 point=2 t=80.058 et=564.480</Score>
+<Score et="565.2">Adrian Bedia(13) lap=3 point=2 t=80.046 et=565.160</Score>
+<Score et="565.9">Suwahas Kariyakarawanage(18) lap=3 point=1 t=47.305 et=565.840</Score>
+<Score et="568.5">Vladimir Shupletsov(8) lap=3 point=2 t=80.691 et=568.440</Score>
+<Score et="570.2">Kacper Sidor(19) lap=3 point=1 t=47.089 et=570.185</Score>
+<Score et="571.2">Jake Ashton(5) lap=3 point=2 t=80.985 et=571.140</Score>
+<Score et="572.8">Ignacio Valenzuela(12) lap=3 point=2 t=80.050 et=572.580</Score>
+<TrackLimits Driver="Vladimir Shupletsov" ID="8" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="573.0">No Further Action</TrackLimits>
+<Score et="573.8">Francis Savere(10) lap=3 point=2 t=79.274 et=573.720</Score>
+<Score et="582.4">Marvin Lomoth(7) lap=3 point=2 t=85.986 et=582.360</Score>
+<Score et="582.8">Valtteri Bottas#8625(6) lap=3 point=2 t=82.510 et=582.740</Score>
+<Score et="583.1">Toth Gergo(11) lap=3 point=2 t=81.732 et=583.000</Score>
+<Score et="588.4">Gabin ITIER(9) lap=3 point=2 t=81.722 et=588.340</Score>
+<TrackLimits Driver="Lukas Moschitz" ID="16" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="588.6">No Further Action</TrackLimits>
+<Score et="590.6">Andrew Hazard(14) lap=3 point=1 t=47.388 et=590.500</Score>
+<Incident et="591.8">Valtteri Bottas#8625(6) reported contact (263.16) with another vehicle Marvin Lomoth(7)</Incident>
+<Incident et="591.8">Marvin Lomoth(7) reported contact (309.28) with another vehicle Valtteri Bottas#8625(6)</Incident>
+<Incident et="594.3">Eryk Kanarski(20) reported contact (1405.95) with Immovable</Incident>
+<Score et="596.5">Lukas Moschitz(16) lap=3 point=2 t=84.317 et=596.420</Score>
+<TrackLimits Driver="Eryk Kanarski" ID="20" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="596.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Marvin Lomoth" ID="7" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="597.3">No Further Action</TrackLimits>
+<Score et="599.5">Suwahas Kariyakarawanage(18) lap=3 point=2 t=80.902 et=599.440</Score>
+<Score et="604.4">Kacper Sidor(19) lap=3 point=2 t=81.300 et=604.396</Score>
+<Score et="605.3">Eryk Kanarski(20) lap=4 point=0 t=126.399 et=605.260</Score>
+<Score et="605.7">Samuel Silva#7451(17) lap=4 point=0 t=124.999 et=605.460</Score>
+<Score et="608.3">Matt K(3) lap=4 point=0 t=124.763 et=608.240</Score>
+<Score et="609.3">Eduardo Roca(2) lap=4 point=0 t=124.828 et=609.240</Score>
+<Score et="610.0">Adrian Bedia(13) lap=4 point=0 t=124.811 et=609.920</Score>
+<Score et="616.5">Jake Ashton(5) lap=4 point=0 t=126.280 et=616.440</Score>
+<Sector Driver="Francis Savere" ID="10" Sector="3" Class="GT3" et="617.9">Francis Savere(10) set new best for sector 3</Sector>
+<Score et="617.9">Francis Savere(10) lap=4 point=0 t=123.399 et=617.840</Score>
+<Score et="618.2">Ignacio Valenzuela(12) lap=4 point=0 t=125.514 et=618.040</Score>
+<Sector et="619.4">Marvin Lomoth(7) reports new suspension damage</Sector>
+<Incident et="619.5">Marvin Lomoth(7) reported contact (3695.77) with Immovable</Incident>
+<Sector et="619.5">Marvin Lomoth(7) reports new suspension damage</Sector>
+<Sector et="619.8">Toth Gergo(11) reports new suspension damage</Sector>
+<Incident et="619.9">Marvin Lomoth(7) reported contact (3622.13) with another vehicle Toth Gergo(11)</Incident>
+<Incident et="619.9">Toth Gergo(11) reported contact (3609.60) with another vehicle Marvin Lomoth(7)</Incident>
+<Score et="623.8">Andrew Hazard(14) lap=3 point=2 t=80.680 et=623.800</Score>
+<Incident et="625.0">Marvin Lomoth(7) reported contact (406.13) with Immovable</Incident>
+<TrackLimits Driver="Marvin Lomoth" ID="7" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="628.2">No Further Action</TrackLimits>
+<Score et="628.5">Valtteri Bottas#8625(6) lap=4 point=0 t=128.223 et=628.440</Score>
+<Score et="630.0">Toth Gergo(11) lap=4 point=0 t=128.717 et=630.000</Score>
+<TrackLimits Driver="Adrian Bedia" ID="13" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="633.9">No Further Action</TrackLimits>
+<Score et="634.3">Gabin ITIER(9) lap=4 point=0 t=127.700 et=634.300</Score>
+<Score et="637.6">Marvin Lomoth(7) lap=4 point=0 t=141.204 et=637.560</Score>
+<TrackLimits Driver="Andrew Hazard" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="637.8">No Further Action</TrackLimits>
+<Score et="641.9">Lukas Moschitz(16) lap=4 point=0 t=129.795 et=641.900</Score>
+<Score et="643.4">Maggus Pudu(1) lap=4 point=0 t=166.590 et=643.320</Score>
+<Score et="649.5">Kacper Sidor(19) lap=4 point=0 t=126.413 et=649.510</Score>
+<Score et="650.4">Vladimir Shupletsov(8) lap=4 point=0 t=162.644 et=650.380</Score>
+<Score et="651.8">Eryk Kanarski(20) lap=4 point=1 t=46.517 et=651.760</Score>
+<Score et="652.4">Samuel Silva#7451(17) lap=4 point=1 t=46.763 et=652.220</Score>
+<Score et="655.4">Matt K(3) lap=4 point=1 t=47.048 et=655.280</Score>
+<Score et="656.4">Eduardo Roca(2) lap=4 point=1 t=47.090 et=656.340</Score>
+<Score et="658.6">Adrian Bedia(13) lap=4 point=1 t=48.517 et=658.440</Score>
+<Score et="664.9">Jake Ashton(5) lap=4 point=1 t=48.403 et=664.840</Score>
+<Score et="665.2">Francis Savere(10) lap=4 point=1 t=47.339 et=665.180</Score>
+<Score et="666.0">Ignacio Valenzuela(12) lap=4 point=1 t=47.685 et=665.740</Score>
+<Score et="668.5">Andrew Hazard(14) lap=4 point=0 t=125.314 et=668.440</Score>
+<Sector et="668.7">Marvin Lomoth(7) reports new suspension damage</Sector>
+<Incident et="668.7">Marvin Lomoth(7) reported contact (5669.06) with Immovable</Incident>
+<TrackLimits Driver="Lukas Moschitz" ID="16" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="672.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Marvin Lomoth" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="672.8">No Further Action</TrackLimits>
+<Score et="675.4">Valtteri Bottas#8625(6) lap=4 point=1 t=46.934 et=675.380</Score>
+<TrackLimits Driver="Toth Gergo" ID="11" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="676.8">No Further Action</TrackLimits>
+<Score et="676.9">Rogerio Ignacio(15) lap=3 point=0 t=274.319 et=676.720</Score>
+<Score et="677.9">Toth Gergo(11) lap=4 point=1 t=47.878 et=677.860</Score>
+<Score et="681.8">Gabin ITIER(9) lap=4 point=1 t=47.438 et=681.740</Score>
+<Score et="684.8">Eryk Kanarski(20) lap=4 point=2 t=79.386 et=684.640</Score>
+<Score et="685.2">Samuel Silva#7451(17) lap=4 point=2 t=79.596 et=685.060</Score>
+<TrackLimits Driver="Marvin Lomoth" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="688.0">No Further Action</TrackLimits>
+<Score et="688.5">Matt K(3) lap=4 point=2 t=80.081 et=688.320</Score>
+<Score et="690.0">Eduardo Roca(2) lap=4 point=2 t=80.713 et=689.960</Score>
+<Score et="690.6">Maggus Pudu(1) lap=4 point=1 t=47.262 et=690.580</Score>
+<Score et="691.9">Adrian Bedia(13) lap=4 point=2 t=81.895 et=691.820</Score>
+<Incident et="692.4">Marvin Lomoth(7) reported contact (90.95) with Sign</Incident>
+<Incident et="692.4">Marvin Lomoth(7) reported contact (90.75) with Sign</Incident>
+<TrackLimits Driver="Marvin Lomoth" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="694.7">No Further Action</TrackLimits>
+<Score et="697.2">Kacper Sidor(19) lap=4 point=1 t=47.707 et=697.217</Score>
+<Score et="697.9">Vladimir Shupletsov(8) lap=4 point=1 t=47.467 et=697.860</Score>
+<Score et="698.7">Jake Ashton(5) lap=4 point=2 t=82.162 et=698.600</Score>
+<Score et="698.8">Francis Savere(10) lap=4 point=2 t=80.873 et=698.720</Score>
+<Score et="699.6">Ignacio Valenzuela(12) lap=4 point=2 t=81.421 et=699.460</Score>
+<TrackLimits Driver="Matt K" ID="3" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="700.9">No Further Action</TrackLimits>
+<Score et="704.0">Marvin Lomoth(7) lap=4 point=1 t=66.414 et=703.980</Score>
+<TrackLimits Driver="Eduardo Roca" ID="2" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="704.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Lukas Moschitz" ID="16" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="708.5">No Further Action</TrackLimits>
+<Score et="708.7">Valtteri Bottas#8625(6) lap=4 point=2 t=80.162 et=708.600</Score>
+<Score et="711.6">Toth Gergo(11) lap=4 point=2 t=81.577 et=711.560</Score>
+<TrackLimits Driver="Jake Ashton" ID="5" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="712.8">No Further Action</TrackLimits>
+<Score et="713.6">Lukas Moschitz(16) lap=4 point=1 t=71.596 et=713.500</Score>
+<TrackLimits Driver="Andrew Hazard" ID="14" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="713.7">No Further Action</TrackLimits>
+<Score et="715.0">Gabin ITIER(9) lap=4 point=2 t=80.686 et=715.000</Score>
+<TrackLimits Driver="Andrew Hazard" ID="14" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="721.4">No Further Action</TrackLimits>
+<Score et="723.6">Maggus Pudu(1) lap=4 point=2 t=80.279 et=723.600</Score>
+<Sector et="724.2">Eryk Kanarski(20) reports new suspension damage</Sector>
+<Incident et="724.2">Eryk Kanarski(20) reported contact (700.83) with Immovable</Incident>
+<TrackLimits Driver="Toth Gergo" ID="11" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="724.4">No Further Action</TrackLimits>
+<Score et="724.7">Rogerio Ignacio(15) lap=3 point=1 t=47.815 et=724.540</Score>
+<TrackLimits Driver="Eryk Kanarski" ID="20" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="726.1">No Further Action</TrackLimits>
+<Score et="729.3">Eryk Kanarski(20) lap=5 point=0 t=124.013 et=729.260</Score>
+<Score et="729.4">Andrew Hazard(14) lap=4 point=1 t=60.947 et=729.380</Score>
+<Score et="729.7">Samuel Silva#7451(17) lap=5 point=0 t=124.078 et=729.540</Score>
+<TrackLimits Driver="Gabin ITIER" ID="9" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="729.7">No Further Action</TrackLimits>
+<Score et="730.4">Kacper Sidor(19) lap=4 point=2 t=80.919 et=730.429</Score>
+<Score et="731.0">Vladimir Shupletsov(8) lap=4 point=2 t=80.547 et=730.940</Score>
+<Sector Driver="Matt K" ID="3" Sector="3" Class="GT3" et="732.5">Matt K(3) set new best for sector 3</Sector>
+<Score et="732.5">Matt K(3) lap=5 point=0 t=124.163 et=732.400</Score>
+<Score et="735.3">Eduardo Roca(2) lap=5 point=0 t=125.953 et=735.200</Score>
+<Score et="736.3">Adrian Bedia(13) lap=5 point=0 t=126.343 et=736.260</Score>
+<TrackLimits Driver="Maggus Pudu" ID="1" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="737.2">No Further Action</TrackLimits>
+<Score et="743.8">Jake Ashton(5) lap=5 point=0 t=127.356 et=743.780</Score>
+<TrackLimits Driver="Kacper Sidor" ID="19" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="744.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Marvin Lomoth" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="744.2">No Further Action</TrackLimits>
+<Score et="744.3">Francis Savere(10) lap=5 point=0 t=126.383 et=744.220</Score>
+<Score et="744.7">Ignacio Valenzuela(12) lap=5 point=0 t=126.446 et=744.500</Score>
+<Score et="747.7">Lukas Moschitz(16) lap=4 point=2 t=105.792 et=747.700</Score>
+<TrackLimits Driver="Eduardo Roca" ID="2" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="749.1">No Further Action</TrackLimits>
+<Incident et="751.2">Gabin ITIER(9) reported contact (7215.27) with Immovable</Incident>
+<Incident et="752.5">Eryk Kanarski(20) reported contact (635.81) with another vehicle Samuel Silva#7451(17)</Incident>
+<Incident et="752.6">Samuel Silva#7451(17) reported contact (625.83) with another vehicle Eryk Kanarski(20)</Incident>
+<Score et="753.7">Valtteri Bottas#8625(6) lap=5 point=0 t=125.169 et=753.620</Score>
+<Score et="757.6">Toth Gergo(11) lap=5 point=0 t=127.509 et=757.500</Score>
+<Score et="757.8">Rogerio Ignacio(15) lap=3 point=2 t=80.882 et=757.600</Score>
+<TrackLimits Driver="Gabin ITIER" ID="9" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="759.2">No Further Action</TrackLimits>
+<Score et="759.5">Marvin Lomoth(7) lap=4 point=2 t=121.909 et=759.480</Score>
+<Score et="763.0">Andrew Hazard(14) lap=4 point=2 t=94.536 et=762.960</Score>
+<TrackLimits Driver="Marvin Lomoth" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="765.6">No Further Action</TrackLimits>
+<Score et="768.4">Maggus Pudu(1) lap=5 point=0 t=124.969 et=768.300</Score>
+<TrackLimits Driver="Marvin Lomoth" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="768.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Toth Gergo" ID="11" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="771.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Jake Ashton" ID="5" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="772.6">No Further Action</TrackLimits>
+<Score et="775.0">Kacper Sidor(19) lap=5 point=0 t=125.520 et=775.029</Score>
+<Score et="775.9">Vladimir Shupletsov(8) lap=5 point=0 t=125.413 et=775.800</Score>
+<TrackLimits Driver="Samuel Silva#7451" ID="17" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="777.1">No Further Action</TrackLimits>
+<Score et="777.3">Eryk Kanarski(20) lap=5 point=1 t=47.979 et=777.240</Score>
+<Score et="779.2">Matt K(3) lap=5 point=1 t=46.641 et=779.040</Score>
+<Score et="779.9">Samuel Silva#7451(17) lap=5 point=1 t=50.205 et=779.740</Score>
+<Score et="783.4">Adrian Bedia(13) lap=5 point=1 t=47.064 et=783.340</Score>
+<Score et="784.6">Eduardo Roca(2) lap=5 point=1 t=49.360 et=784.560</Score>
+<TrackLimits Driver="Francis Savere" ID="10" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="790.5">No Further Action</TrackLimits>
+<Score et="791.4">Jake Ashton(5) lap=5 point=1 t=47.484 et=791.280</Score>
+<Score et="792.1">Ignacio Valenzuela(12) lap=5 point=1 t=47.432 et=791.920</Score>
+<Score et="792.2">Francis Savere(10) lap=5 point=1 t=47.883 et=792.120</Score>
+<Score et="793.7">Lukas Moschitz(16) lap=5 point=0 t=151.704 et=793.600</Score>
+<TrackLimits Driver="Valtteri Bottas#8625" ID="6" Lap="5" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="801.1">No Further Action</TrackLimits>
+<Score et="802.2">Valtteri Bottas#8625(6) lap=5 point=1 t=48.498 et=802.120</Score>
+<Score et="802.8">Rogerio Ignacio(15) lap=4 point=0 t=125.857 et=802.580</Score>
+<TrackLimits Driver="Toth Gergo" ID="11" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="806.6">No Further Action</TrackLimits>
+<Score et="807.4">Toth Gergo(11) lap=5 point=1 t=49.892 et=807.400</Score>
+<Score et="808.8">Andrew Hazard(14) lap=5 point=0 t=140.203 et=808.640</Score>
+<Score et="810.8">Eryk Kanarski(20) lap=5 point=2 t=81.478 et=810.740</Score>
+<Score et="812.4">Matt K(3) lap=5 point=2 t=79.866 et=812.260</Score>
+<Score et="813.3">Samuel Silva#7451(17) lap=5 point=2 t=83.614 et=813.160</Score>
+<Score et="815.6">Maggus Pudu(1) lap=5 point=1 t=47.272 et=815.560</Score>
+<Score et="816.8">Adrian Bedia(13) lap=5 point=2 t=80.466 et=816.740</Score>
+<Score et="818.0">Eduardo Roca(2) lap=5 point=2 t=82.797 et=818.000</Score>
+<Score et="822.2">Kacper Sidor(19) lap=5 point=1 t=47.198 et=822.227</Score>
+<Score et="823.0">Vladimir Shupletsov(8) lap=5 point=1 t=47.130 et=822.940</Score>
+<Score et="824.4">Jake Ashton(5) lap=5 point=2 t=80.543 et=824.340</Score>
+<TrackLimits Driver="Eryk Kanarski" ID="20" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="824.9">No Further Action</TrackLimits>
+<Score et="825.4">Ignacio Valenzuela(12) lap=5 point=2 t=80.582 et=825.080</Score>
+<Score et="825.5">Francis Savere(10) lap=5 point=2 t=81.219 et=825.440</Score>
+<TrackLimits Driver="Eryk Kanarski" ID="20" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="829.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Matt K" ID="3" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="833.6">No Further Action</TrackLimits>
+<Incident et="834.2">Matt K(3) reported contact (4366.93) with Immovable</Incident>
+<TrackLimits Driver="Rogerio Ignacio" ID="15" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="834.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Matt K" ID="3" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="835.1">No Further Action</TrackLimits>
+<Score et="836.0">Valtteri Bottas#8625(6) lap=5 point=2 t=82.249 et=835.860</Score>
+<TrackLimits Driver="Jake Ashton" ID="5" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="838.5">No Further Action</TrackLimits>
+<Score et="840.9">Toth Gergo(11) lap=5 point=2 t=83.383 et=840.880</Score>
+<Score et="841.5">Lukas Moschitz(16) lap=5 point=1 t=47.863 et=841.460</Score>
+<Score et="848.6">Maggus Pudu(1) lap=5 point=2 t=80.275 et=848.580</Score>
+<TrackLimits Driver="Matt K" ID="3" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="851.6">No Further Action</TrackLimits>
+<Score et="855.3">Kacper Sidor(19) lap=5 point=2 t=80.270 et=855.299</Score>
+<Score et="855.8">Eryk Kanarski(20) lap=6 point=0 t=126.465 et=855.740</Score>
+<Score et="856.2">Andrew Hazard(14) lap=5 point=1 t=47.421 et=856.060</Score>
+<Score et="856.2">Vladimir Shupletsov(8) lap=5 point=2 t=80.314 et=856.120</Score>
+<Score et="858.7">Samuel Silva#7451(17) lap=6 point=0 t=129.037 et=858.580</Score>
+<TrackLimits Driver="Rogerio Ignacio" ID="15" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="859.8">No Further Action</TrackLimits>
+<Score et="861.5">Adrian Bedia(13) lap=6 point=0 t=125.104 et=861.380</Score>
+<Score et="863.0">Eduardo Roca(2) lap=6 point=0 t=127.701 et=862.900</Score>
+<Score et="865.3">Rogerio Ignacio(15) lap=4 point=1 t=62.562 et=865.140</Score>
+<Score et="869.8">Jake Ashton(5) lap=6 point=0 t=125.962 et=869.740</Score>
+<Score et="870.8">Francis Savere(10) lap=6 point=0 t=126.510 et=870.740</Score>
+<Score et="871.2">Ignacio Valenzuela(12) lap=6 point=0 t=126.511 et=871.000</Score>
+<Score et="875.4">Lukas Moschitz(16) lap=5 point=2 t=81.703 et=875.300</Score>
+<Score et="879.0">Matt K(3) lap=6 point=0 t=146.508 et=878.900</Score>
+<Score et="881.1">Valtteri Bottas#8625(6) lap=6 point=0 t=127.453 et=881.060</Score>
+<Score et="886.1">Toth Gergo(11) lap=6 point=0 t=128.560 et=886.060</Score>
+<Score et="889.9">Andrew Hazard(14) lap=5 point=2 t=81.221 et=889.860</Score>
+<Score et="893.1">Maggus Pudu(1) lap=6 point=0 t=124.739 et=893.040</Score>
+<Score et="899.2">Rogerio Ignacio(15) lap=4 point=2 t=96.400 et=898.980</Score>
+<Score et="899.9">Kacper Sidor(19) lap=6 point=0 t=124.909 et=899.938</Score>
+<Score et="900.9">Vladimir Shupletsov(8) lap=6 point=0 t=125.014 et=900.820</Score>
+<Score et="903.2">Eryk Kanarski(20) lap=6 point=1 t=47.307 et=903.040</Score>
+<Score et="905.9">Samuel Silva#7451(17) lap=6 point=1 t=47.151 et=905.720</Score>
+<Score et="908.5">Adrian Bedia(13) lap=6 point=1 t=47.058 et=908.420</Score>
+<Score et="910.0">Eduardo Roca(2) lap=6 point=1 t=47.063 et=909.960</Score>
+<Sector et="911.0">Lukas Moschitz(16) reports new suspension damage</Sector>
+<Incident et="911.1">Lukas Moschitz(16) reported contact (2498.53) with Immovable</Incident>
+<TrackLimits Driver="Lukas Moschitz" ID="16" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="912.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="19" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="913.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Toth Gergo" ID="11" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="914.9">No Further Action</TrackLimits>
+<Sector et="915.9">Kacper Sidor(19) reports new suspension damage</Sector>
+<Incident et="916.0">Kacper Sidor(19) reported contact (5905.66) with Immovable</Incident>
+<TrackLimits Driver="Francis Savere" ID="10" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="917.0">No Further Action</TrackLimits>
+<Score et="917.6">Jake Ashton(5) lap=6 point=1 t=47.801 et=917.560</Score>
+<Score et="917.8">Francis Savere(10) lap=6 point=1 t=47.001 et=917.740</Score>
+<Score et="918.8">Ignacio Valenzuela(12) lap=6 point=1 t=47.547 et=918.560</Score>
+<TrackLimits Driver="Kacper Sidor" ID="19" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="920.5">No Further Action</TrackLimits>
+<Score et="923.4">Lukas Moschitz(16) lap=6 point=0 t=129.681 et=923.280</Score>
+<Score et="926.0">Matt K(3) lap=6 point=1 t=46.989 et=925.900</Score>
+<TrackLimits Driver="Valtteri Bottas#8625" ID="6" Lap="6" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="927.6">No Further Action</TrackLimits>
+<Score et="930.4">Valtteri Bottas#8625(6) lap=6 point=1 t=49.223 et=930.280</Score>
+<TrackLimits Driver="Toth Gergo" ID="11" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="934.0">No Further Action</TrackLimits>
+<Score et="935.1">Toth Gergo(11) lap=6 point=1 t=48.952 et=935.020</Score>
+<Score et="935.6">Andrew Hazard(14) lap=6 point=0 t=126.861 et=935.500</Score>
+<Score et="936.0">Eryk Kanarski(20) lap=6 point=2 t=80.226 et=935.960</Score>
+<Score et="939.0">Samuel Silva#7451(17) lap=6 point=2 t=80.163 et=938.740</Score>
+<Score et="939.8">Maggus Pudu(1) lap=6 point=1 t=46.716 et=939.760</Score>
+<Score et="941.6">Adrian Bedia(13) lap=6 point=2 t=80.214 et=941.580</Score>
+<Score et="943.3">Eduardo Roca(2) lap=6 point=2 t=80.331 et=943.240</Score>
+<Score et="947.8">Rogerio Ignacio(15) lap=5 point=0 t=145.034 et=947.620</Score>
+<Score et="948.0">Vladimir Shupletsov(8) lap=6 point=1 t=47.108 et=947.920</Score>
+<TrackLimits Driver="Eryk Kanarski" ID="20" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="949.8">No Further Action</TrackLimits>
+<Score et="950.8">Francis Savere(10) lap=6 point=2 t=79.974 et=950.720</Score>
+<Score et="951.4">Jake Ashton(5) lap=6 point=2 t=81.569 et=951.320</Score>
+<Score et="952.2">Ignacio Valenzuela(12) lap=6 point=2 t=80.878 et=951.880</Score>
+<TrackLimits Driver="Eduardo Roca" ID="2" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="957.3">No Further Action</TrackLimits>
+<Score et="958.1">Kacper Sidor(19) lap=6 point=1 t=58.124 et=958.062</Score>
+<Score et="959.2">Matt K(3) lap=6 point=2 t=80.267 et=959.180</Score>
+<Score et="964.4">Valtteri Bottas#8625(6) lap=6 point=2 t=83.257 et=964.320</Score>
+<TrackLimits Driver="Jake Ashton" ID="5" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="966.0">No Further Action</TrackLimits>
+<Score et="969.2">Toth Gergo(11) lap=6 point=2 t=83.084 et=969.140</Score>
+<TrackLimits Driver="Ignacio Valenzuela" ID="12" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="970.7">No Further Action</TrackLimits>
+<Score et="972.0">Lukas Moschitz(16) lap=6 point=1 t=48.700 et=971.980</Score>
+<TrackLimits Driver="Rogerio Ignacio" ID="15" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="972.4">No Further Action</TrackLimits>
+<Score et="973.0">Maggus Pudu(1) lap=6 point=2 t=79.882 et=972.920</Score>
+<Score et="980.9">Eryk Kanarski(20) lap=7 point=0 t=125.156 et=980.880</Score>
+<Score et="981.2">Vladimir Shupletsov(8) lap=6 point=2 t=80.369 et=981.180</Score>
+<Score et="982.5">Marvin Lomoth(7) lap=5 point=0 t=344.858 et=982.420</Score>
+<Score et="982.6">Andrew Hazard(14) lap=6 point=1 t=47.048 et=982.540</Score>
+<Score et="983.6">Samuel Silva#7451(17) lap=7 point=0 t=124.817 et=983.400</Score>
+<Score et="986.0">Adrian Bedia(13) lap=7 point=0 t=124.623 et=986.000</Score>
+<TrackLimits Driver="Maggus Pudu" ID="1" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="987.3">No Further Action</TrackLimits>
+<Score et="988.2">Eduardo Roca(2) lap=7 point=0 t=125.152 et=988.060</Score>
+<Score et="994.7">Kacper Sidor(19) lap=6 point=2 t=94.760 et=994.698</Score>
+<TrackLimits Driver="Vladimir Shupletsov" ID="8" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="995.1">No Further Action</TrackLimits>
+<Score et="995.4">Francis Savere(10) lap=7 point=0 t=124.590 et=995.320</Score>
+<Score et="996.6">Rogerio Ignacio(15) lap=5 point=1 t=48.806 et=996.420</Score>
+<Score et="996.9">Jake Ashton(5) lap=7 point=0 t=127.090 et=996.840</Score>
+<Score et="997.9">Ignacio Valenzuela(12) lap=7 point=0 t=126.672 et=997.680</Score>
+<Score et="1004.1">Matt K(3) lap=7 point=0 t=125.025 et=1003.940</Score>
+<Score et="1008.0">Lukas Moschitz(16) lap=6 point=2 t=84.639 et=1007.920</Score>
+<Score et="1009.8">Valtteri Bottas#8625(6) lap=7 point=0 t=128.630 et=1009.700</Score>
+<Score et="1014.4">Toth Gergo(11) lap=7 point=0 t=128.244 et=1014.300</Score>
+<Score et="1015.8">Andrew Hazard(14) lap=6 point=2 t=80.307 et=1015.800</Score>
+<Score et="1017.5">Maggus Pudu(1) lap=7 point=0 t=124.463 et=1017.500</Score>
+<Incident et="1017.7">Matt K(3) reported contact (263.49) with Immovable</Incident>
+<Sector et="1018.3">Matt K(3) reports new suspension damage</Sector>
+<Incident et="1018.3">Matt K(3) reported contact (8173.39) with Immovable</Incident>
+<TrackLimits Driver="Matt K" ID="3" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1024.2">No Further Action</TrackLimits>
+<Score et="1026.2">Vladimir Shupletsov(8) lap=7 point=0 t=125.354 et=1026.160</Score>
+<Score et="1028.2">Eryk Kanarski(20) lap=7 point=1 t=47.165 et=1028.060</Score>
+<TrackLimits Driver="Toth Gergo" ID="11" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1028.3">No Further Action</TrackLimits>
+<Score et="1029.8">Rogerio Ignacio(15) lap=5 point=2 t=82.034 et=1029.640</Score>
+<Score et="1030.6">Samuel Silva#7451(17) lap=7 point=1 t=47.022 et=1030.420</Score>
+<Score et="1033.6">Adrian Bedia(13) lap=7 point=1 t=47.450 et=1033.440</Score>
+<Score et="1035.4">Marvin Lomoth(7) lap=5 point=1 t=52.905 et=1035.340</Score>
+<Score et="1035.6">Eduardo Roca(2) lap=7 point=1 t=47.358 et=1035.420</Score>
+<TrackLimits Driver="Marvin Lomoth" ID="7" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1037.1">No Further Action</TrackLimits>
+<Score et="1042.4">Francis Savere(10) lap=7 point=1 t=47.063 et=1042.400</Score>
+<Score et="1044.0">Jake Ashton(5) lap=7 point=1 t=47.123 et=1043.960</Score>
+<Score et="1045.6">Ignacio Valenzuela(12) lap=7 point=1 t=47.727 et=1045.400</Score>
+<Score et="1053.8">Lukas Moschitz(16) lap=7 point=0 t=130.445 et=1053.740</Score>
+<TrackLimits Driver="Maggus Pudu" ID="1" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1054.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Valtteri Bottas#8625" ID="6" Lap="7" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1058.0">No Further Action</TrackLimits>
+<Score et="1059.0">Matt K(3) lap=7 point=1 t=54.933 et=1058.860</Score>
+<Score et="1059.0">Valtteri Bottas#8625(6) lap=7 point=1 t=49.302 et=1059.000</Score>
+<Score et="1060.8">Andrew Hazard(14) lap=7 point=0 t=125.220 et=1060.720</Score>
+<TrackLimits Driver="Toth Gergo" ID="11" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1061.0">No Further Action</TrackLimits>
+<Score et="1061.2">Eryk Kanarski(20) lap=7 point=2 t=80.314 et=1061.200</Score>
+<Score et="1062.1">Toth Gergo(11) lap=7 point=1 t=47.744 et=1062.040</Score>
+</Stream>
+<FormationAndStart>1</FormationAndStart>
+<MostLapsCompleted>7</MostLapsCompleted>
+<Driver>
+<Name>Francis Savere</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>11</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>9</GridPos>
+<Position>5</Position>
+<ClassGridPos>9</ClassGridPos>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="16" et="99.1825" s1="57.8161" s2="44.2666" s3="44.9436" topspeed="247.29" fuel="0.345" fuelUsed="0.155" ve="0.455" veUsed="0.047" twfl="0.984" twfr="0.965" twrl="0.980" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">147.0264</Lap>
+<Lap num="2" p="15" et="246.2200" s1="46.7206" s2="32.6686" s3="44.8969" topspeed="247.74" fuel="0.318" fuelUsed="0.027" ve="0.412" veUsed="0.043" twfl="0.976" twfr="0.957" twrl="0.973" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.2861</Lap>
+<Lap num="3" p="10" et="370.5000" s1="46.4137" s2="32.8192" s3="44.7082" topspeed="247.29" fuel="0.290" fuelUsed="0.027" ve="0.373" veUsed="0.039" twfl="0.969" twfr="0.953" twrl="0.965" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">123.9412</Lap>
+<Lap num="4" p="7" et="494.4399" s1="46.4066" s2="32.8669" s3="44.1258" topspeed="248.64" fuel="0.263" fuelUsed="0.027" ve="0.329" veUsed="0.043" twfl="0.961" twfr="0.945" twrl="0.961" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">123.3994</Lap>
+<Lap num="5" p="7" et="617.8401" s1="47.3386" s2="33.5342" s3="45.5097" topspeed="248.64" fuel="0.231" fuelUsed="0.031" ve="0.286" veUsed="0.043" twfl="0.957" twfr="0.941" twrl="0.953" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.3826</Lap>
+<Lap num="6" p="6" et="744.2200" s1="47.8829" s2="33.3363" s3="45.2908" topspeed="249.09" fuel="0.204" fuelUsed="0.027" ve="0.247" veUsed="0.039" twfl="0.949" twfr="0.933" twrl="0.949" twrr="0.937" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.5099</Lap>
+<Lap num="7" p="5" et="870.7400" s1="47.0009" s2="32.9736" s3="44.6152" topspeed="246.84" fuel="0.176" fuelUsed="0.027" ve="0.204" veUsed="0.043" twfl="0.941" twfr="0.929" twrl="0.945" twrr="0.933" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.5897</Lap>
+<BestLapTime>123.3994</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Gabin ITIER</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>10</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>1</GridPos>
+<Position>18</Position>
+<ClassGridPos>1</ClassGridPos>
+<ClassPosition>18</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="1" et="99.1825" s1="50.8233" s2="32.9588" s3="44.5120" topspeed="249.09" fuel="0.353" fuelUsed="0.147" ve="0.467" veUsed="0.043" twfl="0.984" twfr="0.992" twrl="0.969" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">128.2941</Lap>
+<Lap num="2" p="1" et="227.4800" s1="46.3889" s2="32.7050" s3="44.4427" topspeed="249.99" fuel="0.325" fuelUsed="0.027" ve="0.424" veUsed="0.043" twfl="0.973" twfr="0.984" twrl="0.961" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">123.5366</Lap>
+<Lap num="3" p="14" et="351.0200" s1="46.9807" s2="32.9660" s3="75.6394" topspeed="249.54" fuel="0.294" fuelUsed="0.031" ve="0.380" veUsed="0.043" twfl="0.929" twfr="0.953" twrl="0.871" twrr="0.894" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">155.5861</Lap>
+<Lap num="4" p="11" et="506.6001" s1="47.8515" s2="33.8701" s3="45.9783" topspeed="243.24" fuel="0.267" fuelUsed="0.027" ve="0.337" veUsed="0.043" twfl="0.918" twfr="0.941" twrl="0.863" twrr="0.890" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.7000</Lap>
+<BestLapTime>123.5366</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Accident</DNFReason>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Eryk Kanarski</Name>
+<Connected>1</Connected>
+<VehFile>77_24_PROTF290ED44.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #77:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>21</CarNumber>
+<TeamName>Proton Racing 2024 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>3</GridPos>
+<Position>1</Position>
+<ClassGridPos>3</ClassGridPos>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="4" et="99.1825" s1="53.0246" s2="32.9799" s3="44.6807" topspeed="251.80" fuel="0.310" fuelUsed="0.190" ve="0.404" veUsed="0.047" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">130.6852</Lap>
+<Lap num="2" p="4" et="229.8799" s1="47.4384" s2="33.1182" s3="44.7773" topspeed="249.09" fuel="0.278" fuelUsed="0.031" ve="0.361" veUsed="0.043" twfl="0.984" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.3338</Lap>
+<Lap num="3" p="2" et="355.2200" s1="46.4422" s2="32.7338" s3="44.4665" topspeed="249.09" fuel="0.251" fuelUsed="0.027" ve="0.318" veUsed="0.043" twfl="0.976" twfr="0.980" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">123.6425</Lap>
+<Lap num="4" p="1" et="478.8601" s1="46.6696" s2="32.8256" s3="46.9039" topspeed="248.19" fuel="0.220" fuelUsed="0.031" ve="0.275" veUsed="0.043" twfl="0.965" twfr="0.973" twrl="0.969" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.3990</Lap>
+<Lap num="5" p="1" et="605.2600" s1="46.5170" s2="32.8692" s3="44.6267" topspeed="248.64" fuel="0.192" fuelUsed="0.027" ve="0.231" veUsed="0.043" twfl="0.957" twfr="0.965" twrl="0.965" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.0129</Lap>
+<Lap num="6" p="1" et="729.2600" s1="47.9791" s2="33.4993" s3="44.9871" topspeed="246.84" fuel="0.165" fuelUsed="0.027" ve="0.188" veUsed="0.043" twfl="0.949" twfr="0.957" twrl="0.957" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.4655</Lap>
+<Lap num="7" p="1" et="855.7400" s1="47.3066" s2="32.9192" s3="44.9301" topspeed="246.39" fuel="0.133" fuelUsed="0.031" ve="0.145" veUsed="0.043" twfl="0.941" twfr="0.949" twrl="0.953" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.1559</Lap>
+<BestLapTime>123.6425</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Maggus Pudu</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>2</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>4</GridPos>
+<Position>12</Position>
+<ClassGridPos>4</ClassGridPos>
+<ClassPosition>12</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="2" et="99.1825" s1="51.5363" s2="32.9746" s3="44.2882" topspeed="249.54" fuel="0.118" fuelUsed="0.382" ve="0.153" veUsed="0.047" twfl="0.945" twfr="0.965" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">128.7991</Lap>
+<Lap num="2" p="2" et="228.0000" s1="46.5475" s2="33.1451" s3="44.3059" topspeed="248.64" fuel="0.090" fuelUsed="0.027" ve="0.110" veUsed="0.043" twfl="0.933" twfr="0.957" twrl="0.969" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">123.9986</Lap>
+<Lap num="3" p="1" et="352.0000" s1="46.7304" s2="33.0087" s3="45.0084" topspeed="245.49" fuel="0.063" fuelUsed="0.027" ve="0.071" veUsed="0.039" twfl="0.922" twfr="0.945" twrl="0.961" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.7476</Lap>
+<Lap num="4" p="14" et="476.7400" s1="47.7136" s2="33.1090" s3="85.7675" topspeed="239.18" fuel="0.212" fuelUsed="-0.149" ve="0.282" veUsed="-0.212" twfl="0.910" twfr="0.937" twrl="0.957" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">166.5901</Lap>
+<Lap num="5" p="11" et="643.3201" s1="47.2621" s2="33.0172" s3="44.6895" topspeed="248.19" fuel="0.184" fuelUsed="0.027" ve="0.239" veUsed="0.043" twfl="0.898" twfr="0.925" twrl="0.949" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.9688</Lap>
+<Lap num="6" p="11" et="768.3000" s1="47.2717" s2="33.0032" s3="44.4642" topspeed="249.09" fuel="0.157" fuelUsed="0.027" ve="0.196" veUsed="0.043" twfl="0.882" twfr="0.918" twrl="0.941" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.7391</Lap>
+<Lap num="7" p="11" et="893.0400" s1="46.7161" s2="33.1663" s3="44.5807" topspeed="248.19" fuel="0.129" fuelUsed="0.027" ve="0.157" veUsed="0.039" twfl="0.871" twfr="0.906" twrl="0.933" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.4631</Lap>
+<BestLapTime>123.9986</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Samuel Silva#7451</Name>
+<Connected>1</Connected>
+<VehFile>88_24_PROT8CB9D5B5.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #88:SP</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>18</CarNumber>
+<TeamName>Proton Racing 2024 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>5</GridPos>
+<Position>2</Position>
+<ClassGridPos>5</ClassGridPos>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="3" et="99.1825" s1="52.5915" s2="33.1483" s3="44.6991" topspeed="249.09" fuel="0.314" fuelUsed="0.186" ve="0.412" veUsed="0.047" twfl="0.988" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">130.4389</Lap>
+<Lap num="2" p="4" et="229.6399" s1="47.3783" s2="33.0214" s3="45.0607" topspeed="249.09" fuel="0.286" fuelUsed="0.027" ve="0.373" veUsed="0.039" twfl="0.976" twfr="0.980" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.4604</Lap>
+<Lap num="3" p="3" et="355.1001" s1="47.3549" s2="33.1612" s3="44.8544" topspeed="248.64" fuel="0.259" fuelUsed="0.027" ve="0.329" veUsed="0.043" twfl="0.965" twfr="0.973" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.3705</Lap>
+<Lap num="4" p="2" et="480.4600" s1="46.6157" s2="32.8823" s3="45.5010" topspeed="249.54" fuel="0.231" fuelUsed="0.027" ve="0.290" veUsed="0.039" twfl="0.953" twfr="0.961" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.9990</Lap>
+<Lap num="5" p="2" et="605.4600" s1="46.7630" s2="32.8331" s3="44.4820" topspeed="249.99" fuel="0.204" fuelUsed="0.027" ve="0.247" veUsed="0.043" twfl="0.941" twfr="0.953" twrl="0.969" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.0781</Lap>
+<Lap num="6" p="2" et="729.5400" s1="50.2051" s2="33.4089" s3="45.4230" topspeed="244.14" fuel="0.176" fuelUsed="0.027" ve="0.204" veUsed="0.043" twfl="0.929" twfr="0.945" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">129.0369</Lap>
+<Lap num="7" p="2" et="858.5801" s1="47.1507" s2="33.0127" s3="44.6532" topspeed="249.09" fuel="0.149" fuelUsed="0.027" ve="0.165" veUsed="0.039" twfl="0.914" twfr="0.933" twrl="0.957" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.8166</Lap>
+<BestLapTime>124.0781</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,ABS=1,Stability=1,AutoShift=3,Clutch,AutoLift,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Matt K</Name>
+<Connected>1</Connected>
+<VehFile>88_24_PROT935AB9F2.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #88:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>4</CarNumber>
+<TeamName>Proton Racing 2024 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>2</GridPos>
+<Position>8</Position>
+<ClassGridPos>2</ClassGridPos>
+<ClassPosition>8</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="7" et="99.1825" s1="55.2518" s2="33.2798" s3="44.4799" topspeed="249.99" fuel="0.306" fuelUsed="0.194" ve="0.404" veUsed="0.047" twfl="0.992" twfr="0.996" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">133.0116</Lap>
+<Lap num="2" p="5" et="232.2000" s1="47.2164" s2="34.4362" s3="44.5333" topspeed="249.09" fuel="0.278" fuelUsed="0.027" ve="0.361" veUsed="0.043" twfl="0.984" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.1858</Lap>
+<Lap num="3" p="4" et="358.3799" s1="47.3174" s2="33.3395" s3="44.4263" topspeed="250.44" fuel="0.251" fuelUsed="0.027" ve="0.322" veUsed="0.039" twfl="0.976" twfr="0.980" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.0832</Lap>
+<Lap num="4" p="3" et="483.4800" s1="47.2978" s2="33.0867" s3="44.3782" topspeed="250.44" fuel="0.224" fuelUsed="0.027" ve="0.278" veUsed="0.043" twfl="0.965" twfr="0.973" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.7627</Lap>
+<Lap num="5" p="3" et="608.2400" s1="47.0483" s2="33.0328" s3="44.0815" topspeed="250.44" fuel="0.196" fuelUsed="0.027" ve="0.235" veUsed="0.043" twfl="0.957" twfr="0.969" twrl="0.969" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.1627</Lap>
+<Lap num="6" p="8" et="732.3999" s1="46.6406" s2="33.2252" s3="66.6419" topspeed="242.34" fuel="0.165" fuelUsed="0.031" ve="0.196" veUsed="0.039" twfl="0.929" twfr="0.953" twrl="0.953" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">146.5076</Lap>
+<Lap num="7" p="8" et="878.8999" s1="46.9891" s2="33.2776" s3="44.7585" topspeed="247.29" fuel="0.137" fuelUsed="0.027" ve="0.153" veUsed="0.043" twfl="0.918" twfr="0.945" twrl="0.949" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.0252</Lap>
+<BestLapTime>124.1627</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Adrian Bedia</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>14</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>7</GridPos>
+<Position>3</Position>
+<ClassGridPos>7</ClassGridPos>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="6" et="99.1825" s1="54.3916" s2="33.4975" s3="44.8252" topspeed="248.19" fuel="0.306" fuelUsed="0.194" ve="0.400" veUsed="0.051" twfl="0.969" twfr="0.973" twrl="0.969" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">132.7143</Lap>
+<Lap num="2" p="7" et="231.8999" s1="47.0987" s2="35.9125" s3="45.0976" topspeed="248.64" fuel="0.275" fuelUsed="0.031" ve="0.357" veUsed="0.043" twfl="0.961" twfr="0.965" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">128.1089</Lap>
+<Lap num="3" p="6" et="360.0200" s1="46.8262" s2="33.3434" s3="44.9274" topspeed="248.64" fuel="0.247" fuelUsed="0.027" ve="0.314" veUsed="0.043" twfl="0.957" twfr="0.961" twrl="0.957" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.0971</Lap>
+<Lap num="4" p="5" et="485.1201" s1="46.7644" s2="33.2820" s3="44.7649" topspeed="247.74" fuel="0.220" fuelUsed="0.027" ve="0.271" veUsed="0.043" twfl="0.949" twfr="0.953" twrl="0.953" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.8112</Lap>
+<Lap num="5" p="5" et="609.9199" s1="48.5169" s2="33.3783" s3="44.4481" topspeed="249.09" fuel="0.188" fuelUsed="0.031" ve="0.227" veUsed="0.043" twfl="0.941" twfr="0.949" twrl="0.945" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.3433</Lap>
+<Lap num="6" p="3" et="736.2600" s1="47.0640" s2="33.4017" s3="44.6384" topspeed="248.64" fuel="0.161" fuelUsed="0.027" ve="0.184" veUsed="0.043" twfl="0.929" twfr="0.941" twrl="0.937" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.1041</Lap>
+<Lap num="7" p="3" et="861.3799" s1="47.0578" s2="33.1564" s3="44.4085" topspeed="248.64" fuel="0.129" fuelUsed="0.031" ve="0.141" veUsed="0.043" twfl="0.922" twfr="0.933" twrl="0.929" twrr="0.937" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.6227</Lap>
+<BestLapTime>124.6227</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,ABS=2,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Eduardo Roca</Name>
+<Connected>1</Connected>
+<VehFile>88_25_PROTEFF5EDCF.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #88:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>3</CarNumber>
+<TeamName>Proton Competition 2025 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>6</GridPos>
+<Position>4</Position>
+<ClassGridPos>6</ClassGridPos>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="5" et="99.1825" s1="53.8333" s2="33.3024" s3="44.8691" topspeed="247.74" fuel="0.325" fuelUsed="0.175" ve="0.424" veUsed="0.047" twfl="0.992" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">132.0048</Lap>
+<Lap num="2" p="6" et="231.2000" s1="47.3558" s2="35.8434" s3="44.9364" topspeed="247.29" fuel="0.298" fuelUsed="0.027" ve="0.384" veUsed="0.039" twfl="0.976" twfr="0.988" twrl="0.969" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">128.1355</Lap>
+<Lap num="3" p="5" et="359.3401" s1="46.9823" s2="33.2829" s3="44.8235" topspeed="246.39" fuel="0.271" fuelUsed="0.027" ve="0.345" veUsed="0.039" twfl="0.969" twfr="0.980" twrl="0.965" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.0887</Lap>
+<Lap num="4" p="4" et="484.4199" s1="46.8994" s2="33.1582" s3="44.7703" topspeed="248.19" fuel="0.239" fuelUsed="0.031" ve="0.302" veUsed="0.043" twfl="0.961" twfr="0.976" twrl="0.957" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.8280</Lap>
+<Lap num="5" p="4" et="609.2400" s1="47.0903" s2="33.6223" s3="45.2399" topspeed="248.19" fuel="0.212" fuelUsed="0.027" ve="0.263" veUsed="0.039" twfl="0.953" twfr="0.969" twrl="0.953" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.9525</Lap>
+<Lap num="6" p="4" et="735.2000" s1="49.3597" s2="33.4378" s3="44.9034" topspeed="247.29" fuel="0.184" fuelUsed="0.027" ve="0.220" veUsed="0.043" twfl="0.945" twfr="0.961" twrl="0.945" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.7009</Lap>
+<Lap num="7" p="4" et="862.8999" s1="47.0630" s2="33.2683" s3="44.8204" topspeed="247.74" fuel="0.157" fuelUsed="0.027" ve="0.180" veUsed="0.039" twfl="0.937" twfr="0.953" twrl="0.941" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.1518</Lap>
+<BestLapTime>124.8280</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>20</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>16</GridPos>
+<Position>17</Position>
+<ClassGridPos>16</ClassGridPos>
+<ClassPosition>17</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="20" et="99.1825" s1="90.3887" s2="33.2944" s3="44.5605" topspeed="248.19" fuel="0.310" fuelUsed="0.447" ve="0.412" veUsed="0.048" twfl="0.988" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">168.2437</Lap>
+<Lap num="2" p="18" et="267.4261" s1="49.4894" s2="33.3456" s3="45.3578" topspeed="247.29" fuel="0.282" fuelUsed="0.027" ve="0.369" veUsed="0.043" twfl="0.980" twfr="0.984" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">128.1927</Lap>
+<Lap num="3" p="17" et="395.6189" s1="49.1359" s2="33.3295" s3="45.0119" topspeed="247.29" fuel="0.255" fuelUsed="0.027" ve="0.325" veUsed="0.043" twfl="0.973" twfr="0.976" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.4774</Lap>
+<Lap num="4" p="15" et="523.0963" s1="47.0887" s2="34.2111" s3="45.1136" topspeed="245.97" fuel="0.227" fuelUsed="0.027" ve="0.286" veUsed="0.039" twfl="0.965" twfr="0.969" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.4135</Lap>
+<Lap num="5" p="12" et="649.5097" s1="47.7073" s2="33.2119" s3="44.6003" topspeed="248.19" fuel="0.200" fuelUsed="0.027" ve="0.243" veUsed="0.043" twfl="0.957" twfr="0.961" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.5196</Lap>
+<Lap num="6" p="12" et="775.0293" s1="47.1978" s2="33.0719" s3="44.6390" topspeed="247.74" fuel="0.169" fuelUsed="0.031" ve="0.204" veUsed="0.039" twfl="0.953" twfr="0.957" twrl="0.961" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.9088</Lap>
+<BestLapTime>124.9088</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+<ControlAndAids startLap="1" endLap="6">PlayerControl,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Vladimir Shupletsov</Name>
+<Connected>1</Connected>
+<VehFile>88_24_PROT6B1EFF70.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #88:WEC</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>9</CarNumber>
+<TeamName>Proton Racing 2024 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>12</GridPos>
+<Position>11</Position>
+<ClassGridPos>12</ClassGridPos>
+<ClassPosition>11</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="9" et="99.1825" s1="56.8471" s2="33.8401" s3="46.4481" topspeed="246.84" fuel="0.114" fuelUsed="0.386" ve="0.953" veUsed="0.047" twfl="0.973" twfr="0.980" twrl="0.965" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">137.1352</Lap>
+<Lap num="2" p="9" et="236.3201" s1="46.8746" s2="33.3836" s3="45.2091" topspeed="249.09" fuel="0.086" fuelUsed="0.027" ve="0.914" veUsed="0.039" twfl="0.965" twfr="0.973" twrl="0.961" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.4673</Lap>
+<Lap num="3" p="7" et="361.8000" s1="47.7965" s2="33.4653" s3="44.6866" topspeed="249.09" fuel="0.059" fuelUsed="0.027" ve="0.871" veUsed="0.043" twfl="0.957" twfr="0.965" twrl="0.957" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.9485</Lap>
+<Lap num="4" p="16" et="487.7400" s1="47.5316" s2="33.1599" s3="81.9525" topspeed="242.34" fuel="0.169" fuelUsed="-0.110" ve="0.992" veUsed="-0.122" twfl="0.949" twfr="0.957" twrl="0.945" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">162.6439</Lap>
+<Lap num="5" p="13" et="650.3799" s1="47.4667" s2="33.0798" s3="44.8669" topspeed="249.09" fuel="0.137" fuelUsed="0.031" ve="0.949" veUsed="0.043" twfl="0.937" twfr="0.949" twrl="0.941" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.4135</Lap>
+<Lap num="6" p="13" et="775.8000" s1="47.1304" s2="33.1834" s3="44.7003" topspeed="249.54" fuel="0.110" fuelUsed="0.027" ve="0.906" veUsed="0.043" twfl="0.929" twfr="0.945" twrl="0.937" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.0141</Lap>
+<Lap num="7" p="12" et="900.8201" s1="47.1083" s2="33.2603" s3="44.9850" topspeed="249.09" fuel="0.078" fuelUsed="0.031" ve="0.863" veUsed="0.043" twfl="0.922" twfr="0.937" twrl="0.933" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.3536</Lap>
+<BestLapTime>125.0141</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Valtteri Bottas#8625</Name>
+<Connected>1</Connected>
+<VehFile>77_24_PROTF290ED44.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #77:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>7</CarNumber>
+<TeamName>Proton Racing 2024 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>15</GridPos>
+<Position>9</Position>
+<ClassGridPos>15</ClassGridPos>
+<ClassPosition>9</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="8" et="99.1825" s1="57.1607" s2="33.6097" s3="45.7888" topspeed="249.54" fuel="0.322" fuelUsed="0.178" ve="0.420" veUsed="0.051" twfl="0.961" twfr="0.969" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">136.5592</Lap>
+<Lap num="2" p="8" et="235.7600" s1="46.8887" s2="33.7707" s3="44.6608" topspeed="249.54" fuel="0.294" fuelUsed="0.027" ve="0.376" veUsed="0.043" twfl="0.949" twfr="0.957" twrl="0.969" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.3201</Lap>
+<Lap num="3" p="12" et="361.0801" s1="48.1455" s2="36.7366" topspeed="250.90" fuel="0.267" fuelUsed="0.027" ve="0.337" veUsed="0.039" twfl="0.922" twfr="0.945" twrl="0.925" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="4" p="9" et="500.2200" s1="48.6282" s2="33.8813" s3="45.7130" topspeed="246.39" fuel="0.239" fuelUsed="0.027" ve="0.294" veUsed="0.043" twfl="0.910" twfr="0.937" twrl="0.922" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">128.2226</Lap>
+<Lap num="5" p="9" et="628.4399" s1="46.9339" s2="33.2286" s3="45.0066" topspeed="247.29" fuel="0.212" fuelUsed="0.027" ve="0.251" veUsed="0.043" twfl="0.898" twfr="0.929" twrl="0.918" twrr="0.937" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.1691</Lap>
+<Lap num="6" p="9" et="753.6201" s1="48.4977" s2="33.7516" s3="45.2036" topspeed="247.29" fuel="0.184" fuelUsed="0.027" ve="0.212" veUsed="0.039" twfl="0.882" twfr="0.918" twrl="0.910" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.4529</Lap>
+<Lap num="7" p="9" et="881.0601" s1="49.2233" s2="34.0339" s3="45.3730" topspeed="248.19" fuel="0.157" fuelUsed="0.027" ve="0.169" veUsed="0.043" twfl="0.871" twfr="0.906" twrl="0.906" twrr="0.925" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">128.6302</Lap>
+<BestLapTime>125.1691</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Andrew Hazard</Name>
+<Connected>1</Connected>
+<VehFile>44_24_PROT92DCFAD4.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #44:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>15</CarNumber>
+<TeamName>Proton Racing 2024 #44</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>10</GridPos>
+<Position>14</Position>
+<ClassGridPos>10</ClassGridPos>
+<ClassPosition>14</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="21" et="99.1825" s1="96.0928" s2="33.9314" s3="45.5628" topspeed="250.90" fuel="0.388" fuelUsed="0.112" ve="0.506" veUsed="0.055" twfl="0.973" twfr="0.984" twrl="0.973" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">175.5870</Lap>
+<Lap num="2" p="20" et="274.7800" s1="47.5132" s2="46.7175" s3="45.7559" topspeed="247.29" fuel="0.357" fuelUsed="0.031" ve="0.463" veUsed="0.043" twfl="0.965" twfr="0.976" twrl="0.961" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">139.9866</Lap>
+<Lap num="3" p="18" et="414.7600" s1="48.8460" s2="34.0915" s3="45.4148" topspeed="247.74" fuel="0.329" fuelUsed="0.027" ve="0.420" veUsed="0.043" twfl="0.957" twfr="0.969" twrl="0.957" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">128.3523</Lap>
+<Lap num="4" p="17" et="543.1201" s1="47.3876" s2="33.2924" s3="44.6342" topspeed="249.09" fuel="0.302" fuelUsed="0.027" ve="0.380" veUsed="0.039" twfl="0.949" twfr="0.965" twrl="0.949" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.3142</Lap>
+<Lap num="5" p="15" et="668.4399" s1="60.9466" s2="33.5895" s3="45.6672" topspeed="248.19" fuel="0.271" fuelUsed="0.031" ve="0.337" veUsed="0.043" twfl="0.941" twfr="0.953" twrl="0.941" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">140.2034</Lap>
+<Lap num="6" p="15" et="808.6399" s1="47.4208" s2="33.8005" s3="45.6400" topspeed="249.09" fuel="0.243" fuelUsed="0.027" ve="0.294" veUsed="0.043" twfl="0.929" twfr="0.949" twrl="0.933" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.8614</Lap>
+<Lap num="7" p="14" et="935.5000" s1="47.0480" s2="33.2587" s3="44.9131" topspeed="248.64" fuel="0.216" fuelUsed="0.027" ve="0.251" veUsed="0.043" twfl="0.922" twfr="0.941" twrl="0.929" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.2198</Lap>
+<BestLapTime>125.2198</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Ignacio Valenzuela</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>13</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>17</GridPos>
+<Position>7</Position>
+<ClassGridPos>17</ClassGridPos>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="14" et="99.1825" s1="58.8238" s2="34.9693" s3="45.9215" topspeed="249.99" fuel="0.384" fuelUsed="0.116" ve="0.502" veUsed="0.047" twfl="0.992" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">139.7146</Lap>
+<Lap num="2" p="13" et="238.8999" s1="47.7349" s2="33.2770" s3="45.1762" topspeed="248.64" fuel="0.353" fuelUsed="0.031" ve="0.459" veUsed="0.043" twfl="0.980" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.1882</Lap>
+<Lap num="3" p="9" et="365.1001" s1="47.6125" s2="33.3365" s3="46.4903" topspeed="247.74" fuel="0.325" fuelUsed="0.027" ve="0.416" veUsed="0.043" twfl="0.969" twfr="0.976" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.4392</Lap>
+<Lap num="4" p="8" et="492.5400" s1="46.8560" s2="33.1941" s3="45.4639" topspeed="249.09" fuel="0.298" fuelUsed="0.027" ve="0.373" veUsed="0.043" twfl="0.953" twfr="0.965" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.5140</Lap>
+<Lap num="5" p="8" et="618.0400" s1="47.6854" s2="33.7352" s3="45.0255" topspeed="249.09" fuel="0.271" fuelUsed="0.027" ve="0.333" veUsed="0.039" twfl="0.941" twfr="0.957" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.4460</Lap>
+<Lap num="6" p="7" et="744.5000" s1="47.4317" s2="33.1505" s3="45.9290" topspeed="247.74" fuel="0.243" fuelUsed="0.027" ve="0.290" veUsed="0.043" twfl="0.929" twfr="0.949" twrl="0.969" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.5111</Lap>
+<Lap num="7" p="7" et="871.0000" s1="47.5471" s2="33.3304" s3="45.7941" topspeed="245.94" fuel="0.216" fuelUsed="0.027" ve="0.247" veUsed="0.043" twfl="0.914" twfr="0.941" twrl="0.961" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.6716</Lap>
+<BestLapTime>125.5140</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Rogerio Ignacio</Name>
+<Connected>1</Connected>
+<VehFile>88_24_PROT935AB9F2.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #88:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>16</CarNumber>
+<TeamName>Proton Racing 2024 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>8</GridPos>
+<Position>15</Position>
+<ClassGridPos>8</ClassGridPos>
+<ClassPosition>15</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="15" et="99.1825" s1="55.4254" s2="33.6813" s3="53.1918" topspeed="249.09" fuel="0.329" fuelUsed="0.171" ve="0.435" veUsed="0.043" twfl="0.965" twfr="0.988" twrl="0.957" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">142.2986</Lap>
+<Lap num="2" p="18" et="241.5000" s1="48.2492" s2="33.3357" s3="79.3263" topspeed="247.29" fuel="0.302" fuelUsed="0.027" ve="0.392" veUsed="0.043" twfl="0.937" twfr="0.973" twrl="0.929" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">160.9112</Lap>
+<Lap num="3" p="19" et="402.3999" s1="62.7643" s2="44.9322" s3="166.6226" topspeed="212.16" fuel="0.310" fuelUsed="-0.008" ve="0.412" veUsed="-0.020" twfl="0.933" twfr="0.965" twrl="0.922" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">274.3191</Lap>
+<Lap num="4" p="17" et="676.7200" s1="47.8152" s2="33.0668" s3="44.9750" topspeed="249.54" fuel="0.282" fuelUsed="0.027" ve="0.369" veUsed="0.043" twfl="0.922" twfr="0.957" twrl="0.914" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.8570</Lap>
+<Lap num="5" p="16" et="802.5801" s1="62.5623" s2="33.8375" s3="48.6343" topspeed="244.14" fuel="0.255" fuelUsed="0.027" ve="0.325" veUsed="0.043" twfl="0.902" twfr="0.941" twrl="0.894" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">145.0341</Lap>
+<BestLapTime>125.8570</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Toth Gergo</Name>
+<Connected>1</Connected>
+<VehFile>397_25_MUSTANG.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Mustang Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>12</CarNumber>
+<TeamName>XPLAY HusztvTG</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>14</GridPos>
+<Position>10</Position>
+<ClassGridPos>14</ClassGridPos>
+<ClassPosition>10</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="18" et="99.1825" s1="70.4315" s2="33.6603" s3="44.8341" topspeed="249.09" fuel="0.298" fuelUsed="0.202" ve="0.392" veUsed="0.047" twfl="0.988" twfr="0.988" twrl="0.992" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">148.9258</Lap>
+<Lap num="2" p="16" et="248.1201" s1="47.3957" s2="33.5642" s3="44.9235" topspeed="249.54" fuel="0.271" fuelUsed="0.027" ve="0.349" veUsed="0.043" twfl="0.976" twfr="0.980" twrl="0.984" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.8835</Lap>
+<Lap num="3" p="13" et="374.0000" s1="46.9595" s2="34.7593" s3="45.5539" topspeed="249.99" fuel="0.243" fuelUsed="0.027" ve="0.306" veUsed="0.043" twfl="0.965" twfr="0.969" twrl="0.976" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.2727</Lap>
+<Lap num="4" p="10" et="501.2800" s1="48.0714" s2="33.6601" s3="46.9857" topspeed="250.44" fuel="0.212" fuelUsed="0.031" ve="0.267" veUsed="0.039" twfl="0.957" twfr="0.965" twrl="0.973" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">128.7173</Lap>
+<Lap num="5" p="10" et="630.0000" s1="47.8780" s2="33.6989" s3="45.9319" topspeed="247.29" fuel="0.184" fuelUsed="0.027" ve="0.224" veUsed="0.043" twfl="0.945" twfr="0.953" twrl="0.969" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.5087</Lap>
+<Lap num="6" p="10" et="757.5000" s1="49.8921" s2="33.4911" s3="45.1769" topspeed="249.09" fuel="0.157" fuelUsed="0.027" ve="0.180" veUsed="0.043" twfl="0.933" twfr="0.945" twrl="0.965" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">128.5602</Lap>
+<Lap num="7" p="10" et="886.0601" s1="48.9520" s2="34.1319" s3="45.1603" topspeed="245.94" fuel="0.129" fuelUsed="0.027" ve="0.137" veUsed="0.043" twfl="0.922" twfr="0.937" twrl="0.957" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">128.2442</Lap>
+<BestLapTime>125.8835</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Jake Ashton</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>6</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>18</GridPos>
+<Position>6</Position>
+<ClassGridPos>18</ClassGridPos>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="10" et="99.1825" s1="57.5677" s2="34.2957" s3="45.6702" topspeed="248.64" fuel="0.380" fuelUsed="0.120" ve="0.502" veUsed="0.047" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">137.5335</Lap>
+<Lap num="2" p="11" et="236.7200" s1="48.7637" s2="33.7011" s3="44.5795" topspeed="249.09" fuel="0.353" fuelUsed="0.027" ve="0.459" veUsed="0.043" twfl="0.980" twfr="0.984" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.0444</Lap>
+<Lap num="3" p="8" et="363.7800" s1="47.3357" s2="33.1988" s3="45.8464" topspeed="248.19" fuel="0.325" fuelUsed="0.027" ve="0.416" veUsed="0.043" twfl="0.969" twfr="0.976" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.3809</Lap>
+<Lap num="4" p="6" et="490.1599" s1="47.1833" s2="33.8017" s3="45.2953" topspeed="247.29" fuel="0.294" fuelUsed="0.031" ve="0.369" veUsed="0.047" twfl="0.957" twfr="0.969" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.2803</Lap>
+<Lap num="5" p="6" et="616.4399" s1="48.4033" s2="33.7585" s3="45.1945" topspeed="246.39" fuel="0.267" fuelUsed="0.027" ve="0.325" veUsed="0.043" twfl="0.941" twfr="0.961" twrl="0.969" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.3563</Lap>
+<Lap num="6" p="5" et="743.7800" s1="47.4843" s2="33.0584" s3="45.4194" topspeed="245.94" fuel="0.235" fuelUsed="0.031" ve="0.282" veUsed="0.043" twfl="0.929" twfr="0.953" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.9621</Lap>
+<Lap num="7" p="6" et="869.7400" s1="47.8011" s2="33.7681" s3="45.5204" topspeed="245.49" fuel="0.208" fuelUsed="0.027" ve="0.239" veUsed="0.043" twfl="0.918" twfr="0.945" twrl="0.961" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.0897</Lap>
+<BestLapTime>125.9621</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,ABS=2,Stability=1,Clutch,Opposite,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>John Pedraza</Name>
+<Connected>1</Connected>
+<VehFile>88_24_PROT935AB9F2.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #88:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>5</CarNumber>
+<TeamName>Proton Racing 2024 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>13</GridPos>
+<Position>21</Position>
+<ClassGridPos>13</ClassGridPos>
+<ClassPosition>21</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="11" et="99.1825" topspeed="247.74" fuel="0.365" fuelUsed="0.135" ve="0.478" veUsed="0.051" twfl="0.984" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="10" et="237.0601" s1="47.9214" s2="33.5842" s3="44.8307" topspeed="246.84" fuel="0.333" fuelUsed="0.031" ve="0.435" veUsed="0.043" twfl="0.965" twfr="0.980" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.3363</Lap>
+<BestLapTime>126.3363</BestLapTime>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+<ControlAndAids startLap="1" endLap="2">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Lukas Moschitz</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>17</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>19</GridPos>
+<Position>13</Position>
+<ClassGridPos>19</ClassGridPos>
+<ClassPosition>13</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="17" et="99.1825" s1="59.4951" s2="35.2616" s3="53.3702" topspeed="248.64" fuel="0.404" fuelUsed="0.096" ve="0.533" veUsed="0.047" twfl="0.969" twfr="0.992" twrl="0.949" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">148.1269</Lap>
+<Lap num="2" p="17" et="247.3201" s1="59.5850" s2="33.3826" s3="45.2456" topspeed="249.99" fuel="0.373" fuelUsed="0.031" ve="0.490" veUsed="0.043" twfl="0.957" twfr="0.984" twrl="0.910" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">138.2132</Lap>
+<Lap num="3" p="15" et="385.5400" s1="47.3965" s2="34.0394" s3="45.1389" topspeed="249.99" fuel="0.345" fuelUsed="0.027" ve="0.447" veUsed="0.043" twfl="0.949" twfr="0.976" twrl="0.906" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.5748</Lap>
+<Lap num="4" p="13" et="512.1001" s1="47.7040" s2="36.6133" s3="45.4775" topspeed="249.54" fuel="0.318" fuelUsed="0.027" ve="0.404" veUsed="0.043" twfl="0.937" twfr="0.965" twrl="0.898" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">129.7948</Lap>
+<Lap num="5" p="14" et="641.8999" s1="71.5964" s2="34.1956" s3="45.9116" topspeed="249.09" fuel="0.286" fuelUsed="0.031" ve="0.357" veUsed="0.047" twfl="0.902" twfr="0.949" twrl="0.855" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">151.7036</Lap>
+<Lap num="6" p="14" et="793.6001" s1="47.8630" s2="33.8405" s3="47.9774" topspeed="251.35" fuel="0.255" fuelUsed="0.031" ve="0.314" veUsed="0.043" twfl="0.894" twfr="0.941" twrl="0.851" twrr="0.925" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">129.6809</Lap>
+<Lap num="7" p="13" et="923.2800" s1="48.7001" s2="35.9394" s3="45.8051" topspeed="245.94" fuel="0.227" fuelUsed="0.027" ve="0.271" veUsed="0.043" twfl="0.882" twfr="0.933" twrl="0.843" twrr="0.918" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">130.4446</Lap>
+<BestLapTime>126.5748</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Suwahas Kariyakarawanage</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>19</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>11</GridPos>
+<Position>19</Position>
+<ClassGridPos>11</ClassGridPos>
+<ClassPosition>19</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="12" et="99.1825" topspeed="240.53" fuel="0.278" fuelUsed="0.222" ve="0.361" veUsed="0.051" twfl="0.973" twfr="0.980" twrl="0.980" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="12" et="237.1201" s1="48.7779" s2="33.6064" s3="44.4055" topspeed="250.90" fuel="0.251" fuelUsed="0.027" ve="0.322" veUsed="0.039" twfl="0.957" twfr="0.969" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.7898</Lap>
+<Lap num="3" p="16" et="363.9199" topspeed="239.63" fuel="0.224" fuelUsed="0.027" ve="0.282" veUsed="0.039" twfl="0.949" twfr="0.957" twrl="0.969" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<BestLapTime>126.7898</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,ABS=1,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Marvin Lomoth</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>8</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>20</GridPos>
+<Position>16</Position>
+<ClassGridPos>20</ClassGridPos>
+<ClassPosition>16</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="13" et="99.1825" s1="58.3413" s2="35.2668" s3="46.0255" topspeed="247.29" fuel="0.329" fuelUsed="0.171" ve="0.435" veUsed="0.043" twfl="0.992" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">139.6336</Lap>
+<Lap num="2" p="14" et="238.8201" s1="49.4809" s2="34.3599" s3="45.5038" topspeed="249.54" fuel="0.306" fuelUsed="0.024" ve="0.392" veUsed="0.043" twfl="0.984" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">129.3446</Lap>
+<Lap num="3" p="11" et="368.1799" s1="48.6263" s2="33.9269" s3="45.6403" topspeed="249.54" fuel="0.278" fuelUsed="0.027" ve="0.353" veUsed="0.039" twfl="0.973" twfr="0.980" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">128.1935</Lap>
+<Lap num="4" p="12" et="496.3601" s1="52.0131" s2="33.9729" s3="55.2178" topspeed="249.99" fuel="0.247" fuelUsed="0.031" ve="0.310" veUsed="0.043" twfl="0.957" twfr="0.969" twrl="0.957" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">141.2038</Lap>
+<Lap num="5" p="17" et="637.5601" s1="66.4136" s2="55.4958" s3="222.9485" topspeed="225.67" fuel="0.227" fuelUsed="0.020" ve="0.286" veUsed="0.024" twfl="0.937" twfr="1.000" twrl="0.953" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">344.8580</Lap>
+<BestLapTime>128.1935</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,ABS=2,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Simon Vozarik</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>1</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>21</GridPos>
+<Position>20</Position>
+<ClassGridPos>21</ClassGridPos>
+<ClassPosition>20</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="19" et="99.1825" s1="88.6762" s2="33.3217" s3="45.7742" topspeed="248.64" fuel="0.275" fuelUsed="0.225" ve="0.361" veUsed="0.639" twfl="0.984" twfr="0.988" twrl="0.988" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">167.7721</Lap>
+<Lap num="2" p="19" et="266.9600" s1="59.2001" s2="33.4253" s3="53.7495" topspeed="249.54" fuel="0.243" fuelUsed="0.031" ve="0.314" veUsed="0.047" twfl="0.937" twfr="0.949" twrl="0.867" twrr="0.871" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">146.3748</Lap>
+<BestLapTime>146.3748</BestLapTime>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+</Race>
+</RaceResults>
+</rFactorXML>

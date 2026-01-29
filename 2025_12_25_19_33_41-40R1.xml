@@ -1,0 +1,1574 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Multiplayer</Setting>
+<ServerName></ServerName>
+<ClientFuelVisible>3</ClientFuelVisible>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1766685626</DateTime>
+<TimeString>2025/12/25 19:00:26</TimeString>
+<TrackVenue>Sebring International Raceway</TrackVenue>
+<TrackCourse>Sebring International Raceway</TrackCourse>
+<TrackEvent>1000 Miles of Sebring</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\Sebring_2023\1.21\layoutSebring.mas</TrackData>
+<TrackLength>5820.3</TrackLength>
+<GameVersion>1.2000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>20</RaceTime>
+<MechFailRate>0</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>Ford_Mustang_LMGT3,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>63</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Race>
+<DateTime>1766686226</DateTime>
+<TimeString>2025/12/25 19:10:26</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>20</Minutes>
+<Stream>
+<Incident et="58.0">Dawid Jaskierski(15) reported contact (86.92) with another vehicle Yasiel Hernandez(1)</Incident>
+<Incident et="58.0">Yasiel Hernandez(1) reported contact (6.82) with another vehicle Dawid Jaskierski(15)</Incident>
+<Incident et="58.0">Yasiel Hernandez(1) reported contact (63.12) with another vehicle Dawid Jaskierski(15)</Incident>
+<Incident et="78.1">Oliver Lane#4723(8) reported contact (227.49) with Immovable</Incident>
+<Incident et="82.5">Fabien HARDFAB(10) reported contact (502.49) with another vehicle Alvaro Zapata(5)</Incident>
+<Incident et="82.5">Alvaro Zapata(5) reported contact (493.73) with another vehicle Fabien HARDFAB(10)</Incident>
+<Incident et="96.8">Oliver Lane#4723(8) reported contact (3947.59) with another vehicle Tymek Wilk(14)</Incident>
+<Incident et="96.8">Tymek Wilk(14) reported contact (3930.09) with another vehicle Oliver Lane#4723(8)</Incident>
+<Penalty Driver="Oliver Lane#4723" ID="8" Penalty="Disqualify" et="97.2">Disqualify</Penalty>
+<Penalty Driver="Aaron Moore#2760" ID="11" Penalty="Drive Thru" Time="0" Laps="0" Reason="Speeding" et="97.3">Aaron Moore#2760 received Drive Thru penalty, 0s, 0laps for Speeding. Result: penalties=1, 1st=Drive Thru,0s</Penalty>
+<Incident et="109.2">tom flower(9) reported contact (1354.06) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Incident et="109.2">Dexter Morgan#8040(7) reported contact (1339.92) with another vehicle tom flower(9)</Incident>
+<Incident et="110.5">Levian Minh Kugel(2) reported contact (330.73) with another vehicle Joao Carvalho#7315(17)</Incident>
+<Incident et="110.5">Joao Carvalho#7315(17) reported contact (338.04) with another vehicle Levian Minh Kugel(2)</Incident>
+<Sector et="111.2">Alvaro Zapata(5) reports new suspension damage</Sector>
+<Incident et="111.3">Dexter Morgan#8040(7) reported contact (905.54) with another vehicle Alvaro Zapata(5)</Incident>
+<Incident et="111.3">Alvaro Zapata(5) reported contact (895.00) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Incident et="111.3">Joao Carvalho#7315(17) reported contact (32.57) with another vehicle Levian Minh Kugel(2)</Incident>
+<Incident et="111.4">Levian Minh Kugel(2) reported contact (62.82) with another vehicle Joao Carvalho#7315(17)</Incident>
+<Incident et="111.6">Steve Rakowski(16) reported contact (225.66) with another vehicle Corey Fortner(20)</Incident>
+<Incident et="111.7">Corey Fortner(20) reported contact (64.18) with another vehicle Steve Rakowski(16)</Incident>
+<Incident et="111.7">Joao Carvalho#7315(17) reported contact (152.95) with another vehicle Levian Minh Kugel(2)</Incident>
+<Incident et="111.7">Levian Minh Kugel(2) reported contact (162.96) with another vehicle Joao Carvalho#7315(17)</Incident>
+<Incident et="112.0">Joao Carvalho#7315(17) reported contact (156.41) with another vehicle Levian Minh Kugel(2)</Incident>
+<Incident et="112.3">Levian Minh Kugel(2) reported contact (200.89) with another vehicle Joao Carvalho#7315(17)</Incident>
+<Incident et="112.4">Joao Carvalho#7315(17) reported contact (184.10) with another vehicle Levian Minh Kugel(2)</Incident>
+<Incident et="112.8">Levian Minh Kugel(2) reported contact (176.13) with another vehicle Joao Carvalho#7315(17)</Incident>
+<TrackLimits Driver="Corey Fortner" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="117.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="127.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Joao Carvalho#7315" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="127.9">No Further Action</TrackLimits>
+<Incident et="133.6">Fabien HARDFAB(10) reported contact (1688.79) with another vehicle Joao Carvalho#7315(17)</Incident>
+<Incident et="133.6">Joao Carvalho#7315(17) reported contact (1672.13) with another vehicle Fabien HARDFAB(10)</Incident>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="134.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Joao Carvalho#7315" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="137.0">No Further Action</TrackLimits>
+<Sector Driver="Yasiel Hernandez" ID="1" Sector="1" Class="GT3" et="149.8">Yasiel Hernandez(1) set new best for sector 1</Sector>
+<Score et="149.8">Yasiel Hernandez(1) lap=0 point=1 t=52.402 et=149.760</Score>
+<Score et="150.6">Richard Szabo(6) lap=0 point=1 t=53.179 et=150.540</Score>
+<TrackLimits Driver="Alexis DOUSSAT" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="150.8">No Further Action</TrackLimits>
+<Score et="151.6">Kacper Sidor(12) lap=0 point=1 t=54.292 et=151.634</Score>
+<Score et="152.9">Steve Rakowski(16) lap=0 point=1 t=55.453 et=152.800</Score>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="153.0">No Further Action</TrackLimits>
+<Score et="153.2">Dawid Jaskierski(15) lap=0 point=1 t=55.810 et=153.160</Score>
+<TrackLimits Driver="tom flower" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="153.9">No Further Action</TrackLimits>
+<Score et="154.2">Alexis DOUSSAT(19) lap=0 point=1 t=56.718 et=154.080</Score>
+<TrackLimits Driver="Corey Fortner" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="154.9">No Further Action</TrackLimits>
+<Score et="155.0">tom flower(9) lap=0 point=1 t=57.634 et=154.980</Score>
+<Score et="155.6">Martin Janalik(13) lap=0 point=1 t=58.193 et=155.540</Score>
+<Score et="156.0">Dexter Morgan#8040(7) lap=0 point=1 t=58.574 et=155.920</Score>
+<Score et="156.3">Aaron Moore#2760(11) lap=0 point=1 t=-1.000 et=156.180</Score>
+<Score et="156.9">Fabien HARDFAB(10) lap=0 point=1 t=59.484 et=156.840</Score>
+<Score et="158.4">Joao Carvalho#7315(17) lap=0 point=1 t=60.964 et=158.320</Score>
+<Score et="161.8">Corey Fortner(20) lap=0 point=1 t=64.261 et=161.620</Score>
+<Score et="162.3">Levian Minh Kugel(2) lap=0 point=1 t=64.875 et=162.220</Score>
+<Score et="168.8">Alvaro Zapata(5) lap=0 point=1 t=71.299 et=168.660</Score>
+<Incident et="174.2">Dexter Morgan#8040(7) reported contact (2953.65) with another vehicle Aaron Moore#2760(11)</Incident>
+<Incident et="174.3">Aaron Moore#2760(11) reported contact (1755.71) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Incident et="174.7">Levian Minh Kugel(2) reported contact (270.30) with another vehicle Corey Fortner(20)</Incident>
+<Incident et="174.8">Corey Fortner(20) reported contact (430.98) with another vehicle Levian Minh Kugel(2)</Incident>
+<Incident et="174.8">Martin Janalik(13) reported contact (155.17) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Incident et="174.8">Dexter Morgan#8040(7) reported contact (221.36) with another vehicle Martin Janalik(13)</Incident>
+<Sector et="176.2">Corey Fortner(20) reports new suspension damage</Sector>
+<Incident et="176.3">Levian Minh Kugel(2) reported contact (1764.28) with another vehicle Corey Fortner(20)</Incident>
+<Incident et="176.3">Corey Fortner(20) reported contact (2338.06) with another vehicle Levian Minh Kugel(2)</Incident>
+<TrackLimits Driver="Corey Fortner" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="179.2">No Further Action</TrackLimits>
+<Sector Driver="Yasiel Hernandez" ID="1" Sector="2" Class="GT3" et="183.0">Yasiel Hernandez(1) set new best for sector 2</Sector>
+<Score et="183.0">Yasiel Hernandez(1) lap=0 point=2 t=85.641 et=183.000</Score>
+<Score et="183.8">Richard Szabo(6) lap=0 point=2 t=86.444 et=183.800</Score>
+<Score et="185.0">Kacper Sidor(12) lap=0 point=2 t=87.690 et=185.032</Score>
+<Score et="187.0">Dawid Jaskierski(15) lap=0 point=2 t=89.554 et=186.900</Score>
+<Score et="187.4">Tymek Wilk(14) lap=0 point=1 t=90.023 et=187.380</Score>
+<Score et="187.8">Steve Rakowski(16) lap=0 point=2 t=90.221 et=187.580</Score>
+<Score et="188.1">Alexis DOUSSAT(19) lap=0 point=2 t=90.725 et=188.080</Score>
+<Score et="188.6">Marcos Agra(4) lap=0 point=1 t=91.228 et=188.580</Score>
+<Score et="188.8">tom flower(9) lap=0 point=2 t=91.436 et=188.780</Score>
+<TrackLimits Driver="Corey Fortner" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="190.0">No Further Action</TrackLimits>
+<Score et="191.3">Martin Janalik(13) lap=0 point=2 t=93.867 et=191.220</Score>
+<Score et="192.0">Dexter Morgan#8040(7) lap=0 point=2 t=94.581 et=191.940</Score>
+<Score et="192.4">Aaron Moore#2760(11) lap=0 point=2 t=-1.000 et=192.180</Score>
+<Score et="192.6">Fabien HARDFAB(10) lap=0 point=2 t=95.193 et=192.540</Score>
+<Score et="194.7">Joao Carvalho#7315(17) lap=0 point=2 t=97.245 et=194.600</Score>
+<TrackLimits Driver="Yasiel Hernandez" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="198.0">No Further Action</TrackLimits>
+<Score et="198.0">Levian Minh Kugel(2) lap=0 point=2 t=100.550 et=197.900</Score>
+<Score et="203.6">Alvaro Zapata(5) lap=0 point=2 t=106.176 et=203.520</Score>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="207.3">No Further Action</TrackLimits>
+<Score et="209.3">Corey Fortner(20) lap=0 point=2 t=111.718 et=209.080</Score>
+<TrackLimits Driver="Levian Minh Kugel" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="219.5">No Further Action</TrackLimits>
+<Score et="222.2">Tymek Wilk(14) lap=0 point=2 t=124.823 et=222.180</Score>
+<Score et="222.5">Marcos Agra(4) lap=0 point=2 t=125.094 et=222.440</Score>
+<Sector Driver="Yasiel Hernandez" ID="1" Sector="3" Class="GT3" et="227.8">Yasiel Hernandez(1) set new best for sector 3</Sector>
+<Score et="227.8">Yasiel Hernandez(1) lap=1 point=0 t=130.442 et=227.800</Score>
+<Incident et="228.4">Dexter Morgan#8040(7) reported contact (3139.99) with Immovable</Incident>
+<Score et="229.3">Richard Szabo(6) lap=1 point=0 t=131.860 et=229.220</Score>
+<Score et="230.1">Kacper Sidor(12) lap=1 point=0 t=132.740 et=230.082</Score>
+<Sector et="230.2">Fabien HARDFAB(10) reports new suspension damage</Sector>
+<Incident et="230.2">Fabien HARDFAB(10) reported contact (5352.64) with Immovable</Incident>
+<Sector et="230.3">Fabien HARDFAB(10) reports new suspension damage</Sector>
+<Incident et="231.1">Fabien HARDFAB(10) reported contact (175.90) with Immovable</Incident>
+<TrackLimits Driver="Fabien HARDFAB" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="231.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Dexter Morgan#8040" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="231.6">No Further Action</TrackLimits>
+<Score et="232.0">Dawid Jaskierski(15) lap=1 point=0 t=134.592 et=231.940</Score>
+<Score et="232.9">Steve Rakowski(16) lap=1 point=0 t=135.267 et=232.620</Score>
+<Score et="233.2">Alexis DOUSSAT(19) lap=1 point=0 t=135.732 et=233.080</Score>
+<Score et="233.8">tom flower(9) lap=1 point=0 t=136.395 et=233.740</Score>
+<TrackLimits Driver="Tymek Wilk" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="234.4">No Further Action</TrackLimits>
+<Incident et="235.0">tom flower(9) reported contact (378.08) with Immovable</Incident>
+<Sector et="236.1">Fabien HARDFAB(10) reports new suspension damage</Sector>
+<Incident et="236.2">Fabien HARDFAB(10) reported contact (2586.00) with Immovable</Incident>
+<Score et="236.3">Martin Janalik(13) lap=1 point=0 t=138.865 et=236.220</Score>
+<TrackLimits Driver="tom flower" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="236.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Marcos Agra" ID="4" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="237.1">No Further Action</TrackLimits>
+<Incident et="237.4">Fabien HARDFAB(10) reported contact (26.97) with Cone</Incident>
+<Incident et="237.4">Fabien HARDFAB(10) reported contact (26.90) with Cone</Incident>
+<Incident et="238.4">Fabien HARDFAB(10) reported contact (39.72) with Cone</Incident>
+<Incident et="238.4">Fabien HARDFAB(10) reported contact (39.66) with Cone</Incident>
+<TrackLimits Driver="Fabien HARDFAB" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="238.8">No Further Action</TrackLimits>
+<Incident et="239.0">Fabien HARDFAB(10) reported contact (49.46) with Cone</Incident>
+<Penalty et="241.3">Aaron Moore#2760 served 1st Drive Thru penalty, result: penalties=0, 1st=Drive Thru,0s</Penalty>
+<Score et="242.9">Joao Carvalho#7315(17) lap=1 point=0 t=145.517 et=242.860</Score>
+<TrackLimits Driver="Steve Rakowski" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="246.8">No Further Action</TrackLimits>
+<Score et="248.8">Dexter Morgan#8040(7) lap=1 point=0 t=151.300 et=248.660</Score>
+<Score et="249.4">Alvaro Zapata(5) lap=1 point=0 t=151.884 et=249.240</Score>
+<Incident et="250.8">Alexis DOUSSAT(19) reported contact (39.01) with another vehicle Steve Rakowski(16)</Incident>
+<Incident et="251.5">Fabien HARDFAB(10) reported contact (21.37) with Cone</Incident>
+<Incident et="251.5">Fabien HARDFAB(10) reported contact (19.45) with Cone</Incident>
+<Incident et="251.6">Fabien HARDFAB(10) reported contact (90.45) with Cone</Incident>
+<Incident et="251.7">Fabien HARDFAB(10) reported contact (89.84) with Cone</Incident>
+<TrackLimits Driver="Fabien HARDFAB" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="252.7">No Further Action</TrackLimits>
+<Score et="254.2">Levian Minh Kugel(2) lap=1 point=0 t=156.781 et=254.140</Score>
+<Score et="255.8">Corey Fortner(20) lap=1 point=0 t=158.196 et=255.540</Score>
+<Score et="258.2">Fabien HARDFAB(10) lap=1 point=0 t=160.714 et=258.060</Score>
+<TrackLimits Driver="Tymek Wilk" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="261.0">No Further Action</TrackLimits>
+<Incident et="265.9">Levian Minh Kugel(2) reported contact (1403.92) with Immovable</Incident>
+<Incident et="266.1">Levian Minh Kugel(2) reported contact (4018.39) with Immovable</Incident>
+<Sector et="266.1">Levian Minh Kugel(2) reports new suspension damage</Sector>
+<Incident et="266.2">Levian Minh Kugel(2) reported contact (4349.20) with Immovable</Incident>
+<Score et="266.6">Aaron Moore#2760(11) lap=1 point=0 t=-1.000 et=266.460</Score>
+<Incident et="268.2">Alvaro Zapata(5) reported contact (303.69) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Incident et="268.3">Dexter Morgan#8040(7) reported contact (188.73) with another vehicle Alvaro Zapata(5)</Incident>
+<Incident et="268.6">Tymek Wilk(14) reported contact (159.23) with Cone</Incident>
+<Score et="268.7">Marcos Agra(4) lap=1 point=0 t=171.267 et=268.620</Score>
+<Incident et="269.0">Dexter Morgan#8040(7) reported contact (103.70) with another vehicle Alvaro Zapata(5)</Incident>
+<Score et="270.7">Tymek Wilk(14) lap=1 point=0 t=173.307 et=270.660</Score>
+<Sector Driver="Yasiel Hernandez" ID="1" Sector="1" Class="GT3" et="274.8">Yasiel Hernandez(1) set new best for sector 1</Sector>
+<Score et="274.8">Yasiel Hernandez(1) lap=1 point=1 t=46.943 et=274.740</Score>
+<Score et="276.4">Richard Szabo(6) lap=1 point=1 t=47.110 et=276.320</Score>
+<Score et="277.4">Kacper Sidor(12) lap=1 point=1 t=47.282 et=277.364</Score>
+<TrackLimits Driver="Alexis DOUSSAT" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="278.9">No Further Action</TrackLimits>
+<Sector Driver="Dawid Jaskierski" ID="15" Sector="1" Class="GT3" et="278.9">Dawid Jaskierski(15) set new best for sector 1</Sector>
+<Score et="278.9">Dawid Jaskierski(15) lap=1 point=1 t=46.860 et=278.800</Score>
+<Incident et="280.1">Alexis DOUSSAT(19) reported contact (1562.98) with Immovable</Incident>
+<Score et="281.5">Steve Rakowski(16) lap=1 point=1 t=48.602 et=281.220</Score>
+<Score et="281.7">tom flower(9) lap=1 point=1 t=47.909 et=281.660</Score>
+<TrackLimits Driver="Alexis DOUSSAT" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="283.5">No Further Action</TrackLimits>
+<Incident et="283.6">Marcos Agra(4) reported contact (1012.23) with Immovable</Incident>
+<Score et="283.6">Martin Janalik(13) lap=1 point=1 t=47.357 et=283.580</Score>
+<Sector et="283.8">Marcos Agra(4) reports new suspension damage</Sector>
+<TrackLimits Driver="Tymek Wilk" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="284.4">No Further Action</TrackLimits>
+<Score et="288.7">Alexis DOUSSAT(19) lap=1 point=1 t=55.507 et=288.600</Score>
+<TrackLimits Driver="Marcos Agra" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="289.9">No Further Action</TrackLimits>
+<Score et="294.0">Joao Carvalho#7315(17) lap=1 point=1 t=50.975 et=293.840</Score>
+<Incident et="294.1">Levian Minh Kugel(2) reported contact (2388.64) with Immovable</Incident>
+<TrackLimits Driver="Alvaro Zapata" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="297.9">No Further Action</TrackLimits>
+<Score et="298.6">Dexter Morgan#8040(7) lap=1 point=1 t=49.865 et=298.520</Score>
+<Score et="299.0">Alvaro Zapata(5) lap=1 point=1 t=49.708 et=298.940</Score>
+<TrackLimits Driver="Levian Minh Kugel" ID="2" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="300.0">No Further Action</TrackLimits>
+<Score et="303.8">Corey Fortner(20) lap=1 point=1 t=48.137 et=303.680</Score>
+<Score et="308.4">Yasiel Hernandez(1) lap=1 point=2 t=80.557 et=308.360</Score>
+<Sector Driver="Richard Szabo" ID="6" Sector="2" Class="GT3" et="309.6">Richard Szabo(6) set new best for sector 2</Sector>
+<Score et="309.6">Richard Szabo(6) lap=1 point=2 t=80.336 et=309.540</Score>
+<Score et="310.7">Kacper Sidor(12) lap=1 point=2 t=80.603 et=310.685</Score>
+<Incident et="310.9">Dexter Morgan#8040(7) reported contact (373.46) with another vehicle Alvaro Zapata(5)</Incident>
+<Incident et="310.9">Alvaro Zapata(5) reported contact (241.41) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Incident et="311.0">Alvaro Zapata(5) reported contact (491.63) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Sector Driver="Dawid Jaskierski" ID="15" Sector="2" Class="GT3" et="311.8">Dawid Jaskierski(15) set new best for sector 2</Sector>
+<Score et="311.8">Dawid Jaskierski(15) lap=1 point=2 t=79.768 et=311.720</Score>
+<Incident et="312.8">Dexter Morgan#8040(7) reported contact (241.64) with another vehicle Alvaro Zapata(5)</Incident>
+<Incident et="312.8">Alvaro Zapata(5) reported contact (234.33) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Score et="314.8">Steve Rakowski(16) lap=1 point=2 t=82.029 et=314.640</Score>
+<Score et="315.3">tom flower(9) lap=1 point=2 t=81.530 et=315.280</Score>
+<Score et="315.7">Aaron Moore#2760(11) lap=1 point=1 t=49.155 et=315.620</Score>
+<Score et="317.7">Martin Janalik(13) lap=1 point=2 t=81.398 et=317.620</Score>
+<Score et="323.4">Alexis DOUSSAT(19) lap=1 point=2 t=90.282 et=323.360</Score>
+<Score et="323.8">Fabien HARDFAB(10) lap=1 point=1 t=65.648 et=323.720</Score>
+<Score et="324.0">Tymek Wilk(14) lap=1 point=1 t=53.285 et=323.940</Score>
+<Score et="327.1">Levian Minh Kugel(2) lap=1 point=1 t=72.840 et=326.980</Score>
+<Score et="328.5">Marcos Agra(4) lap=1 point=1 t=59.805 et=328.420</Score>
+<TrackLimits Driver="Steve Rakowski" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="328.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Yasiel Hernandez" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="329.6">No Further Action</TrackLimits>
+<Score et="329.6">Joao Carvalho#7315(17) lap=1 point=2 t=86.687 et=329.560</Score>
+<Score et="333.0">Dexter Morgan#8040(7) lap=1 point=2 t=84.308 et=332.960</Score>
+<Score et="333.8">Alvaro Zapata(5) lap=1 point=2 t=84.490 et=333.720</Score>
+<Score et="337.6">Corey Fortner(20) lap=1 point=2 t=81.862 et=337.400</Score>
+<Score et="350.2">Aaron Moore#2760(11) lap=1 point=2 t=83.541 et=350.000</Score>
+<Score et="355.1">Richard Szabo(6) lap=2 point=0 t=125.871 et=355.080</Score>
+<Score et="356.6">Kacper Sidor(12) lap=2 point=0 t=126.549 et=356.631</Score>
+<Score et="356.7">Dawid Jaskierski(15) lap=2 point=0 t=124.713 et=356.660</Score>
+<Score et="358.2">Tymek Wilk(14) lap=1 point=2 t=87.394 et=358.060</Score>
+<Score et="360.0">Steve Rakowski(16) lap=2 point=0 t=127.249 et=359.860</Score>
+<Score et="361.2">tom flower(9) lap=2 point=0 t=127.391 et=361.140</Score>
+<Score et="361.6">Levian Minh Kugel(2) lap=1 point=2 t=107.397 et=361.540</Score>
+<Score et="362.1">Marcos Agra(4) lap=1 point=2 t=93.346 et=361.960</Score>
+<Score et="362.1">Yasiel Hernandez(1) lap=2 point=0 t=134.296 et=362.100</Score>
+<Score et="363.2">Martin Janalik(13) lap=2 point=0 t=126.821 et=363.040</Score>
+<Incident et="363.2">tom flower(9) reported contact (78.90) with Immovable</Incident>
+<TrackLimits Driver="tom flower" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="365.0">No Further Action</TrackLimits>
+<Score et="369.5">Alexis DOUSSAT(19) lap=2 point=0 t=136.385 et=369.460</Score>
+<Score et="369.6">Fabien HARDFAB(10) lap=1 point=2 t=111.469 et=369.540</Score>
+<TrackLimits Driver="tom flower" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="375.0">No Further Action</TrackLimits>
+<Score et="376.6">Joao Carvalho#7315(17) lap=2 point=0 t=133.601 et=376.480</Score>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="376.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Marcos Agra" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="376.7">No Further Action</TrackLimits>
+<Incident et="379.5">tom flower(9) reported contact (270.19) with another vehicle Yasiel Hernandez(1)</Incident>
+<Incident et="379.5">Yasiel Hernandez(1) reported contact (303.46) with another vehicle tom flower(9)</Incident>
+<Score et="380.0">Dexter Morgan#8040(7) lap=2 point=0 t=131.262 et=379.920</Score>
+<Score et="380.1">Alvaro Zapata(5) lap=2 point=0 t=130.792 et=380.020</Score>
+<Incident et="381.6">tom flower(9) reported contact (644.01) with another vehicle Yasiel Hernandez(1)</Incident>
+<Incident et="381.6">Yasiel Hernandez(1) reported contact (744.67) with another vehicle tom flower(9)</Incident>
+<TrackLimits Driver="Levian Minh Kugel" ID="2" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="381.7">No Further Action</TrackLimits>
+<Incident et="382.2">Alvaro Zapata(5) reported contact (164.26) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Incident et="382.3">Dexter Morgan#8040(7) reported contact (261.74) with another vehicle Alvaro Zapata(5)</Incident>
+<Incident et="382.3">Alvaro Zapata(5) reported contact (521.63) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Incident et="382.4">Dexter Morgan#8040(7) reported contact (450.23) with another vehicle Alvaro Zapata(5)</Incident>
+<Incident et="382.4">Alvaro Zapata(5) reported contact (473.10) with Immovable</Incident>
+<Sector et="382.7">Levian Minh Kugel(2) reports new suspension damage</Sector>
+<Incident et="382.7">Levian Minh Kugel(2) reported contact (4960.54) with Immovable</Incident>
+<Sector et="382.8">Dexter Morgan#8040(7) reports new suspension damage</Sector>
+<Incident et="382.8">Dexter Morgan#8040(7) reported contact (2373.54) with Immovable</Incident>
+<Incident et="382.9">Alvaro Zapata(5) reported contact (730.31) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Incident et="382.9">Dexter Morgan#8040(7) reported contact (636.93) with another vehicle Alvaro Zapata(5)</Incident>
+<Score et="383.2">Corey Fortner(20) lap=2 point=0 t=127.549 et=383.100</Score>
+<TrackLimits Driver="Alvaro Zapata" ID="5" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="384.4">No Further Action</TrackLimits>
+<Incident et="385.7">Dexter Morgan#8040(7) reported contact (1128.72) with Immovable</Incident>
+<ChatMessage et="385.8">L M Kugel: Slowing to pit</ChatMessage>
+<Sector et="386.0">Dexter Morgan#8040(7) reports new suspension damage</Sector>
+<Sector et="386.0">Alvaro Zapata(5) reports new suspension damage</Sector>
+<Incident et="386.0">Dexter Morgan#8040(7) reported contact (730.13) with another vehicle Alvaro Zapata(5)</Incident>
+<Incident et="386.0">Alvaro Zapata(5) reported contact (256.12) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Incident et="386.1">Dexter Morgan#8040(7) reported contact (2972.49) with Immovable</Incident>
+<Incident et="386.1">Alvaro Zapata(5) reported contact (658.16) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Incident et="386.1">Alvaro Zapata(5) reported contact (2479.08) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Incident et="386.1">Alvaro Zapata(5) reported contact (3512.65) with Immovable</Incident>
+<Incident et="386.5">Dexter Morgan#8040(7) reported contact (2325.07) with another vehicle Alvaro Zapata(5)</Incident>
+<Incident et="386.6">Alvaro Zapata(5) reported contact (1909.53) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Incident et="387.3">Dexter Morgan#8040(7) reported contact (2129.83) with another vehicle Alvaro Zapata(5)</Incident>
+<Incident et="387.9">Dexter Morgan#8040(7) reported contact (1946.51) with another vehicle Alvaro Zapata(5)</Incident>
+<Incident et="388.1">Alvaro Zapata(5) reported contact (2558.10) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Incident et="388.8">Alvaro Zapata(5) reported contact (1399.78) with Immovable</Incident>
+<Incident et="389.5">Dexter Morgan#8040(7) reported contact (3261.90) with Immovable</Incident>
+<Incident et="389.5">Dexter Morgan#8040(7) reported contact (3261.90) with Immovable</Incident>
+<Incident et="389.9">Alvaro Zapata(5) reported contact (541.71) with Immovable</Incident>
+<TrackLimits Driver="Dexter Morgan#8040" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="390.0">No Further Action</TrackLimits>
+<Incident et="390.3">Dexter Morgan#8040(7) reported contact (536.52) with Immovable</Incident>
+<TrackLimits Driver="Alvaro Zapata" ID="5" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="390.6">No Further Action</TrackLimits>
+<Incident et="391.4">Dexter Morgan#8040(7) reported contact (1910.45) with Immovable</Incident>
+<TrackLimits Driver="tom flower" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="395.2">No Further Action</TrackLimits>
+<Score et="396.3">Aaron Moore#2760(11) lap=2 point=0 t=129.691 et=396.140</Score>
+<TrackLimits Driver="Dexter Morgan#8040" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="398.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Dexter Morgan#8040" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="401.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Richard Szabo" ID="6" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="402.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="12" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="403.7">No Further Action</TrackLimits>
+<Score et="404.0">Dawid Jaskierski(15) lap=2 point=1 t=47.270 et=403.920</Score>
+<Score et="404.2">Tymek Wilk(14) lap=2 point=0 t=133.468 et=404.120</Score>
+<Score et="405.1">Kacper Sidor(12) lap=2 point=1 t=48.424 et=405.055</Score>
+<Score et="405.3">Richard Szabo(6) lap=2 point=1 t=50.134 et=405.220</Score>
+<Score et="407.9">Steve Rakowski(16) lap=2 point=1 t=47.885 et=407.760</Score>
+<Score et="408.1">Marcos Agra(4) lap=2 point=0 t=139.462 et=408.080</Score>
+<Score et="411.6">Yasiel Hernandez(1) lap=2 point=1 t=49.439 et=411.520</Score>
+<Score et="412.1">Martin Janalik(13) lap=2 point=1 t=48.974 et=412.020</Score>
+<Score et="418.5">Alexis DOUSSAT(19) lap=2 point=1 t=48.943 et=418.420</Score>
+<Incident et="420.2">Dexter Morgan#8040(7) reported contact (365.60) with another vehicle Aaron Moore#2760(11)</Incident>
+<Incident et="420.2">Aaron Moore#2760(11) reported contact (416.43) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Incident et="420.8">Dexter Morgan#8040(7) reported contact (594.21) with another vehicle Aaron Moore#2760(11)</Incident>
+<Incident et="421.6">Aaron Moore#2760(11) reported contact (32.20) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Incident et="421.6">Aaron Moore#2760(11) reported contact (102.13) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Incident et="421.6">Aaron Moore#2760(11) reported contact (156.50) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Incident et="422.2">Dexter Morgan#8040(7) reported contact (123.33) with another vehicle Aaron Moore#2760(11)</Incident>
+<Incident et="422.2">Aaron Moore#2760(11) reported contact (213.09) with another vehicle Dexter Morgan#8040(7)</Incident>
+<TrackLimits Driver="Joao Carvalho#7315" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="427.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Tymek Wilk" ID="14" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="427.9">No Further Action</TrackLimits>
+<Score et="428.8">Joao Carvalho#7315(17) lap=2 point=1 t=52.226 et=428.700</Score>
+<Score et="431.4">Corey Fortner(20) lap=2 point=1 t=48.135 et=431.240</Score>
+<Score et="434.5">tom flower(9) lap=2 point=1 t=73.341 et=434.480</Score>
+<Score et="437.0">Dawid Jaskierski(15) lap=2 point=2 t=80.181 et=436.840</Score>
+<Score et="438.7">Kacper Sidor(12) lap=2 point=2 t=82.075 et=438.706</Score>
+<Score et="439.4">Richard Szabo(6) lap=2 point=2 t=84.322 et=439.400</Score>
+<TrackLimits Driver="Dexter Morgan#8040" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="440.5">No Further Action</TrackLimits>
+<Score et="441.6">Steve Rakowski(16) lap=2 point=2 t=81.523 et=441.400</Score>
+<TrackLimits Driver="Aaron Moore#2760" ID="11" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="444.3">No Further Action</TrackLimits>
+<Score et="444.8">Yasiel Hernandez(1) lap=2 point=2 t=82.601 et=444.700</Score>
+<Score et="445.9">Aaron Moore#2760(11) lap=2 point=1 t=49.668 et=445.820</Score>
+<Score et="447.2">Martin Janalik(13) lap=2 point=2 t=84.064 et=447.100</Score>
+<Score et="452.7">Alexis DOUSSAT(19) lap=2 point=2 t=83.125 et=452.600</Score>
+<TrackLimits Driver="Dexter Morgan#8040" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="453.8">No Further Action</TrackLimits>
+<Score et="454.0">Tymek Wilk(14) lap=2 point=1 t=49.882 et=454.000</Score>
+<Incident et="455.1">Dexter Morgan#8040(7) reported contact (4889.03) with Immovable</Incident>
+<Score et="455.6">Marcos Agra(4) lap=2 point=1 t=47.437 et=455.520</Score>
+<TrackLimits Driver="Steve Rakowski" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="455.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Dexter Morgan#8040" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="456.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Yasiel Hernandez" ID="1" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="459.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="461.3">No Further Action</TrackLimits>
+<Score et="464.0">Joao Carvalho#7315(17) lap=2 point=2 t=87.472 et=463.940</Score>
+<Score et="464.7">Corey Fortner(20) lap=2 point=2 t=81.484 et=464.580</Score>
+<Score et="469.0">tom flower(9) lap=2 point=2 t=107.773 et=468.920</Score>
+<Score et="471.9">Dexter Morgan#8040(7) lap=2 point=1 t=91.918 et=471.840</Score>
+<Score et="481.0">Aaron Moore#2760(11) lap=2 point=2 t=84.591 et=480.740</Score>
+<Score et="482.7">Dawid Jaskierski(15) lap=3 point=0 t=125.940 et=482.600</Score>
+<Score et="484.3">Kacper Sidor(12) lap=3 point=0 t=127.660 et=484.291</Score>
+<Score et="484.8">Richard Szabo(6) lap=3 point=0 t=129.599 et=484.680</Score>
+<Score et="487.2">Steve Rakowski(16) lap=3 point=0 t=127.164 et=487.040</Score>
+<Score et="489.2">Tymek Wilk(14) lap=2 point=2 t=84.953 et=489.080</Score>
+<Score et="489.4">Marcos Agra(4) lap=2 point=2 t=81.225 et=489.300</Score>
+<Score et="490.0">Yasiel Hernandez(1) lap=3 point=0 t=127.901 et=490.000</Score>
+<Score et="493.2">Martin Janalik(13) lap=3 point=0 t=130.087 et=493.120</Score>
+<TrackLimits Driver="Dexter Morgan#8040" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="495.2">No Further Action</TrackLimits>
+<Score et="499.7">Alexis DOUSSAT(19) lap=3 point=0 t=130.135 et=499.600</Score>
+<TrackLimits Driver="Joao Carvalho#7315" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="500.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Tymek Wilk" ID="14" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="501.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Dexter Morgan#8040" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="502.1">No Further Action</TrackLimits>
+<TrackLimits Driver="tom flower" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="510.3">No Further Action</TrackLimits>
+<Score et="511.0">Corey Fortner(20) lap=3 point=0 t=127.801 et=510.900</Score>
+<Score et="511.5">Joao Carvalho#7315(17) lap=3 point=0 t=134.926 et=511.400</Score>
+<TrackLimits Driver="Dexter Morgan#8040" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="513.6">No Further Action</TrackLimits>
+<Score et="514.8">tom flower(9) lap=3 point=0 t=153.669 et=514.800</Score>
+<Score et="515.8">Dexter Morgan#8040(7) lap=2 point=2 t=135.786 et=515.700</Score>
+<TrackLimits Driver="Dexter Morgan#8040" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="523.7">No Further Action</TrackLimits>
+<Incident et="526.5">Tymek Wilk(14) reported contact (2120.79) with Immovable</Incident>
+<Sector et="526.6">Tymek Wilk(14) reports new suspension damage</Sector>
+<Score et="526.6">Aaron Moore#2760(11) lap=3 point=0 t=130.359 et=526.500</Score>
+<TrackLimits Driver="Tymek Wilk" ID="14" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="527.4">No Further Action</TrackLimits>
+<Score et="529.7">Dawid Jaskierski(15) lap=3 point=1 t=46.961 et=529.560</Score>
+<Score et="531.4">Kacper Sidor(12) lap=3 point=1 t=47.119 et=531.410</Score>
+<Score et="532.0">Richard Szabo(6) lap=3 point=1 t=47.214 et=531.900</Score>
+<Score et="534.6">Steve Rakowski(16) lap=3 point=1 t=47.495 et=534.520</Score>
+<Score et="535.8">Marcos Agra(4) lap=3 point=0 t=127.565 et=535.640</Score>
+<Score et="536.6">Tymek Wilk(14) lap=3 point=0 t=132.431 et=536.560</Score>
+<Score et="537.0">Yasiel Hernandez(1) lap=3 point=1 t=46.939 et=536.920</Score>
+<Incident et="540.0">Dexter Morgan#8040(7) reported contact (2088.77) with Immovable</Incident>
+<Score et="540.8">Martin Janalik(13) lap=3 point=1 t=47.672 et=540.800</Score>
+<TrackLimits Driver="Dexter Morgan#8040" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="541.9">No Further Action</TrackLimits>
+<Score et="547.3">Alexis DOUSSAT(19) lap=3 point=1 t=47.591 et=547.200</Score>
+<Incident et="552.9">Dexter Morgan#8040(7) reported contact (677.04) with Immovable</Incident>
+<Score et="558.7">Corey Fortner(20) lap=3 point=1 t=47.617 et=558.520</Score>
+<Score et="561.8">Joao Carvalho#7315(17) lap=3 point=1 t=50.361 et=561.760</Score>
+<Sector Driver="Dawid Jaskierski" ID="15" Sector="2" Class="GT3" et="562.5">Dawid Jaskierski(15) set new best for sector 2</Sector>
+<Score et="562.5">Dawid Jaskierski(15) lap=3 point=2 t=79.835 et=562.440</Score>
+<Score et="562.5">tom flower(9) lap=3 point=1 t=47.671 et=562.480</Score>
+<Score et="564.6">Kacper Sidor(12) lap=3 point=2 t=80.336 et=564.626</Score>
+<Score et="565.2">Richard Szabo(6) lap=3 point=2 t=80.527 et=565.200</Score>
+<Score et="568.4">Steve Rakowski(16) lap=3 point=2 t=81.259 et=568.300</Score>
+<Score et="570.2">Yasiel Hernandez(1) lap=3 point=2 t=80.199 et=570.180</Score>
+<Score et="574.4">Martin Janalik(13) lap=3 point=2 t=81.185 et=574.320</Score>
+<Score et="575.0">Aaron Moore#2760(11) lap=3 point=1 t=48.424 et=574.940</Score>
+<Incident et="576.7">tom flower(9) reported contact (1116.21) with another vehicle Joao Carvalho#7315(17)</Incident>
+<Incident et="576.8">Joao Carvalho#7315(17) reported contact (1559.21) with another vehicle tom flower(9)</Incident>
+<TrackLimits Driver="Dawid Jaskierski" ID="15" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="578.7">No Further Action</TrackLimits>
+<Incident et="578.8">Joao Carvalho#7315(17) reported contact (2389.61) with Immovable</Incident>
+<Score et="581.4">Alexis DOUSSAT(19) lap=3 point=2 t=81.724 et=581.320</Score>
+<TrackLimits Driver="Steve Rakowski" ID="16" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="582.6">No Further Action</TrackLimits>
+<Score et="583.2">Marcos Agra(4) lap=3 point=1 t=47.488 et=583.140</Score>
+<TrackLimits Driver="Joao Carvalho#7315" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="583.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Yasiel Hernandez" ID="1" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="584.7">No Further Action</TrackLimits>
+<Score et="585.2">Tymek Wilk(14) lap=3 point=1 t=48.502 et=585.060</Score>
+<TrackLimits Driver="Tymek Wilk" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="586.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="588.4">No Further Action</TrackLimits>
+<Score et="592.0">Corey Fortner(20) lap=3 point=2 t=80.928 et=591.820</Score>
+<TrackLimits Driver="Dawid Jaskierski" ID="15" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="592.4">No Further Action</TrackLimits>
+<Sector et="594.2">Dawid Jaskierski(15) reports new suspension damage</Sector>
+<Incident et="594.3">Dawid Jaskierski(15) reported contact (3353.09) with Immovable</Incident>
+<Score et="597.3">tom flower(9) lap=3 point=2 t=82.408 et=597.220</Score>
+<Score et="603.8">Joao Carvalho#7315(17) lap=3 point=2 t=92.340 et=603.740</Score>
+<Score et="609.3">Aaron Moore#2760(11) lap=3 point=2 t=82.675 et=609.180</Score>
+<Score et="609.8">Kacper Sidor(12) lap=4 point=0 t=125.495 et=609.785</Score>
+<Score et="610.1">Richard Szabo(6) lap=4 point=0 t=125.366 et=610.040</Score>
+<TrackLimits Driver="tom flower" ID="9" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="611.4">No Further Action</TrackLimits>
+<Score et="614.1">Steve Rakowski(16) lap=4 point=0 t=126.818 et=613.860</Score>
+<Sector Driver="Yasiel Hernandez" ID="1" Sector="3" Class="GT3" et="614.9">Yasiel Hernandez(1) set new best for sector 3</Sector>
+<Score et="614.9">Yasiel Hernandez(1) lap=4 point=0 t=124.840 et=614.840</Score>
+<TrackLimits Driver="Tymek Wilk" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="615.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Joao Carvalho#7315" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="615.9">No Further Action</TrackLimits>
+<Score et="616.4">Marcos Agra(4) lap=3 point=2 t=80.742 et=616.380</Score>
+<Score et="619.7">Martin Janalik(13) lap=4 point=0 t=126.492 et=619.620</Score>
+<Score et="621.5">Tymek Wilk(14) lap=3 point=2 t=84.870 et=621.420</Score>
+<TrackLimits Driver="Joao Carvalho#7315" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="621.9">No Further Action</TrackLimits>
+<Score et="628.0">Alexis DOUSSAT(19) lap=4 point=0 t=128.315 et=627.920</Score>
+<Score et="628.2">Dawid Jaskierski(15) lap=4 point=0 t=145.494 et=628.100</Score>
+<TrackLimits Driver="Marcos Agra" ID="4" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="630.5">No Further Action</TrackLimits>
+<Sector et="637.0">tom flower(9) reports new suspension damage</Sector>
+<Incident et="637.1">tom flower(9) reported contact (423.34) with Immovable</Incident>
+<Score et="637.8">Corey Fortner(20) lap=4 point=0 t=126.696 et=637.600</Score>
+<TrackLimits Driver="tom flower" ID="9" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="639.2">No Further Action</TrackLimits>
+<Incident et="639.6">tom flower(9) reported contact (987.16) with Immovable</Incident>
+<Sector et="639.6">tom flower(9) reports new suspension damage</Sector>
+<TrackLimits Driver="Tymek Wilk" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="640.2">No Further Action</TrackLimits>
+<TrackLimits Driver="tom flower" ID="9" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="641.5">No Further Action</TrackLimits>
+<Score et="642.6">tom flower(9) lap=4 point=0 t=127.636 et=642.440</Score>
+<Sector et="643.4">Martin Janalik(13) reports new suspension damage</Sector>
+<Incident et="643.5">Martin Janalik(13) reported contact (4552.84) with Immovable</Incident>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="646.2">No Further Action</TrackLimits>
+<Score et="651.9">Joao Carvalho#7315(17) lap=4 point=0 t=140.403 et=651.800</Score>
+<Score et="655.6">Aaron Moore#2760(11) lap=4 point=0 t=128.996 et=655.500</Score>
+<Score et="656.8">Kacper Sidor(12) lap=4 point=1 t=47.007 et=656.792</Score>
+<Score et="658.0">Richard Szabo(6) lap=4 point=1 t=47.766 et=657.820</Score>
+<Score et="661.4">Marcos Agra(4) lap=4 point=0 t=125.679 et=661.320</Score>
+<Score et="661.9">Yasiel Hernandez(1) lap=4 point=1 t=47.027 et=661.860</Score>
+<Score et="662.0">Steve Rakowski(16) lap=4 point=1 t=47.836 et=661.680</Score>
+<Incident et="670.4">Yasiel Hernandez(1) reported contact (62.41) with another vehicle Steve Rakowski(16)</Incident>
+<Incident et="670.4">Steve Rakowski(16) reported contact (81.97) with another vehicle Yasiel Hernandez(1)</Incident>
+<Score et="671.4">Martin Janalik(13) lap=4 point=1 t=51.765 et=671.380</Score>
+<Score et="671.8">Tymek Wilk(14) lap=4 point=0 t=135.139 et=671.700</Score>
+<Score et="676.2">Dawid Jaskierski(15) lap=4 point=1 t=48.039 et=676.140</Score>
+<Score et="676.8">Alexis DOUSSAT(19) lap=4 point=1 t=48.783 et=676.700</Score>
+<Incident et="678.8">Yasiel Hernandez(1) reported contact (118.10) with another vehicle Steve Rakowski(16)</Incident>
+<Incident et="678.9">Steve Rakowski(16) reported contact (94.06) with another vehicle Yasiel Hernandez(1)</Incident>
+<Score et="686.3">Corey Fortner(20) lap=4 point=1 t=48.502 et=686.100</Score>
+<Score et="690.3">Kacper Sidor(12) lap=4 point=2 t=80.515 et=690.300</Score>
+<Score et="691.3">Richard Szabo(6) lap=4 point=2 t=81.200 et=691.240</Score>
+<Incident et="692.1">Tymek Wilk(14) reported contact (2151.36) with Immovable</Incident>
+<Sector et="692.2">Tymek Wilk(14) reports new suspension damage</Sector>
+<TrackLimits Driver="Tymek Wilk" ID="14" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="694.1">No Further Action</TrackLimits>
+<Incident et="694.9">Yasiel Hernandez(1) reported contact (160.08) with another vehicle Steve Rakowski(16)</Incident>
+<Incident et="694.9">Steve Rakowski(16) reported contact (155.31) with another vehicle Yasiel Hernandez(1)</Incident>
+<Score et="696.2">Yasiel Hernandez(1) lap=4 point=2 t=81.280 et=696.120</Score>
+<Score et="696.3">Steve Rakowski(16) lap=4 point=2 t=82.164 et=696.020</Score>
+<Score et="704.4">Aaron Moore#2760(11) lap=4 point=1 t=48.856 et=704.360</Score>
+<TrackLimits Driver="Joao Carvalho#7315" ID="17" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="705.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Tymek Wilk" ID="14" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="705.6">No Further Action</TrackLimits>
+<Penalty Driver="Dexter Morgan#8040" ID="7" Penalty="Stop/Go" Time="10" Laps="0" Reason="Speeding In Pitlane" et="706.3">Dexter Morgan#8040 received Stop/Go penalty, 10s, 0laps for Speeding In Pitlane. Result: penalties=1, 1st=Stop/Go,10s</Penalty>
+<Score et="706.4">Joao Carvalho#7315(17) lap=4 point=1 t=54.534 et=706.340</Score>
+<Score et="706.5">Martin Janalik(13) lap=4 point=2 t=86.836 et=706.460</Score>
+<Score et="709.2">Dawid Jaskierski(15) lap=4 point=2 t=81.070 et=709.160</Score>
+<Score et="709.3">Marcos Agra(4) lap=4 point=1 t=47.920 et=709.240</Score>
+<Score et="710.8">Alexis DOUSSAT(19) lap=4 point=2 t=82.769 et=710.680</Score>
+<Score et="720.6">Corey Fortner(20) lap=4 point=2 t=82.883 et=720.480</Score>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="720.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Alexis DOUSSAT" ID="19" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="723.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="723.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Joao Carvalho#7315" ID="17" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="723.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Dawid Jaskierski" ID="15" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="723.8">No Further Action</TrackLimits>
+<Score et="731.6">Dexter Morgan#8040(7) lap=3 point=0 t=351.546 et=731.460</Score>
+<Score et="732.3">Tymek Wilk(14) lap=4 point=1 t=60.557 et=732.260</Score>
+<Score et="735.6">Kacper Sidor(12) lap=5 point=0 t=125.849 et=735.634</Score>
+<Score et="736.2">Richard Szabo(6) lap=5 point=0 t=126.085 et=736.140</Score>
+<Score et="738.8">Aaron Moore#2760(11) lap=4 point=2 t=83.043 et=738.540</Score>
+<Score et="741.0">Yasiel Hernandez(1) lap=5 point=0 t=126.177 et=741.000</Score>
+<Score et="742.0">Steve Rakowski(16) lap=5 point=0 t=127.860 et=741.720</Score>
+<Score et="743.2">Marcos Agra(4) lap=4 point=2 t=81.802 et=743.120</Score>
+<Score et="744.1">Joao Carvalho#7315(17) lap=4 point=2 t=92.199 et=744.000</Score>
+<Score et="753.2">Martin Janalik(13) lap=5 point=0 t=133.520 et=753.140</Score>
+<TrackLimits Driver="Tymek Wilk" ID="14" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="754.4">No Further Action</TrackLimits>
+<Score et="754.4">Dawid Jaskierski(15) lap=5 point=0 t=126.261 et=754.360</Score>
+<Score et="756.3">Alexis DOUSSAT(19) lap=5 point=0 t=128.292 et=756.220</Score>
+<TrackLimits Driver="Steve Rakowski" ID="16" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="756.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Marcos Agra" ID="4" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="759.3">No Further Action</TrackLimits>
+<Sector et="760.5">Joao Carvalho#7315(17) reports new suspension damage</Sector>
+<Incident et="760.6">Marcos Agra(4) reported contact (3335.28) with another vehicle Joao Carvalho#7315(17)</Incident>
+<Incident et="760.6">Joao Carvalho#7315(17) reported contact (3356.43) with another vehicle Marcos Agra(4)</Incident>
+<TrackLimits Driver="Joao Carvalho#7315" ID="17" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="762.8">No Further Action</TrackLimits>
+<Incident et="764.2">Joao Carvalho#7315(17) reported contact (2903.64) with Immovable</Incident>
+<Score et="766.3">Corey Fortner(20) lap=5 point=0 t=128.620 et=766.220</Score>
+<Score et="775.0">Tymek Wilk(14) lap=4 point=2 t=103.249 et=774.940</Score>
+<Incident et="781.0">Kacper Sidor(12) reported contact (454.09) with another vehicle Richard Szabo(6)</Incident>
+<Incident et="781.0">Richard Szabo(6) reported contact (299.39) with another vehicle Kacper Sidor(12)</Incident>
+<Score et="781.4">Dexter Morgan#8040(7) lap=3 point=1 t=49.858 et=781.320</Score>
+<Score et="783.8">Richard Szabo(6) lap=5 point=1 t=47.568 et=783.700</Score>
+<Score et="783.9">Kacper Sidor(12) lap=5 point=1 t=48.257 et=783.891</Score>
+<Score et="784.4">Aaron Moore#2760(11) lap=5 point=0 t=128.766 et=784.260</Score>
+<Sector Driver="Yasiel Hernandez" ID="1" Sector="1" Class="GT3" et="787.7">Yasiel Hernandez(1) set new best for sector 1</Sector>
+<Score et="787.8">Yasiel Hernandez(1) lap=5 point=1 t=46.692 et=787.700</Score>
+<Score et="790.0">Steve Rakowski(16) lap=5 point=1 t=48.080 et=789.800</Score>
+<Sector et="793.5">Dawid Jaskierski(15) reports new suspension damage</Sector>
+<Incident et="793.6">Martin Janalik(13) reported contact (861.48) with another vehicle Dawid Jaskierski(15)</Incident>
+<Incident et="793.6">Dawid Jaskierski(15) reported contact (875.28) with another vehicle Martin Janalik(13)</Incident>
+<Incident et="796.3">Dawid Jaskierski(15) reported contact (1453.52) with Immovable</Incident>
+<Incident et="797.4">Dawid Jaskierski(15) reported contact (529.27) with Immovable</Incident>
+<Score et="800.6">Marcos Agra(4) lap=5 point=0 t=139.213 et=800.540</Score>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="801.6">No Further Action</TrackLimits>
+<Score et="802.8">Joao Carvalho#7315(17) lap=5 point=0 t=150.820 et=802.620</Score>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="803.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Alexis DOUSSAT" ID="19" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="805.2">No Further Action</TrackLimits>
+<Score et="806.2">Martin Janalik(13) lap=5 point=1 t=52.960 et=806.100</Score>
+<TrackLimits Driver="Alexis DOUSSAT" ID="19" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="812.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Dawid Jaskierski" ID="15" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="812.8">No Further Action</TrackLimits>
+<Score et="813.5">Dawid Jaskierski(15) lap=5 point=1 t=59.056 et=813.400</Score>
+<Score et="814.8">Corey Fortner(20) lap=5 point=1 t=48.470 et=814.680</Score>
+<Score et="815.4">Dexter Morgan#8040(7) lap=3 point=2 t=83.853 et=815.320</Score>
+<Score et="815.4">Alexis DOUSSAT(19) lap=5 point=1 t=59.115 et=815.320</Score>
+<Score et="817.4">Richard Szabo(6) lap=5 point=2 t=81.231 et=817.360</Score>
+<Score et="817.6">Kacper Sidor(12) lap=5 point=2 t=81.989 et=817.623</Score>
+<Score et="820.9">Yasiel Hernandez(1) lap=5 point=2 t=79.810 et=820.820</Score>
+<Score et="824.0">Steve Rakowski(16) lap=5 point=2 t=82.066 et=823.780</Score>
+<Score et="833.7">Aaron Moore#2760(11) lap=5 point=1 t=49.225 et=833.500</Score>
+<TrackLimits Driver="Yasiel Hernandez" ID="1" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="835.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Steve Rakowski" ID="16" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="838.0">No Further Action</TrackLimits>
+<Score et="840.5">Martin Janalik(13) lap=5 point=2 t=87.297 et=840.440</Score>
+<Score et="847.7">Dawid Jaskierski(15) lap=5 point=2 t=93.301 et=847.660</Score>
+<Score et="848.2">Marcos Agra(4) lap=5 point=1 t=47.478 et=848.020</Score>
+<Score et="848.7">Corey Fortner(20) lap=5 point=2 t=82.367 et=848.580</Score>
+<Score et="850.0">Alexis DOUSSAT(19) lap=5 point=2 t=93.707 et=849.920</Score>
+<Score et="853.9">Joao Carvalho#7315(17) lap=5 point=1 t=51.225 et=853.840</Score>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="856.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Dawid Jaskierski" ID="15" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="861.4">No Further Action</TrackLimits>
+<Score et="862.4">Dexter Morgan#8040(7) lap=4 point=0 t=130.796 et=862.260</Score>
+<Score et="862.5">Richard Szabo(6) lap=6 point=0 t=126.307 et=862.440</Score>
+<Score et="862.7">Kacper Sidor(12) lap=6 point=0 t=127.055 et=862.689</Score>
+<Sector Driver="Yasiel Hernandez" ID="1" Sector="3" Class="GT3" et="865.5">Yasiel Hernandez(1) set new best for sector 3</Sector>
+<Score et="865.5">Yasiel Hernandez(1) lap=6 point=0 t=124.389 et=865.400</Score>
+<TrackLimits Driver="Tymek Wilk" ID="14" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="866.2">No Further Action</TrackLimits>
+<Score et="867.9">Aaron Moore#2760(11) lap=5 point=2 t=83.487 et=867.760</Score>
+<Score et="869.0">Steve Rakowski(16) lap=6 point=0 t=127.194 et=868.900</Score>
+<Sector et="870.4">Tymek Wilk(14) reports new suspension damage</Sector>
+<Incident et="870.5">Tymek Wilk(14) reported contact (4865.27) with Immovable</Incident>
+<Incident et="871.2">Dexter Morgan#8040(7) reported contact (513.09) with another vehicle Richard Szabo(6)</Incident>
+<Incident et="871.2">Richard Szabo(6) reported contact (590.53) with another vehicle Dexter Morgan#8040(7)</Incident>
+<TrackLimits Driver="Tymek Wilk" ID="14" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="871.3">No Further Action</TrackLimits>
+<Incident et="873.0">Kacper Sidor(12) reported contact (1372.83) with another vehicle Richard Szabo(6)</Incident>
+<Incident et="873.0">Richard Szabo(6) reported contact (1071.87) with another vehicle Kacper Sidor(12)</Incident>
+<Incident et="873.2">Dexter Morgan#8040(7) reported contact (463.02) with another vehicle Richard Szabo(6)</Incident>
+<Incident et="873.2">Richard Szabo(6) reported contact (620.29) with another vehicle Dexter Morgan#8040(7)</Incident>
+<TrackLimits Driver="Joao Carvalho#7315" ID="17" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="873.3">No Further Action</TrackLimits>
+<Score et="882.3">Marcos Agra(4) lap=5 point=2 t=81.687 et=882.220</Score>
+<Score et="886.3">Tymek Wilk(14) lap=5 point=0 t=214.510 et=886.200</Score>
+<Score et="887.2">Martin Janalik(13) lap=6 point=0 t=133.968 et=887.100</Score>
+<Score et="892.9">Dawid Jaskierski(15) lap=6 point=0 t=138.462 et=892.820</Score>
+<Score et="894.7">Corey Fortner(20) lap=6 point=0 t=128.362 et=894.580</Score>
+<Score et="894.8">Joao Carvalho#7315(17) lap=5 point=2 t=92.168 et=894.780</Score>
+<Score et="896.3">Alexis DOUSSAT(19) lap=6 point=0 t=139.988 et=896.200</Score>
+<TrackLimits Driver="Marcos Agra" ID="4" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="901.1">No Further Action</TrackLimits>
+<Incident et="904.4">Yasiel Hernandez(1) reported contact (2255.44) with another vehicle Dexter Morgan#8040(7)</Incident>
+<Incident et="904.4">Dexter Morgan#8040(7) reported contact (2288.72) with another vehicle Yasiel Hernandez(1)</Incident>
+<Sector et="905.9">Dawid Jaskierski(15) reports new suspension damage</Sector>
+<Incident et="906.0">Dawid Jaskierski(15) reported contact (1295.41) with another vehicle Corey Fortner(20)</Incident>
+<Incident et="906.0">Corey Fortner(20) reported contact (2098.25) with another vehicle Dawid Jaskierski(15)</Incident>
+<Sector et="906.2">Corey Fortner(20) reports new suspension damage</Sector>
+<Sector et="907.5">Dexter Morgan#8040(7) reports new suspension damage</Sector>
+<Incident et="907.6">Dexter Morgan#8040(7) reported contact (1759.85) with Immovable</Incident>
+<Sector et="908.0">Alexis DOUSSAT(19) reports new suspension damage</Sector>
+<Incident et="908.1">Alexis DOUSSAT(19) reported contact (4628.26) with another vehicle Dawid Jaskierski(15)</Incident>
+<Incident et="908.1">Dawid Jaskierski(15) reported contact (3956.00) with another vehicle Alexis DOUSSAT(19)</Incident>
+<TrackLimits Driver="Marcos Agra" ID="4" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="908.6">No Further Action</TrackLimits>
+<Score et="911.0">Richard Szabo(6) lap=6 point=1 t=48.455 et=910.900</Score>
+<Score et="911.3">Kacper Sidor(12) lap=6 point=1 t=48.572 et=911.261</Score>
+<Score et="913.6">Aaron Moore#2760(11) lap=6 point=0 t=129.174 et=913.440</Score>
+<TrackLimits Driver="Yasiel Hernandez" ID="1" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="915.6">No Further Action</TrackLimits>
+<Score et="917.2">Steve Rakowski(16) lap=6 point=1 t=48.019 et=916.920</Score>
+<TrackLimits Driver="Corey Fortner" ID="20" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="919.3">No Further Action</TrackLimits>
+<Score et="922.4">Yasiel Hernandez(1) lap=6 point=1 t=57.004 et=922.400</Score>
+<Incident et="924.3">Kacper Sidor(12) reported contact (587.41) with another vehicle Richard Szabo(6)</Incident>
+<Incident et="924.4">Richard Szabo(6) reported contact (566.67) with another vehicle Kacper Sidor(12)</Incident>
+<TrackLimits Driver="Corey Fortner" ID="20" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="925.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Corey Fortner" ID="20" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="934.7">No Further Action</TrackLimits>
+<Score et="935.7">Martin Janalik(13) lap=6 point=1 t=48.583 et=935.680</Score>
+<TrackLimits Driver="Dexter Morgan#8040" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="937.9">No Further Action</TrackLimits>
+<Score et="938.8">Dexter Morgan#8040(7) lap=4 point=1 t=76.412 et=938.660</Score>
+<Score et="940.0">Marcos Agra(4) lap=6 point=0 t=139.393 et=939.940</Score>
+<Incident et="940.8">Alexis DOUSSAT(19) reported contact (92.16) with Wing</Incident>
+<Sector et="941.1">Dexter Morgan#8040(7) reports new suspension damage</Sector>
+<Incident et="941.2">Dexter Morgan#8040(7) reported contact (6601.54) with Immovable</Incident>
+<Score et="941.3">Joao Carvalho#7315(17) lap=6 point=0 t=138.576 et=941.200</Score>
+<TrackLimits Driver="Corey Fortner" ID="20" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="942.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Dexter Morgan#8040" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="942.9">No Further Action</TrackLimits>
+<Score et="945.2">Richard Szabo(6) lap=6 point=2 t=82.712 et=945.160</Score>
+<Score et="945.6">Kacper Sidor(12) lap=6 point=2 t=82.888 et=945.577</Score>
+<Incident et="946.0">Dexter Morgan#8040(7) reported contact (4823.82) with Immovable</Incident>
+<Score et="948.4">Alexis DOUSSAT(19) lap=6 point=1 t=52.186 et=948.380</Score>
+<Score et="950.2">Dawid Jaskierski(15) lap=6 point=1 t=57.266 et=950.080</Score>
+<Score et="951.8">Steve Rakowski(16) lap=6 point=2 t=81.945 et=950.840</Score>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="955.8">No Further Action</TrackLimits>
+<Score et="956.6">Yasiel Hernandez(1) lap=6 point=2 t=91.117 et=956.520</Score>
+<Incident et="958.5">Aaron Moore#2760(11) reported contact (6.68) with Wing</Incident>
+<TrackLimits Driver="Richard Szabo" ID="6" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="959.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="12" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="959.9">No Further Action</TrackLimits>
+<Incident et="963.1">Dexter Morgan#8040(7) reported contact (5922.78) with Immovable</Incident>
+<Incident et="963.2">Dexter Morgan#8040(7) reported contact (113.94) with Wheel</Incident>
+<Incident et="963.2">Dexter Morgan#8040(7) reported contact (39.74) with Wheel</Incident>
+<Sector et="963.3">Yasiel Hernandez(1) reports new suspension damage</Sector>
+<Incident et="963.3">Yasiel Hernandez(1) reported contact (881.06) with Immovable</Incident>
+<Incident et="964.1">Dexter Morgan#8040(7) reported contact (378.13) with Immovable</Incident>
+<TrackLimits Driver="Aaron Moore#2760" ID="11" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="964.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Joao Carvalho#7315" ID="17" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="964.5">No Further Action</TrackLimits>
+<Score et="965.2">Aaron Moore#2760(11) lap=6 point=1 t=51.555 et=965.000</Score>
+<TrackLimits Driver="Steve Rakowski" ID="16" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="965.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Yasiel Hernandez" ID="1" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="968.7">No Further Action</TrackLimits>
+<Score et="972.2">Martin Janalik(13) lap=6 point=2 t=84.944 et=972.060</Score>
+<TrackLimits Driver="Yasiel Hernandez" ID="1" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="976.7">No Further Action</TrackLimits>
+<Score et="978.7">Corey Fortner(20) lap=6 point=1 t=84.001 et=978.580</Score>
+<Incident et="979.5">Dexter Morgan#8040(7) reported contact (3704.09) with Immovable</Incident>
+<Score et="982.3">Alexis DOUSSAT(19) lap=6 point=2 t=86.031 et=982.240</Score>
+<Score et="986.0">Dawid Jaskierski(15) lap=6 point=2 t=93.144 et=985.960</Score>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="986.7">No Further Action</TrackLimits>
+<Score et="988.2">Marcos Agra(4) lap=6 point=1 t=48.161 et=988.100</Score>
+<Score et="990.2">Richard Szabo(6) lap=7 point=0 t=127.623 et=990.060</Score>
+<Score et="990.7">Kacper Sidor(12) lap=7 point=0 t=127.986 et=990.675</Score>
+<Score et="993.4">Joao Carvalho#7315(17) lap=6 point=1 t=52.090 et=993.280</Score>
+<Score et="996.7">Steve Rakowski(16) lap=7 point=0 t=127.619 et=996.520</Score>
+<Score et="999.4">Aaron Moore#2760(11) lap=6 point=2 t=85.732 et=999.180</Score>
+<TrackLimits Driver="Dawid Jaskierski" ID="15" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1001.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Dawid Jaskierski" ID="15" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1006.4">No Further Action</TrackLimits>
+<Score et="1012.8">Corey Fortner(20) lap=6 point=2 t=117.994 et=1012.560</Score>
+<Score et="1017.5">Yasiel Hernandez(1) lap=7 point=0 t=152.111 et=1017.500</Score>
+<Score et="1019.2">Martin Janalik(13) lap=7 point=0 t=131.872 et=1018.980</Score>
+<Score et="1022.4">Marcos Agra(4) lap=6 point=2 t=82.332 et=1022.260</Score>
+<Score et="1028.8">Alexis DOUSSAT(19) lap=7 point=0 t=132.512 et=1028.720</Score>
+<TrackLimits Driver="Corey Fortner" ID="20" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1030.6">No Further Action</TrackLimits>
+<Incident et="1030.6">Yasiel Hernandez(1) reported contact (1664.38) with another vehicle Martin Janalik(13)</Incident>
+<Incident et="1030.6">Martin Janalik(13) reported contact (1679.08) with another vehicle Yasiel Hernandez(1)</Incident>
+<Score et="1031.8">Joao Carvalho#7315(17) lap=6 point=2 t=90.506 et=1031.700</Score>
+<Score et="1033.9">Dawid Jaskierski(15) lap=7 point=0 t=141.013 et=1033.820</Score>
+<Score et="1037.2">Richard Szabo(6) lap=7 point=1 t=47.101 et=1037.160</Score>
+<TrackLimits Driver="Marcos Agra" ID="4" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1037.5">No Further Action</TrackLimits>
+<Score et="1037.9">Kacper Sidor(12) lap=7 point=1 t=47.233 et=1037.908</Score>
+<Score et="1044.6">Steve Rakowski(16) lap=7 point=1 t=47.922 et=1044.440</Score>
+<Score et="1046.4">Aaron Moore#2760(11) lap=7 point=0 t=132.804 et=1046.240</Score>
+<TrackLimits Driver="Dawid Jaskierski" ID="15" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1047.2">No Further Action</TrackLimits>
+<Score et="1069.2">Marcos Agra(4) lap=7 point=0 t=129.100 et=1069.040</Score>
+<Score et="1070.6">Richard Szabo(6) lap=7 point=2 t=80.501 et=1070.560</Score>
+<Score et="1071.1">Corey Fortner(20) lap=7 point=0 t=176.313 et=1070.880</Score>
+<Score et="1071.1">Martin Janalik(13) lap=7 point=1 t=52.013 et=1071.000</Score>
+<Score et="1071.3">Kacper Sidor(12) lap=7 point=2 t=80.600 et=1071.275</Score>
+<Score et="1076.8">Alexis DOUSSAT(19) lap=7 point=1 t=47.995 et=1076.700</Score>
+<Score et="1078.2">Steve Rakowski(16) lap=7 point=2 t=81.476 et=1078.000</Score>
+<Score et="1079.0">Joao Carvalho#7315(17) lap=7 point=0 t=137.713 et=1078.900</Score>
+<TrackLimits Driver="Dawid Jaskierski" ID="15" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1081.9">No Further Action</TrackLimits>
+<Score et="1084.3">Dawid Jaskierski(15) lap=7 point=1 t=50.391 et=1084.220</Score>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1088.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Steve Rakowski" ID="16" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1092.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Aaron Moore#2760" ID="11" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1095.6">No Further Action</TrackLimits>
+<Score et="1096.6">Aaron Moore#2760(11) lap=7 point=1 t=50.112 et=1096.360</Score>
+<TrackLimits Driver="Dawid Jaskierski" ID="15" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1099.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Joao Carvalho#7315" ID="17" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1107.8">No Further Action</TrackLimits>
+<Score et="1109.0">Martin Janalik(13) lap=7 point=2 t=89.957 et=1108.940</Score>
+<Score et="1110.8">Alexis DOUSSAT(19) lap=7 point=2 t=82.031 et=1110.740</Score>
+<Score et="1116.0">Richard Szabo(6) lap=8 point=0 t=125.813 et=1115.880</Score>
+<Score et="1116.3">Kacper Sidor(12) lap=8 point=0 t=125.651 et=1116.326</Score>
+<Score et="1117.6">Marcos Agra(4) lap=7 point=1 t=48.423 et=1117.460</Score>
+<Score et="1120.3">Corey Fortner(20) lap=7 point=1 t=49.289 et=1120.180</Score>
+<Score et="1120.4">Dawid Jaskierski(15) lap=7 point=2 t=86.513 et=1120.340</Score>
+<Score et="1123.5">Steve Rakowski(16) lap=8 point=0 t=126.752 et=1123.280</Score>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1123.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Alexis DOUSSAT" ID="19" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1127.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Joao Carvalho#7315" ID="17" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1128.2">No Further Action</TrackLimits>
+<Score et="1130.9">Aaron Moore#2760(11) lap=7 point=2 t=84.515 et=1130.760</Score>
+<TrackLimits Driver="Dawid Jaskierski" ID="15" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1134.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Joao Carvalho#7315" ID="17" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1135.2">No Further Action</TrackLimits>
+<Score et="1136.5">Joao Carvalho#7315(17) lap=7 point=1 t=57.495 et=1136.400</Score>
+<TrackLimits Driver="Dawid Jaskierski" ID="15" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1141.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Corey Fortner" ID="20" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1143.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Corey Fortner" ID="20" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1149.9">No Further Action</TrackLimits>
+<Score et="1151.6">Marcos Agra(4) lap=7 point=2 t=82.533 et=1151.560</Score>
+<Score et="1155.8">Martin Janalik(13) lap=8 point=0 t=136.755 et=1155.740</Score>
+<Score et="1156.8">Alexis DOUSSAT(19) lap=8 point=0 t=128.067 et=1156.780</Score>
+<Score et="1161.2">Corey Fortner(20) lap=7 point=2 t=90.103 et=1161.000</Score>
+<Score et="1163.2">Richard Szabo(6) lap=8 point=1 t=47.275 et=1163.160</Score>
+<Score et="1164.1">Kacper Sidor(12) lap=8 point=1 t=47.806 et=1164.132</Score>
+<Incident et="1164.8">Martin Janalik(13) reported contact (140.52) with Immovable</Incident>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1166.6">No Further Action</TrackLimits>
+<Score et="1168.4">Dawid Jaskierski(15) lap=8 point=0 t=134.460 et=1168.280</Score>
+<Score et="1170.9">Steve Rakowski(16) lap=8 point=1 t=47.533 et=1170.800</Score>
+<Score et="1171.4">Joao Carvalho#7315(17) lap=7 point=2 t=92.407 et=1171.320</Score>
+<Score et="1176.8">Aaron Moore#2760(11) lap=8 point=0 t=130.447 et=1176.700</Score>
+<Incident et="1184.7">Aaron Moore#2760(11) reported contact (1375.17) with Immovable</Incident>
+<TrackLimits Driver="Aaron Moore#2760" ID="11" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1186.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Steve Rakowski" ID="16" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1192.7">No Further Action</TrackLimits>
+<Score et="1196.8">Richard Szabo(6) lap=8 point=2 t=80.820 et=1196.700</Score>
+<Incident et="1197.2">Martin Janalik(13) reported contact (487.04) with another vehicle Alexis DOUSSAT(19)</Incident>
+<Incident et="1197.2">Alexis DOUSSAT(19) reported contact (705.21) with another vehicle Martin Janalik(13)</Incident>
+<Score et="1197.5">Kacper Sidor(12) lap=8 point=2 t=81.143 et=1197.469</Score>
+<Score et="1198.3">Marcos Agra(4) lap=8 point=0 t=129.163 et=1198.200</Score>
+<Score et="1204.8">Martin Janalik(13) lap=8 point=1 t=49.049 et=1204.780</Score>
+<Score et="1205.0">Steve Rakowski(16) lap=8 point=2 t=81.513 et=1204.780</Score>
+<Score et="1205.2">Alexis DOUSSAT(19) lap=8 point=1 t=48.265 et=1205.040</Score>
+<Incident et="1206.4">Dawid Jaskierski(15) reported contact (8604.63) with Immovable</Incident>
+<Incident et="1206.4">Dawid Jaskierski(15) reported contact (849.54) with Wheel</Incident>
+<Incident et="1206.4">Dawid Jaskierski(15) reported contact (840.58) with Wheel</Incident>
+<TrackLimits Driver="Dawid Jaskierski" ID="15" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1209.2">No Further Action</TrackLimits>
+<Incident et="1210.0">Marcos Agra(4) reported contact (993.71) with Immovable</Incident>
+<Score et="1210.2">Corey Fortner(20) lap=8 point=0 t=139.128 et=1210.020</Score>
+<Incident et="1210.5">Marcos Agra(4) reported contact (8.71) with Wing</Incident>
+<Incident et="1210.7">Marcos Agra(4) reported contact (7.44) with Wing</Incident>
+<Incident et="1210.8">Marcos Agra(4) reported contact (18.83) with Wing</Incident>
+<Incident et="1211.0">Marcos Agra(4) reported contact (20.50) with Wing</Incident>
+<TrackLimits Driver="Dawid Jaskierski" ID="15" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1216.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Dawid Jaskierski" ID="15" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1218.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Steve Rakowski" ID="16" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1218.9">No Further Action</TrackLimits>
+<Score et="1219.4">Joao Carvalho#7315(17) lap=8 point=0 t=140.360 et=1219.260</Score>
+<Incident et="1220.4">Martin Janalik(13) reported contact (636.33) with another vehicle Alexis DOUSSAT(19)</Incident>
+<Incident et="1220.4">Alexis DOUSSAT(19) reported contact (488.58) with another vehicle Martin Janalik(13)</Incident>
+<Incident et="1223.3">Alexis DOUSSAT(19) reported contact (2240.65) with Immovable</Incident>
+<Sector et="1223.6">Alexis DOUSSAT(19) reports new suspension damage</Sector>
+<Incident et="1223.7">Alexis DOUSSAT(19) reported contact (3387.05) with Immovable</Incident>
+<Score et="1223.8">Dawid Jaskierski(15) lap=8 point=1 t=-1.000 et=1223.660</Score>
+<TrackLimits Driver="Dawid Jaskierski" ID="15" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1224.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1225.0">No Further Action</TrackLimits>
+<Score et="1225.2">Aaron Moore#2760(11) lap=8 point=1 t=48.358 et=1225.060</Score>
+<TrackLimits Driver="Alexis DOUSSAT" ID="19" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1226.8">No Further Action</TrackLimits>
+<Incident et="1229.4">Alexis DOUSSAT(19) reported contact (947.58) with Immovable</Incident>
+<Incident et="1229.6">Marcos Agra(4) reported contact (3950.31) with Immovable</Incident>
+<Sector et="1229.6">Marcos Agra(4) reports new suspension damage</Sector>
+<Incident et="1230.3">Alexis DOUSSAT(19) reported contact (5.29) with Wing</Incident>
+<Incident et="1230.5">Marcos Agra(4) reported contact (1712.63) with Immovable</Incident>
+<Incident et="1231.3">Alexis DOUSSAT(19) reported contact (5.01) with Wing</Incident>
+<TrackLimits Driver="Alexis DOUSSAT" ID="19" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1234.4">No Further Action</TrackLimits>
+<Incident et="1240.1">Dawid Jaskierski(15) reported contact (2294.70) with Immovable</Incident>
+<Score et="1241.6">Richard Szabo(6) lap=9 point=0 t=125.652 et=1241.520</Score>
+<Score et="1242.0">Martin Janalik(13) lap=8 point=2 t=86.160 et=1241.900</Score>
+<Score et="1242.0">Kacper Sidor(12) lap=9 point=0 t=125.670 et=1241.996</Score>
+<Sector Driver="Kacper Sidor" ID="12" Sector="3" Class="GT3" et="1242.0">Kacper Sidor(12) set new best for sector 3</Sector>
+<Incident et="1243.4">Dawid Jaskierski(15) reported contact (79.17) with Immovable</Incident>
+<Incident et="1244.3">Dawid Jaskierski(15) reported contact (28.69) with Immovable</Incident>
+<Incident et="1248.7">Dawid Jaskierski(15) reported contact (4.06) with Immovable</Incident>
+<Incident et="1249.9">Dawid Jaskierski(15) reported contact (3.17) with Immovable</Incident>
+<Score et="1250.6">Steve Rakowski(16) lap=9 point=0 t=127.143 et=1250.420</Score>
+<TrackLimits Driver="Alexis DOUSSAT" ID="19" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1250.9">No Further Action</TrackLimits>
+<Incident et="1251.0">Dawid Jaskierski(15) reported contact (3.17) with Immovable</Incident>
+<Incident et="1252.7">Dawid Jaskierski(15) reported contact (3.17) with Immovable</Incident>
+<Incident et="1253.8">Dawid Jaskierski(15) reported contact (3.16) with Immovable</Incident>
+<Incident et="1254.8">Dawid Jaskierski(15) reported contact (3.29) with Immovable</Incident>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1255.3">No Further Action</TrackLimits>
+<Incident et="1255.8">Dawid Jaskierski(15) reported contact (3.32) with Immovable</Incident>
+<Incident et="1256.8">Dawid Jaskierski(15) reported contact (3.31) with Immovable</Incident>
+<Incident et="1257.8">Dawid Jaskierski(15) reported contact (3.28) with Immovable</Incident>
+<Incident et="1258.8">Dawid Jaskierski(15) reported contact (3.26) with Immovable</Incident>
+<Score et="1259.0">Alexis DOUSSAT(19) lap=8 point=2 t=102.167 et=1258.940</Score>
+<Score et="1259.4">Aaron Moore#2760(11) lap=8 point=2 t=82.656 et=1259.360</Score>
+<Score et="1259.5">Corey Fortner(20) lap=8 point=1 t=49.342 et=1259.360</Score>
+<Incident et="1259.8">Dawid Jaskierski(15) reported contact (3.26) with Immovable</Incident>
+<Incident et="1260.8">Dawid Jaskierski(15) reported contact (3.25) with Immovable</Incident>
+<Incident et="1261.8">Dawid Jaskierski(15) reported contact (3.41) with Immovable</Incident>
+<Incident et="1262.6">Dawid Jaskierski(15) reported contact (3.66) with Immovable</Incident>
+<Incident et="1263.7">Dawid Jaskierski(15) reported contact (3.66) with Immovable</Incident>
+<Incident et="1264.7">Dawid Jaskierski(15) reported contact (3.66) with Immovable</Incident>
+<Incident et="1265.2">Dawid Jaskierski(15) reported contact (5.29) with Immovable</Incident>
+<Incident et="1266.2">Dawid Jaskierski(15) reported contact (5.26) with Immovable</Incident>
+<Incident et="1267.2">Dawid Jaskierski(15) reported contact (5.26) with Immovable</Incident>
+<Incident et="1268.2">Dawid Jaskierski(15) reported contact (5.26) with Immovable</Incident>
+<Incident et="1269.3">Dawid Jaskierski(15) reported contact (5.26) with Immovable</Incident>
+<TrackLimits Driver="Joao Carvalho#7315" ID="17" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1269.5">No Further Action</TrackLimits>
+<Incident et="1270.3">Dawid Jaskierski(15) reported contact (5.26) with Immovable</Incident>
+<Score et="1271.0">Joao Carvalho#7315(17) lap=8 point=1 t=51.687 et=1270.960</Score>
+<Incident et="1271.3">Dawid Jaskierski(15) reported contact (5.26) with Immovable</Incident>
+<Incident et="1272.4">Dawid Jaskierski(15) reported contact (4.92) with Immovable</Incident>
+<Incident et="1273.4">Dawid Jaskierski(15) reported contact (4.91) with Immovable</Incident>
+<Incident et="1274.4">Dawid Jaskierski(15) reported contact (4.91) with Immovable</Incident>
+<Incident et="1275.4">Dawid Jaskierski(15) reported contact (5.04) with Immovable</Incident>
+<Incident et="1276.5">Dawid Jaskierski(15) reported contact (5.04) with Immovable</Incident>
+<Incident et="1277.5">Dawid Jaskierski(15) reported contact (5.04) with Immovable</Incident>
+<Incident et="1278.5">Dawid Jaskierski(15) reported contact (5.04) with Immovable</Incident>
+<Incident et="1279.2">Martin Janalik(13) reported contact (661.60) with Immovable</Incident>
+<Incident et="1279.5">Dawid Jaskierski(15) reported contact (5.05) with Immovable</Incident>
+<Incident et="1280.5">Dawid Jaskierski(15) reported contact (5.04) with Immovable</Incident>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1281.1">No Further Action</TrackLimits>
+<Incident et="1281.5">Dawid Jaskierski(15) reported contact (5.04) with Immovable</Incident>
+<Incident et="1282.5">Dawid Jaskierski(15) reported contact (5.04) with Immovable</Incident>
+<Incident et="1283.6">Dawid Jaskierski(15) reported contact (5.04) with Immovable</Incident>
+<Incident et="1284.6">Dawid Jaskierski(15) reported contact (5.04) with Immovable</Incident>
+<Incident et="1285.6">Dawid Jaskierski(15) reported contact (5.04) with Immovable</Incident>
+<Incident et="1286.6">Dawid Jaskierski(15) reported contact (5.05) with Immovable</Incident>
+<Incident et="1287.6">Dawid Jaskierski(15) reported contact (5.05) with Immovable</Incident>
+<Incident et="1288.6">Dawid Jaskierski(15) reported contact (5.05) with Immovable</Incident>
+<Score et="1288.8">Richard Szabo(6) lap=9 point=1 t=47.165 et=1288.700</Score>
+<Score et="1289.0">Martin Janalik(13) lap=9 point=0 t=133.215 et=1288.940</Score>
+<Score et="1289.4">Kacper Sidor(12) lap=9 point=1 t=47.372 et=1289.368</Score>
+<Incident et="1289.6">Dawid Jaskierski(15) reported contact (5.05) with Immovable</Incident>
+<Incident et="1290.6">Dawid Jaskierski(15) reported contact (5.03) with Immovable</Incident>
+<Incident et="1291.7">Dawid Jaskierski(15) reported contact (5.03) with Immovable</Incident>
+<Incident et="1292.7">Dawid Jaskierski(15) reported contact (5.05) with Immovable</Incident>
+<Incident et="1293.7">Dawid Jaskierski(15) reported contact (5.03) with Immovable</Incident>
+<Score et="1294.6">Corey Fortner(20) lap=8 point=2 t=84.519 et=1294.540</Score>
+<Incident et="1294.7">Dawid Jaskierski(15) reported contact (5.05) with Immovable</Incident>
+<Incident et="1295.7">Dawid Jaskierski(15) reported contact (4.93) with Immovable</Incident>
+<Incident et="1296.7">Dawid Jaskierski(15) reported contact (4.93) with Immovable</Incident>
+<TrackLimits Driver="Steve Rakowski" ID="16" Lap="9" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1297.3">No Further Action</TrackLimits>
+<Incident et="1297.7">Dawid Jaskierski(15) reported contact (4.93) with Immovable</Incident>
+<Score et="1298.5">Steve Rakowski(16) lap=9 point=1 t=47.844 et=1298.260</Score>
+<Incident et="1298.7">Dawid Jaskierski(15) reported contact (4.93) with Immovable</Incident>
+<Incident et="1299.7">Dawid Jaskierski(15) reported contact (4.93) with Immovable</Incident>
+<Incident et="1300.7">Dawid Jaskierski(15) reported contact (4.93) with Immovable</Incident>
+<Incident et="1301.7">Dawid Jaskierski(15) reported contact (4.93) with Immovable</Incident>
+<TrackLimits Driver="Joao Carvalho#7315" ID="17" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1302.4">No Further Action</TrackLimits>
+<Incident et="1302.7">Dawid Jaskierski(15) reported contact (4.94) with Immovable</Incident>
+<Incident et="1303.7">Dawid Jaskierski(15) reported contact (4.94) with Immovable</Incident>
+<Incident et="1304.7">Dawid Jaskierski(15) reported contact (4.94) with Immovable</Incident>
+<TrackLimits Driver="Alexis DOUSSAT" ID="19" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1305.1">No Further Action</TrackLimits>
+<Incident et="1305.7">Dawid Jaskierski(15) reported contact (4.94) with Immovable</Incident>
+<Incident et="1306.7">Dawid Jaskierski(15) reported contact (4.94) with Immovable</Incident>
+<Incident et="1307.7">Dawid Jaskierski(15) reported contact (4.94) with Immovable</Incident>
+<Score et="1307.9">Aaron Moore#2760(11) lap=9 point=0 t=131.076 et=1307.780</Score>
+<Incident et="1308.7">Dawid Jaskierski(15) reported contact (4.94) with Immovable</Incident>
+<Incident et="1309.7">Dawid Jaskierski(15) reported contact (4.95) with Immovable</Incident>
+<Score et="1310.0">Joao Carvalho#7315(17) lap=8 point=2 t=90.588 et=1309.860</Score>
+<Incident et="1310.7">Dawid Jaskierski(15) reported contact (4.95) with Immovable</Incident>
+<TrackLimits Driver="Corey Fortner" ID="20" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1310.8">No Further Action</TrackLimits>
+<Incident et="1311.7">Dawid Jaskierski(15) reported contact (4.95) with Immovable</Incident>
+<Incident et="1312.7">Dawid Jaskierski(15) reported contact (4.95) with Immovable</Incident>
+<Incident et="1313.7">Dawid Jaskierski(15) reported contact (4.95) with Immovable</Incident>
+<Incident et="1314.7">Dawid Jaskierski(15) reported contact (4.95) with Immovable</Incident>
+<Incident et="1315.7">Dawid Jaskierski(15) reported contact (4.96) with Immovable</Incident>
+<Incident et="1316.6">Alexis DOUSSAT(19) reported contact (12.18) with Cone</Incident>
+<Incident et="1316.7">Alexis DOUSSAT(19) reported contact (85.01) with Cone</Incident>
+<Incident et="1316.7">Dawid Jaskierski(15) reported contact (4.96) with Immovable</Incident>
+<Incident et="1316.7">Alexis DOUSSAT(19) reported contact (85.06) with Cone</Incident>
+<Incident et="1317.4">Alexis DOUSSAT(19) reported contact (77.37) with Cone</Incident>
+<Incident et="1317.4">Alexis DOUSSAT(19) reported contact (71.19) with Cone</Incident>
+<Incident et="1317.7">Dawid Jaskierski(15) reported contact (4.96) with Immovable</Incident>
+<Incident et="1318.7">Dawid Jaskierski(15) reported contact (4.96) with Immovable</Incident>
+<Incident et="1319.1">Alexis DOUSSAT(19) reported contact (26.56) with Cone</Incident>
+<Incident et="1319.5">Alexis DOUSSAT(19) reported contact (12.96) with Cone</Incident>
+<Incident et="1319.7">Dawid Jaskierski(15) reported contact (4.96) with Immovable</Incident>
+<Incident et="1320.7">Dawid Jaskierski(15) reported contact (4.97) with Immovable</Incident>
+<Incident et="1321.7">Dawid Jaskierski(15) reported contact (4.97) with Immovable</Incident>
+<Score et="1322.2">Richard Szabo(6) lap=9 point=2 t=80.673 et=1322.200</Score>
+<Incident et="1322.7">Dawid Jaskierski(15) reported contact (4.97) with Immovable</Incident>
+<Score et="1322.8">Kacper Sidor(12) lap=9 point=2 t=80.753 et=1322.749</Score>
+<TrackLimits Driver="Alexis DOUSSAT" ID="19" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1323.4">No Further Action</TrackLimits>
+<Incident et="1323.7">Dawid Jaskierski(15) reported contact (4.97) with Immovable</Incident>
+<Incident et="1324.7">Dawid Jaskierski(15) reported contact (4.98) with Immovable</Incident>
+<Incident et="1325.7">Dawid Jaskierski(15) reported contact (4.98) with Immovable</Incident>
+<Incident et="1326.7">Dawid Jaskierski(15) reported contact (4.98) with Immovable</Incident>
+<Incident et="1327.7">Dawid Jaskierski(15) reported contact (4.98) with Immovable</Incident>
+<Score et="1327.9">Alexis DOUSSAT(19) lap=9 point=0 t=171.062 et=1327.840</Score>
+<Incident et="1328.7">Dawid Jaskierski(15) reported contact (4.98) with Immovable</Incident>
+<Incident et="1329.7">Dawid Jaskierski(15) reported contact (4.98) with Immovable</Incident>
+<Incident et="1330.7">Dawid Jaskierski(15) reported contact (4.98) with Immovable</Incident>
+<Incident et="1331.7">Dawid Jaskierski(15) reported contact (4.99) with Immovable</Incident>
+<Score et="1332.2">Steve Rakowski(16) lap=9 point=2 t=81.644 et=1332.060</Score>
+<Incident et="1332.7">Dawid Jaskierski(15) reported contact (4.99) with Immovable</Incident>
+<Incident et="1333.7">Dawid Jaskierski(15) reported contact (4.99) with Immovable</Incident>
+<Incident et="1334.7">Dawid Jaskierski(15) reported contact (4.99) with Immovable</Incident>
+<Incident et="1335.7">Dawid Jaskierski(15) reported contact (4.99) with Immovable</Incident>
+<Incident et="1336.7">Dawid Jaskierski(15) reported contact (5.00) with Immovable</Incident>
+<Incident et="1337.7">Dawid Jaskierski(15) reported contact (5.00) with Immovable</Incident>
+<Score et="1338.6">Martin Janalik(13) lap=9 point=1 t=49.605 et=1338.560</Score>
+<Incident et="1338.7">Dawid Jaskierski(15) reported contact (5.00) with Immovable</Incident>
+<Incident et="1339.7">Dawid Jaskierski(15) reported contact (5.01) with Immovable</Incident>
+<Incident et="1340.8">Dawid Jaskierski(15) reported contact (4.83) with Immovable</Incident>
+<Incident et="1341.8">Dawid Jaskierski(15) reported contact (4.82) with Immovable</Incident>
+<Score et="1342.0">Corey Fortner(20) lap=9 point=0 t=131.812 et=1341.820</Score>
+<Incident et="1342.8">Dawid Jaskierski(15) reported contact (4.82) with Immovable</Incident>
+<Incident et="1343.8">Dawid Jaskierski(15) reported contact (4.82) with Immovable</Incident>
+<Incident et="1344.8">Dawid Jaskierski(15) reported contact (4.82) with Immovable</Incident>
+<Incident et="1345.8">Dawid Jaskierski(15) reported contact (4.82) with Immovable</Incident>
+<Incident et="1346.8">Dawid Jaskierski(15) reported contact (4.82) with Immovable</Incident>
+<Incident et="1347.8">Dawid Jaskierski(15) reported contact (4.83) with Immovable</Incident>
+<Incident et="1348.8">Dawid Jaskierski(15) reported contact (4.83) with Immovable</Incident>
+<Incident et="1349.8">Dawid Jaskierski(15) reported contact (4.83) with Immovable</Incident>
+<Incident et="1350.8">Dawid Jaskierski(15) reported contact (4.83) with Immovable</Incident>
+<Incident et="1351.8">Dawid Jaskierski(15) reported contact (4.83) with Immovable</Incident>
+<Incident et="1352.8">Dawid Jaskierski(15) reported contact (4.83) with Immovable</Incident>
+<Incident et="1353.8">Dawid Jaskierski(15) reported contact (4.84) with Immovable</Incident>
+<Incident et="1354.8">Dawid Jaskierski(15) reported contact (4.84) with Immovable</Incident>
+<Incident et="1355.8">Dawid Jaskierski(15) reported contact (4.84) with Immovable</Incident>
+<Score et="1355.8">Aaron Moore#2760(11) lap=9 point=1 t=47.978 et=1355.740</Score>
+<Incident et="1356.8">Dawid Jaskierski(15) reported contact (4.84) with Immovable</Incident>
+<Incident et="1357.8">Dawid Jaskierski(15) reported contact (4.85) with Immovable</Incident>
+<Score et="1358.4">Joao Carvalho#7315(17) lap=9 point=0 t=139.058 et=1358.320</Score>
+<Incident et="1358.8">Dawid Jaskierski(15) reported contact (4.85) with Immovable</Incident>
+<Incident et="1359.8">Dawid Jaskierski(15) reported contact (4.85) with Immovable</Incident>
+<Incident et="1360.8">Dawid Jaskierski(15) reported contact (4.85) with Immovable</Incident>
+<Incident et="1361.8">Dawid Jaskierski(15) reported contact (4.85) with Immovable</Incident>
+<Incident et="1362.8">Dawid Jaskierski(15) reported contact (4.86) with Immovable</Incident>
+<Incident et="1363.8">Dawid Jaskierski(15) reported contact (4.86) with Immovable</Incident>
+<Incident et="1364.8">Dawid Jaskierski(15) reported contact (4.86) with Immovable</Incident>
+<Incident et="1365.8">Dawid Jaskierski(15) reported contact (4.86) with Immovable</Incident>
+<Incident et="1366.8">Dawid Jaskierski(15) reported contact (4.89) with Immovable</Incident>
+<Score et="1367.7">Checkered for Richard Szabo, laps=10/2147483647, endET=1367.600098/1297.342529, crossedAfterTime=0</Score>
+<Score et="1367.7">Richard Szabo(6) lap=10 point=0 t=126.074 et=1367.600</Score>
+<Incident et="1367.8">Dawid Jaskierski(15) reported contact (4.89) with Immovable</Incident>
+<Score et="1368.0">Kacper Sidor(12) lap=10 point=0 t=125.981 et=1367.977</Score>
+<Incident et="1368.8">Dawid Jaskierski(15) reported contact (4.89) with Immovable</Incident>
+<Incident et="1369.5">Dawid Jaskierski(15) reported contact (4.90) with Immovable</Incident>
+<Incident et="1370.8">Dawid Jaskierski(15) reported contact (4.90) with Immovable</Incident>
+<Incident et="1371.9">Dawid Jaskierski(15) reported contact (4.90) with Immovable</Incident>
+<Incident et="1372.9">Dawid Jaskierski(15) reported contact (4.90) with Immovable</Incident>
+<Score et="1373.6">Martin Janalik(13) lap=9 point=2 t=84.617 et=1373.560</Score>
+<Incident et="1373.9">Dawid Jaskierski(15) reported contact (4.90) with Immovable</Incident>
+<Incident et="1374.9">Dawid Jaskierski(15) reported contact (4.90) with Immovable</Incident>
+<ChatMessage et="1375.9">K Sidor: good race</ChatMessage>
+<Incident et="1375.9">Dawid Jaskierski(15) reported contact (4.90) with Immovable</Incident>
+<Incident et="1376.9">Dawid Jaskierski(15) reported contact (4.89) with Immovable</Incident>
+<Score et="1377.5">Steve Rakowski(16) lap=10 point=0 t=126.942 et=1377.360</Score>
+<Incident et="1377.9">Dawid Jaskierski(15) reported contact (4.89) with Immovable</Incident>
+<Incident et="1378.9">Dawid Jaskierski(15) reported contact (4.89) with Immovable</Incident>
+<Incident et="1380.0">Dawid Jaskierski(15) reported contact (4.89) with Immovable</Incident>
+<Incident et="1381.0">Dawid Jaskierski(15) reported contact (4.89) with Immovable</Incident>
+<Incident et="1382.0">Dawid Jaskierski(15) reported contact (4.87) with Immovable</Incident>
+<Incident et="1383.0">Dawid Jaskierski(15) reported contact (4.76) with Immovable</Incident>
+<Incident et="1384.0">Dawid Jaskierski(15) reported contact (4.77) with Immovable</Incident>
+<Incident et="1385.0">Dawid Jaskierski(15) reported contact (4.77) with Immovable</Incident>
+<Incident et="1386.0">Dawid Jaskierski(15) reported contact (4.77) with Immovable</Incident>
+<Score et="1386.6">Alexis DOUSSAT(19) lap=9 point=1 t=58.713 et=1386.560</Score>
+<Incident et="1387.0">Dawid Jaskierski(15) reported contact (4.77) with Immovable</Incident>
+<Incident et="1388.0">Dawid Jaskierski(15) reported contact (4.77) with Immovable</Incident>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="9" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1388.1">No Further Action</TrackLimits>
+<Incident et="1389.0">Dawid Jaskierski(15) reported contact (4.77) with Immovable</Incident>
+<Incident et="1390.0">Dawid Jaskierski(15) reported contact (4.77) with Immovable</Incident>
+<Score et="1390.4">Aaron Moore#2760(11) lap=9 point=2 t=82.423 et=1390.200</Score>
+<Incident et="1391.0">Dawid Jaskierski(15) reported contact (4.77) with Immovable</Incident>
+<Score et="1391.0">Corey Fortner(20) lap=9 point=1 t=49.030 et=1390.860</Score>
+<Incident et="1392.0">Dawid Jaskierski(15) reported contact (4.78) with Immovable</Incident>
+<Incident et="1392.4">Alexis DOUSSAT(19) reported contact (3125.68) with Immovable</Incident>
+<Incident et="1393.0">Dawid Jaskierski(15) reported contact (4.78) with Immovable</Incident>
+<Incident et="1393.2">Martin Janalik(13) reported contact (4523.15) with Immovable</Incident>
+<Incident et="1394.0">Dawid Jaskierski(15) reported contact (4.78) with Immovable</Incident>
+<Incident et="1394.4">Martin Janalik(13) reported contact (330.78) with Immovable</Incident>
+<Incident et="1395.0">Dawid Jaskierski(15) reported contact (4.78) with Immovable</Incident>
+<TrackLimits Driver="Martin Janalik" ID="13" Lap="9" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1395.3">No Further Action</TrackLimits>
+<Incident et="1396.0">Dawid Jaskierski(15) reported contact (4.78) with Immovable</Incident>
+</Stream>
+<FormationAndStart>1</FormationAndStart>
+<MostLapsCompleted>10</MostLapsCompleted>
+<Driver>
+<Name>Yasiel Hernandez</Name>
+<Connected>1</Connected>
+<VehFile>77_24_PROTF290ED44.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #77:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>2</CarNumber>
+<TeamName>Proton Racing 2024 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>3</GridPos>
+<Position>12</Position>
+<ClassGridPos>3</ClassGridPos>
+<ClassPosition>12</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="1" et="97.3425" s1="52.4016" s2="33.2394" s3="44.8013" topspeed="249.09" fuel="0.294" fuelUsed="0.206" ve="0.384" veUsed="0.047" twfl="0.992" twfr="0.996" twrl="0.992" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">130.4423</Lap>
+<Lap num="2" p="6" et="227.8000" s1="46.9427" s2="33.6148" s3="53.7381" topspeed="248.64" fuel="0.267" fuelUsed="0.027" ve="0.345" veUsed="0.039" twfl="0.957" twfr="0.973" twrl="0.949" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">134.2956</Lap>
+<Lap num="3" p="5" et="362.1001" s1="49.4392" s2="33.1619" s3="45.2996" topspeed="248.64" fuel="0.239" fuelUsed="0.027" ve="0.302" veUsed="0.043" twfl="0.945" twfr="0.965" twrl="0.941" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.9006</Lap>
+<Lap num="4" p="4" et="490.0000" s1="46.9385" s2="33.2603" s3="44.6413" topspeed="249.54" fuel="0.208" fuelUsed="0.031" ve="0.263" veUsed="0.039" twfl="0.937" twfr="0.961" twrl="0.937" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.8401</Lap>
+<Lap num="5" p="3" et="614.8401" s1="47.0272" s2="34.2526" s3="44.8975" topspeed="249.09" fuel="0.180" fuelUsed="0.027" ve="0.220" veUsed="0.043" twfl="0.925" twfr="0.953" twrl="0.933" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.1772</Lap>
+<Lap num="6" p="3" et="741.0000" s1="46.6918" s2="33.1180" s3="44.5796" topspeed="249.09" fuel="0.153" fuelUsed="0.027" ve="0.180" veUsed="0.039" twfl="0.918" twfr="0.945" twrl="0.925" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.3893</Lap>
+<Lap num="7" p="4" et="865.3999" s1="57.0041" s2="34.1128" s3="60.9943" topspeed="247.74" fuel="0.125" fuelUsed="0.027" ve="0.137" veUsed="0.043" twfl="0.847" twfr="0.875" twrl="0.827" twrr="0.871" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">152.1111</Lap>
+<BestLapTime>124.3893</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Dawid Jaskierski</Name>
+<Connected>1</Connected>
+<VehFile>88_24_PROT935AB9F2.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #88:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>16</CarNumber>
+<TeamName>Proton Racing 2024 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>2</GridPos>
+<Position>9</Position>
+<ClassGridPos>2</ClassGridPos>
+<ClassPosition>9</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="4" et="97.3425" s1="55.8101" s2="33.7442" s3="45.0381" topspeed="249.99" fuel="0.329" fuelUsed="0.171" ve="0.435" veUsed="0.043" twfl="0.992" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">134.5924</Lap>
+<Lap num="2" p="3" et="231.9399" s1="46.8604" s2="32.9072" s3="44.9457" topspeed="250.44" fuel="0.302" fuelUsed="0.027" ve="0.392" veUsed="0.043" twfl="0.984" twfr="0.984" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.7133</Lap>
+<Lap num="3" p="1" et="356.6599" s1="47.2699" s2="32.9106" s3="45.7596" topspeed="247.74" fuel="0.271" fuelUsed="0.031" ve="0.349" veUsed="0.043" twfl="0.976" twfr="0.980" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.9401</Lap>
+<Lap num="4" p="7" et="482.6001" s1="46.9613" s2="32.8741" s3="65.6583" topspeed="239.63" fuel="0.239" fuelUsed="0.031" ve="0.302" veUsed="0.047" twfl="0.949" twfr="0.969" twrl="0.957" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">145.4937</Lap>
+<Lap num="5" p="6" et="628.1001" s1="48.0385" s2="33.0312" s3="45.1916" topspeed="248.19" fuel="0.212" fuelUsed="0.027" ve="0.259" veUsed="0.043" twfl="0.941" twfr="0.961" twrl="0.953" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.2613</Lap>
+<Lap num="6" p="6" et="754.3601" s1="59.0562" s2="34.2448" s3="45.1607" topspeed="248.19" fuel="0.180" fuelUsed="0.031" ve="0.216" veUsed="0.043" twfl="0.929" twfr="0.929" twrl="0.925" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">138.4616</Lap>
+<Lap num="7" p="7" et="892.8201" s1="57.2661" s2="35.8784" s3="47.8689" topspeed="240.99" fuel="0.149" fuelUsed="0.031" ve="0.173" veUsed="0.043" twfl="0.914" twfr="0.906" twrl="0.902" twrr="0.894" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">141.0134</Lap>
+<Lap num="8" p="6" et="1033.8201" s1="50.3907" s2="36.1219" s3="47.9469" topspeed="238.28" fuel="0.122" fuelUsed="0.027" ve="0.129" veUsed="0.043" twfl="0.906" twfr="0.898" twrl="0.898" twrr="0.886" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">134.4596</Lap>
+<BestLapTime>124.7133</BestLapTime>
+<Laps>8</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="8">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Richard Szabo</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>7</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>1</GridPos>
+<Position>1</Position>
+<ClassGridPos>1</ClassGridPos>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="2" et="97.3425" s1="53.1794" s2="33.2648" s3="45.4161" topspeed="249.09" fuel="0.424" fuelUsed="0.076" ve="0.557" veUsed="0.043" twfl="0.992" twfr="0.992" twrl="0.988" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">131.8603</Lap>
+<Lap num="2" p="1" et="229.2200" s1="47.1100" s2="33.2264" s3="45.5345" topspeed="247.74" fuel="0.396" fuelUsed="0.027" ve="0.514" veUsed="0.043" twfl="0.980" twfr="0.988" twrl="0.984" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.8709</Lap>
+<Lap num="3" p="3" et="355.0801" s1="50.1338" s2="34.1884" s3="45.2768" topspeed="248.19" fuel="0.369" fuelUsed="0.027" ve="0.475" veUsed="0.039" twfl="0.973" twfr="0.980" twrl="0.980" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">129.5990</Lap>
+<Lap num="4" p="2" et="484.6799" s1="47.2137" s2="33.3132" s3="44.8390" topspeed="247.29" fuel="0.341" fuelUsed="0.027" ve="0.431" veUsed="0.043" twfl="0.965" twfr="0.973" twrl="0.973" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.3659</Lap>
+<Lap num="5" p="2" et="610.0400" s1="47.7665" s2="33.4332" s3="44.8849" topspeed="247.74" fuel="0.314" fuelUsed="0.027" ve="0.392" veUsed="0.039" twfl="0.957" twfr="0.969" twrl="0.969" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.0846</Lap>
+<Lap num="6" p="1" et="736.1399" s1="47.5679" s2="33.6630" s3="45.0759" topspeed="248.19" fuel="0.286" fuelUsed="0.027" ve="0.353" veUsed="0.039" twfl="0.945" twfr="0.961" twrl="0.965" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.3067</Lap>
+<Lap num="7" p="1" et="862.4399" s1="48.4551" s2="34.2567" s3="44.9113" topspeed="247.29" fuel="0.259" fuelUsed="0.027" ve="0.310" veUsed="0.043" twfl="0.937" twfr="0.953" twrl="0.957" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.6230</Lap>
+<Lap num="8" p="1" et="990.0601" s1="47.1008" s2="33.4001" s3="45.3123" topspeed="247.74" fuel="0.231" fuelUsed="0.027" ve="0.271" veUsed="0.039" twfl="0.929" twfr="0.949" twrl="0.953" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.8132</Lap>
+<Lap num="9" p="1" et="1115.8799" s1="47.2747" s2="33.5453" s3="44.8320" topspeed="247.74" fuel="0.204" fuelUsed="0.027" ve="0.227" veUsed="0.043" twfl="0.922" twfr="0.941" twrl="0.949" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.6520</Lap>
+<Lap num="10" p="1" et="1241.5200" s1="47.1648" s2="33.5078" s3="45.4010" topspeed="246.84" fuel="0.176" fuelUsed="0.027" ve="0.188" veUsed="0.039" twfl="0.914" twfr="0.937" twrl="0.945" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.0736</Lap>
+<BestLapTime>125.3659</BestLapTime>
+<FinishTime>1270.2576</FinishTime>
+<Laps>10</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="10">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>13</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>5</GridPos>
+<Position>2</Position>
+<ClassGridPos>5</ClassGridPos>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="3" et="97.3425" s1="54.2919" s2="33.3979" s3="45.0499" topspeed="246.84" fuel="0.325" fuelUsed="0.030" ve="0.424" veUsed="0.046" twfl="0.992" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">132.7397</Lap>
+<Lap num="2" p="2" et="230.0822" s1="47.2819" s2="33.3214" s3="45.9454" topspeed="246.84" fuel="0.294" fuelUsed="0.031" ve="0.384" veUsed="0.039" twfl="0.984" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.5486</Lap>
+<Lap num="3" p="2" et="356.6309" s1="48.4238" s2="33.6510" s3="45.5849" topspeed="246.39" fuel="0.267" fuelUsed="0.027" ve="0.345" veUsed="0.039" twfl="0.976" twfr="0.980" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.6597</Lap>
+<Lap num="4" p="1" et="484.2906" s1="47.1191" s2="33.2166" s3="45.1589" topspeed="247.74" fuel="0.239" fuelUsed="0.027" ve="0.302" veUsed="0.043" twfl="0.969" twfr="0.973" twrl="0.976" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.4946</Lap>
+<Lap num="5" p="1" et="609.7852" s1="47.0071" s2="33.5081" s3="45.3337" topspeed="246.84" fuel="0.212" fuelUsed="0.027" ve="0.263" veUsed="0.039" twfl="0.961" twfr="0.969" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.8489</Lap>
+<Lap num="6" p="2" et="735.6340" s1="48.2573" s2="33.7315" s3="45.0661" topspeed="249.99" fuel="0.184" fuelUsed="0.027" ve="0.224" veUsed="0.039" twfl="0.953" twfr="0.961" twrl="0.969" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.0549</Lap>
+<Lap num="7" p="2" et="862.6890" s1="48.5721" s2="34.3159" s3="45.0983" topspeed="248.21" fuel="0.157" fuelUsed="0.027" ve="0.180" veUsed="0.043" twfl="0.945" twfr="0.953" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.9863</Lap>
+<Lap num="8" p="2" et="990.6753" s1="47.2327" s2="33.3673" s3="45.0508" topspeed="247.30" fuel="0.129" fuelUsed="0.027" ve="0.141" veUsed="0.039" twfl="0.937" twfr="0.949" twrl="0.957" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.6508</Lap>
+<Lap num="9" p="2" et="1116.3260" s1="47.8055" s2="33.3374" s3="44.5269" topspeed="247.96" fuel="0.102" fuelUsed="0.027" ve="0.102" veUsed="0.039" twfl="0.929" twfr="0.941" twrl="0.949" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.6698</Lap>
+<Lap num="10" p="2" et="1241.9958" s1="47.3723" s2="33.3811" s3="45.2280" topspeed="247.02" fuel="0.075" fuelUsed="0.027" ve="0.059" veUsed="0.043" twfl="0.922" twfr="0.933" twrl="0.945" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.9814</Lap>
+<BestLapTime>125.4946</BestLapTime>
+<FinishTime>1270.6348</FinishTime>
+<Laps>10</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="10">PlayerControl,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Marcos Agra</Name>
+<Connected>1</Connected>
+<VehFile>88_24_PROT935AB9F2.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #88:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>5</CarNumber>
+<TeamName>Proton Racing 2024 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>4</GridPos>
+<Position>11</Position>
+<ClassGridPos>4</ClassGridPos>
+<ClassPosition>11</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="16" et="97.3425" s1="91.2279" s2="33.8659" s3="46.1727" topspeed="248.19" fuel="0.380" fuelUsed="0.120" ve="0.502" veUsed="0.498" twfl="0.984" twfr="0.984" twrl="0.980" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">171.2665</Lap>
+<Lap num="2" p="15" et="268.6201" s1="59.8045" s2="33.5414" s3="46.1160" topspeed="246.39" fuel="0.353" fuelUsed="0.027" ve="0.459" veUsed="0.043" twfl="0.980" twfr="0.976" twrl="0.973" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">139.4620</Lap>
+<Lap num="3" p="12" et="408.0801" s1="47.4366" s2="33.7883" s3="46.3405" topspeed="249.54" fuel="0.322" fuelUsed="0.031" ve="0.416" veUsed="0.043" twfl="0.973" twfr="0.973" twrl="0.969" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.5655</Lap>
+<Lap num="4" p="12" et="535.6399" s1="47.4882" s2="33.2537" s3="44.9373" topspeed="248.64" fuel="0.294" fuelUsed="0.027" ve="0.373" veUsed="0.043" twfl="0.969" twfr="0.969" twrl="0.965" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.6791</Lap>
+<Lap num="5" p="10" et="661.3201" s1="47.9197" s2="33.8818" s3="57.4118" topspeed="240.99" fuel="0.267" fuelUsed="0.027" ve="0.329" veUsed="0.043" twfl="0.953" twfr="0.953" twrl="0.933" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">139.2134</Lap>
+<Lap num="6" p="10" et="800.5400" s1="47.4780" s2="34.2095" s3="57.7054" topspeed="240.08" fuel="0.235" fuelUsed="0.031" ve="0.286" veUsed="0.043" twfl="0.933" twfr="0.941" twrl="0.871" twrr="0.902" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">139.3928</Lap>
+<Lap num="7" p="8" et="939.9399" s1="48.1611" s2="34.1707" s3="46.7679" topspeed="247.29" fuel="0.208" fuelUsed="0.027" ve="0.247" veUsed="0.039" twfl="0.929" twfr="0.937" twrl="0.867" twrr="0.898" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">129.0997</Lap>
+<Lap num="8" p="8" et="1069.0400" s1="48.4235" s2="34.1094" s3="46.6306" topspeed="247.74" fuel="0.180" fuelUsed="0.027" ve="0.204" veUsed="0.043" twfl="0.925" twfr="0.937" twrl="0.863" twrr="0.894" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">129.1635</Lap>
+<BestLapTime>125.6791</BestLapTime>
+<Laps>8</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+<ControlAndAids startLap="1" endLap="8">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Martin Janalik</Name>
+<Connected>1</Connected>
+<VehFile>397_25_MUSTANG.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Mustang Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>14</CarNumber>
+<TeamName>DZEJNAL RACING TEAM</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>10</GridPos>
+<Position>4</Position>
+<ClassGridPos>10</ClassGridPos>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="8" et="97.3425" s1="58.1935" s2="35.6736" s3="44.9983" topspeed="249.99" fuel="0.345" fuelUsed="0.155" ve="0.455" veUsed="0.047" twfl="0.992" twfr="0.996" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">138.8654</Lap>
+<Lap num="2" p="7" et="236.2200" s1="47.3568" s2="34.0414" s3="45.4226" topspeed="249.99" fuel="0.318" fuelUsed="0.027" ve="0.412" veUsed="0.043" twfl="0.980" twfr="0.988" twrl="0.984" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.8208</Lap>
+<Lap num="3" p="6" et="363.0400" s1="48.9737" s2="35.0901" s3="46.0229" topspeed="251.35" fuel="0.290" fuelUsed="0.027" ve="0.369" veUsed="0.043" twfl="0.969" twfr="0.980" twrl="0.976" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">130.0866</Lap>
+<Lap num="4" p="5" et="493.1201" s1="47.6721" s2="33.5128" s3="45.3076" topspeed="248.64" fuel="0.259" fuelUsed="0.031" ve="0.325" veUsed="0.043" twfl="0.961" twfr="0.976" twrl="0.969" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.4924</Lap>
+<Lap num="5" p="5" et="619.6201" s1="51.7653" s2="35.0704" s3="46.6846" topspeed="241.89" fuel="0.231" fuelUsed="0.027" ve="0.282" veUsed="0.043" twfl="0.945" twfr="0.965" twrl="0.961" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">133.5203</Lap>
+<Lap num="6" p="5" et="753.1399" s1="52.9604" s2="34.3369" s3="46.6705" topspeed="240.99" fuel="0.204" fuelUsed="0.027" ve="0.239" veUsed="0.043" twfl="0.925" twfr="0.949" twrl="0.953" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">133.9678</Lap>
+<Lap num="7" p="5" et="887.1001" s1="48.5833" s2="36.3611" s3="46.9279" topspeed="242.79" fuel="0.173" fuelUsed="0.031" ve="0.196" veUsed="0.043" twfl="0.910" twfr="0.933" twrl="0.949" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">131.8723</Lap>
+<Lap num="8" p="4" et="1018.9800" s1="52.0127" s2="37.9445" s3="46.7975" topspeed="241.89" fuel="0.145" fuelUsed="0.027" ve="0.153" veUsed="0.043" twfl="0.890" twfr="0.922" twrl="0.941" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">136.7546</Lap>
+<Lap num="9" p="4" et="1155.7400" s1="49.0493" s2="37.1104" s3="47.0549" topspeed="242.79" fuel="0.118" fuelUsed="0.027" ve="0.114" veUsed="0.039" twfl="0.875" twfr="0.910" twrl="0.933" twrr="0.937" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">133.2146</Lap>
+<BestLapTime>126.4924</BestLapTime>
+<Laps>9</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="9">PlayerControl,ABS=2,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Corey Fortner</Name>
+<Connected>1</Connected>
+<VehFile>88_24_PROT935AB9F2.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #88:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>21</CarNumber>
+<TeamName>Proton Racing 2024 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>7</GridPos>
+<Position>6</Position>
+<ClassGridPos>7</ClassGridPos>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="13" et="97.3425" s1="64.2611" s2="47.4569" s3="46.4777" topspeed="245.04" fuel="0.722" fuelUsed="-0.222" ve="0.953" veUsed="0.047" twfl="0.953" twfr="0.973" twrl="0.961" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">158.1957</Lap>
+<Lap num="2" p="12" et="255.5400" s1="48.1373" s2="33.7242" s3="45.6870" topspeed="245.94" fuel="0.694" fuelUsed="0.027" ve="0.914" veUsed="0.039" twfl="0.945" twfr="0.965" twrl="0.957" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.5486</Lap>
+<Lap num="3" p="8" et="383.1001" s1="48.1355" s2="33.3483" s3="46.3172" topspeed="248.19" fuel="0.667" fuelUsed="0.027" ve="0.871" veUsed="0.043" twfl="0.937" twfr="0.957" twrl="0.949" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.8010</Lap>
+<Lap num="4" p="8" et="510.8999" s1="47.6170" s2="33.3107" s3="45.7678" topspeed="245.04" fuel="0.639" fuelUsed="0.027" ve="0.831" veUsed="0.039" twfl="0.925" twfr="0.949" twrl="0.945" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.6955</Lap>
+<Lap num="5" p="8" et="637.6001" s1="48.5017" s2="34.3818" s3="45.7365" topspeed="248.64" fuel="0.612" fuelUsed="0.027" ve="0.788" veUsed="0.043" twfl="0.918" twfr="0.945" twrl="0.941" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">128.6199</Lap>
+<Lap num="6" p="7" et="766.2200" s1="48.4696" s2="33.8976" s3="45.9944" topspeed="243.69" fuel="0.584" fuelUsed="0.027" ve="0.749" veUsed="0.039" twfl="0.910" twfr="0.937" twrl="0.937" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">128.3616</Lap>
+<Lap num="7" p="9" et="894.5801" s1="84.0010" s2="33.9927" s3="58.3195" topspeed="240.53" fuel="0.553" fuelUsed="0.031" ve="0.706" veUsed="0.043" twfl="0.863" twfr="0.925" twrl="0.875" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">176.3133</Lap>
+<Lap num="8" p="9" et="1070.8799" s1="49.2891" s2="40.8140" s3="49.0254" topspeed="243.24" fuel="0.529" fuelUsed="0.024" ve="0.671" veUsed="0.035" twfl="0.827" twfr="0.914" twrl="0.843" twrr="0.914" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">139.1284</Lap>
+<Lap num="9" p="7" et="1210.0200" s1="49.3418" s2="35.1768" s3="47.2933" topspeed="245.49" fuel="0.502" fuelUsed="0.027" ve="0.631" veUsed="0.039" twfl="0.820" twfr="0.906" twrl="0.839" twrr="0.910" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">131.8119</Lap>
+<BestLapTime>126.6955</BestLapTime>
+<Laps>9</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="9">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Steve Rakowski</Name>
+<Connected>1</Connected>
+<VehFile>88_24_PROT935AB9F2.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #88:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>17</CarNumber>
+<TeamName>Proton Racing 2024 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>6</GridPos>
+<Position>3</Position>
+<ClassGridPos>6</ClassGridPos>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="5" et="97.3425" s1="55.4528" s2="34.7682" s3="45.0463" topspeed="247.29" fuel="0.725" fuelUsed="-0.225" ve="0.957" veUsed="0.043" twfl="0.953" twfr="0.969" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">135.2673</Lap>
+<Lap num="2" p="4" et="232.6201" s1="48.6019" s2="33.4271" s3="45.2202" topspeed="248.19" fuel="0.698" fuelUsed="0.027" ve="0.914" veUsed="0.043" twfl="0.945" twfr="0.961" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.2492</Lap>
+<Lap num="3" p="4" et="359.8601" s1="47.8851" s2="33.6384" s3="45.6400" topspeed="247.74" fuel="0.671" fuelUsed="0.027" ve="0.875" veUsed="0.039" twfl="0.933" twfr="0.953" twrl="0.965" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.1635</Lap>
+<Lap num="4" p="3" et="487.0400" s1="47.4947" s2="33.7643" s3="45.5588" topspeed="247.29" fuel="0.643" fuelUsed="0.027" ve="0.831" veUsed="0.043" twfl="0.918" twfr="0.941" twrl="0.961" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.8178</Lap>
+<Lap num="5" p="4" et="613.8601" s1="47.8358" s2="34.3282" s3="45.6964" topspeed="250.44" fuel="0.616" fuelUsed="0.027" ve="0.788" veUsed="0.043" twfl="0.910" twfr="0.933" twrl="0.953" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.8604</Lap>
+<Lap num="6" p="4" et="741.7200" s1="48.0800" s2="33.9858" s3="45.1281" topspeed="248.19" fuel="0.588" fuelUsed="0.027" ve="0.749" veUsed="0.039" twfl="0.898" twfr="0.925" twrl="0.949" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.1938</Lap>
+<Lap num="7" p="3" et="868.8999" s1="48.0187" s2="33.9264" s3="45.6743" topspeed="249.09" fuel="0.561" fuelUsed="0.027" ve="0.710" veUsed="0.039" twfl="0.886" twfr="0.914" twrl="0.945" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.6194</Lap>
+<Lap num="8" p="3" et="996.5200" s1="47.9223" s2="33.5532" s3="45.2761" topspeed="249.09" fuel="0.533" fuelUsed="0.027" ve="0.667" veUsed="0.043" twfl="0.875" twfr="0.906" twrl="0.941" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.7516</Lap>
+<Lap num="9" p="3" et="1123.2800" s1="47.5327" s2="33.9803" s3="45.6295" topspeed="248.19" fuel="0.506" fuelUsed="0.027" ve="0.627" veUsed="0.039" twfl="0.867" twfr="0.898" twrl="0.937" twrr="0.937" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.1426</Lap>
+<Lap num="10" p="3" et="1250.4199" s1="47.8438" s2="33.7998" s3="45.2988" topspeed="249.09" fuel="0.478" fuelUsed="0.027" ve="0.588" veUsed="0.039" twfl="0.855" twfr="0.890" twrl="0.929" twrr="0.933" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.9424</Lap>
+<BestLapTime>126.7516</BestLapTime>
+<FinishTime>1280.0176</FinishTime>
+<Laps>10</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="10">PlayerControl,ABS=2,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>tom flower</Name>
+<Connected>1</Connected>
+<VehFile>44_24_PROT92DCFAD4.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #44:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>10</CarNumber>
+<TeamName>Proton Racing 2024 #44</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>19</GridPos>
+<Position>14</Position>
+<ClassGridPos>19</ClassGridPos>
+<ClassPosition>14</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="7" et="97.3425" s1="57.6339" s2="33.8020" s3="44.9587" topspeed="246.84" fuel="0.722" fuelUsed="-0.222" ve="0.953" veUsed="0.047" twfl="0.984" twfr="0.988" twrl="0.988" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">136.3946</Lap>
+<Lap num="2" p="5" et="233.7400" s1="47.9091" s2="33.6212" s3="45.8610" topspeed="246.84" fuel="0.694" fuelUsed="0.027" ve="0.910" veUsed="0.043" twfl="0.976" twfr="0.980" twrl="0.984" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.3913</Lap>
+<Lap num="3" p="10" et="361.1399" s1="73.3413" s2="34.4316" s3="45.8957" topspeed="244.14" fuel="0.667" fuelUsed="0.027" ve="0.871" veUsed="0.039" twfl="0.957" twfr="0.965" twrl="0.914" twrr="0.902" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">153.6686</Lap>
+<Lap num="4" p="9" et="514.8000" s1="47.6709" s2="34.7374" s3="45.2282" topspeed="247.29" fuel="0.639" fuelUsed="0.027" ve="0.827" veUsed="0.043" twfl="0.949" twfr="0.957" twrl="0.906" twrr="0.898" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.6365</Lap>
+<BestLapTime>127.3913</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Alexis DOUSSAT</Name>
+<Connected>1</Connected>
+<VehFile>77_24_PROTF290ED44.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #77:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>20</CarNumber>
+<TeamName>Proton Racing 2024 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>9</GridPos>
+<Position>7</Position>
+<ClassGridPos>9</ClassGridPos>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="6" et="97.3425" s1="56.7179" s2="34.0068" s3="45.0072" topspeed="247.74" fuel="0.290" fuelUsed="0.210" ve="0.384" veUsed="0.047" twfl="0.973" twfr="0.976" twrl="0.961" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">135.7319</Lap>
+<Lap num="2" p="8" et="233.0801" s1="55.5068" s2="34.7754" s3="46.1027" topspeed="248.19" fuel="0.263" fuelUsed="0.027" ve="0.337" veUsed="0.047" twfl="0.961" twfr="0.965" twrl="0.945" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">136.3849</Lap>
+<Lap num="3" p="7" et="369.4600" s1="48.9425" s2="34.1823" s3="47.0105" topspeed="247.74" fuel="0.231" fuelUsed="0.031" ve="0.298" veUsed="0.039" twfl="0.953" twfr="0.957" twrl="0.941" twrr="0.937" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">130.1353</Lap>
+<Lap num="4" p="6" et="499.6001" s1="47.5912" s2="34.1326" s3="46.5915" topspeed="248.19" fuel="0.204" fuelUsed="0.027" ve="0.255" veUsed="0.043" twfl="0.941" twfr="0.953" twrl="0.933" twrr="0.933" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">128.3153</Lap>
+<Lap num="5" p="7" et="627.9199" s1="48.7825" s2="33.9861" s3="45.5236" topspeed="247.74" fuel="0.173" fuelUsed="0.031" ve="0.212" veUsed="0.043" twfl="0.937" twfr="0.945" twrl="0.929" twrr="0.925" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">128.2922</Lap>
+<Lap num="6" p="8" et="756.2200" s1="59.1153" s2="34.5918" s3="46.2812" topspeed="247.74" fuel="0.145" fuelUsed="0.027" ve="0.169" veUsed="0.043" twfl="0.929" twfr="0.937" twrl="0.925" twrr="0.922" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">139.9883</Lap>
+<Lap num="7" p="6" et="896.2000" s1="52.1861" s2="33.8445" s3="46.4811" topspeed="246.39" fuel="0.114" fuelUsed="0.031" ve="0.125" veUsed="0.043" twfl="0.914" twfr="0.929" twrl="0.922" twrr="0.914" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">132.5117</Lap>
+<Lap num="8" p="5" et="1028.7200" s1="47.9952" s2="34.0355" s3="46.0358" topspeed="246.39" fuel="0.086" fuelUsed="0.027" ve="0.082" veUsed="0.043" twfl="0.902" twfr="0.922" twrl="0.914" twrr="0.910" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">128.0665</Lap>
+<Lap num="9" p="6" et="1156.7800" s1="48.2653" s2="53.9012" s3="68.8954" topspeed="237.38" fuel="0.059" fuelUsed="0.027" ve="0.043" veUsed="0.039" twfl="0.808" twfr="0.851" twrl="0.769" twrr="0.776" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">171.0619</Lap>
+<BestLapTime>128.0665</BestLapTime>
+<Laps>9</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="9">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Aaron Moore#2760</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>12</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>20</GridPos>
+<Position>5</Position>
+<ClassGridPos>20</ClassGridPos>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="15" et="97.3425" topspeed="234.23" fuel="0.725" fuelUsed="-0.225" ve="0.957" veUsed="0.043" twfl="0.988" twfr="0.992" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<Lap num="2" p="13" et="266.4600" s1="49.1549" s2="34.3857" s3="46.1506" topspeed="246.39" fuel="0.694" fuelUsed="0.031" ve="0.914" veUsed="0.043" twfl="0.980" twfr="0.984" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">129.6912</Lap>
+<Lap num="3" p="11" et="396.1399" s1="49.6685" s2="34.9222" s3="45.7684" topspeed="245.94" fuel="0.667" fuelUsed="0.027" ve="0.871" veUsed="0.043" twfl="0.969" twfr="0.976" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">130.3591</Lap>
+<Lap num="4" p="11" et="526.5000" s1="48.4238" s2="34.2509" s3="46.3212" topspeed="245.04" fuel="0.635" fuelUsed="0.031" ve="0.827" veUsed="0.043" twfl="0.957" twfr="0.969" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">128.9959</Lap>
+<Lap num="5" p="9" et="655.5000" s1="48.8558" s2="34.1874" s3="45.7227" topspeed="245.94" fuel="0.608" fuelUsed="0.027" ve="0.784" veUsed="0.043" twfl="0.949" twfr="0.957" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">128.7659</Lap>
+<Lap num="6" p="9" et="784.2600" s1="49.2253" s2="34.2613" s3="45.6876" topspeed="246.84" fuel="0.576" fuelUsed="0.031" ve="0.741" veUsed="0.043" twfl="0.937" twfr="0.945" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">129.1741</Lap>
+<Lap num="7" p="7" et="913.4399" s1="51.5554" s2="34.1761" s3="47.0723" topspeed="245.04" fuel="0.549" fuelUsed="0.027" ve="0.694" veUsed="0.047" twfl="0.925" twfr="0.937" twrl="0.969" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">132.8038</Lap>
+<Lap num="8" p="7" et="1046.2400" s1="50.1123" s2="34.4023" s3="45.9327" topspeed="245.04" fuel="0.522" fuelUsed="0.027" ve="0.651" veUsed="0.043" twfl="0.918" twfr="0.925" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">130.4474</Lap>
+<Lap num="9" p="5" et="1176.7000" s1="48.3580" s2="34.2985" s3="48.4196" topspeed="243.69" fuel="0.490" fuelUsed="0.031" ve="0.608" veUsed="0.043" twfl="0.910" twfr="0.918" twrl="0.961" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">131.0760</Lap>
+<BestLapTime>128.7659</BestLapTime>
+<Laps>9</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="9">PlayerControl,ABS=2,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Alvaro Zapata</Name>
+<Connected>1</Connected>
+<VehFile>77_24_PROTF290ED44.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #77:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>6</CarNumber>
+<TeamName>Proton Racing 2024 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>18</GridPos>
+<Position>15</Position>
+<ClassGridPos>18</ClassGridPos>
+<ClassPosition>15</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="11" et="97.3425" s1="71.2989" s2="34.8771" s3="45.7081" topspeed="246.84" fuel="0.722" fuelUsed="-0.222" ve="0.949" veUsed="0.051" twfl="0.945" twfr="0.976" twrl="0.910" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">151.8840</Lap>
+<Lap num="2" p="11" et="249.2400" s1="49.7081" s2="34.7819" s3="46.3019" topspeed="245.49" fuel="0.690" fuelUsed="0.031" ve="0.906" veUsed="0.043" twfl="0.937" twfr="0.969" twrl="0.906" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">130.7919</Lap>
+<BestLapTime>130.7919</BestLapTime>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,Stability=1,Opposite</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Dexter Morgan#8040</Name>
+<Connected>1</Connected>
+<VehFile>88_24_PROT935AB9F2.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #88:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>8</CarNumber>
+<TeamName>Proton Racing 2024 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>11</GridPos>
+<Position>13</Position>
+<ClassGridPos>11</ClassGridPos>
+<ClassPosition>13</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="10" et="97.3425" s1="58.5742" s2="36.0070" s3="56.7189" topspeed="246.84" fuel="0.718" fuelUsed="-0.218" ve="0.949" veUsed="0.051" twfl="0.922" twfr="0.957" twrl="0.918" twrr="0.933" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">151.3000</Lap>
+<Lap num="2" p="10" et="248.6599" s1="49.8652" s2="34.4431" s3="46.9538" topspeed="242.34" fuel="0.690" fuelUsed="0.027" ve="0.902" veUsed="0.047" twfl="0.910" twfr="0.945" twrl="0.910" twrr="0.925" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">131.2620</Lap>
+<Lap num="3" p="13" et="379.9199" s1="91.9177" s2="43.8683" s3="215.7605" topspeed="222.97" fuel="0.749" fuelUsed="-0.059" ve="0.992" veUsed="-0.090" twfl="0.851" twfr="0.855" twrl="0.996" twrr="0.773" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">351.5465</Lap>
+<Lap num="4" p="13" et="731.4600" s1="49.8582" s2="33.9948" s3="46.9427" topspeed="246.84" fuel="0.718" fuelUsed="0.031" ve="0.945" veUsed="0.047" twfl="0.835" twfr="0.843" twrl="0.992" twrr="0.765" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">130.7957</Lap>
+<BestLapTime>130.7957</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Accident</DNFReason>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=2,Stability=1,AutoShift=3,Clutch,AutoLift,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Tymek Wilk</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>15</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>15</GridPos>
+<Position>10</Position>
+<ClassGridPos>15</ClassGridPos>
+<ClassPosition>10</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="17" et="97.3425" s1="90.0231" s2="34.7999" s3="48.4841" topspeed="247.74" fuel="0.718" fuelUsed="-0.218" ve="0.949" veUsed="0.051" twfl="0.957" twfr="0.976" twrl="0.980" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">173.3070</Lap>
+<Lap num="2" p="14" et="270.6599" s1="53.2846" s2="34.1092" s3="46.0740" topspeed="246.84" fuel="0.690" fuelUsed="0.027" ve="0.906" veUsed="0.043" twfl="0.945" twfr="0.961" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">133.4678</Lap>
+<Lap num="3" p="13" et="404.1201" s1="49.8818" s2="35.0707" s3="47.4781" topspeed="248.19" fuel="0.663" fuelUsed="0.027" ve="0.863" veUsed="0.043" twfl="0.922" twfr="0.945" twrl="0.969" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">132.4306</Lap>
+<Lap num="4" p="12" et="536.5601" s1="48.5022" s2="36.3679" s3="50.2686" topspeed="238.73" fuel="0.631" fuelUsed="0.031" ve="0.820" veUsed="0.043" twfl="0.898" twfr="0.929" twrl="0.961" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">135.1387</Lap>
+<Lap num="5" p="12" et="671.7000" s1="60.5574" s2="42.6913" s3="111.2609" topspeed="238.28" fuel="0.753" fuelUsed="-0.122" ve="0.996" veUsed="-0.176" twfl="0.890" twfr="0.918" twrl="1.000" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">214.5096</Lap>
+<BestLapTime>132.4306</BestLapTime>
+<Laps>5</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Joao Carvalho#7315</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>18</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>12</GridPos>
+<Position>8</Position>
+<ClassGridPos>12</ClassGridPos>
+<ClassPosition>8</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="9" et="97.3425" s1="60.9644" s2="36.2802" s3="48.2726" topspeed="249.99" fuel="0.718" fuelUsed="-0.218" ve="0.949" veUsed="0.051" twfl="0.965" twfr="0.973" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">145.5171</Lap>
+<Lap num="2" p="9" et="242.8601" s1="50.9748" s2="35.7122" s3="46.9141" topspeed="245.94" fuel="0.690" fuelUsed="0.027" ve="0.906" veUsed="0.043" twfl="0.957" twfr="0.969" twrl="0.965" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">133.6012</Lap>
+<Lap num="3" p="9" et="376.4800" s1="52.2258" s2="35.2464" s3="47.4540" topspeed="249.99" fuel="0.659" fuelUsed="0.031" ve="0.859" veUsed="0.047" twfl="0.945" twfr="0.957" twrl="0.961" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">134.9262</Lap>
+<Lap num="4" p="10" et="511.3999" s1="50.3606" s2="41.9793" s3="48.0634" topspeed="247.29" fuel="0.627" fuelUsed="0.031" ve="0.816" veUsed="0.043" twfl="0.933" twfr="0.949" twrl="0.949" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">140.4034</Lap>
+<Lap num="5" p="11" et="651.8000" s1="54.5338" s2="37.6650" s3="58.6216" topspeed="237.83" fuel="0.600" fuelUsed="0.027" ve="0.769" veUsed="0.047" twfl="0.918" twfr="0.941" twrl="0.933" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">150.8204</Lap>
+<Lap num="6" p="11" et="802.6201" s1="51.2247" s2="40.9431" s3="46.4079" topspeed="242.79" fuel="0.569" fuelUsed="0.031" ve="0.725" veUsed="0.043" twfl="0.910" twfr="0.933" twrl="0.929" twrr="0.937" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">138.5757</Lap>
+<Lap num="7" p="10" et="941.2000" s1="52.0899" s2="38.4164" s3="47.2067" topspeed="243.24" fuel="0.537" fuelUsed="0.031" ve="0.678" veUsed="0.047" twfl="0.894" twfr="0.922" twrl="0.922" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">137.7130</Lap>
+<Lap num="8" p="10" et="1078.8999" s1="57.4945" s2="34.9121" s3="47.9536" topspeed="243.24" fuel="0.506" fuelUsed="0.031" ve="0.635" veUsed="0.043" twfl="0.882" twfr="0.910" twrl="0.914" twrr="0.922" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">140.3602</Lap>
+<Lap num="9" p="8" et="1219.2600" s1="51.6870" s2="38.9006" s3="48.4701" topspeed="240.08" fuel="0.478" fuelUsed="0.027" ve="0.592" veUsed="0.043" twfl="0.871" twfr="0.902" twrl="0.906" twrr="0.918" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">139.0577</Lap>
+<BestLapTime>133.6012</BestLapTime>
+<Laps>9</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="9">PlayerControl,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Levian Minh Kugel</Name>
+<Connected>1</Connected>
+<VehFile>77_24_PROTF290ED44.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #77:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>3</CarNumber>
+<TeamName>Proton Racing 2024 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>13</GridPos>
+<Position>17</Position>
+<ClassGridPos>13</ClassGridPos>
+<ClassPosition>17</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="12" et="97.3425" s1="64.8746" s2="35.6757" s3="56.2305" topspeed="245.49" fuel="0.271" fuelUsed="0.229" ve="0.353" veUsed="0.047" twfl="0.855" twfr="0.922" twrl="0.604" twrr="0.698" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">156.7808</Lap>
+<BestLapTime>156.7808</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Fabien HARDFAB</Name>
+<Connected>1</Connected>
+<VehFile>88_24_PROT935AB9F2.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #88:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>11</CarNumber>
+<TeamName>Proton Racing 2024 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>14</GridPos>
+<Position>16</Position>
+<ClassGridPos>14</ClassGridPos>
+<ClassPosition>16</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="14" et="97.3425" s1="59.4845" s2="35.7086" s3="65.5209" topspeed="246.39" fuel="0.725" fuelUsed="-0.225" ve="0.953" veUsed="0.047" twfl="0.906" twfr="0.910" twrl="0.796" twrr="0.804" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">160.7140</Lap>
+<BestLapTime>160.7140</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Klaas Gebel</Name>
+<Connected>1</Connected>
+<VehFile>88_24_PROT935AB9F2.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #88:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>1</CarNumber>
+<TeamName>Proton Racing 2024 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>16</GridPos>
+<Position>18</Position>
+<ClassGridPos>16</ClassGridPos>
+<ClassPosition>18</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+</Driver>
+<Driver>
+<Name>Malte Schell</Name>
+<Connected>1</Connected>
+<VehFile>88_24_PROT935AB9F2.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #88:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>4</CarNumber>
+<TeamName>Proton Racing 2024 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>17</GridPos>
+<Position>19</Position>
+<ClassGridPos>17</ClassGridPos>
+<ClassPosition>19</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+</Driver>
+<Driver>
+<Name>Rian Mathew</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>19</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>21</GridPos>
+<Position>20</Position>
+<ClassGridPos>21</ClassGridPos>
+<ClassPosition>20</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+</Driver>
+<Driver>
+<Name>Oliver Lane#4723</Name>
+<Connected>1</Connected>
+<VehFile>44_24_PROT92DCFAD4.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #44:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>9</CarNumber>
+<TeamName>Proton Racing 2024 #44</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>8</GridPos>
+<Position>21</Position>
+<ClassGridPos>8</ClassGridPos>
+<ClassPosition>21</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DQ</FinishStatus>
+</Driver>
+</Race>
+</RaceResults>
+</rFactorXML>

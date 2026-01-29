@@ -1,0 +1,1728 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Multiplayer</Setting>
+<ServerName></ServerName>
+<ClientFuelVisible>3</ClientFuelVisible>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1766331644</DateTime>
+<TimeString>2025/12/21 16:40:44</TimeString>
+<TrackVenue>Circuit de la Sarthe</TrackVenue>
+<TrackCourse>Circuit de la Sarthe</TrackCourse>
+<TrackEvent>24 Heures du Mans</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\LeMans_2023\1.21\layoutLeMans.mas</TrackData>
+<TrackLength>13624.0</TrackLength>
+<GameVersion>1.2000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>20</RaceTime>
+<MechFailRate>0</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>McLaren_720S_LMGT3_Evo,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>63</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Race>
+<DateTime>1766332331</DateTime>
+<TimeString>2025/12/21 16:52:11</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>20</Minutes>
+<Stream>
+<ChatMessage et="14.2">P Rodriguez: gl</ChatMessage>
+<ChatMessage et="20.2">A Shelkov: gl</ChatMessage>
+<ChatMessage et="34.8">P Rodriguez: drive safe</ChatMessage>
+<ChatMessage et="104.0">P Rodriguez: respeta hector eh</ChatMessage>
+<ChatMessage et="110.8">P Rodriguez: q te veo</ChatMessage>
+<Penalty Driver="Jared Gummere" ID="5" Penalty="Drive Thru" Time="0" Laps="0" Reason="Out of position" et="157.0">Jared Gummere received Drive Thru penalty, 0s, 0laps for Out of position. Result: penalties=1, 1st=Drive Thru,0s</Penalty>
+<Incident et="165.8">Matteo Peyronnet(20) reported contact (84.62) with another vehicle Jared Gummere(5)</Incident>
+<Incident et="165.8">Jared Gummere(5) reported contact (58.59) with another vehicle Matteo Peyronnet(20)</Incident>
+<Incident et="168.6">Elias Auer(10) reported contact (234.55) with another vehicle Matteo Peyronnet(20)</Incident>
+<Incident et="168.6">Matteo Peyronnet(20) reported contact (212.30) with another vehicle Elias Auer(10)</Incident>
+<Incident et="169.2">Matteo Peyronnet(20) reported contact (342.12) with another vehicle Jared Gummere(5)</Incident>
+<Incident et="169.2">Jared Gummere(5) reported contact (387.05) with another vehicle Matteo Peyronnet(20)</Incident>
+<Incident et="169.8">Elias Auer(10) reported contact (318.92) with another vehicle Matteo Peyronnet(20)</Incident>
+<Incident et="169.8">Matteo Peyronnet(20) reported contact (263.84) with another vehicle Elias Auer(10)</Incident>
+<Incident et="170.2">Matteo Peyronnet(20) reported contact (292.41) with another vehicle Elias Auer(10)</Incident>
+<Incident et="170.3">Matteo Peyronnet(20) reported contact (907.53) with another vehicle Jared Gummere(5)</Incident>
+<Incident et="170.4">Jared Gummere(5) reported contact (603.45) with another vehicle Matteo Peyronnet(20)</Incident>
+<Incident et="170.4">Elias Auer(10) reported contact (1731.55) with another vehicle Jared Gummere(5)</Incident>
+<Incident et="170.5">Jared Gummere(5) reported contact (2194.94) with another vehicle Elias Auer(10)</Incident>
+<Incident et="170.5">Elias Auer(10) reported contact (595.82) with another vehicle Matteo Peyronnet(20)</Incident>
+<Sector et="171.3">Jared Gummere(5) reports new suspension damage</Sector>
+<Incident et="171.4">Mr RLF(2) reported contact (3600.96) with another vehicle Jared Gummere(5)</Incident>
+<Incident et="171.4">Jared Gummere(5) reported contact (3570.55) with another vehicle Mr RLF(2)</Incident>
+<Incident et="172.9">Elias Auer(10) reported contact (15.93) with another vehicle Kristiyan Todorov(1)</Incident>
+<Incident et="172.9">Elias Auer(10) reported contact (39.12) with another vehicle Kristiyan Todorov(1)</Incident>
+<Incident et="172.9">Kristiyan Todorov(1) reported contact (53.15) with another vehicle Elias Auer(10)</Incident>
+<Incident et="172.9">Elias Auer(10) reported contact (87.21) with another vehicle Kristiyan Todorov(1)</Incident>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="173.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Kristiyan Todorov" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="174.8">No Further Action</TrackLimits>
+<Sector et="175.9">Jared Gummere(5) reports new suspension damage</Sector>
+<Incident et="175.9">Jared Gummere(5) reported contact (1635.50) with Immovable</Incident>
+<Incident et="176.7">Mr RLF(2) reported contact (3046.31) with Immovable</Incident>
+<Incident et="178.3">Niko Hackel(12) reported contact (285.90) with another vehicle Javier Ciriza(18)</Incident>
+<Incident et="178.3">Javier Ciriza(18) reported contact (12.16) with another vehicle Niko Hackel(12)</Incident>
+<Incident et="178.3">Javier Ciriza(18) reported contact (70.08) with another vehicle Niko Hackel(12)</Incident>
+<TrackLimits Driver="Azim Hafiz" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="178.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Humberto Garcia" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="179.9">No Further Action</TrackLimits>
+<Incident et="180.9">Pau Rodriguez(19) reported contact (909.63) with another vehicle Pedro Gomes#6407(11)</Incident>
+<Incident et="181.0">Pedro Gomes#6407(11) reported contact (725.81) with another vehicle Pau Rodriguez(19)</Incident>
+<Incident et="181.1">Pedro Gomes#6407(11) reported contact (14.40) with Post</Incident>
+<Incident et="181.2">Pedro Gomes#6407(11) reported contact (30.97) with Post</Incident>
+<Incident et="181.6">Alex Shelkov(7) reported contact (28.14) with Post</Incident>
+<Incident et="181.6">Alex Shelkov(7) reported contact (27.29) with Post</Incident>
+<Incident et="181.7">Niko Hackel(12) reported contact (33.95) with Post</Incident>
+<Incident et="181.8">Niko Hackel(12) reported contact (35.38) with Post</Incident>
+<Incident et="182.2">Pedro Gomes#6407(11) reported contact (9.01) with Post</Incident>
+<TrackLimits Driver="Mr RLF" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="182.7">No Further Action</TrackLimits>
+<Incident et="183.1">Pedro Gomes#6407(11) reported contact (15.14) with Post</Incident>
+<TrackLimits Driver="Pedro Gomes#6407" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="183.2">No Further Action</TrackLimits>
+<Incident et="183.9">Pedro Gomes#6407(11) reported contact (29.47) with Post</Incident>
+<TrackLimits Driver="Alex Shelkov" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="184.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Niko Hackel" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="184.0">No Further Action</TrackLimits>
+<Incident et="185.1">David Habich(8) reported contact (20.59) with Post</Incident>
+<Incident et="185.1">David Habich(8) reported contact (44.77) with Post</Incident>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="185.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Mr RLF" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="186.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Jared Gummere" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="186.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Kristiyan Todorov" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="186.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Elias Auer" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="187.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Azim Hafiz" ID="6" Lap="0" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="189.3">Warning</TrackLimits>
+<Incident et="191.7">Kristiyan Todorov(1) reported contact (45.25) with Post</Incident>
+<Incident et="191.8">Kristiyan Todorov(1) reported contact (45.94) with Post</Incident>
+<Incident et="191.8">Kristiyan Todorov(1) reported contact (111.23) with Post</Incident>
+<Incident et="191.9">Kristiyan Todorov(1) reported contact (92.98) with Post</Incident>
+<TrackLimits Driver="Elias Auer" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="193.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Jared Gummere" ID="5" Lap="0" WarningPoints="0.5" CurrentPoints="0.5" Resolution="4" et="193.3">Warning</TrackLimits>
+<Sector Driver="Felix Neumann#4509" ID="0" Sector="1" Class="GT3" et="199.4">Felix Neumann#4509(0) set new best for sector 1</Sector>
+<Score et="199.4">Felix Neumann#4509(0) lap=0 point=1 t=42.350 et=199.400</Score>
+<ChatMessage et="199.7">M RLF: idiot</ChatMessage>
+<Score et="199.9">Will Lang(13) lap=0 point=1 t=42.803 et=199.860</Score>
+<Score et="200.9">Niko Hackel(12) lap=0 point=1 t=43.799 et=200.860</Score>
+<Score et="201.4">Alex Shelkov(7) lap=0 point=1 t=44.294 et=201.340</Score>
+<Score et="201.8">Javier Ciriza(18) lap=0 point=1 t=44.709 et=201.760</Score>
+<Score et="202.1">mathias marliere(14) lap=0 point=1 t=44.981 et=202.040</Score>
+<Score et="202.5">David Habich(8) lap=0 point=1 t=45.446 et=202.500</Score>
+<Score et="202.7">Sebastian Hem(9) lap=0 point=1 t=45.633 et=202.680</Score>
+<Incident et="204.1">mathias marliere(14) reported contact (134.37) with Post</Incident>
+<Incident et="204.1">mathias marliere(14) reported contact (164.95) with Post</Incident>
+<Score et="204.2">Humberto Garcia(17) lap=0 point=1 t=47.056 et=204.100</Score>
+<Score et="204.4">Kristiyan Todorov(1) lap=0 point=1 t=47.236 et=204.280</Score>
+<Score et="205.0">Pau Rodriguez(19) lap=0 point=1 t=47.817 et=204.860</Score>
+<TrackLimits Driver="Niko Hackel" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="205.2">No Further Action</TrackLimits>
+<Score et="205.7">Azim Hafiz(6) lap=0 point=1 t=-1.000 et=205.480</Score>
+<TrackLimits Driver="mathias marliere" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="206.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="207.1">No Further Action</TrackLimits>
+<Score et="207.3">Pedro Gomes#6407(11) lap=0 point=1 t=50.115 et=207.160</Score>
+<Score et="207.6">Mr RLF(2) lap=0 point=1 t=50.526 et=207.580</Score>
+<TrackLimits Driver="Azim Hafiz" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="207.8">No Further Action</TrackLimits>
+<Incident et="209.3">David Habich(8) reported contact (66.56) with another vehicle Sebastian Hem(9)</Incident>
+<Incident et="209.3">Sebastian Hem(9) reported contact (92.76) with another vehicle David Habich(8)</Incident>
+<Incident et="209.6">David Habich(8) reported contact (84.74) with another vehicle Sebastian Hem(9)</Incident>
+<Incident et="209.8">Sebastian Hem(9) reported contact (77.31) with another vehicle David Habich(8)</Incident>
+<Score et="210.3">Elias Auer(10) lap=0 point=1 t=53.210 et=210.260</Score>
+<Score et="211.5">Kacper Sidor#8239(15) lap=0 point=1 t=54.466 et=211.508</Score>
+<Score et="212.7">jeremy dijk(3) lap=0 point=1 t=55.572 et=212.620</Score>
+<Incident et="213.2">David Habich(8) reported contact (251.84) with another vehicle Sebastian Hem(9)</Incident>
+<Incident et="213.2">Sebastian Hem(9) reported contact (350.60) with another vehicle David Habich(8)</Incident>
+<TrackLimits Driver="Elias Auer" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="214.3">No Further Action</TrackLimits>
+<Score et="215.0">Matteo Peyronnet(20) lap=0 point=1 t=57.929 et=214.980</Score>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="217.3">No Further Action</TrackLimits>
+<Incident et="236.4">Kristiyan Todorov(1) reported contact (865.89) with another vehicle Humberto Garcia(17)</Incident>
+<Incident et="236.4">Humberto Garcia(17) reported contact (858.37) with another vehicle Kristiyan Todorov(1)</Incident>
+<Incident et="238.2">Kristiyan Todorov(1) reported contact (87.65) with Post</Incident>
+<Incident et="238.3">Kristiyan Todorov(1) reported contact (47.06) with Post</Incident>
+<Incident et="239.8">Pau Rodriguez(19) reported contact (199.42) with Post</Incident>
+<TrackLimits Driver="Kristiyan Todorov" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="242.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Humberto Garcia" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="244.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Javier Ciriza" ID="18" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="273.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Kristiyan Todorov" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="274.2">No Further Action</TrackLimits>
+<TrackLimits Driver="David Habich" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="275.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="279.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor#8239" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="284.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="285.2">No Further Action</TrackLimits>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="287.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Humberto Garcia" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="291.0">No Further Action</TrackLimits>
+<Sector Driver="Felix Neumann#4509" ID="0" Sector="2" Class="GT3" et="295.0">Felix Neumann#4509(0) set new best for sector 2</Sector>
+<Score et="295.0">Felix Neumann#4509(0) lap=0 point=2 t=137.908 et=294.960</Score>
+<Score et="295.7">Will Lang(13) lap=0 point=2 t=138.579 et=295.640</Score>
+<Sector Driver="Niko Hackel" ID="12" Sector="2" Class="GT3" et="296.1">Niko Hackel(12) set new best for sector 2</Sector>
+<Score et="296.1">Niko Hackel(12) lap=0 point=2 t=138.991 et=296.040</Score>
+<Score et="297.4">Alex Shelkov(7) lap=0 point=2 t=140.206 et=297.260</Score>
+<Score et="297.7">mathias marliere(14) lap=0 point=2 t=140.562 et=297.620</Score>
+<Incident et="297.8">Pau Rodriguez(19) reported contact (81.39) with another vehicle Azim Hafiz(6)</Incident>
+<Incident et="297.8">Pau Rodriguez(19) reported contact (176.02) with another vehicle Azim Hafiz(6)</Incident>
+<Incident et="297.9">Azim Hafiz(6) reported contact (325.38) with another vehicle Pau Rodriguez(19)</Incident>
+<Score et="298.7">Javier Ciriza(18) lap=0 point=2 t=141.540 et=298.600</Score>
+<Score et="299.2">Sebastian Hem(9) lap=0 point=2 t=142.035 et=299.080</Score>
+<Score et="299.6">David Habich(8) lap=0 point=2 t=142.412 et=299.460</Score>
+<Incident et="300.1">Azim Hafiz(6) reported contact (194.75) with Post</Incident>
+<Incident et="300.3">Azim Hafiz(6) reported contact (211.31) with Post</Incident>
+<Incident et="300.4">Azim Hafiz(6) reported contact (404.87) with Post</Incident>
+<Score et="301.3">Azim Hafiz(6) lap=0 point=2 t=-1.000 et=301.020</Score>
+<Score et="301.6">Pau Rodriguez(19) lap=0 point=2 t=144.426 et=301.480</Score>
+<Score et="301.9">Kristiyan Todorov(1) lap=0 point=2 t=144.788 et=301.840</Score>
+<Incident et="302.5">Pau Rodriguez(19) reported contact (300.94) with Post</Incident>
+<Incident et="303.1">Azim Hafiz(6) reported contact (30.36) with Post</Incident>
+<TrackLimits Driver="Azim Hafiz" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="303.4">No Further Action</TrackLimits>
+<Score et="304.5">Pedro Gomes#6407(11) lap=0 point=2 t=147.251 et=304.300</Score>
+<Score et="304.8">Mr RLF(2) lap=0 point=2 t=147.705 et=304.760</Score>
+<Incident et="305.1">Pedro Gomes#6407(11) reported contact (359.18) with Post</Incident>
+<Score et="305.8">Elias Auer(10) lap=0 point=2 t=148.617 et=305.660</Score>
+<Incident et="306.1">Mr RLF(2) reported contact (1022.72) with another vehicle Pedro Gomes#6407(11)</Incident>
+<Incident et="306.1">Pedro Gomes#6407(11) reported contact (987.51) with another vehicle Mr RLF(2)</Incident>
+<TrackLimits Driver="Kristiyan Todorov" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="307.2">No Further Action</TrackLimits>
+<Score et="308.5">Kacper Sidor#8239(15) lap=0 point=2 t=151.400 et=308.442</Score>
+<Score et="309.0">jeremy dijk(3) lap=0 point=2 t=151.934 et=308.980</Score>
+<Score et="313.0">Matteo Peyronnet(20) lap=0 point=2 t=155.888 et=312.940</Score>
+<Score et="316.2">Humberto Garcia(17) lap=0 point=2 t=159.014 et=316.060</Score>
+<TrackLimits Driver="Azim Hafiz" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="320.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Will Lang" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="335.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Niko Hackel" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="336.1">No Further Action</TrackLimits>
+<Sector et="338.3">Pau Rodriguez(19) reports new suspension damage</Sector>
+<Incident et="338.4">Pau Rodriguez(19) reported contact (5434.98) with Immovable</Incident>
+<Sector et="338.4">Pau Rodriguez(19) reports new suspension damage</Sector>
+<Incident et="339.4">Pau Rodriguez(19) reported contact (56.58) with Wing</Incident>
+<Incident et="339.4">Pau Rodriguez(19) reported contact (42.44) with Wing</Incident>
+<Incident et="340.9">Alex Shelkov(7) reported contact (852.52) with another vehicle mathias marliere(14)</Incident>
+<Incident et="340.9">mathias marliere(14) reported contact (776.41) with another vehicle Alex Shelkov(7)</Incident>
+<Incident et="341.9">Mr RLF(2) reported contact (6240.29) with another vehicle Pau Rodriguez(19)</Incident>
+<Incident et="341.9">Pau Rodriguez(19) reported contact (6235.58) with another vehicle Mr RLF(2)</Incident>
+<Incident et="342.0">Mr RLF(2) reported contact (63.46) with Wheel</Incident>
+<Incident et="342.1">Mr RLF(2) reported contact (3424.22) with Immovable</Incident>
+<Incident et="342.2">Mr RLF(2) reported contact (6536.73) with Immovable</Incident>
+<Incident et="342.2">Mr RLF(2) reported contact (19.10) with Wing</Incident>
+<Sector et="343.7">jeremy dijk(3) reports new suspension damage</Sector>
+<Incident et="343.8">jeremy dijk(3) reported contact (3975.21) with Immovable</Incident>
+<Incident et="344.2">Mr RLF(2) reported contact (301.07) with Immovable</Incident>
+<Incident et="344.3">Mr RLF(2) reported contact (317.47) with Immovable</Incident>
+<Incident et="344.3">jeremy dijk(3) reported contact (14.49) with Post</Incident>
+<Incident et="344.4">jeremy dijk(3) reported contact (15.41) with Post</Incident>
+<Incident et="345.6">jeremy dijk(3) reported contact (216.48) with Wheel</Incident>
+<Sector et="346.0">Pau Rodriguez(19) reports new suspension damage</Sector>
+<Sector et="346.0">jeremy dijk(3) reports new suspension damage</Sector>
+<Incident et="346.1">jeremy dijk(3) reported contact (620.97) with another vehicle Pau Rodriguez(19)</Incident>
+<Incident et="346.1">jeremy dijk(3) reported contact (128.96) with Wing</Incident>
+<Incident et="346.1">Pau Rodriguez(19) reported contact (544.62) with another vehicle jeremy dijk(3)</Incident>
+<Incident et="346.1">jeremy dijk(3) reported contact (3146.24) with Immovable</Incident>
+<Incident et="346.1">jeremy dijk(3) reported contact (57.48) with Wing</Incident>
+<Incident et="346.3">Pau Rodriguez(19) reported contact (569.37) with Immovable</Incident>
+<Incident et="347.9">Mr RLF(2) reported contact (43.85) with Immovable</Incident>
+<Incident et="348.1">Mr RLF(2) reported contact (48.67) with Immovable</Incident>
+<Incident et="348.8">jeremy dijk(3) reported contact (258.16) with another vehicle Pau Rodriguez(19)</Incident>
+<Incident et="348.8">Pau Rodriguez(19) reported contact (317.75) with another vehicle jeremy dijk(3)</Incident>
+<Incident et="349.2">Mr RLF(2) reported contact (49.59) with Immovable</Incident>
+<Incident et="350.1">Pau Rodriguez(19) reported contact (5.67) with Wing</Incident>
+<Incident et="350.2">Pau Rodriguez(19) reported contact (139.96) with Wing</Incident>
+<Incident et="350.2">Mr RLF(2) reported contact (48.91) with Immovable</Incident>
+<Incident et="351.2">Mr RLF(2) reported contact (49.22) with Immovable</Incident>
+<Incident et="351.8">Pau Rodriguez(19) reported contact (834.37) with Immovable</Incident>
+<Incident et="352.9">Pau Rodriguez(19) reported contact (282.76) with Immovable</Incident>
+<Incident et="354.4">Pau Rodriguez(19) reported contact (569.62) with Immovable</Incident>
+<Incident et="356.2">Pau Rodriguez(19) reported contact (803.63) with Immovable</Incident>
+<Incident et="357.6">Pau Rodriguez(19) reported contact (457.44) with Immovable</Incident>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="358.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="358.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="361.5">No Further Action</TrackLimits>
+<Incident et="369.3">Pau Rodriguez(19) reported contact (1825.33) with Immovable</Incident>
+<Incident et="371.2">Pau Rodriguez(19) reported contact (3.57) with Post</Incident>
+<Incident et="371.3">Pau Rodriguez(19) reported contact (3.50) with Post</Incident>
+<Incident et="373.9">Elias Auer(10) reported contact (91.25) with Post</Incident>
+<Incident et="374.0">Elias Auer(10) reported contact (91.85) with Post</Incident>
+<Incident et="375.2">Sebastian Hem(9) reported contact (119.88) with Post</Incident>
+<Incident et="375.2">Sebastian Hem(9) reported contact (134.30) with Post</Incident>
+<Incident et="375.4">Sebastian Hem(9) reported contact (612.14) with Post</Incident>
+<Incident et="375.6">Pau Rodriguez(19) reported contact (25.52) with Post</Incident>
+<Incident et="375.7">Pau Rodriguez(19) reported contact (25.22) with Post</Incident>
+<Incident et="375.7">Sebastian Hem(9) reported contact (184.51) with Post</Incident>
+<ChatMessage et="375.7">m marliere: Thank you</ChatMessage>
+<Incident et="376.1">Pau Rodriguez(19) reported contact (11.98) with Post</Incident>
+<Incident et="376.2">Pau Rodriguez(19) reported contact (345.05) with Immovable</Incident>
+<Sector et="376.5">Sebastian Hem(9) reports new suspension damage</Sector>
+<Sector et="376.5">Sebastian Hem(9) reports new suspension damage</Sector>
+<Incident et="376.5">Sebastian Hem(9) reported contact (1264.93) with Immovable</Incident>
+<Incident et="376.6">Pau Rodriguez(19) reported contact (2.96) with Post</Incident>
+<TrackLimits Driver="Elias Auer" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="376.6">No Further Action</TrackLimits>
+<Incident et="376.6">Pau Rodriguez(19) reported contact (16.63) with Post</Incident>
+<Incident et="378.1">Sebastian Hem(9) reported contact (9.20) with Post</Incident>
+<Incident et="378.1">Sebastian Hem(9) reported contact (8.91) with Post</Incident>
+<Sector et="378.2">Sebastian Hem(9) reports new suspension damage</Sector>
+<Incident et="378.3">Sebastian Hem(9) reported contact (1441.12) with Immovable</Incident>
+<Sector et="378.3">Sebastian Hem(9) reports new suspension damage</Sector>
+<TrackLimits Driver="Sebastian Hem" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="379.4">No Further Action</TrackLimits>
+<Incident et="379.6">Pau Rodriguez(19) reported contact (33.47) with Post</Incident>
+<Incident et="379.7">Pau Rodriguez(19) reported contact (33.90) with Post</Incident>
+<Incident et="380.1">Sebastian Hem(9) reported contact (1812.77) with another vehicle Azim Hafiz(6)</Incident>
+<Incident et="380.1">Azim Hafiz(6) reported contact (1979.24) with another vehicle Sebastian Hem(9)</Incident>
+<Incident et="380.4">Pau Rodriguez(19) reported contact (7.46) with Post</Incident>
+<Incident et="380.5">Pau Rodriguez(19) reported contact (343.65) with Immovable</Incident>
+<Incident et="380.7">Pau Rodriguez(19) reported contact (12.85) with Post</Incident>
+<Incident et="380.8">Pau Rodriguez(19) reported contact (15.28) with Post</Incident>
+<Sector et="381.0">Kristiyan Todorov(1) reports new suspension damage</Sector>
+<Sector et="381.1">Azim Hafiz(6) reports new suspension damage</Sector>
+<Incident et="381.2">Kristiyan Todorov(1) reported contact (43.20) with another vehicle Azim Hafiz(6)</Incident>
+<Incident et="381.2">Azim Hafiz(6) reported contact (414.55) with another vehicle Kristiyan Todorov(1)</Incident>
+<TrackLimits Driver="Niko Hackel" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="383.5">No Further Action</TrackLimits>
+<Incident et="384.7">Pau Rodriguez(19) reported contact (30.21) with Post</Incident>
+<Incident et="384.8">Pau Rodriguez(19) reported contact (40.86) with Post</Incident>
+<Incident et="384.9">Pau Rodriguez(19) reported contact (433.55) with Immovable</Incident>
+<Sector et="385.5">Elias Auer(10) reports new suspension damage</Sector>
+<Sector et="385.5">Azim Hafiz(6) reports new suspension damage</Sector>
+<Incident et="385.6">Elias Auer(10) reported contact (2007.94) with another vehicle Azim Hafiz(6)</Incident>
+<Incident et="385.6">Azim Hafiz(6) reported contact (4972.13) with another vehicle Elias Auer(10)</Incident>
+<Sector et="385.6">Azim Hafiz(6) reports new suspension damage</Sector>
+<Incident et="387.3">Pau Rodriguez(19) reported contact (1651.69) with Immovable</Incident>
+<TrackLimits Driver="Pedro Gomes#6407" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="388.0">No Further Action</TrackLimits>
+<Incident et="388.8">Pau Rodriguez(19) reported contact (749.44) with Immovable</Incident>
+<Incident et="390.8">jeremy dijk(3) reported contact (919.98) with Immovable</Incident>
+<Incident et="390.9">Pau Rodriguez(19) reported contact (319.88) with Immovable</Incident>
+<Incident et="391.6">jeremy dijk(3) reported contact (12.85) with Post</Incident>
+<TrackLimits Driver="Kristiyan Todorov" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="391.6">No Further Action</TrackLimits>
+<Incident et="391.7">jeremy dijk(3) reported contact (27.49) with Post</Incident>
+<TrackLimits Driver="Azim Hafiz" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="391.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Javier Ciriza" ID="18" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="392.0">No Further Action</TrackLimits>
+<Sector et="392.3">Humberto Garcia(17) reports new suspension damage</Sector>
+<Incident et="392.4">jeremy dijk(3) reported contact (64.20) with Post</Incident>
+<Incident et="392.5">Pau Rodriguez(19) reported contact (298.35) with Immovable</Incident>
+<Incident et="392.7">jeremy dijk(3) reported contact (72.78) with Post</Incident>
+<Incident et="393.5">Pau Rodriguez(19) reported contact (19.38) with Post</Incident>
+<Incident et="393.6">Pau Rodriguez(19) reported contact (16.69) with Post</Incident>
+<Incident et="393.7">Pau Rodriguez(19) reported contact (630.83) with Immovable</Incident>
+<TrackLimits Driver="Humberto Garcia" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="394.2">No Further Action</TrackLimits>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="394.3">No Further Action</TrackLimits>
+<Incident et="394.5">Pau Rodriguez(19) reported contact (53.69) with Post</Incident>
+<Incident et="394.5">Pau Rodriguez(19) reported contact (184.26) with Post</Incident>
+<Incident et="394.6">Pau Rodriguez(19) reported contact (22.59) with Post</Incident>
+<Incident et="394.6">Pau Rodriguez(19) reported contact (178.29) with Post</Incident>
+<Incident et="394.9">Sebastian Hem(9) reported contact (5.59) with Post</Incident>
+<Incident et="394.9">Sebastian Hem(9) reported contact (36.66) with Post</Incident>
+<Incident et="394.9">Sebastian Hem(9) reported contact (5.35) with Post</Incident>
+<Incident et="394.9">Sebastian Hem(9) reported contact (5.70) with Post</Incident>
+<Sector et="395.1">Matteo Peyronnet(20) reports new suspension damage</Sector>
+<Incident et="395.2">Matteo Peyronnet(20) reported contact (975.79) with another vehicle Azim Hafiz(6)</Incident>
+<Incident et="395.3">Azim Hafiz(6) reported contact (932.79) with another vehicle Matteo Peyronnet(20)</Incident>
+<Incident et="395.3">Pau Rodriguez(19) reported contact (413.44) with Immovable</Incident>
+<Incident et="395.4">Pau Rodriguez(19) reported contact (16.83) with Post</Incident>
+<Incident et="395.4">Pau Rodriguez(19) reported contact (7.49) with Post</Incident>
+<Incident et="395.5">Azim Hafiz(6) reported contact (829.18) with another vehicle Matteo Peyronnet(20)</Incident>
+<TrackLimits Driver="Will Lang" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="395.8">No Further Action</TrackLimits>
+<Incident et="395.9">Pau Rodriguez(19) reported contact (15.67) with Post</Incident>
+<Incident et="396.1">Pau Rodriguez(19) reported contact (14.82) with Post</Incident>
+<Incident et="396.1">Pau Rodriguez(19) reported contact (15.66) with Post</Incident>
+<Incident et="396.4">Matteo Peyronnet(20) reported contact (427.77) with another vehicle Azim Hafiz(6)</Incident>
+<Incident et="396.5">Azim Hafiz(6) reported contact (108.18) with another vehicle Matteo Peyronnet(20)</Incident>
+<TrackLimits Driver="Sebastian Hem" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="396.6">No Further Action</TrackLimits>
+<Incident et="396.9">Pau Rodriguez(19) reported contact (8.04) with Post</Incident>
+<Incident et="397.0">Pau Rodriguez(19) reported contact (29.75) with Post</Incident>
+<Incident et="398.1">Pau Rodriguez(19) reported contact (45.91) with Post</Incident>
+<Incident et="398.1">Pau Rodriguez(19) reported contact (531.89) with Immovable</Incident>
+<TrackLimits Driver="Elias Auer" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="398.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="398.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="403.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Pedro Gomes#6407" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="403.7">No Further Action</TrackLimits>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="403.8">No Further Action</TrackLimits>
+<Sector Driver="Felix Neumann#4509" ID="0" Sector="3" Class="GT3" et="405.1">Felix Neumann#4509(0) set new best for sector 3</Sector>
+<Score et="405.1">Felix Neumann#4509(0) lap=1 point=0 t=248.033 et=405.080</Score>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="406.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="407.1">No Further Action</TrackLimits>
+<Score et="407.7">Niko Hackel(12) lap=1 point=0 t=250.630 et=407.680</Score>
+<TrackLimits Driver="Sebastian Hem" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="407.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Azim Hafiz" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="408.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Kristiyan Todorov" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="411.0">No Further Action</TrackLimits>
+<Score et="412.0">Alex Shelkov(7) lap=1 point=0 t=254.938 et=412.000</Score>
+<Incident et="412.6">Matteo Peyronnet(20) reported contact (4.85) with Post</Incident>
+<Incident et="412.9">Pau Rodriguez(19) reported contact (1198.41) with Immovable</Incident>
+<Score et="413.0">David Habich(8) lap=1 point=0 t=255.862 et=412.920</Score>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="413.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Sebastian Hem" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="414.0">No Further Action</TrackLimits>
+<Incident et="415.4">Pau Rodriguez(19) reported contact (878.60) with Immovable</Incident>
+<Incident et="417.0">Pau Rodriguez(19) reported contact (328.26) with Immovable</Incident>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="417.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Kristiyan Todorov" ID="1" Lap="0" WarningPoints="2.5" CurrentPoints="2.5" Resolution="4" et="419.1">Warning</TrackLimits>
+<Score et="419.4">Pedro Gomes#6407(11) lap=1 point=0 t=262.175 et=419.220</Score>
+<Score et="419.6">Will Lang(13) lap=1 point=0 t=262.514 et=419.560</Score>
+<Score et="421.4">Kristiyan Todorov(1) lap=1 point=0 t=-1.000 et=421.360</Score>
+<Score et="421.6">Javier Ciriza(18) lap=1 point=0 t=264.506 et=421.560</Score>
+<ChatMessage et="422.2">E Auer: thanks guys</ChatMessage>
+<Incident et="422.3">Felix Neumann#4509(0) reported contact (36.76) with Post</Incident>
+<Score et="422.6">Kacper Sidor#8239(15) lap=1 point=0 t=265.591 et=422.633</Score>
+<Incident et="423.1">Pau Rodriguez(19) reported contact (961.45) with Immovable</Incident>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="423.4">No Further Action</TrackLimits>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="424.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Felix Neumann#4509" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="424.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Azim Hafiz" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="425.1">No Further Action</TrackLimits>
+<Incident et="425.2">Pau Rodriguez(19) reported contact (1499.09) with Immovable</Incident>
+<Sector et="425.3">Pau Rodriguez(19) reports new suspension damage</Sector>
+<Incident et="426.6">Pau Rodriguez(19) reported contact (633.02) with Immovable</Incident>
+<TrackLimits Driver="Sebastian Hem" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="427.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="429.1">No Further Action</TrackLimits>
+<Score et="430.3">Humberto Garcia(17) lap=1 point=0 t=273.145 et=430.200</Score>
+<TrackLimits Driver="Niko Hackel" ID="12" Lap="1" WarningPoints="0.5" CurrentPoints="0.5" Resolution="4" et="431.2">Warning</TrackLimits>
+<TrackLimits Driver="Sebastian Hem" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="431.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Sebastian Hem" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="434.7">No Further Action</TrackLimits>
+<Incident et="435.0">jeremy dijk(3) reported contact (3925.11) with another vehicle Azim Hafiz(6)</Incident>
+<TrackLimits Driver="Azim Hafiz" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="435.1">No Further Action</TrackLimits>
+<Incident et="435.1">Azim Hafiz(6) reported contact (3824.53) with another vehicle jeremy dijk(3)</Incident>
+<ChatMessage et="435.2">E Auer: pls play mario kart if you cant drive</ChatMessage>
+<Incident et="435.5">jeremy dijk(3) reported contact (246.99) with Immovable</Incident>
+<Incident et="436.0">Pau Rodriguez(19) reported contact (188.00) with Post</Incident>
+<TrackLimits Driver="Sebastian Hem" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="438.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Azim Hafiz" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="438.7">No Further Action</TrackLimits>
+<Incident et="439.3">Pau Rodriguez(19) reported contact (2567.27) with Immovable</Incident>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="439.8">No Further Action</TrackLimits>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="442.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Azim Hafiz" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="442.4">No Further Action</TrackLimits>
+<Sector Driver="Felix Neumann#4509" ID="0" Sector="1" Class="GT3" et="443.6">Felix Neumann#4509(0) set new best for sector 1</Sector>
+<Score et="443.6">Felix Neumann#4509(0) lap=1 point=1 t=38.497 et=443.580</Score>
+<Incident et="444.8">Matteo Peyronnet(20) reported contact (211.66) with Immovable</Incident>
+<Score et="446.2">Niko Hackel(12) lap=1 point=1 t=-1.000 et=446.060</Score>
+<TrackLimits Driver="Sebastian Hem" ID="9" Lap="0" WarningPoints="1.5" CurrentPoints="1.5" Resolution="4" et="446.2">Warning</TrackLimits>
+<Penalty Driver="Kristiyan Todorov" ID="1" Penalty="Disqualify" et="448.6">Disqualify</Penalty>
+<Score et="449.0">Sebastian Hem(9) lap=1 point=0 t=-1.000 et=448.940</Score>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="0" WarningPoints="0.5" CurrentPoints="0.5" Resolution="4" et="449.7">Warning</TrackLimits>
+<Score et="451.6">David Habich(8) lap=1 point=1 t=38.575 et=451.480</Score>
+<TrackLimits Driver="Niko Hackel" ID="12" Lap="1" WarningPoints="0.25" CurrentPoints="0.75" Resolution="4" et="452.2">Warning</TrackLimits>
+<Score et="452.5">Alex Shelkov(7) lap=1 point=1 t=40.422 et=452.420</Score>
+<TrackLimits Driver="David Habich" ID="8" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="453.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="455.0">No Further Action</TrackLimits>
+<Score et="456.4">Matteo Peyronnet(20) lap=1 point=0 t=-1.000 et=456.400</Score>
+<Incident et="457.9">Pau Rodriguez(19) reported contact (1636.47) with Immovable</Incident>
+<Score et="458.3">Pedro Gomes#6407(11) lap=1 point=1 t=38.889 et=458.120</Score>
+<Score et="458.4">Will Lang(13) lap=1 point=1 t=38.731 et=458.300</Score>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="459.5">No Further Action</TrackLimits>
+<Score et="460.0">jeremy dijk(3) lap=1 point=0 t=302.930 et=459.980</Score>
+<Score et="460.4">Javier Ciriza(18) lap=1 point=1 t=38.755 et=460.320</Score>
+<Score et="461.8">Kacper Sidor#8239(15) lap=1 point=1 t=39.132 et=461.765</Score>
+<Score et="462.3">Azim Hafiz(6) lap=1 point=0 t=-1.000 et=462.180</Score>
+<ChatMessage et="464.3">K Todorov: fuck u</ChatMessage>
+<Score et="469.8">Humberto Garcia(17) lap=1 point=1 t=39.490 et=469.680</Score>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="469.9">No Further Action</TrackLimits>
+<ChatMessage et="470.0">K Todorov: 5 times hited in behind\</ChatMessage>
+<Incident et="476.5">Pau Rodriguez(19) reported contact (102.80) with Wing</Incident>
+<Incident et="476.6">Pau Rodriguez(19) reported contact (79.76) with Wing</Incident>
+<Incident et="476.8">Pau Rodriguez(19) reported contact (136.30) with Wing</Incident>
+<Incident et="476.8">Pau Rodriguez(19) reported contact (158.48) with Wing</Incident>
+<Incident et="476.9">Pau Rodriguez(19) reported contact (350.06) with Wing</Incident>
+<Incident et="478.2">Pau Rodriguez(19) reported contact (108.17) with Wing</Incident>
+<Incident et="478.4">Pau Rodriguez(19) reported contact (162.42) with Wing</Incident>
+<Incident et="479.1">Pau Rodriguez(19) reported contact (121.21) with Wing</Incident>
+<Incident et="480.8">Pau Rodriguez(19) reported contact (128.40) with Wing</Incident>
+<Incident et="481.0">Pau Rodriguez(19) reported contact (159.48) with Wing</Incident>
+<Incident et="482.6">Pau Rodriguez(19) reported contact (130.48) with Wing</Incident>
+<Incident et="482.7">Pau Rodriguez(19) reported contact (215.42) with Wing</Incident>
+<Incident et="482.9">Pau Rodriguez(19) reported contact (452.93) with Wing</Incident>
+<ChatMessage et="483.2">K Todorov: \</ChatMessage>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="487.0">No Further Action</TrackLimits>
+<ChatMessage et="493.4">K Todorov: hafiz JUST LEAVE\</ChatMessage>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="0" WarningPoints="0.75" CurrentPoints="0.75" Resolution="4" et="495.0">Warning</TrackLimits>
+<TrackLimits Driver="Javier Ciriza" ID="18" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="497.8">No Further Action</TrackLimits>
+<Score et="499.0">Pau Rodriguez(19) lap=1 point=0 t=-1.000 et=498.880</Score>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="521.9">No Further Action</TrackLimits>
+<TrackLimits Driver="David Habich" ID="8" Lap="1" WarningPoints="2" CurrentPoints="2" Resolution="4" et="527.2">Warning</TrackLimits>
+<TrackLimits Driver="Kacper Sidor#8239" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="530.6">No Further Action</TrackLimits>
+<ChatMessage et="535.8">K Todorov: how the hell are you hiting each other on straight?</ChatMessage>
+<Score et="539.0">Felix Neumann#4509(0) lap=1 point=2 t=133.895 et=538.980</Score>
+<Score et="540.8">Niko Hackel(12) lap=1 point=2 t=-1.000 et=540.780</Score>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="541.1">No Further Action</TrackLimits>
+<Incident et="541.5">Pau Rodriguez(19) reported contact (140.60) with Immovable</Incident>
+<Incident et="544.2">Pau Rodriguez(19) reported contact (7.77) with Cone</Incident>
+<Incident et="544.2">Pau Rodriguez(19) reported contact (20.93) with Cone</Incident>
+<Incident et="544.2">Pau Rodriguez(19) reported contact (8.78) with Cone</Incident>
+<Incident et="544.3">Pau Rodriguez(19) reported contact (19.78) with Cone</Incident>
+<Incident et="544.4">Pau Rodriguez(19) reported contact (24.62) with Cone</Incident>
+<Incident et="544.4">Pau Rodriguez(19) reported contact (32.06) with Cone</Incident>
+<Incident et="544.7">Pau Rodriguez(19) reported contact (55.96) with Cone</Incident>
+<Incident et="545.5">Pau Rodriguez(19) reported contact (49.97) with Cone</Incident>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="547.5">No Further Action</TrackLimits>
+<Score et="548.7">David Habich(8) lap=1 point=2 t=-1.000 et=548.640</Score>
+<Score et="549.4">Alex Shelkov(7) lap=1 point=2 t=137.388 et=549.380</Score>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="551.6">No Further Action</TrackLimits>
+<Incident et="553.0">jeremy dijk(3) reported contact (319.32) with Post</Incident>
+<Incident et="553.5">jeremy dijk(3) reported contact (8.81) with Post</Incident>
+<Incident et="553.5">jeremy dijk(3) reported contact (10.26) with Post</Incident>
+<Score et="553.8">Will Lang(13) lap=1 point=2 t=134.230 et=553.800</Score>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="555.1">No Further Action</TrackLimits>
+<Score et="555.7">Pedro Gomes#6407(11) lap=1 point=2 t=136.223 et=555.460</Score>
+<Score et="557.2">Javier Ciriza(18) lap=1 point=2 t=135.482 et=557.040</Score>
+<Score et="557.8">Kacper Sidor#8239(15) lap=1 point=2 t=135.199 et=557.832</Score>
+<Incident et="562.2">jeremy dijk(3) reported contact (112.87) with Post</Incident>
+<Incident et="562.3">jeremy dijk(3) reported contact (114.42) with Post</Incident>
+<ChatMessage et="563.1">K Todorov: this lobby its a joke </ChatMessage>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="565.0">No Further Action</TrackLimits>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="565.0">No Further Action</TrackLimits>
+<Score et="566.5">Humberto Garcia(17) lap=1 point=2 t=136.223 et=566.420</Score>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="571.2">No Further Action</TrackLimits>
+<Score et="572.4">jeremy dijk(3) lap=1 point=1 t=112.338 et=572.320</Score>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="574.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="579.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Alex Shelkov" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="583.6">No Further Action</TrackLimits>
+<Incident et="584.5">Pau Rodriguez(19) reported contact (4229.18) with Immovable</Incident>
+<Incident et="587.5">Matteo Peyronnet(20) reported contact (24.71) with Post</Incident>
+<Incident et="590.4">Pau Rodriguez(19) reported contact (1002.18) with Immovable</Incident>
+<TrackLimits Driver="Kacper Sidor#8239" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="591.5">No Further Action</TrackLimits>
+<Incident et="591.6">Pau Rodriguez(19) reported contact (279.27) with Immovable</Incident>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="1" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="592.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="593.6">No Further Action</TrackLimits>
+<Incident et="595.4">Pau Rodriguez(19) reported contact (723.97) with Immovable</Incident>
+<Incident et="595.5">Pau Rodriguez(19) reported contact (32.65) with Post</Incident>
+<Incident et="595.5">Pau Rodriguez(19) reported contact (21.21) with Post</Incident>
+<TrackLimits Driver="David Habich" ID="8" Lap="1" WarningPoints="0" CurrentPoints="2" Resolution="7" et="595.8">No Further Action</TrackLimits>
+<Incident et="596.8">Pau Rodriguez(19) reported contact (27.43) with Post</Incident>
+<Incident et="596.8">Pau Rodriguez(19) reported contact (23.67) with Post</Incident>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="1" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="597.0">No Further Action</TrackLimits>
+<TrackLimits Driver="David Habich" ID="8" Lap="1" WarningPoints="0" CurrentPoints="2" Resolution="7" et="598.7">No Further Action</TrackLimits>
+<Incident et="599.2">Pau Rodriguez(19) reported contact (13.79) with Post</Incident>
+<Incident et="599.4">Pau Rodriguez(19) reported contact (8.47) with Post</Incident>
+<Score et="599.8">Pau Rodriguez(19) lap=1 point=1 t=100.776 et=599.660</Score>
+<Incident et="600.1">Pau Rodriguez(19) reported contact (7.40) with Post</Incident>
+<Incident et="600.7">Pau Rodriguez(19) reported contact (5.50) with Post</Incident>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="601.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="607.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="1" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="613.2">No Further Action</TrackLimits>
+<Score et="615.8">Matteo Peyronnet(20) lap=1 point=1 t=159.405 et=615.800</Score>
+<Incident et="616.0">Pau Rodriguez(19) reported contact (1742.74) with Immovable</Incident>
+<TrackLimits Driver="Niko Hackel" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="616.1">No Further Action</TrackLimits>
+<Incident et="616.7">jeremy dijk(3) reported contact (1217.12) with Immovable</Incident>
+<Incident et="617.4">Pau Rodriguez(19) reported contact (824.05) with Immovable</Incident>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="617.6">No Further Action</TrackLimits>
+<Incident et="618.4">Pau Rodriguez(19) reported contact (423.94) with Immovable</Incident>
+<Incident et="618.5">Pau Rodriguez(19) reported contact (1181.68) with Immovable</Incident>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="622.1">No Further Action</TrackLimits>
+<Sector et="633.4">Kacper Sidor#8239(15) reports new suspension damage</Sector>
+<Incident et="633.5">Kacper Sidor#8239(15) reported contact (717.41) with Immovable</Incident>
+<TrackLimits Driver="Kacper Sidor#8239" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="635.6">No Further Action</TrackLimits>
+<Incident et="636.3">Pau Rodriguez(19) reported contact (4017.76) with Immovable</Incident>
+<Incident et="637.9">Pau Rodriguez(19) reported contact (44.15) with Post</Incident>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="638.8">No Further Action</TrackLimits>
+<Score et="643.3">floyd wolter(16) lap=0 point=1 t=-1.000 et=643.280</Score>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="644.9">No Further Action</TrackLimits>
+<Incident et="645.5">Pau Rodriguez(19) reported contact (5535.92) with Immovable</Incident>
+<Incident et="648.8">Niko Hackel(12) reported contact (39.76) with Post</Incident>
+<Incident et="648.8">Niko Hackel(12) reported contact (37.83) with Post</Incident>
+<Score et="649.6">Felix Neumann#4509(0) lap=2 point=0 t=244.481 et=649.560</Score>
+<Incident et="650.1">jeremy dijk(3) reported contact (2678.23) with Immovable</Incident>
+<Sector et="650.1">jeremy dijk(3) reports new suspension damage</Sector>
+<Incident et="650.4">jeremy dijk(3) reported contact (72.22) with Post</Incident>
+<Incident et="650.5">jeremy dijk(3) reported contact (65.56) with Post</Incident>
+<TrackLimits Driver="Niko Hackel" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="650.9">No Further Action</TrackLimits>
+<Incident et="651.4">jeremy dijk(3) reported contact (73.94) with Post</Incident>
+<Incident et="651.4">jeremy dijk(3) reported contact (73.92) with Post</Incident>
+<Score et="652.6">Niko Hackel(12) lap=2 point=0 t=-1.000 et=652.480</Score>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="655.1">No Further Action</TrackLimits>
+<Incident et="661.3">jeremy dijk(3) reported contact (697.15) with Immovable</Incident>
+<Incident et="661.5">Pau Rodriguez(19) reported contact (42.82) with Immovable</Incident>
+<Incident et="661.6">Pau Rodriguez(19) reported contact (2463.73) with Immovable</Incident>
+<Incident et="661.6">Pau Rodriguez(19) reported contact (2463.73) with Immovable</Incident>
+<Score et="662.1">Alex Shelkov(7) lap=2 point=0 t=250.082 et=662.080</Score>
+<Incident et="662.4">Pau Rodriguez(19) reported contact (652.96) with Immovable</Incident>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="663.2">No Further Action</TrackLimits>
+<Incident et="663.8">Pau Rodriguez(19) reported contact (979.65) with Immovable</Incident>
+<Sector Driver="Will Lang" ID="13" Sector="3" Class="GT3" et="663.9">Will Lang(13) set new best for sector 3</Sector>
+<Score et="664.0">Will Lang(13) lap=2 point=0 t=244.337 et=663.900</Score>
+<Incident et="664.8">Pau Rodriguez(19) reported contact (926.40) with Immovable</Incident>
+<Incident et="666.4">Pau Rodriguez(19) reported contact (35.00) with Post</Incident>
+<Incident et="666.4">Pau Rodriguez(19) reported contact (59.43) with Post</Incident>
+<Incident et="666.8">Pau Rodriguez(19) reported contact (72.11) with Post</Incident>
+<Score et="666.8">David Habich(8) lap=2 point=0 t=-1.000 et=666.720</Score>
+<Incident et="667.3">Pau Rodriguez(19) reported contact (58.28) with Post</Incident>
+<TrackLimits Driver="Felix Neumann#4509" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="667.3">No Further Action</TrackLimits>
+<Incident et="667.7">Pau Rodriguez(19) reported contact (496.33) with Immovable</Incident>
+<Incident et="668.0">Pau Rodriguez(19) reported contact (43.33) with Post</Incident>
+<Incident et="668.8">Pau Rodriguez(19) reported contact (597.79) with Immovable</Incident>
+<Incident et="669.5">Pau Rodriguez(19) reported contact (502.69) with Immovable</Incident>
+<Score et="669.7">Pedro Gomes#6407(11) lap=2 point=0 t=250.272 et=669.500</Score>
+<Score et="670.1">Javier Ciriza(18) lap=2 point=0 t=248.442 et=670.000</Score>
+<Incident et="670.7">Pau Rodriguez(19) reported contact (642.75) with Immovable</Incident>
+<Score et="671.0">Kacper Sidor#8239(15) lap=2 point=0 t=248.374 et=671.007</Score>
+<Incident et="671.9">Pau Rodriguez(19) reported contact (4.94) with Post</Incident>
+<Incident et="673.4">Pau Rodriguez(19) reported contact (154.59) with Immovable</Incident>
+<Incident et="673.5">Pau Rodriguez(19) reported contact (2.02) with Post</Incident>
+<Incident et="673.9">Pau Rodriguez(19) reported contact (1140.93) with Immovable</Incident>
+<Incident et="673.9">Pau Rodriguez(19) reported contact (5.07) with Post</Incident>
+<Incident et="675.0">Pau Rodriguez(19) reported contact (859.44) with Immovable</Incident>
+<Incident et="675.0">Pau Rodriguez(19) reported contact (10.21) with Post</Incident>
+<Incident et="675.5">Pau Rodriguez(19) reported contact (12.96) with Post</Incident>
+<Incident et="675.6">Pau Rodriguez(19) reported contact (847.46) with Immovable</Incident>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="676.0">No Further Action</TrackLimits>
+<Incident et="676.0">Pau Rodriguez(19) reported contact (25.49) with Post</Incident>
+<Incident et="676.3">Pau Rodriguez(19) reported contact (70.30) with Post</Incident>
+<Incident et="676.3">Pau Rodriguez(19) reported contact (85.56) with Post</Incident>
+<Incident et="676.3">Pau Rodriguez(19) reported contact (3838.10) with Immovable</Incident>
+<Incident et="676.4">Pau Rodriguez(19) reported contact (26.68) with Post</Incident>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="676.9">No Further Action</TrackLimits>
+<Score et="678.9">Humberto Garcia(17) lap=2 point=0 t=248.615 et=678.820</Score>
+<Incident et="681.2">jeremy dijk(3) reported contact (277.61) with Immovable</Incident>
+<Incident et="682.1">jeremy dijk(3) reported contact (208.97) with Immovable</Incident>
+<Incident et="682.1">jeremy dijk(3) reported contact (673.81) with Immovable</Incident>
+<Incident et="682.5">Pau Rodriguez(19) reported contact (2652.25) with Immovable</Incident>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="684.5">No Further Action</TrackLimits>
+<Incident et="684.7">Pau Rodriguez(19) reported contact (1227.43) with Immovable</Incident>
+<Incident et="685.0">jeremy dijk(3) reported contact (3471.34) with Immovable</Incident>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="686.1">No Further Action</TrackLimits>
+<Incident et="686.7">Pau Rodriguez(19) reported contact (1002.47) with Immovable</Incident>
+<Incident et="687.7">Pau Rodriguez(19) reported contact (714.94) with Immovable</Incident>
+<Score et="688.4">Felix Neumann#4509(0) lap=2 point=1 t=38.722 et=688.280</Score>
+<Incident et="689.5">Pau Rodriguez(19) reported contact (86.87) with Post</Incident>
+<Incident et="689.5">Pau Rodriguez(19) reported contact (103.86) with Post</Incident>
+<Incident et="689.9">Pau Rodriguez(19) reported contact (474.86) with Immovable</Incident>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="1" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="690.2">No Further Action</TrackLimits>
+<Sector Driver="Niko Hackel" ID="12" Sector="1" Class="GT3" et="690.6">Niko Hackel(12) set new best for sector 1</Sector>
+<Score et="690.6">Niko Hackel(12) lap=2 point=1 t=38.106 et=690.580</Score>
+<TrackLimits Driver="Felix Neumann#4509" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="690.7">No Further Action</TrackLimits>
+<Incident et="690.9">Pau Rodriguez(19) reported contact (565.40) with Immovable</Incident>
+<Incident et="691.8">Pau Rodriguez(19) reported contact (3886.79) with Immovable</Incident>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="692.1">No Further Action</TrackLimits>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="692.9">No Further Action</TrackLimits>
+<Incident et="693.7">Pau Rodriguez(19) reported contact (2438.34) with Immovable</Incident>
+<Score et="694.4">jeremy dijk(3) lap=1 point=2 t=234.286 et=694.260</Score>
+<Incident et="695.0">jeremy dijk(3) reported contact (254.75) with Post</Incident>
+<Incident et="695.2">jeremy dijk(3) reported contact (68.27) with Post</Incident>
+<Incident et="696.3">Pau Rodriguez(19) reported contact (280.30) with Immovable</Incident>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="696.5">No Further Action</TrackLimits>
+<Score et="700.9">Alex Shelkov(7) lap=2 point=1 t=38.792 et=700.860</Score>
+<Incident et="701.2">jeremy dijk(3) reported contact (9.56) with Post</Incident>
+<Incident et="701.2">jeremy dijk(3) reported contact (9.63) with Post</Incident>
+<Score et="702.4">Will Lang(13) lap=2 point=1 t=38.383 et=702.280</Score>
+<Score et="705.2">David Habich(8) lap=2 point=1 t=38.394 et=705.120</Score>
+<Incident et="707.1">Pau Rodriguez(19) reported contact (1900.07) with Immovable</Incident>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="708.2">No Further Action</TrackLimits>
+<Score et="708.8">Pedro Gomes#6407(11) lap=2 point=1 t=39.034 et=708.540</Score>
+<Score et="709.0">Javier Ciriza(18) lap=2 point=1 t=38.915 et=708.920</Score>
+<Score et="710.0">Kacper Sidor#8239(15) lap=2 point=1 t=38.978 et=709.985</Score>
+<Incident et="711.8">Kacper Sidor#8239(15) reported contact (236.92) with Post</Incident>
+<Score et="713.8">Matteo Peyronnet(20) lap=1 point=2 t=257.366 et=713.760</Score>
+<TrackLimits Driver="Kacper Sidor#8239" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="714.1">No Further Action</TrackLimits>
+<Incident et="715.2">Pau Rodriguez(19) reported contact (1185.82) with Immovable</Incident>
+<Incident et="716.4">Pau Rodriguez(19) reported contact (178.57) with Immovable</Incident>
+<Incident et="716.6">jeremy dijk(3) reported contact (1712.26) with Immovable</Incident>
+<Incident et="716.8">Pau Rodriguez(19) reported contact (360.78) with Immovable</Incident>
+<Incident et="716.8">Pau Rodriguez(19) reported contact (364.65) with Immovable</Incident>
+<Incident et="717.7">jeremy dijk(3) reported contact (451.77) with Immovable</Incident>
+<Incident et="718.0">Pau Rodriguez(19) reported contact (286.73) with Immovable</Incident>
+<Score et="718.0">Humberto Garcia(17) lap=2 point=1 t=39.128 et=717.940</Score>
+<Incident et="719.4">Pau Rodriguez(19) reported contact (185.94) with Immovable</Incident>
+<Incident et="719.8">Pau Rodriguez(19) reported contact (241.41) with Immovable</Incident>
+<Incident et="719.8">jeremy dijk(3) reported contact (280.13) with Immovable</Incident>
+<TrackLimits Driver="floyd wolter" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="719.8">No Further Action</TrackLimits>
+<Incident et="721.0">jeremy dijk(3) reported contact (111.84) with Immovable</Incident>
+<Incident et="721.6">Pau Rodriguez(19) reported contact (48.36) with Immovable</Incident>
+<Incident et="722.0">jeremy dijk(3) reported contact (137.91) with Post</Incident>
+<Incident et="722.0">jeremy dijk(3) reported contact (406.32) with Immovable</Incident>
+<Incident et="722.0">jeremy dijk(3) reported contact (140.55) with Post</Incident>
+<Incident et="722.7">jeremy dijk(3) reported contact (768.58) with Immovable</Incident>
+<Incident et="723.7">jeremy dijk(3) reported contact (518.03) with Immovable</Incident>
+<Incident et="724.4">jeremy dijk(3) reported contact (326.27) with Immovable</Incident>
+<Incident et="724.4">jeremy dijk(3) reported contact (3.92) with Post</Incident>
+<Incident et="724.5">jeremy dijk(3) reported contact (10.97) with Post</Incident>
+<Incident et="724.5">jeremy dijk(3) reported contact (28.02) with Post</Incident>
+<Incident et="724.7">Pau Rodriguez(19) reported contact (2672.68) with Immovable</Incident>
+<Incident et="725.4">jeremy dijk(3) reported contact (7.83) with Post</Incident>
+<Incident et="725.4">jeremy dijk(3) reported contact (7.83) with Post</Incident>
+<Incident et="725.6">jeremy dijk(3) reported contact (29.41) with Post</Incident>
+<Incident et="726.0">jeremy dijk(3) reported contact (908.56) with Immovable</Incident>
+<Incident et="727.4">jeremy dijk(3) reported contact (794.90) with Immovable</Incident>
+<Incident et="727.4">jeremy dijk(3) reported contact (16.30) with Post</Incident>
+<Incident et="727.4">jeremy dijk(3) reported contact (12.88) with Post</Incident>
+<Incident et="728.0">jeremy dijk(3) reported contact (39.14) with Post</Incident>
+<Incident et="728.1">jeremy dijk(3) reported contact (59.91) with Post</Incident>
+<Incident et="728.3">jeremy dijk(3) reported contact (9.53) with Post</Incident>
+<Incident et="728.8">jeremy dijk(3) reported contact (38.32) with Post</Incident>
+<Incident et="729.1">jeremy dijk(3) reported contact (164.71) with Immovable</Incident>
+<Incident et="730.0">Pau Rodriguez(19) reported contact (68.40) with Immovable</Incident>
+<Incident et="730.8">jeremy dijk(3) reported contact (8.78) with Post</Incident>
+<Incident et="730.8">jeremy dijk(3) reported contact (8.74) with Post</Incident>
+<Incident et="730.8">Pau Rodriguez(19) reported contact (179.36) with Immovable</Incident>
+<Incident et="731.1">jeremy dijk(3) reported contact (18.19) with Post</Incident>
+<Incident et="731.2">jeremy dijk(3) reported contact (15.33) with Post</Incident>
+<Incident et="731.3">jeremy dijk(3) reported contact (15.33) with Post</Incident>
+<Incident et="731.7">jeremy dijk(3) reported contact (23.80) with Post</Incident>
+<Incident et="732.2">Pau Rodriguez(19) reported contact (162.76) with Immovable</Incident>
+<Incident et="732.8">Pau Rodriguez(19) reported contact (473.57) with Immovable</Incident>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="733.3">No Further Action</TrackLimits>
+<Incident et="733.7">Pau Rodriguez(19) reported contact (893.12) with Immovable</Incident>
+<Incident et="734.6">Pau Rodriguez(19) reported contact (512.89) with Immovable</Incident>
+<Incident et="735.4">Pau Rodriguez(19) reported contact (597.40) with Immovable</Incident>
+<Incident et="736.9">Pau Rodriguez(19) reported contact (435.89) with Immovable</Incident>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="739.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Alex Shelkov" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="739.0">No Further Action</TrackLimits>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="739.3">No Further Action</TrackLimits>
+<Score et="743.8">floyd wolter(16) lap=0 point=2 t=-1.000 et=743.680</Score>
+<TrackLimits Driver="Pedro Gomes#6407" ID="11" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="745.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="745.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Javier Ciriza" ID="18" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="747.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="748.2">No Further Action</TrackLimits>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="749.0">No Further Action</TrackLimits>
+<ChatMessage et="751.5">K Todorov: looks like mr hafiz its out thx god\</ChatMessage>
+<Incident et="752.8">Pau Rodriguez(19) reported contact (910.18) with Immovable</Incident>
+<Incident et="752.9">Pau Rodriguez(19) reported contact (47.18) with Post</Incident>
+<Incident et="752.9">Pau Rodriguez(19) reported contact (516.62) with Post</Incident>
+<Incident et="753.0">Pau Rodriguez(19) reported contact (46.94) with Post</Incident>
+<Incident et="754.1">jeremy dijk(3) reported contact (5.34) with Post</Incident>
+<Incident et="754.1">jeremy dijk(3) reported contact (16.99) with Post</Incident>
+<Incident et="754.1">jeremy dijk(3) reported contact (23.86) with Post</Incident>
+<Incident et="754.6">Pau Rodriguez(19) reported contact (87.35) with Immovable</Incident>
+<Incident et="754.6">Pau Rodriguez(19) reported contact (284.86) with Immovable</Incident>
+<Incident et="755.3">jeremy dijk(3) reported contact (9.16) with Post</Incident>
+<Incident et="755.3">jeremy dijk(3) reported contact (11.83) with Post</Incident>
+<Incident et="755.3">jeremy dijk(3) reported contact (8.41) with Post</Incident>
+<Incident et="755.4">jeremy dijk(3) reported contact (9.19) with Post</Incident>
+<Incident et="755.6">Pau Rodriguez(19) reported contact (729.70) with Immovable</Incident>
+<Incident et="755.8">jeremy dijk(3) reported contact (593.72) with Immovable</Incident>
+<Incident et="756.2">Pau Rodriguez(19) reported contact (515.17) with Immovable</Incident>
+<Incident et="757.0">Pau Rodriguez(19) reported contact (2308.39) with Immovable</Incident>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="757.6">No Further Action</TrackLimits>
+<Incident et="757.8">jeremy dijk(3) reported contact (121.29) with Immovable</Incident>
+<Incident et="757.9">jeremy dijk(3) reported contact (148.41) with Immovable</Incident>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="759.1">No Further Action</TrackLimits>
+<Incident et="759.6">Pau Rodriguez(19) reported contact (3957.56) with Immovable</Incident>
+<Incident et="760.9">Pau Rodriguez(19) reported contact (725.44) with Immovable</Incident>
+<Incident et="762.1">Pau Rodriguez(19) reported contact (1257.84) with Immovable</Incident>
+<Incident et="766.4">Pau Rodriguez(19) reported contact (115.69) with Immovable</Incident>
+<Incident et="767.9">Pau Rodriguez(19) reported contact (113.73) with Post</Incident>
+<Incident et="768.0">Pau Rodriguez(19) reported contact (55.84) with Post</Incident>
+<Incident et="768.0">Pau Rodriguez(19) reported contact (268.57) with Immovable</Incident>
+<Incident et="768.1">Pau Rodriguez(19) reported contact (303.12) with Immovable</Incident>
+<Incident et="768.6">Pau Rodriguez(19) reported contact (278.07) with Immovable</Incident>
+<Incident et="770.4">Pau Rodriguez(19) reported contact (889.10) with Immovable</Incident>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="771.3">No Further Action</TrackLimits>
+<Incident et="771.9">Pau Rodriguez(19) reported contact (1140.53) with Immovable</Incident>
+<Incident et="774.6">jeremy dijk(3) reported contact (7.27) with Post</Incident>
+<Incident et="774.7">jeremy dijk(3) reported contact (8.22) with Post</Incident>
+<Incident et="774.8">Pau Rodriguez(19) reported contact (1124.94) with Immovable</Incident>
+<Incident et="775.4">jeremy dijk(3) reported contact (14.79) with Post</Incident>
+<TrackLimits Driver="Alex Shelkov" ID="7" Lap="2" WarningPoints="0.5" CurrentPoints="0.5" Resolution="4" et="776.5">Warning</TrackLimits>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="778.8">No Further Action</TrackLimits>
+<TrackLimits Driver="David Habich" ID="8" Lap="2" WarningPoints="0" CurrentPoints="2" Resolution="7" et="779.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="779.8">No Further Action</TrackLimits>
+<Incident et="781.8">jeremy dijk(3) reported contact (991.78) with Immovable</Incident>
+<Score et="784.0">Felix Neumann#4509(0) lap=2 point=2 t=134.393 et=783.960</Score>
+<Incident et="784.7">Alex Shelkov(7) reported contact (37.34) with another vehicle Will Lang(13)</Incident>
+<Incident et="784.7">Will Lang(13) reported contact (13.60) with another vehicle Alex Shelkov(7)</Incident>
+<Incident et="784.7">Will Lang(13) reported contact (30.28) with another vehicle Alex Shelkov(7)</Incident>
+<Incident et="784.8">jeremy dijk(3) reported contact (1128.85) with Immovable</Incident>
+<Incident et="784.8">jeremy dijk(3) reported contact (1195.29) with Immovable</Incident>
+<Sector et="784.8">jeremy dijk(3) reports new suspension damage</Sector>
+<Sector Driver="Niko Hackel" ID="12" Sector="2" Class="GT3" et="785.3">Niko Hackel(12) set new best for sector 2</Sector>
+<Incident et="785.4">jeremy dijk(3) reported contact (1086.01) with Immovable</Incident>
+<Score et="785.4">Niko Hackel(12) lap=2 point=2 t=132.808 et=785.280</Score>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="787.8">No Further Action</TrackLimits>
+<Incident et="788.3">Pau Rodriguez(19) reported contact (1134.42) with Immovable</Incident>
+<TrackLimits Driver="Humberto Garcia" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="789.8">No Further Action</TrackLimits>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="797.7">No Further Action</TrackLimits>
+<Score et="798.0">Alex Shelkov(7) lap=2 point=2 t=-1.000 et=797.960</Score>
+<Score et="798.3">Will Lang(13) lap=2 point=2 t=134.352 et=798.260</Score>
+<Score et="801.0">David Habich(8) lap=2 point=2 t=134.195 et=800.920</Score>
+<Incident et="802.4">jeremy dijk(3) reported contact (720.87) with Immovable</Incident>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="803.9">No Further Action</TrackLimits>
+<Score et="805.2">Javier Ciriza(18) lap=2 point=2 t=135.168 et=805.160</Score>
+<Incident et="806.0">floyd wolter(16) reported contact (109.79) with Post</Incident>
+<Score et="806.4">Kacper Sidor#8239(15) lap=2 point=2 t=135.389 et=806.396</Score>
+<Score et="807.2">Pedro Gomes#6407(11) lap=2 point=2 t=137.497 et=807.000</Score>
+<Incident et="807.8">jeremy dijk(3) reported contact (476.41) with Immovable</Incident>
+<Incident et="809.2">Pau Rodriguez(19) reported contact (1218.85) with Immovable</Incident>
+<Incident et="812.7">jeremy dijk(3) reported contact (14.89) with Post</Incident>
+<Incident et="812.7">jeremy dijk(3) reported contact (15.25) with Post</Incident>
+<Incident et="813.1">jeremy dijk(3) reported contact (15.12) with Post</Incident>
+<Incident et="813.4">jeremy dijk(3) reported contact (20.11) with Post</Incident>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="814.9">No Further Action</TrackLimits>
+<Score et="815.0">Humberto Garcia(17) lap=2 point=2 t=136.174 et=814.980</Score>
+<Incident et="819.6">Pau Rodriguez(19) reported contact (1617.31) with Immovable</Incident>
+<Incident et="823.6">Pau Rodriguez(19) reported contact (242.40) with Immovable</Incident>
+<Incident et="824.8">Pau Rodriguez(19) reported contact (284.97) with Immovable</Incident>
+<Incident et="825.6">jeremy dijk(3) reported contact (1733.93) with Immovable</Incident>
+<Incident et="826.4">Pau Rodriguez(19) reported contact (259.60) with Immovable</Incident>
+<Incident et="827.3">Pau Rodriguez(19) reported contact (206.20) with Immovable</Incident>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="827.6">No Further Action</TrackLimits>
+<Incident et="828.6">Pau Rodriguez(19) reported contact (366.80) with Immovable</Incident>
+<Score et="828.7">Matteo Peyronnet(20) lap=2 point=0 t=372.216 et=828.620</Score>
+<Incident et="828.9">Pau Rodriguez(19) reported contact (404.78) with Immovable</Incident>
+<Incident et="829.9">jeremy dijk(3) reported contact (1214.58) with Immovable</Incident>
+<Incident et="831.1">Pau Rodriguez(19) reported contact (364.88) with Immovable</Incident>
+<Incident et="831.2">jeremy dijk(3) reported contact (25.59) with Post</Incident>
+<Incident et="831.3">jeremy dijk(3) reported contact (18.25) with Post</Incident>
+<Incident et="832.3">Pau Rodriguez(19) reported contact (428.29) with Immovable</Incident>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="832.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Niko Hackel" ID="12" Lap="2" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="832.5">No Further Action</TrackLimits>
+<Incident et="832.9">Pau Rodriguez(19) reported contact (459.91) with Immovable</Incident>
+<Incident et="833.7">Pau Rodriguez(19) reported contact (401.06) with Immovable</Incident>
+<Incident et="834.3">Pau Rodriguez(19) reported contact (362.36) with Immovable</Incident>
+<Incident et="836.6">Pau Rodriguez(19) reported contact (144.52) with Immovable</Incident>
+<Incident et="836.6">Pau Rodriguez(19) reported contact (120.76) with Post</Incident>
+<Incident et="836.6">Pau Rodriguez(19) reported contact (78.04) with Post</Incident>
+<Incident et="838.4">Pau Rodriguez(19) reported contact (1833.34) with Immovable</Incident>
+<Incident et="839.5">Pau Rodriguez(19) reported contact (878.48) with Immovable</Incident>
+<Incident et="841.4">Pau Rodriguez(19) reported contact (453.11) with Immovable</Incident>
+<Incident et="842.3">Pau Rodriguez(19) reported contact (559.99) with Immovable</Incident>
+<Incident et="843.2">Pau Rodriguez(19) reported contact (480.75) with Immovable</Incident>
+<Incident et="844.2">Pau Rodriguez(19) reported contact (1313.13) with Immovable</Incident>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="844.9">No Further Action</TrackLimits>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="845.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="848.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="2" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="848.6">No Further Action</TrackLimits>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="849.4">No Further Action</TrackLimits>
+<Score et="856.4">floyd wolter(16) lap=1 point=0 t=-1.000 et=856.220</Score>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="856.5">No Further Action</TrackLimits>
+<Score et="856.6">Pau Rodriguez(19) lap=1 point=2 t=357.703 et=856.580</Score>
+<TrackLimits Driver="jeremy dijk" ID="3" Lap="1" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="857.4">Warning</TrackLimits>
+<Score et="862.2">jeremy dijk(3) lap=2 point=0 t=-1.000 et=862.120</Score>
+<Incident et="864.4">Pau Rodriguez(19) reported contact (3560.98) with Immovable</Incident>
+<Incident et="866.5">Pau Rodriguez(19) reported contact (179.24) with Immovable</Incident>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="868.1">No Further Action</TrackLimits>
+<Score et="868.8">Matteo Peyronnet(20) lap=2 point=1 t=-1.000 et=868.760</Score>
+<Incident et="870.6">Pau Rodriguez(19) reported contact (951.39) with Immovable</Incident>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="2" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="872.1">No Further Action</TrackLimits>
+<Incident et="872.1">Pau Rodriguez(19) reported contact (7.42) with Post</Incident>
+<Incident et="874.1">Pau Rodriguez(19) reported contact (223.39) with Immovable</Incident>
+<Incident et="875.2">Pau Rodriguez(19) reported contact (30.43) with Post</Incident>
+<Incident et="875.2">Pau Rodriguez(19) reported contact (28.58) with Post</Incident>
+<TrackLimits Driver="David Habich" ID="8" Lap="2" WarningPoints="0" CurrentPoints="2" Resolution="7" et="875.3">No Further Action</TrackLimits>
+<Incident et="876.1">Pau Rodriguez(19) reported contact (6.55) with Post</Incident>
+<Incident et="876.3">Pau Rodriguez(19) reported contact (7.39) with Post</Incident>
+<Incident et="876.3">Pau Rodriguez(19) reported contact (119.56) with Immovable</Incident>
+<Incident et="876.8">Pau Rodriguez(19) reported contact (169.52) with Immovable</Incident>
+<TrackLimits Driver="Niko Hackel" ID="12" Lap="2" WarningPoints="0.5" CurrentPoints="1.25" Resolution="4" et="876.9">Warning</TrackLimits>
+<Incident et="877.2">Pau Rodriguez(19) reported contact (4.87) with Post</Incident>
+<Incident et="877.5">Pau Rodriguez(19) reported contact (175.03) with Immovable</Incident>
+<Incident et="878.7">Pau Rodriguez(19) reported contact (171.05) with Immovable</Incident>
+<Incident et="880.6">Pau Rodriguez(19) reported contact (210.85) with Immovable</Incident>
+<Incident et="881.1">Pau Rodriguez(19) reported contact (325.33) with Immovable</Incident>
+<Incident et="882.2">Pau Rodriguez(19) reported contact (180.70) with Immovable</Incident>
+<Incident et="882.9">Pau Rodriguez(19) reported contact (315.19) with Immovable</Incident>
+<Incident et="885.0">Pau Rodriguez(19) reported contact (164.13) with Immovable</Incident>
+<Incident et="885.5">Pau Rodriguez(19) reported contact (268.33) with Immovable</Incident>
+<Incident et="885.8">Pau Rodriguez(19) reported contact (745.38) with Immovable</Incident>
+<Incident et="886.5">Pau Rodriguez(19) reported contact (762.45) with Immovable</Incident>
+<Incident et="886.8">Pau Rodriguez(19) reported contact (89.66) with Post</Incident>
+<Incident et="886.9">Pau Rodriguez(19) reported contact (89.76) with Post</Incident>
+<Incident et="887.9">Pau Rodriguez(19) reported contact (8.68) with Post</Incident>
+<Incident et="887.9">Pau Rodriguez(19) reported contact (45.20) with Post</Incident>
+<Incident et="887.9">Pau Rodriguez(19) reported contact (730.06) with Immovable</Incident>
+<Incident et="887.9">Pau Rodriguez(19) reported contact (5.23) with Post</Incident>
+<Incident et="888.3">Pau Rodriguez(19) reported contact (22.53) with Post</Incident>
+<Incident et="890.1">Pau Rodriguez(19) reported contact (526.65) with Immovable</Incident>
+<Incident et="890.9">Pau Rodriguez(19) reported contact (428.18) with Immovable</Incident>
+<Incident et="891.5">Pau Rodriguez(19) reported contact (436.24) with Immovable</Incident>
+<TrackLimits Driver="David Habich" ID="8" Lap="2" WarningPoints="0" CurrentPoints="2" Resolution="7" et="891.5">No Further Action</TrackLimits>
+<Incident et="893.2">Pau Rodriguez(19) reported contact (634.53) with Immovable</Incident>
+<Incident et="894.5">Pau Rodriguez(19) reported contact (549.05) with Immovable</Incident>
+<Score et="894.9">Felix Neumann#4509(0) lap=3 point=0 t=245.269 et=894.840</Score>
+<Score et="895.0">floyd wolter(16) lap=1 point=1 t=38.745 et=894.960</Score>
+<Incident et="895.0">Pau Rodriguez(19) reported contact (893.34) with Immovable</Incident>
+<Score et="895.8">Niko Hackel(12) lap=3 point=0 t=-1.000 et=895.700</Score>
+<Incident et="897.4">Pau Rodriguez(19) reported contact (640.98) with Immovable</Incident>
+<Incident et="898.2">Pau Rodriguez(19) reported contact (802.28) with Immovable</Incident>
+<Incident et="898.6">Pau Rodriguez(19) reported contact (721.87) with Immovable</Incident>
+<Incident et="899.2">Pau Rodriguez(19) reported contact (1537.18) with Immovable</Incident>
+<Incident et="900.3">Pau Rodriguez(19) reported contact (688.27) with Immovable</Incident>
+<Incident et="901.8">Pau Rodriguez(19) reported contact (979.74) with Immovable</Incident>
+<Incident et="903.2">Pau Rodriguez(19) reported contact (398.71) with Immovable</Incident>
+<Incident et="904.6">Pau Rodriguez(19) reported contact (11.24) with Post</Incident>
+<Incident et="904.8">Pau Rodriguez(19) reported contact (903.03) with Immovable</Incident>
+<Incident et="905.1">Pau Rodriguez(19) reported contact (235.37) with Post</Incident>
+<Incident et="905.2">Pau Rodriguez(19) reported contact (167.06) with Post</Incident>
+<Incident et="906.9">Pau Rodriguez(19) reported contact (642.74) with Immovable</Incident>
+<Sector Driver="Will Lang" ID="13" Sector="3" Class="GT3" et="908.1">Will Lang(13) set new best for sector 3</Sector>
+<Score et="908.2">Will Lang(13) lap=3 point=0 t=244.117 et=908.020</Score>
+<Score et="912.6">Alex Shelkov(7) lap=3 point=0 t=-1.000 et=912.560</Score>
+<Score et="914.0">David Habich(8) lap=3 point=0 t=247.206 et=913.940</Score>
+<Score et="916.5">Javier Ciriza(18) lap=3 point=0 t=246.469 et=916.460</Score>
+<Score et="918.0">Kacper Sidor#8239(15) lap=3 point=0 t=246.989 et=917.995</Score>
+<Score et="920.8">Pedro Gomes#6407(11) lap=3 point=0 t=251.015 et=920.520</Score>
+<TrackLimits Driver="Will Lang" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="927.1">No Further Action</TrackLimits>
+<Score et="927.3">Humberto Garcia(17) lap=3 point=0 t=248.389 et=927.200</Score>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="929.7">No Further Action</TrackLimits>
+<TrackLimits Driver="floyd wolter" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="930.0">No Further Action</TrackLimits>
+<Score et="933.4">Felix Neumann#4509(0) lap=3 point=1 t=38.476 et=933.320</Score>
+<Sector Driver="Niko Hackel" ID="12" Sector="1" Class="GT3" et="933.9">Niko Hackel(12) set new best for sector 1</Sector>
+<Score et="933.9">Niko Hackel(12) lap=3 point=1 t=38.100 et=933.800</Score>
+<Incident et="936.1">Pau Rodriguez(19) reported contact (1653.20) with Immovable</Incident>
+<TrackLimits Driver="Kacper Sidor#8239" ID="15" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="936.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Felix Neumann#4509" ID="0" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="937.3">No Further Action</TrackLimits>
+<TrackLimits Driver="David Habich" ID="8" Lap="3" WarningPoints="0" CurrentPoints="2" Resolution="7" et="939.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="941.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="2" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="943.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Pedro Gomes#6407" ID="11" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="944.3">No Further Action</TrackLimits>
+<Score et="946.6">Will Lang(13) lap=3 point=1 t=38.540 et=946.560</Score>
+<Incident et="946.7">Pau Rodriguez(19) reported contact (1901.88) with Immovable</Incident>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="2" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="947.6">No Further Action</TrackLimits>
+<Incident et="947.7">Pau Rodriguez(19) reported contact (69.49) with Immovable</Incident>
+<Incident et="948.0">Pau Rodriguez(19) reported contact (197.44) with Immovable</Incident>
+<Incident et="949.2">Pau Rodriguez(19) reported contact (162.82) with Immovable</Incident>
+<Incident et="950.6">Pau Rodriguez(19) reported contact (173.56) with Immovable</Incident>
+<Incident et="951.2">Pau Rodriguez(19) reported contact (266.16) with Immovable</Incident>
+<Incident et="951.5">Pau Rodriguez(19) reported contact (6.76) with Post</Incident>
+<Score et="951.5">Alex Shelkov(7) lap=3 point=1 t=38.932 et=951.480</Score>
+<Incident et="951.6">Pau Rodriguez(19) reported contact (65.89) with Post</Incident>
+<Incident et="951.6">Pau Rodriguez(19) reported contact (6.49) with Post</Incident>
+<Incident et="952.4">Pau Rodriguez(19) reported contact (180.30) with Immovable</Incident>
+<Incident et="952.9">Pau Rodriguez(19) reported contact (55.79) with Post</Incident>
+<Incident et="953.0">Pau Rodriguez(19) reported contact (78.57) with Post</Incident>
+<Incident et="953.1">Pau Rodriguez(19) reported contact (91.73) with Post</Incident>
+<Incident et="953.1">Pau Rodriguez(19) reported contact (357.54) with Post</Incident>
+<Incident et="953.2">Pau Rodriguez(19) reported contact (153.13) with Immovable</Incident>
+<Incident et="953.9">Pau Rodriguez(19) reported contact (55.58) with Post</Incident>
+<Incident et="954.5">Pau Rodriguez(19) reported contact (307.40) with Immovable</Incident>
+<Score et="954.9">Javier Ciriza(18) lap=3 point=1 t=38.389 et=954.860</Score>
+<Incident et="955.3">Pau Rodriguez(19) reported contact (213.12) with Immovable</Incident>
+<Score et="956.6">Kacper Sidor#8239(15) lap=3 point=1 t=38.643 et=956.638</Score>
+<Incident et="956.7">Pau Rodriguez(19) reported contact (636.89) with Immovable</Incident>
+<Incident et="958.8">Pau Rodriguez(19) reported contact (99.77) with Immovable</Incident>
+<TrackLimits Driver="Javier Ciriza" ID="18" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="959.1">No Further Action</TrackLimits>
+<Incident et="959.3">Pau Rodriguez(19) reported contact (167.88) with Immovable</Incident>
+<Incident et="959.4">Pau Rodriguez(19) reported contact (234.92) with Immovable</Incident>
+<TrackLimits Driver="Kacper Sidor#8239" ID="15" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="960.6">No Further Action</TrackLimits>
+<Incident et="960.6">Pau Rodriguez(19) reported contact (441.85) with Immovable</Incident>
+<Score et="960.6">Pedro Gomes#6407(11) lap=3 point=1 t=39.961 et=960.480</Score>
+<Score et="961.6">David Habich(8) lap=3 point=1 t=47.602 et=961.540</Score>
+<TrackLimits Driver="floyd wolter" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="963.3">No Further Action</TrackLimits>
+<Score et="966.8">Humberto Garcia(17) lap=3 point=1 t=39.464 et=966.660</Score>
+<TrackLimits Driver="David Habich" ID="8" Lap="3" WarningPoints="0" CurrentPoints="2" Resolution="7" et="967.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="974.4">No Further Action</TrackLimits>
+<Score et="976.2">Matteo Peyronnet(20) lap=2 point=2 t=147.402 et=976.020</Score>
+<Incident et="976.3">Matteo Peyronnet(20) reported contact (67.28) with Post</Incident>
+<Incident et="976.3">Matteo Peyronnet(20) reported contact (66.52) with Post</Incident>
+<Incident et="976.4">Matteo Peyronnet(20) reported contact (133.81) with Post</Incident>
+<Incident et="977.1">Matteo Peyronnet(20) reported contact (23.84) with Post</Incident>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="2" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="978.3">No Further Action</TrackLimits>
+<Incident et="980.3">Pau Rodriguez(19) reported contact (2998.17) with Immovable</Incident>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="982.8">No Further Action</TrackLimits>
+<Score et="991.2">floyd wolter(16) lap=1 point=2 t=134.889 et=991.100</Score>
+<Incident et="992.8">Pau Rodriguez(19) reported contact (1706.21) with Immovable</Incident>
+<Incident et="1001.8">Pau Rodriguez(19) reported contact (2611.30) with Immovable</Incident>
+<Incident et="1005.2">Pau Rodriguez(19) reported contact (276.33) with Immovable</Incident>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1007.3">No Further Action</TrackLimits>
+<Incident et="1012.0">Pau Rodriguez(19) reported contact (2009.13) with Immovable</Incident>
+<Incident et="1014.0">Pau Rodriguez(19) reported contact (151.77) with Immovable</Incident>
+<Incident et="1015.0">Pau Rodriguez(19) reported contact (42.53) with Post</Incident>
+<Incident et="1015.1">Pau Rodriguez(19) reported contact (67.99) with Post</Incident>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="2" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1015.8">No Further Action</TrackLimits>
+<Incident et="1016.7">Pau Rodriguez(19) reported contact (321.58) with Immovable</Incident>
+<Incident et="1017.9">Pau Rodriguez(19) reported contact (285.01) with Immovable</Incident>
+<Incident et="1019.8">Pau Rodriguez(19) reported contact (275.50) with Immovable</Incident>
+<Incident et="1021.7">Pau Rodriguez(19) reported contact (90.00) with Immovable</Incident>
+<Incident et="1023.9">Pau Rodriguez(19) reported contact (514.61) with Immovable</Incident>
+<Incident et="1025.7">Pau Rodriguez(19) reported contact (403.03) with Immovable</Incident>
+<Incident et="1026.5">Pau Rodriguez(19) reported contact (478.03) with Immovable</Incident>
+<Incident et="1027.2">Pau Rodriguez(19) reported contact (531.21) with Immovable</Incident>
+<Incident et="1028.0">Pau Rodriguez(19) reported contact (422.02) with Immovable</Incident>
+<TrackLimits Driver="Kacper Sidor#8239" ID="15" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1028.4">No Further Action</TrackLimits>
+<Score et="1028.9">Felix Neumann#4509(0) lap=3 point=2 t=134.011 et=1028.840</Score>
+<Score et="1029.3">Niko Hackel(12) lap=3 point=2 t=133.532 et=1029.220</Score>
+<Incident et="1029.4">Pau Rodriguez(19) reported contact (560.77) with Immovable</Incident>
+<Incident et="1030.2">Pau Rodriguez(19) reported contact (528.01) with Immovable</Incident>
+<Incident et="1031.5">Pau Rodriguez(19) reported contact (1028.91) with Immovable</Incident>
+<Incident et="1034.2">Pau Rodriguez(19) reported contact (228.65) with Immovable</Incident>
+<Incident et="1036.5">Pau Rodriguez(19) reported contact (246.42) with Immovable</Incident>
+<Incident et="1037.6">Pau Rodriguez(19) reported contact (232.40) with Immovable</Incident>
+<Incident et="1038.3">Pau Rodriguez(19) reported contact (17.55) with Post</Incident>
+<Incident et="1038.8">Pau Rodriguez(19) reported contact (91.64) with Immovable</Incident>
+<TrackLimits Driver="Humberto Garcia" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1038.9">No Further Action</TrackLimits>
+<Incident et="1039.4">Pau Rodriguez(19) reported contact (826.39) with Immovable</Incident>
+<Incident et="1039.9">Pau Rodriguez(19) reported contact (26.61) with Post</Incident>
+<Incident et="1041.4">Pau Rodriguez(19) reported contact (3020.19) with Immovable</Incident>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1041.8">No Further Action</TrackLimits>
+<Score et="1042.1">Will Lang(13) lap=3 point=2 t=134.024 et=1042.040</Score>
+<Incident et="1046.5">Pau Rodriguez(19) reported contact (2575.42) with Immovable</Incident>
+<Incident et="1047.3">Pau Rodriguez(19) reported contact (315.56) with Immovable</Incident>
+<Score et="1047.8">Alex Shelkov(7) lap=3 point=2 t=135.248 et=1047.800</Score>
+<Incident et="1048.0">Pau Rodriguez(19) reported contact (423.78) with Immovable</Incident>
+<Score et="1050.9">Javier Ciriza(18) lap=3 point=2 t=134.304 et=1050.780</Score>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="2" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1051.3">No Further Action</TrackLimits>
+<Score et="1053.6">Kacper Sidor#8239(15) lap=3 point=2 t=135.577 et=1053.573</Score>
+<Score et="1057.6">David Habich(8) lap=3 point=2 t=143.555 et=1057.480</Score>
+<Incident et="1058.1">Matteo Peyronnet(20) reported contact (179.83) with Immovable</Incident>
+<Incident et="1058.1">Matteo Peyronnet(20) reported contact (700.52) with Immovable</Incident>
+<Score et="1058.8">Pedro Gomes#6407(11) lap=3 point=2 t=137.966 et=1058.480</Score>
+<TrackLimits Driver="floyd wolter" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1061.8">No Further Action</TrackLimits>
+<TrackLimits Driver="David Habich" ID="8" Lap="3" WarningPoints="0" CurrentPoints="2" Resolution="7" et="1062.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="2" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1063.3">No Further Action</TrackLimits>
+<Score et="1064.7">Humberto Garcia(17) lap=3 point=2 t=137.407 et=1064.600</Score>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="2" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1067.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1073.9">No Further Action</TrackLimits>
+<Incident et="1080.8">Pau Rodriguez(19) reported contact (2143.73) with Immovable</Incident>
+<TrackLimits Driver="Will Lang" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1082.3">No Further Action</TrackLimits>
+<Incident et="1085.8">Matteo Peyronnet(20) reported contact (29.61) with Post</Incident>
+<Incident et="1085.9">Matteo Peyronnet(20) reported contact (27.36) with Post</Incident>
+<Incident et="1090.5">Pau Rodriguez(19) reported contact (1333.83) with Immovable</Incident>
+<Incident et="1092.1">Pau Rodriguez(19) reported contact (285.14) with Immovable</Incident>
+<Score et="1097.1">Matteo Peyronnet(20) lap=3 point=0 t=268.457 et=1097.080</Score>
+<Incident et="1098.0">Pau Rodriguez(19) reported contact (190.15) with Immovable</Incident>
+<Incident et="1098.7">Pau Rodriguez(19) reported contact (162.27) with Immovable</Incident>
+<Incident et="1102.2">Pau Rodriguez(19) reported contact (1115.09) with Immovable</Incident>
+<Score et="1102.6">floyd wolter(16) lap=2 point=0 t=246.258 et=1102.480</Score>
+<Incident et="1103.0">Pau Rodriguez(19) reported contact (812.74) with Immovable</Incident>
+<Incident et="1104.1">Niko Hackel(12) reported contact (143.16) with Immovable</Incident>
+<Incident et="1104.1">Pau Rodriguez(19) reported contact (446.58) with Immovable</Incident>
+<Incident et="1105.0">Pau Rodriguez(19) reported contact (740.12) with Immovable</Incident>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1105.5">No Further Action</TrackLimits>
+<Incident et="1105.7">Pau Rodriguez(19) reported contact (709.03) with Immovable</Incident>
+<TrackLimits Driver="Niko Hackel" ID="12" Lap="3" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="1105.9">No Further Action</TrackLimits>
+<Incident et="1107.0">Pau Rodriguez(19) reported contact (754.12) with Immovable</Incident>
+<Incident et="1108.8">Pau Rodriguez(19) reported contact (1139.86) with Immovable</Incident>
+<Incident et="1110.1">Pau Rodriguez(19) reported contact (1906.69) with Immovable</Incident>
+<Incident et="1112.7">Pau Rodriguez(19) reported contact (1167.22) with Immovable</Incident>
+<Incident et="1114.0">Pau Rodriguez(19) reported contact (585.14) with Immovable</Incident>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1120.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1127.3">No Further Action</TrackLimits>
+<Sector et="1130.1">Alex Shelkov(7) reports new suspension damage</Sector>
+<Incident et="1130.1">Alex Shelkov(7) reported contact (6486.96) with another vehicle Pau Rodriguez(19)</Incident>
+<Sector et="1130.1">Alex Shelkov(7) reports new suspension damage</Sector>
+<Incident et="1130.2">Pau Rodriguez(19) reported contact (6469.68) with another vehicle Alex Shelkov(7)</Incident>
+<Sector et="1130.7">Alex Shelkov(7) reports new suspension damage</Sector>
+<Sector et="1130.7">Alex Shelkov(7) reports new suspension damage</Sector>
+<Incident et="1130.7">Alex Shelkov(7) reported contact (304.75) with another vehicle Will Lang(13)</Incident>
+<Incident et="1130.7">Alex Shelkov(7) reported contact (410.49) with another vehicle Will Lang(13)</Incident>
+<Incident et="1130.7">Will Lang(13) reported contact (622.87) with another vehicle Alex Shelkov(7)</Incident>
+<TrackLimits Driver="Will Lang" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1133.8">No Further Action</TrackLimits>
+<Sector et="1134.7">Matteo Peyronnet(20) reports new suspension damage</Sector>
+<Incident et="1134.8">Matteo Peyronnet(20) reported contact (2334.16) with Immovable</Incident>
+<TrackLimits Driver="Niko Hackel" ID="12" Lap="3" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="1135.4">No Further Action</TrackLimits>
+<Incident et="1135.5">Matteo Peyronnet(20) reported contact (73.09) with Immovable</Incident>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="3" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1136.2">No Further Action</TrackLimits>
+<Score et="1139.2">Felix Neumann#4509(0) lap=4 point=0 t=244.262 et=1139.100</Score>
+<TrackLimits Driver="Alex Shelkov" ID="7" Lap="3" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1139.6">No Further Action</TrackLimits>
+<Score et="1139.6">Niko Hackel(12) lap=4 point=0 t=243.858 et=1139.560</Score>
+<Score et="1143.2">floyd wolter(16) lap=2 point=1 t=40.613 et=1143.080</Score>
+<TrackLimits Driver="Kacper Sidor#8239" ID="15" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1144.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="3" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1145.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Alex Shelkov" ID="7" Lap="3" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1150.9">No Further Action</TrackLimits>
+<Score et="1151.0">Matteo Peyronnet(20) lap=3 point=1 t=53.878 et=1150.960</Score>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1151.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Will Lang" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1153.5">No Further Action</TrackLimits>
+<Incident et="1156.0">Pau Rodriguez(19) reported contact (796.17) with Immovable</Incident>
+<TrackLimits Driver="Humberto Garcia" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1156.1">No Further Action</TrackLimits>
+<Incident et="1156.6">Pau Rodriguez(19) reported contact (5.00) with Post</Incident>
+<Incident et="1156.6">Pau Rodriguez(19) reported contact (30.93) with Post</Incident>
+<Incident et="1157.0">Pau Rodriguez(19) reported contact (18.88) with Post</Incident>
+<Incident et="1157.1">Alex Shelkov(7) reported contact (955.35) with Immovable</Incident>
+<ChatMessage et="1159.1">A Shelkov: insane</ChatMessage>
+<Incident et="1160.2">Pau Rodriguez(19) reported contact (982.80) with Immovable</Incident>
+<TrackLimits Driver="Felix Neumann#4509" ID="0" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1160.7">No Further Action</TrackLimits>
+<Score et="1162.4">Will Lang(13) lap=4 point=0 t=254.227 et=1162.240</Score>
+<Score et="1163.0">Javier Ciriza(18) lap=4 point=0 t=246.472 et=1162.940</Score>
+<Score et="1166.7">Kacper Sidor#8239(15) lap=4 point=0 t=248.658 et=1166.654</Score>
+<Incident et="1169.4">Pau Rodriguez(19) reported contact (1123.06) with Immovable</Incident>
+<Score et="1169.9">David Habich(8) lap=4 point=0 t=255.891 et=1169.820</Score>
+<Incident et="1170.3">Pau Rodriguez(19) reported contact (429.21) with Immovable</Incident>
+<ChatMessage et="1171.1">A Shelkov: how can u be this bad</ChatMessage>
+<Incident et="1171.5">Pau Rodriguez(19) reported contact (480.71) with Immovable</Incident>
+<Score et="1172.8">Pedro Gomes#6407(11) lap=4 point=0 t=252.067 et=1172.580</Score>
+<Incident et="1174.8">Pau Rodriguez(19) reported contact (550.81) with Immovable</Incident>
+<Incident et="1175.2">Pau Rodriguez(19) reported contact (1406.94) with Immovable</Incident>
+<Score et="1178.0">Niko Hackel(12) lap=4 point=1 t=38.456 et=1178.000</Score>
+<Score et="1178.5">Felix Neumann#4509(0) lap=4 point=1 t=39.341 et=1178.440</Score>
+<Score et="1179.4">Humberto Garcia(17) lap=4 point=0 t=252.176 et=1179.380</Score>
+<TrackLimits Driver="Felix Neumann#4509" ID="0" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1182.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Niko Hackel" ID="12" Lap="4" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="1184.8">No Further Action</TrackLimits>
+<Incident et="1187.1">Pau Rodriguez(19) reported contact (1994.14) with Immovable</Incident>
+<Incident et="1187.8">Pau Rodriguez(19) reported contact (222.12) with Immovable</Incident>
+<TrackLimits Driver="David Habich" ID="8" Lap="4" WarningPoints="0" CurrentPoints="2" Resolution="7" et="1191.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Alex Shelkov" ID="7" Lap="3" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1192.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1198.0">No Further Action</TrackLimits>
+<Incident et="1200.2">Pau Rodriguez(19) reported contact (2166.79) with Immovable</Incident>
+<Score et="1200.7">Will Lang(13) lap=4 point=1 t=38.380 et=1200.620</Score>
+<Score et="1201.4">Javier Ciriza(18) lap=4 point=1 t=38.370 et=1201.320</Score>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1203.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Javier Ciriza" ID="18" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1205.3">No Further Action</TrackLimits>
+<Score et="1205.7">Kacper Sidor#8239(15) lap=4 point=1 t=39.053 et=1205.707</Score>
+<Incident et="1207.2">Pau Rodriguez(19) reported contact (1736.75) with Immovable</Incident>
+<Score et="1208.6">David Habich(8) lap=4 point=1 t=38.656 et=1208.480</Score>
+<Incident et="1208.9">Pau Rodriguez(19) reported contact (1255.23) with Immovable</Incident>
+<TrackLimits Driver="Kacper Sidor#8239" ID="15" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1209.7">No Further Action</TrackLimits>
+<Incident et="1211.2">floyd wolter(16) reported contact (22.14) with Post</Incident>
+<Incident et="1211.2">floyd wolter(16) reported contact (15.05) with Post</Incident>
+<Incident et="1211.4">floyd wolter(16) reported contact (39.39) with Post</Incident>
+<Incident et="1211.4">Pau Rodriguez(19) reported contact (499.40) with Immovable</Incident>
+<Score et="1212.2">Pedro Gomes#6407(11) lap=4 point=1 t=39.458 et=1212.040</Score>
+<TrackLimits Driver="David Habich" ID="8" Lap="4" WarningPoints="0" CurrentPoints="2" Resolution="7" et="1212.3">No Further Action</TrackLimits>
+<Incident et="1212.6">Pau Rodriguez(19) reported contact (4384.16) with Immovable</Incident>
+<TrackLimits Driver="floyd wolter" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1213.2">No Further Action</TrackLimits>
+<TrackLimits Driver="floyd wolter" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1216.0">No Further Action</TrackLimits>
+<Score et="1218.5">Humberto Garcia(17) lap=4 point=1 t=39.010 et=1218.380</Score>
+<Score et="1221.4">Alex Shelkov(7) lap=4 point=0 t=308.714 et=1221.260</Score>
+<Incident et="1225.0">Pau Rodriguez(19) reported contact (1428.41) with Immovable</Incident>
+<Incident et="1233.6">Pau Rodriguez(19) reported contact (2465.14) with Immovable</Incident>
+<Score et="1239.2">floyd wolter(16) lap=2 point=2 t=136.600 et=1239.080</Score>
+<Incident et="1243.9">Pau Rodriguez(19) reported contact (1498.78) with Immovable</Incident>
+<Score et="1248.2">Matteo Peyronnet(20) lap=3 point=2 t=151.100 et=1248.180</Score>
+<Incident et="1254.2">Pau Rodriguez(19) reported contact (13.39) with Immovable</Incident>
+<Incident et="1256.8">Pau Rodriguez(19) reported contact (2858.66) with Immovable</Incident>
+<Score et="1272.8">Niko Hackel(12) lap=4 point=2 t=133.170 et=1272.720</Score>
+<Incident et="1272.8">Pau Rodriguez(19) reported contact (1923.25) with Immovable</Incident>
+<Score et="1274.1">Felix Neumann#4509(0) lap=4 point=2 t=134.984 et=1274.080</Score>
+<Score et="1276.2">Alex Shelkov(7) lap=4 point=1 t=54.905 et=1276.180</Score>
+<Incident et="1286.0">Alex Shelkov(7) reported contact (1060.54) with Immovable</Incident>
+<TrackLimits Driver="Humberto Garcia" ID="17" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1290.2">No Further Action</TrackLimits>
+<Incident et="1290.3">Pau Rodriguez(19) reported contact (1855.46) with Immovable</Incident>
+<TrackLimits Driver="Alex Shelkov" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1294.1">No Further Action</TrackLimits>
+<Score et="1296.0">Will Lang(13) lap=4 point=2 t=133.700 et=1295.940</Score>
+<Score et="1296.5">Javier Ciriza(18) lap=4 point=2 t=133.460 et=1296.400</Score>
+<Incident et="1301.9">Pau Rodriguez(19) reported contact (861.32) with Immovable</Incident>
+<Score et="1301.9">Kacper Sidor#8239(15) lap=4 point=2 t=135.245 et=1301.899</Score>
+<Score et="1304.1">David Habich(8) lap=4 point=2 t=134.225 et=1304.040</Score>
+<Incident et="1304.8">Pau Rodriguez(19) reported contact (184.12) with Immovable</Incident>
+<Incident et="1305.9">Pau Rodriguez(19) reported contact (200.45) with Immovable</Incident>
+<Incident et="1306.7">Pau Rodriguez(19) reported contact (202.72) with Immovable</Incident>
+<Incident et="1307.7">Pau Rodriguez(19) reported contact (175.79) with Immovable</Incident>
+<Incident et="1309.5">Pau Rodriguez(19) reported contact (1257.15) with Immovable</Incident>
+<Score et="1309.6">Pedro Gomes#6407(11) lap=4 point=2 t=136.828 et=1309.400</Score>
+<Incident et="1313.5">Pau Rodriguez(19) reported contact (142.02) with Immovable</Incident>
+<Incident et="1314.3">Pau Rodriguez(19) reported contact (194.20) with Immovable</Incident>
+<Incident et="1314.8">Pau Rodriguez(19) reported contact (4.96) with Post</Incident>
+<Incident et="1315.0">Pau Rodriguez(19) reported contact (7.42) with Post</Incident>
+<Score et="1315.2">Humberto Garcia(17) lap=4 point=2 t=135.644 et=1315.020</Score>
+<Incident et="1316.0">Pau Rodriguez(19) reported contact (266.72) with Immovable</Incident>
+<Incident et="1317.4">Pau Rodriguez(19) reported contact (110.85) with Immovable</Incident>
+<Incident et="1317.7">Pau Rodriguez(19) reported contact (213.01) with Immovable</Incident>
+<Incident et="1319.5">Pau Rodriguez(19) reported contact (134.96) with Immovable</Incident>
+<Incident et="1320.5">Pau Rodriguez(19) reported contact (180.01) with Immovable</Incident>
+<Incident et="1321.9">Pau Rodriguez(19) reported contact (151.42) with Immovable</Incident>
+<Incident et="1322.2">Pau Rodriguez(19) reported contact (127.15) with Post</Incident>
+<Incident et="1322.2">Pau Rodriguez(19) reported contact (87.65) with Post</Incident>
+<Incident et="1322.6">Pau Rodriguez(19) reported contact (191.95) with Immovable</Incident>
+<Incident et="1323.3">Pau Rodriguez(19) reported contact (621.42) with Immovable</Incident>
+<Incident et="1325.1">Pau Rodriguez(19) reported contact (5255.24) with Immovable</Incident>
+<Incident et="1325.7">Pau Rodriguez(19) reported contact (46.28) with Post</Incident>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1326.2">No Further Action</TrackLimits>
+<Incident et="1333.8">Pau Rodriguez(19) reported contact (2471.99) with Immovable</Incident>
+<Incident et="1336.5">Pau Rodriguez(19) reported contact (84.60) with Immovable</Incident>
+<Incident et="1338.4">Pau Rodriguez(19) reported contact (194.56) with Immovable</Incident>
+<Incident et="1340.4">Pau Rodriguez(19) reported contact (99.04) with Immovable</Incident>
+<TrackLimits Driver="floyd wolter" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1341.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1343.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Niko Hackel" ID="12" Lap="4" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="1345.8">No Further Action</TrackLimits>
+<Sector et="1348.4">Felix Neumann#4509(0) reports new suspension damage</Sector>
+<Incident et="1348.5">Felix Neumann#4509(0) reported contact (688.83) with Immovable</Incident>
+<Score et="1350.2">floyd wolter(16) lap=3 point=0 t=247.577 et=1350.040</Score>
+<TrackLimits Driver="Felix Neumann#4509" ID="0" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1350.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1352.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="3" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1352.8">No Further Action</TrackLimits>
+<Incident et="1354.4">Pau Rodriguez(19) reported contact (2304.55) with Immovable</Incident>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="3" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1357.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1358.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1360.9">No Further Action</TrackLimits>
+<Score et="1362.4">Matteo Peyronnet(20) lap=4 point=0 t=265.318 et=1362.400</Score>
+<TrackLimits Driver="Felix Neumann#4509" ID="0" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1363.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1365.0">No Further Action</TrackLimits>
+<Incident et="1365.7">Alex Shelkov(7) reported contact (100.55) with Immovable</Incident>
+<TrackLimits Driver="floyd wolter" ID="16" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1367.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Alex Shelkov" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1369.1">No Further Action</TrackLimits>
+<Incident et="1371.2">Will Lang(13) reported contact (117.43) with Immovable</Incident>
+<TrackLimits Driver="Javier Ciriza" ID="18" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1371.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Will Lang" ID="13" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1373.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Javier Ciriza" ID="18" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1376.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Matteo Peyronnet" ID="20" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1382.7">No Further Action</TrackLimits>
+<Score et="1383.5">Checkered for Niko Hackel, laps=5/2147483647, endET=1383.419922/1357.042480, crossedAfterTime=0</Score>
+<Score et="1383.5">Niko Hackel(12) lap=5 point=0 t=243.870 et=1383.420</Score>
+<Score et="1385.2">Felix Neumann#4509(0) lap=5 point=0 t=245.946 et=1385.040</Score>
+<Incident et="1387.0">Pau Rodriguez(19) reported contact (124.00) with Immovable</Incident>
+<TrackLimits Driver="Will Lang" ID="13" Lap="4" WarningPoints="0.5" CurrentPoints="0.5" Resolution="4" et="1387.5">Warning</TrackLimits>
+<Score et="1388.7">floyd wolter(16) lap=3 point=1 t=38.560 et=1388.600</Score>
+<TrackLimits Driver="floyd wolter" ID="16" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1390.8">No Further Action</TrackLimits>
+<Incident et="1392.4">Pau Rodriguez(19) reported contact (1493.54) with Immovable</Incident>
+<TrackLimits Driver="David Habich" ID="8" Lap="4" WarningPoints="0" CurrentPoints="2" Resolution="7" et="1394.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Pedro Gomes#6407" ID="11" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1400.9">No Further Action</TrackLimits>
+<Score et="1403.6">Matteo Peyronnet(20) lap=4 point=1 t=41.165 et=1403.560</Score>
+<Score et="1406.7">Will Lang(13) lap=5 point=0 t=-1.000 et=1406.660</Score>
+<Score et="1407.3">Alex Shelkov(7) lap=4 point=2 t=185.935 et=1407.200</Score>
+<Incident et="1407.7">Pau Rodriguez(19) reported contact (2644.41) with Immovable</Incident>
+<Score et="1414.2">Kacper Sidor#8239(15) lap=5 point=0 t=247.553 et=1414.207</Score>
+<Score et="1416.2">David Habich(8) lap=5 point=0 t=246.220 et=1416.040</Score>
+<Score et="1418.2">Javier Ciriza(18) lap=5 point=0 t=255.215 et=1418.160</Score>
+<Score et="1423.4">Pedro Gomes#6407(11) lap=5 point=0 t=250.558 et=1423.140</Score>
+<TrackLimits Driver="Pau Rodriguez" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1423.7">No Further Action</TrackLimits>
+<TrackLimits Driver="floyd wolter" ID="16" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1425.1">No Further Action</TrackLimits>
+<Incident et="1426.6">Alex Shelkov(7) reported contact (9.98) with Post</Incident>
+<Incident et="1426.7">Alex Shelkov(7) reported contact (9.81) with Post</Incident>
+<Score et="1427.2">Humberto Garcia(17) lap=5 point=0 t=247.686 et=1427.060</Score>
+<TrackLimits Driver="Alex Shelkov" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1427.9">No Further Action</TrackLimits>
+<Incident et="1432.1">Pau Rodriguez(19) reported contact (1215.04) with Immovable</Incident>
+<Incident et="1435.1">Pau Rodriguez(19) reported contact (185.18) with Immovable</Incident>
+<Incident et="1436.5">Pau Rodriguez(19) reported contact (194.24) with Immovable</Incident>
+<Incident et="1437.4">Pau Rodriguez(19) reported contact (185.69) with Immovable</Incident>
+<Incident et="1438.4">Pau Rodriguez(19) reported contact (249.19) with Immovable</Incident>
+<Incident et="1441.8">Pau Rodriguez(19) reported contact (1066.22) with Immovable</Incident>
+<Incident et="1445.8">Pau Rodriguez(19) reported contact (2569.47) with Immovable</Incident>
+<Incident et="1450.1">Pau Rodriguez(19) reported contact (1580.45) with Immovable</Incident>
+<Score et="1450.8">Pau Rodriguez(19) lap=2 point=0 t=951.802 et=1450.680</Score>
+<Incident et="1452.1">Pau Rodriguez(19) reported contact (2789.87) with Immovable</Incident>
+</Stream>
+<FormationAndStart>1</FormationAndStart>
+<MostLapsCompleted>5</MostLapsCompleted>
+<Driver>
+<Name>Niko Hackel</Name>
+<Connected>1</Connected>
+<VehFile>61_25_IRONCD7DD0C0.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #61:WEC</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>13</CarNumber>
+<TeamName>Iron Lynx 2025 #61</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>3</GridPos>
+<Position>1</Position>
+<ClassGridPos>3</ClassGridPos>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="4" et="157.0425" s1="43.7986" s2="95.1924" s3="111.6386" topspeed="284.68" fuel="0.435" fuelUsed="0.065" ve="0.553" veUsed="0.098" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">250.6296</Lap>
+<Lap num="2" p="2" et="407.6799" topspeed="284.68" fuel="0.369" fuelUsed="0.067" ve="0.463" veUsed="0.090" twfl="0.980" twfr="0.984" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="3" p="2" et="652.4800" s1="38.1058" s2="94.7023" topspeed="284.23" fuel="0.302" fuelUsed="0.067" ve="0.369" veUsed="0.094" twfl="0.973" twfr="0.976" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="4" p="2" et="895.7000" s1="38.0999" s2="95.4318" s3="110.3263" topspeed="284.68" fuel="0.235" fuelUsed="0.067" ve="0.278" veUsed="0.090" twfl="0.961" twfr="0.969" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">243.8580</Lap>
+<Lap num="5" p="1" et="1139.5601" s1="38.4562" s2="94.7142" s3="110.6992" topspeed="284.23" fuel="0.169" fuelUsed="0.067" ve="0.188" veUsed="0.090" twfl="0.949" twfr="0.957" twrl="0.973" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">243.8696</Lap>
+<BestLapTime>243.8580</BestLapTime>
+<FinishTime>1226.3774</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Will Lang</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRON3680959B.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>14</CarNumber>
+<TeamName>Iron Lynx 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>2</GridPos>
+<Position>3</Position>
+<ClassGridPos>2</ClassGridPos>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="8" et="157.0425" s1="42.8027" s2="95.7760" s3="123.9354" topspeed="284.68" fuel="0.494" fuelUsed="0.006" ve="0.627" veUsed="0.102" twfl="0.969" twfr="0.957" twrl="0.961" twrr="0.937" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">262.5141</Lap>
+<Lap num="2" p="4" et="419.5601" s1="38.7308" s2="95.4994" s3="110.1068" topspeed="283.78" fuel="0.431" fuelUsed="0.063" ve="0.537" veUsed="0.090" twfl="0.957" twfr="0.949" twrl="0.953" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">244.3369</Lap>
+<Lap num="3" p="3" et="663.8999" s1="38.3831" s2="95.9693" s3="109.7650" topspeed="284.68" fuel="0.365" fuelUsed="0.067" ve="0.447" veUsed="0.090" twfl="0.949" twfr="0.941" twrl="0.949" twrr="0.922" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">244.1174</Lap>
+<Lap num="4" p="3" et="908.0200" s1="38.5402" s2="95.4835" s3="120.2036" topspeed="284.68" fuel="0.294" fuelUsed="0.071" ve="0.353" veUsed="0.094" twfl="0.941" twfr="0.922" twrl="0.925" twrr="0.890" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">254.2273</Lap>
+<Lap num="5" p="3" et="1162.2400" s1="38.3795" s2="95.3207" topspeed="283.33" fuel="0.227" fuelUsed="0.067" ve="0.259" veUsed="0.094" twfl="0.929" twfr="0.914" twrl="0.918" twrr="0.882" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>244.1174</BestLapTime>
+<FinishTime>1249.6174</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Felix Neumann#4509</Name>
+<Connected>1</Connected>
+<VehFile>63_25_IRON3E8BB8AD.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #63:ELMS</VehName>
+<Category>ELMS 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>1</CarNumber>
+<TeamName>Iron Lynx 2025 #63</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>1</GridPos>
+<Position>2</Position>
+<ClassGridPos>1</ClassGridPos>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="3" et="157.0425" s1="42.3495" s2="95.5589" s3="110.1241" topspeed="284.68" fuel="0.384" fuelUsed="0.116" ve="0.486" veUsed="0.094" twfl="0.984" twfr="0.988" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">248.0325</Lap>
+<Lap num="2" p="1" et="405.0801" s1="38.4972" s2="95.3981" s3="110.5854" topspeed="284.23" fuel="0.318" fuelUsed="0.067" ve="0.396" veUsed="0.090" twfl="0.969" twfr="0.976" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">244.4807</Lap>
+<Lap num="3" p="1" et="649.5601" s1="38.7224" s2="95.6708" s3="110.8759" topspeed="284.23" fuel="0.251" fuelUsed="0.067" ve="0.306" veUsed="0.090" twfl="0.957" twfr="0.969" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">245.2690</Lap>
+<Lap num="4" p="1" et="894.8401" s1="38.4762" s2="95.5350" s3="110.2509" topspeed="284.68" fuel="0.184" fuelUsed="0.067" ve="0.216" veUsed="0.090" twfl="0.941" twfr="0.957" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">244.2621</Lap>
+<Lap num="5" p="2" et="1139.1001" s1="39.3409" s2="95.6429" s3="110.9618" topspeed="286.03" fuel="0.118" fuelUsed="0.067" ve="0.122" veUsed="0.094" twfl="0.925" twfr="0.941" twrl="0.969" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">245.9457</Lap>
+<BestLapTime>244.2621</BestLapTime>
+<FinishTime>1227.9975</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>David Habich</Name>
+<Connected>1</Connected>
+<VehFile>31_25_WRT_FB7E8382.VEH</VehFile>
+<UpgradeCode>84900400 00000000 00000000 00000000</UpgradeCode>
+<VehName>The Bend Team WRT 2025 #31:BRZ</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>9</CarNumber>
+<TeamName>The Bend Team WRT 2025 #31</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>8</GridPos>
+<Position>5</Position>
+<ClassGridPos>8</ClassGridPos>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="6" et="157.0425" s1="45.4459" s2="96.9659" s3="113.4503" topspeed="280.62" fuel="0.392" fuelUsed="0.108" ve="0.549" veUsed="0.102" twfl="0.988" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">255.8621</Lap>
+<Lap num="2" p="5" et="412.9199" s1="38.5750" topspeed="281.98" fuel="0.325" fuelUsed="0.067" ve="0.455" veUsed="0.094" twfl="0.969" twfr="0.980" twrl="0.945" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="3" p="5" et="666.7200" s1="38.3939" s2="95.8006" s3="113.0117" topspeed="281.98" fuel="0.263" fuelUsed="0.063" ve="0.365" veUsed="0.090" twfl="0.953" twfr="0.965" twrl="0.937" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">247.2062</Lap>
+<Lap num="4" p="6" et="913.9399" s1="47.6022" s2="95.9523" s3="112.3363" topspeed="285.58" fuel="0.196" fuelUsed="0.067" ve="0.271" veUsed="0.094" twfl="0.925" twfr="0.949" twrl="0.890" twrr="0.925" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">255.8908</Lap>
+<Lap num="5" p="5" et="1169.8201" s1="38.6559" s2="95.5691" s3="111.9950" topspeed="282.43" fuel="0.133" fuelUsed="0.063" ve="0.176" veUsed="0.094" twfl="0.906" twfr="0.933" twrl="0.882" twrr="0.922" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">246.2200</Lap>
+<BestLapTime>246.2200</BestLapTime>
+<FinishTime>1258.9975</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>floyd wolter</Name>
+<Connected>1</Connected>
+<VehFile>46_25_WRT_874F6E78.VEH</VehFile>
+<UpgradeCode>84900400 00000000 00000000 00000000</UpgradeCode>
+<VehName>Team WRT 2025 #46:LM</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>17</CarNumber>
+<TeamName>Team WRT 2025 #46</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>19</GridPos>
+<Position>11</Position>
+<ClassGridPos>19</ClassGridPos>
+<ClassPosition>11</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="15" et="157.0425" topspeed="281.98" fuel="0.643" fuelUsed="-0.143" ve="0.910" veUsed="0.090" twfl="0.988" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="11" et="856.2200" s1="38.7451" s2="96.1442" s3="111.3687" topspeed="281.98" fuel="0.580" fuelUsed="0.063" ve="0.812" veUsed="0.098" twfl="0.980" twfr="0.984" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">246.2579</Lap>
+<Lap num="3" p="11" et="1102.4800" s1="40.6127" s2="95.9873" s3="110.9773" topspeed="281.52" fuel="0.514" fuelUsed="0.067" ve="0.718" veUsed="0.094" twfl="0.973" twfr="0.976" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">247.5773</Lap>
+<BestLapTime>246.2579</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Javier Ciriza</Name>
+<Connected>1</Connected>
+<VehFile>63_25_IRON3E8BB8AD.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #63:ELMS</VehName>
+<Category>ELMS 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>19</CarNumber>
+<TeamName>Iron Lynx 2025 #63</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>6</GridPos>
+<Position>6</Position>
+<ClassGridPos>6</ClassGridPos>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="10" et="157.0425" s1="44.7085" s2="96.8312" s3="122.9659" topspeed="286.48" fuel="0.710" fuelUsed="-0.210" ve="0.902" veUsed="0.098" twfl="0.949" twfr="0.965" twrl="0.965" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">264.5056</Lap>
+<Lap num="2" p="7" et="421.5601" s1="38.7551" s2="96.7270" s3="112.9603" topspeed="284.23" fuel="0.643" fuelUsed="0.067" ve="0.812" veUsed="0.090" twfl="0.941" twfr="0.957" twrl="0.961" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">248.4424</Lap>
+<Lap num="3" p="6" et="670.0000" s1="38.9152" s2="96.2528" s3="111.3009" topspeed="284.23" fuel="0.576" fuelUsed="0.067" ve="0.718" veUsed="0.094" twfl="0.929" twfr="0.949" twrl="0.957" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">246.4689</Lap>
+<Lap num="4" p="4" et="916.4600" s1="38.3890" s2="95.9155" s3="112.1680" topspeed="283.78" fuel="0.510" fuelUsed="0.067" ve="0.627" veUsed="0.090" twfl="0.918" twfr="0.941" twrl="0.949" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">246.4724</Lap>
+<Lap num="5" p="6" et="1162.9399" s1="38.3700" s2="95.0901" s3="121.7551" topspeed="284.68" fuel="0.439" fuelUsed="0.071" ve="0.533" veUsed="0.094" twfl="0.906" twfr="0.929" twrl="0.933" twrr="0.933" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">255.2152</Lap>
+<BestLapTime>246.4689</BestLapTime>
+<FinishTime>1261.1174</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Kacper Sidor#8239</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>16</CarNumber>
+<TeamName>United Autosports 2025 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>5</GridPos>
+<Position>4</Position>
+<ClassGridPos>5</ClassGridPos>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="11" et="157.0425" s1="54.4655" s2="96.9343" s3="114.1908" topspeed="284.25" fuel="0.404" fuelUsed="0.313" ve="0.561" veUsed="0.089" twfl="0.992" twfr="0.996" twrl="0.992" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">265.5906</Lap>
+<Lap num="2" p="8" et="422.6331" s1="39.1324" s2="96.0668" s3="113.1744" topspeed="284.83" fuel="0.345" fuelUsed="0.059" ve="0.475" veUsed="0.086" twfl="0.988" twfr="0.988" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">248.3735</Lap>
+<Lap num="3" p="7" et="671.0066" s1="38.9780" s2="96.4111" s3="111.5999" topspeed="282.88" fuel="0.286" fuelUsed="0.059" ve="0.384" veUsed="0.090" twfl="0.980" twfr="0.980" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">246.9889</Lap>
+<Lap num="4" p="5" et="917.9955" s1="38.6426" s2="96.9347" s3="113.0812" topspeed="282.95" fuel="0.227" fuelUsed="0.059" ve="0.294" veUsed="0.090" twfl="0.973" twfr="0.976" twrl="0.976" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">248.6584</Lap>
+<Lap num="5" p="4" et="1166.6539" s1="39.0533" s2="96.1913" s3="112.3086" topspeed="283.03" fuel="0.169" fuelUsed="0.059" ve="0.204" veUsed="0.090" twfl="0.969" twfr="0.969" twrl="0.973" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">247.5532</Lap>
+<BestLapTime>246.9889</BestLapTime>
+<FinishTime>1257.1647</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Humberto Garcia</Name>
+<Connected>1</Connected>
+<VehFile>397_25_296GT3.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>296GT3 Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Ferrari 296 LMGT3</Category>
+<CarType>Ferrari 296 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>18</CarNumber>
+<TeamName>MK MAKINAS MotorSport</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>20</GridPos>
+<Position>8</Position>
+<ClassGridPos>20</ClassGridPos>
+<ClassPosition>8</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="12" et="157.0425" s1="47.0562" s2="111.9578" s3="114.1310" topspeed="285.58" fuel="0.420" fuelUsed="0.080" ve="0.569" veUsed="0.102" twfl="0.973" twfr="0.980" twrl="0.949" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">273.1450</Lap>
+<Lap num="2" p="9" et="430.2000" s1="39.4899" s2="96.7336" s3="112.3917" topspeed="284.23" fuel="0.357" fuelUsed="0.063" ve="0.475" veUsed="0.094" twfl="0.965" twfr="0.973" twrl="0.941" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">248.6152</Lap>
+<Lap num="3" p="9" et="678.8201" s1="39.1276" s2="97.0463" s3="112.2151" topspeed="284.23" fuel="0.290" fuelUsed="0.067" ve="0.380" veUsed="0.094" twfl="0.953" twfr="0.965" twrl="0.937" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">248.3890</Lap>
+<Lap num="4" p="8" et="927.2000" s1="39.4637" s2="97.9431" s3="114.7697" topspeed="284.68" fuel="0.227" fuelUsed="0.063" ve="0.290" veUsed="0.090" twfl="0.945" twfr="0.957" twrl="0.933" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">252.1765</Lap>
+<Lap num="5" p="8" et="1179.3799" s1="39.0101" s2="96.6343" s3="112.0413" topspeed="284.68" fuel="0.161" fuelUsed="0.067" ve="0.196" veUsed="0.094" twfl="0.937" twfr="0.949" twrl="0.929" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">247.6857</Lap>
+<BestLapTime>247.6857</BestLapTime>
+<FinishTime>1270.0176</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Alex Shelkov</Name>
+<Connected>1</Connected>
+<VehFile>63_25_IRON3E8BB8AD.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #63:ELMS</VehName>
+<Category>ELMS 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>8</CarNumber>
+<TeamName>Iron Lynx 2025 #63</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>7</GridPos>
+<Position>9</Position>
+<ClassGridPos>7</ClassGridPos>
+<ClassPosition>9</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="5" et="157.0425" s1="44.2936" s2="95.9127" s3="114.7314" topspeed="283.78" fuel="0.706" fuelUsed="-0.206" ve="0.894" veUsed="0.106" twfl="0.949" twfr="0.957" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">254.9378</Lap>
+<Lap num="2" p="3" et="412.0000" s1="40.4216" s2="96.9667" s3="112.6936" topspeed="283.33" fuel="0.635" fuelUsed="0.071" ve="0.796" veUsed="0.098" twfl="0.933" twfr="0.929" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">250.0819</Lap>
+<Lap num="3" p="4" et="662.0801" s1="38.7922" topspeed="283.78" fuel="0.565" fuelUsed="0.071" ve="0.698" veUsed="0.098" twfl="0.906" twfr="0.902" twrl="0.961" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="4" p="9" et="912.5601" s1="38.9323" s2="96.3159" s3="173.4655" topspeed="283.78" fuel="0.494" fuelUsed="0.071" ve="0.608" veUsed="0.090" twfl="0.863" twfr="0.871" twrl="0.925" twrr="0.933" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">308.7136</Lap>
+<BestLapTime>250.0819</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=2,Braking=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Pedro Gomes#6407</Name>
+<Connected>1</Connected>
+<VehFile>10_25_RSLM3C7CA220.VEH</VehFile>
+<UpgradeCode>84900400 00000000 00000000 00000000</UpgradeCode>
+<VehName>Racing Spirit of Léman 2025 #10:LM</VehName>
+<Category>WEC 2025, GT3, Aston Martin Vantage AMR LMGT3</Category>
+<CarType>Aston Martin Vantage AMR LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>12</CarNumber>
+<TeamName>Racing Spirit of Léman 2025 #10</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>17</GridPos>
+<Position>7</Position>
+<ClassGridPos>17</ClassGridPos>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="7" et="157.0425" s1="50.1150" s2="97.1363" s3="114.9233" topspeed="281.98" fuel="0.341" fuelUsed="0.159" ve="0.486" veUsed="0.102" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">262.1746</Lap>
+<Lap num="2" p="6" et="419.2200" s1="38.8890" s2="97.3341" s3="114.0492" topspeed="279.27" fuel="0.278" fuelUsed="0.063" ve="0.396" veUsed="0.090" twfl="0.988" twfr="0.988" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">250.2724</Lap>
+<Lap num="3" p="8" et="669.5000" s1="39.0338" s2="98.4630" s3="113.5179" topspeed="278.82" fuel="0.220" fuelUsed="0.059" ve="0.306" veUsed="0.090" twfl="0.980" twfr="0.980" twrl="0.980" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">251.0146</Lap>
+<Lap num="4" p="7" et="920.5200" s1="39.9612" s2="98.0051" s3="114.1006" topspeed="277.02" fuel="0.157" fuelUsed="0.063" ve="0.212" veUsed="0.094" twfl="0.973" twfr="0.976" twrl="0.976" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">252.0668</Lap>
+<Lap num="5" p="7" et="1172.5801" s1="39.4578" s2="97.3698" s3="113.7307" topspeed="279.72" fuel="0.094" fuelUsed="0.063" ve="0.122" veUsed="0.090" twfl="0.969" twfr="0.973" twrl="0.969" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">250.5582</Lap>
+<BestLapTime>250.2724</BestLapTime>
+<FinishTime>1266.0974</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Matteo Peyronnet</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRON3680959B.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>21</CarNumber>
+<TeamName>Iron Lynx 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>10</GridPos>
+<Position>10</Position>
+<ClassGridPos>10</ClassGridPos>
+<ClassPosition>10</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="13" et="157.0425" s1="57.9292" s2="97.9590" topspeed="282.43" fuel="0.702" fuelUsed="-0.202" ve="0.894" veUsed="0.106" twfl="0.929" twfr="0.898" twrl="0.820" twrr="0.820" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<Lap num="2" p="10" et="456.3999" s1="159.4054" s2="97.9608" s3="114.8498" topspeed="284.23" fuel="0.714" fuelUsed="-0.012" ve="0.906" veUsed="-0.012" twfl="0.906" twfr="0.882" twrl="0.769" twrr="0.776" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">372.2160</Lap>
+<Lap num="3" p="10" et="828.6201" topspeed="282.88" fuel="0.643" fuelUsed="0.071" ve="0.808" veUsed="0.098" twfl="0.886" twfr="0.863" twrl="0.753" twrr="0.749" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">268.4565</Lap>
+<Lap num="4" p="10" et="1097.0801" s1="53.8782" s2="97.2223" s3="114.2175" topspeed="280.17" fuel="0.573" fuelUsed="0.071" ve="0.710" veUsed="0.098" twfl="0.859" twfr="0.843" twrl="0.675" twrr="0.690" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">265.3180</Lap>
+<BestLapTime>265.3180</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=2,Clutch,Opposite,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>jeremy dijk</Name>
+<Connected>1</Connected>
+<VehFile>59_25_RSL_DF69FBFB.VEH</VehFile>
+<UpgradeCode>84900400 00000000 00000000 00000000</UpgradeCode>
+<VehName>Racing Spirit of Léman 2025 #59:ELMS</VehName>
+<Category>ELMS 2025, GT3, Aston Martin Vantage AMR LMGT3</Category>
+<CarType>Aston Martin Vantage AMR LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>4</CarNumber>
+<TeamName>Racing Spirit of Léman 2025 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>12</GridPos>
+<Position>13</Position>
+<ClassGridPos>12</ClassGridPos>
+<ClassPosition>13</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="14" et="157.0425" s1="55.5724" s2="96.3615" s3="150.9958" topspeed="282.88" fuel="0.631" fuelUsed="-0.131" ve="0.910" veUsed="0.090" twfl="0.757" twfr="0.937" twrl="0.620" twrr="0.843" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">302.9298</Lap>
+<Lap num="2" p="11" et="459.9800" s1="112.3383" s2="121.9476" topspeed="242.79" fuel="0.639" fuelUsed="-0.008" ve="0.914" veUsed="-0.004" twfl="0.416" twfr="0.961" twrl="0.549" twrr="0.808" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<BestLapTime>302.9298</BestLapTime>
+<Laps>2</Laps>
+<Pitstops>2</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,Clutch,Opposite,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Pau Rodriguez</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRON3680959B.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>20</CarNumber>
+<TeamName>Iron Lynx 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>21</GridPos>
+<Position>12</Position>
+<ClassGridPos>21</ClassGridPos>
+<ClassPosition>12</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="15" et="157.0425" s1="47.8166" s2="96.6090" topspeed="285.13" fuel="0.710" fuelUsed="-0.210" ve="0.906" veUsed="0.094" twfl="0.769" twfr="0.875" twrl="0.647" twrr="0.769" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<Lap num="2" p="12" et="498.8799" s1="100.7761" s2="256.9274" s3="594.0981" topspeed="245.49" fuel="0.663" fuelUsed="0.047" ve="0.867" veUsed="0.039" twfl="0.643" twfr="0.741" twrl="0.004" twrr="0.133" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">951.8015</Lap>
+<BestLapTime>951.8015</BestLapTime>
+<FinishTime>1293.6374</FinishTime>
+<Laps>2</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,ABS=2,Clutch,Opposite,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Sebastian Hem</Name>
+<Connected>1</Connected>
+<VehFile>90_25_MANT767D59F8.VEH</VehFile>
+<UpgradeCode>84900400 00000000 00000000 00000000</UpgradeCode>
+<VehName>Manthey 2025 #90:LM</VehName>
+<Category>WEC 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>10</CarNumber>
+<TeamName>Manthey 2025 #90</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>4</GridPos>
+<Position>14</Position>
+<ClassGridPos>4</ClassGridPos>
+<ClassPosition>14</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="10" et="157.0425" s1="45.6334" s2="96.4014" topspeed="284.23" fuel="0.361" fuelUsed="0.139" ve="0.502" veUsed="0.098" twfl="0.976" twfr="0.961" twrl="0.949" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,ABS=2,AutoShift=3,Clutch,AutoLift,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Azim Hafiz</Name>
+<Connected>1</Connected>
+<VehFile>86_GRRACIN8BE3F08E.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>GR Racing 2025 #86:ELMS</VehName>
+<Category>ELMS 2025, GT3, Ferrari 296 LMGT3</Category>
+<CarType>Ferrari 296 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>7</CarNumber>
+<TeamName>GR Racing 2025 #86</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>15</GridPos>
+<Position>15</Position>
+<ClassGridPos>15</ClassGridPos>
+<ClassPosition>15</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="15" et="157.0425" topspeed="286.03" fuel="0.373" fuelUsed="0.127" ve="0.506" veUsed="0.094" twfl="0.949" twfr="0.973" twrl="0.910" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Mr RLF</Name>
+<Connected>1</Connected>
+<VehFile>21_25_AFCO72EE38BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Vista AF Corse 2025 #21:LM</VehName>
+<Category>WEC 2025, GT3, Ferrari 296 LMGT3</Category>
+<CarType>Ferrari 296 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>3</CarNumber>
+<TeamName>Vista AF Corse 2025 #21</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>9</GridPos>
+<Position>17</Position>
+<ClassGridPos>9</ClassGridPos>
+<ClassPosition>17</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Accident</DNFReason>
+</Driver>
+<Driver>
+<Name>mathias marliere</Name>
+<Connected>1</Connected>
+<VehFile>54_25_AFCO859850D7.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Vista AF Corse 2025 #54:LM</VehName>
+<Category>WEC 2025, GT3, Ferrari 296 LMGT3</Category>
+<CarType>Ferrari 296 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>15</CarNumber>
+<TeamName>Vista AF Corse 2025 #54</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>18</GridPos>
+<Position>18</Position>
+<ClassGridPos>18</ClassGridPos>
+<ClassPosition>18</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+</Driver>
+<Driver>
+<Name>Elias Auer</Name>
+<Connected>1</Connected>
+<VehFile>46_25_WRT_596F2E7B.VEH</VehFile>
+<UpgradeCode>84900400 00000000 00000000 00000000</UpgradeCode>
+<VehName>Team WRT 2025 #46:WEC</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>11</CarNumber>
+<TeamName>Team WRT 2025 #46</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>16</GridPos>
+<Position>19</Position>
+<ClassGridPos>16</ClassGridPos>
+<ClassPosition>19</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+</Driver>
+<Driver>
+<Name>Jared Gummere</Name>
+<Connected>1</Connected>
+<VehFile>85_25_IRON5675B0BB.VEH</VehFile>
+<UpgradeCode>84900400 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Dames 2025 #85:ELMS</VehName>
+<Category>ELMS 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>6</CarNumber>
+<TeamName>Iron Dames 2025 #85</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>14</GridPos>
+<Position>20</Position>
+<ClassGridPos>14</ClassGridPos>
+<ClassPosition>20</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+</Driver>
+<Driver>
+<Name>Marcin Pawlik</Name>
+<Connected>1</Connected>
+<VehFile>57_25_KESS76A94C8D.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Kessel Racing 2025 #57:ELMS</VehName>
+<Category>ELMS 2025, GT3, Ferrari 296 LMGT3</Category>
+<CarType>Ferrari 296 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>5</CarNumber>
+<TeamName>Kessel Racing 2025 #57</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>13</GridPos>
+<Position>21</Position>
+<ClassGridPos>13</ClassGridPos>
+<ClassPosition>21</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+</Driver>
+<Driver>
+<Name>Kristiyan Todorov</Name>
+<Connected>1</Connected>
+<VehFile>66_24_JMW_3051A6BA.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>JMW Motorsport 2024 2024 #66:LM</VehName>
+<Category>WEC 2024, GT3, Ferrari 296 LMGT3</Category>
+<CarType>Ferrari 296 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>2</CarNumber>
+<TeamName>JMW Motorsport 2024 2024 #66</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>11</GridPos>
+<Position>16</Position>
+<ClassGridPos>11</ClassGridPos>
+<ClassPosition>16</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="9" et="157.0425" s1="47.2356" s2="97.5521" topspeed="286.03" fuel="0.102" fuelUsed="0.398" ve="0.133" veUsed="0.098" twfl="0.961" twfr="0.969" twrl="0.973" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DQ</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+</Race>
+</RaceResults>
+</rFactorXML>

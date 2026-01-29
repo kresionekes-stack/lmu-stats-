@@ -1,0 +1,1373 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Multiplayer</Setting>
+<ServerName></ServerName>
+<ClientFuelVisible>3</ClientFuelVisible>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1766535621</DateTime>
+<TimeString>2025/12/24 01:20:21</TimeString>
+<TrackVenue>Bahrain International Circuit</TrackVenue>
+<TrackCourse>Bahrain International Circuit</TrackCourse>
+<TrackEvent>8 Hours of Bahrain</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\BahrainWEC_2023\1.21\layoutBahrain.mas</TrackData>
+<TrackLength>5386.8</TrackLength>
+<GameVersion>1.2000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>20</RaceTime>
+<MechFailRate>0</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>McLaren_720S_LMGT3_Evo,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>63</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Race>
+<DateTime>1766536237</DateTime>
+<TimeString>2025/12/24 01:30:37</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>20</Minutes>
+<Stream>
+<ChatMessage et="16.4">L Retro: gl guys</ChatMessage>
+<ChatMessage et="21.0">K Sidor: gl</ChatMessage>
+<Incident et="84.1">George Gkoudenoudis(3) reported contact (860.49) with another vehicle Rob Hall(2)</Incident>
+<Incident et="84.2">Rob Hall(2) reported contact (1258.67) with another vehicle George Gkoudenoudis(3)</Incident>
+<Incident et="110.5">Kacper Sidor(1) reported contact (723.27) with another vehicle Leche Retro(18)</Incident>
+<Incident et="110.6">Leche Retro(18) reported contact (744.87) with another vehicle Kacper Sidor(1)</Incident>
+<Incident et="117.1">George Gkoudenoudis(3) reported contact (746.03) with another vehicle Rob Hall(2)</Incident>
+<Incident et="117.1">Rob Hall(2) reported contact (633.13) with another vehicle George Gkoudenoudis(3)</Incident>
+<Incident et="117.2">William Lansdell(9) reported contact (121.19) with another vehicle Kacper Sidor(1)</Incident>
+<Incident et="117.3">Franco Anderlucci(14) reported contact (11.87) with Post</Incident>
+<Incident et="117.4">Franco Anderlucci(14) reported contact (22.67) with Post</Incident>
+<Incident et="117.4">Leche Retro(18) reported contact (491.79) with another vehicle William Lansdell(9)</Incident>
+<Incident et="117.5">George Gkoudenoudis(3) reported contact (797.00) with another vehicle Nicolas ElMa(13)</Incident>
+<Incident et="117.5">Nicolas ElMa(13) reported contact (926.84) with another vehicle George Gkoudenoudis(3)</Incident>
+<Incident et="118.4">Franco Anderlucci(14) reported contact (34.19) with Post</Incident>
+<Incident et="118.4">Franco Anderlucci(14) reported contact (136.20) with Post</Incident>
+<Incident et="118.4">Franco Anderlucci(14) reported contact (15.00) with Post</Incident>
+<Incident et="118.5">Franco Anderlucci(14) reported contact (93.22) with Post</Incident>
+<Incident et="119.7">Kacper Sidor(1) reported contact (82.54) with another vehicle William Lansdell(9)</Incident>
+<Incident et="119.8">William Lansdell(9) reported contact (248.74) with another vehicle Kacper Sidor(1)</Incident>
+<Incident et="120.9">Kacper Sidor(1) reported contact (245.85) with another vehicle William Lansdell(9)</Incident>
+<Incident et="121.0">William Lansdell(9) reported contact (407.90) with another vehicle Kacper Sidor(1)</Incident>
+<TrackLimits Driver="Leche Retro" ID="18" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="122.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="123.0">No Further Action</TrackLimits>
+<Incident et="123.7">Nicolas ElMa(13) reported contact (354.79) with another vehicle Lucca Ribeiro(11)</Incident>
+<Incident et="123.7">Lucca Ribeiro(11) reported contact (1273.56) with another vehicle Nicolas ElMa(13)</Incident>
+<TrackLimits Driver="Roberto Guerrero" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="123.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="124.4">No Further Action</TrackLimits>
+<Incident et="124.6">Leche Retro(18) reported contact (41.20) with another vehicle LeBron Raymone James(12)</Incident>
+<Incident et="124.6">Leche Retro(18) reported contact (181.29) with another vehicle LeBron Raymone James(12)</Incident>
+<Incident et="124.7">LeBron Raymone James(12) reported contact (60.74) with another vehicle Leche Retro(18)</Incident>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="125.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="129.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Nicolas ElMa" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="130.7">No Further Action</TrackLimits>
+<Incident et="131.2">LeBron Raymone James(12) reported contact (37.67) with Immovable</Incident>
+<TrackLimits Driver="John Smith#8850" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="132.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Nicolas ElMa" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="134.8">No Further Action</TrackLimits>
+<Sector et="136.5">Leche Retro(18) reports new suspension damage</Sector>
+<Incident et="136.5">Leche Retro(18) reported contact (1746.74) with another vehicle William Lansdell(9)</Incident>
+<Incident et="136.6">William Lansdell(9) reported contact (1239.97) with another vehicle Leche Retro(18)</Incident>
+<Incident et="140.7">Kacper Sidor(1) reported contact (21.91) with another vehicle William Lansdell(9)</Incident>
+<Incident et="140.9">William Lansdell(9) reported contact (335.63) with another vehicle Kacper Sidor(1)</Incident>
+<TrackLimits Driver="LeBron Raymone James" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="141.3">No Further Action</TrackLimits>
+<Incident et="141.8">Kacper Sidor(1) reported contact (95.18) with another vehicle William Lansdell(9)</Incident>
+<Incident et="141.8">Kacper Sidor(1) reported contact (226.62) with another vehicle William Lansdell(9)</Incident>
+<Incident et="141.9">William Lansdell(9) reported contact (320.89) with another vehicle Kacper Sidor(1)</Incident>
+<TrackLimits Driver="Nicolas ElMa" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="141.9">No Further Action</TrackLimits>
+<Sector Driver="Leche Retro" ID="18" Sector="1" Class="GT3" et="143.9">Leche Retro(18) set new best for sector 1</Sector>
+<Score et="143.9">Leche Retro(18) lap=0 point=1 t=47.957 et=143.780</Score>
+<Score et="144.4">Kacper Sidor(1) lap=0 point=1 t=48.604 et=144.427</Score>
+<Score et="144.6">Franco Anderlucci(14) lap=0 point=1 t=48.614 et=144.440</Score>
+<Score et="144.8">William Lansdell(9) lap=0 point=1 t=48.707 et=144.540</Score>
+<Score et="145.8">Roberto Guerrero(17) lap=0 point=1 t=49.940 et=145.780</Score>
+<Score et="146.3">George Gkoudenoudis(3) lap=0 point=1 t=50.386 et=146.220</Score>
+<Incident et="146.5">Franco Anderlucci(14) reported contact (1359.26) with another vehicle William Lansdell(9)</Incident>
+<Score et="147.6">Rob Hall(2) lap=0 point=1 t=51.505 et=147.340</Score>
+<Score et="148.5">Lucca Ribeiro(11) lap=0 point=1 t=52.504 et=148.340</Score>
+<Score et="149.6">Oliwier Baran(15) lap=0 point=1 t=53.655 et=149.480</Score>
+<Score et="150.2">RDE GHOST(16) lap=0 point=1 t=54.165 et=150.000</Score>
+<Score et="152.4">John Smith#8850(6) lap=0 point=1 t=56.459 et=152.300</Score>
+<Score et="152.9">Bregged B(5) lap=0 point=1 t=57.065 et=152.900</Score>
+<TrackLimits Driver="Chris Knox" ID="4" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="154.7">No Further Action</TrackLimits>
+<Score et="155.2">Chris Knox(4) lap=0 point=1 t=59.194 et=155.020</Score>
+<TrackLimits Driver="Roberto Guerrero" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="155.5">No Further Action</TrackLimits>
+<Score et="156.2">A DUFFIN(19) lap=0 point=1 t=60.171 et=156.000</Score>
+<Score et="158.1">Marky Mark#4445(10) lap=0 point=1 t=62.162 et=158.000</Score>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="158.6">No Further Action</TrackLimits>
+<Score et="159.5">LeBron Raymone James(12) lap=0 point=1 t=63.418 et=159.260</Score>
+<TrackLimits Driver="John Smith#8850" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="163.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Bregged B" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="165.3">No Further Action</TrackLimits>
+<Score et="166.3">Nicolas ElMa(13) lap=0 point=1 t=70.310 et=166.140</Score>
+<TrackLimits Driver="John Smith#8850" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="173.4">No Further Action</TrackLimits>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="181.3">No Further Action</TrackLimits>
+<TrackLimits Driver="George Gkoudenoudis" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="182.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Rob Hall" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="183.6">No Further Action</TrackLimits>
+<Incident et="185.4">Chris Knox(4) reported contact (45.97) with another vehicle A DUFFIN(19)</Incident>
+<Incident et="185.4">A DUFFIN(19) reported contact (23.89) with another vehicle Chris Knox(4)</Incident>
+<Incident et="186.5">A DUFFIN(19) reported contact (78.25) with another vehicle Chris Knox(4)</Incident>
+<Incident et="186.5">Chris Knox(4) reported contact (192.45) with another vehicle A DUFFIN(19)</Incident>
+<TrackLimits Driver="Marky Mark#4445" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="194.0">No Further Action</TrackLimits>
+<TrackLimits Driver="George Gkoudenoudis" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="200.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="202.7">No Further Action</TrackLimits>
+<Sector Driver="Leche Retro" ID="18" Sector="2" Class="GT3" et="206.1">Leche Retro(18) set new best for sector 2</Sector>
+<Score et="206.1">Leche Retro(18) lap=0 point=2 t=110.093 et=205.920</Score>
+<Score et="207.0">Kacper Sidor(1) lap=0 point=2 t=111.164 et=206.987</Score>
+<Score et="208.3">William Lansdell(9) lap=0 point=2 t=112.148 et=207.980</Score>
+<Incident et="208.3">John Smith#8850(6) reported contact (79.39) with another vehicle LeBron Raymone James(12)</Incident>
+<Incident et="208.3">John Smith#8850(6) reported contact (244.55) with another vehicle LeBron Raymone James(12)</Incident>
+<Incident et="208.4">LeBron Raymone James(12) reported contact (590.13) with another vehicle John Smith#8850(6)</Incident>
+<Incident et="208.4">LeBron Raymone James(12) reported contact (590.13) with another vehicle John Smith#8850(6)</Incident>
+<Score et="208.8">Franco Anderlucci(14) lap=0 point=2 t=112.765 et=208.600</Score>
+<Score et="208.9">Roberto Guerrero(17) lap=0 point=2 t=113.022 et=208.860</Score>
+<Score et="210.3">George Gkoudenoudis(3) lap=0 point=2 t=114.448 et=210.280</Score>
+<Score et="212.4">Rob Hall(2) lap=0 point=2 t=116.300 et=212.140</Score>
+<Score et="213.1">Lucca Ribeiro(11) lap=0 point=2 t=117.076 et=212.900</Score>
+<Score et="213.7">Oliwier Baran(15) lap=0 point=2 t=117.729 et=213.560</Score>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="214.5">No Further Action</TrackLimits>
+<Score et="214.8">RDE GHOST(16) lap=0 point=2 t=118.677 et=214.500</Score>
+<TrackLimits Driver="LeBron Raymone James" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="215.0">No Further Action</TrackLimits>
+<Score et="218.4">Bregged B(5) lap=0 point=2 t=122.494 et=218.320</Score>
+<Score et="219.9">Chris Knox(4) lap=0 point=2 t=123.880 et=219.720</Score>
+<TrackLimits Driver="Oliwier Baran" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="220.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Nicolas ElMa" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="220.6">No Further Action</TrackLimits>
+<Score et="221.0">A DUFFIN(19) lap=0 point=2 t=125.141 et=220.980</Score>
+<Score et="222.8">Marky Mark#4445(10) lap=0 point=2 t=126.843 et=222.680</Score>
+<Score et="224.2">LeBron Raymone James(12) lap=0 point=2 t=128.136 et=223.960</Score>
+<Score et="226.2">John Smith#8850(6) lap=0 point=2 t=130.193 et=226.020</Score>
+<Score et="230.6">Nicolas ElMa(13) lap=0 point=2 t=134.726 et=230.560</Score>
+<TrackLimits Driver="John Smith#8850" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="235.4">No Further Action</TrackLimits>
+<Sector Driver="Leche Retro" ID="18" Sector="3" Class="GT3" et="239.6">Leche Retro(18) set new best for sector 3</Sector>
+<Score et="239.6">Leche Retro(18) lap=1 point=0 t=143.635 et=239.460</Score>
+<Score et="240.7">Kacper Sidor(1) lap=1 point=0 t=144.864 et=240.686</Score>
+<Score et="242.1">William Lansdell(9) lap=1 point=0 t=146.027 et=241.860</Score>
+<Score et="242.8">Franco Anderlucci(14) lap=1 point=0 t=146.830 et=242.660</Score>
+<Score et="243.1">Roberto Guerrero(17) lap=1 point=0 t=147.183 et=243.020</Score>
+<Score et="246.3">George Gkoudenoudis(3) lap=1 point=0 t=150.412 et=246.240</Score>
+<Score et="246.8">Rob Hall(2) lap=1 point=0 t=150.770 et=246.600</Score>
+<Score et="247.4">Lucca Ribeiro(11) lap=1 point=0 t=151.394 et=247.220</Score>
+<Score et="247.8">Oliwier Baran(15) lap=1 point=0 t=151.889 et=247.720</Score>
+<Score et="249.0">RDE GHOST(16) lap=1 point=0 t=153.029 et=248.860</Score>
+<Score et="252.4">Bregged B(5) lap=1 point=0 t=156.510 et=252.340</Score>
+<Score et="254.4">Chris Knox(4) lap=1 point=0 t=158.333 et=254.160</Score>
+<Score et="254.7">A DUFFIN(19) lap=1 point=0 t=158.791 et=254.620</Score>
+<TrackLimits Driver="Leche Retro" ID="18" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="255.8">No Further Action</TrackLimits>
+<Score et="256.5">Marky Mark#4445(10) lap=1 point=0 t=160.585 et=256.420</Score>
+<Score et="258.6">LeBron Raymone James(12) lap=1 point=0 t=162.617 et=258.440</Score>
+<Incident et="260.1">William Lansdell(9) reported contact (10.69) with Post</Incident>
+<Incident et="260.3">William Lansdell(9) reported contact (3.17) with Post</Incident>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="261.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="262.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="263.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Oliwier Baran" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="265.0">No Further Action</TrackLimits>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="265.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Roberto Guerrero" ID="17" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="265.8">No Further Action</TrackLimits>
+<Score et="266.6">Nicolas ElMa(13) lap=1 point=0 t=170.565 et=266.400</Score>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="266.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="267.8">No Further Action</TrackLimits>
+<Score et="274.2">John Smith#8850(6) lap=1 point=0 t=178.154 et=273.980</Score>
+<TrackLimits Driver="Chris Knox" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="274.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Marky Mark#4445" ID="10" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="276.8">No Further Action</TrackLimits>
+<TrackLimits Driver="George Gkoudenoudis" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="279.9">No Further Action</TrackLimits>
+<Sector Driver="Leche Retro" ID="18" Sector="1" Class="GT3" et="280.1">Leche Retro(18) set new best for sector 1</Sector>
+<Score et="280.2">Leche Retro(18) lap=1 point=1 t=40.500 et=279.960</Score>
+<Score et="281.2">Kacper Sidor(1) lap=1 point=1 t=40.538 et=281.224</Score>
+<Score et="283.4">William Lansdell(9) lap=1 point=1 t=41.262 et=283.120</Score>
+<TrackLimits Driver="Nicolas ElMa" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="284.2">No Further Action</TrackLimits>
+<Score et="284.4">Roberto Guerrero(17) lap=1 point=1 t=41.348 et=284.360</Score>
+<Score et="284.8">Franco Anderlucci(14) lap=1 point=1 t=41.978 et=284.640</Score>
+<Score et="288.3">Rob Hall(2) lap=1 point=1 t=41.446 et=288.040</Score>
+<Score et="289.0">Lucca Ribeiro(11) lap=1 point=1 t=41.528 et=288.760</Score>
+<Score et="290.5">Oliwier Baran(15) lap=1 point=1 t=42.563 et=290.280</Score>
+<Score et="290.5">RDE GHOST(16) lap=1 point=1 t=41.424 et=290.280</Score>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="293.1">No Further Action</TrackLimits>
+<Score et="293.8">Bregged B(5) lap=1 point=1 t=41.310 et=293.660</Score>
+<Incident et="295.1">George Gkoudenoudis(3) reported contact (159.40) with Sign</Incident>
+<Incident et="295.1">George Gkoudenoudis(3) reported contact (158.86) with Sign</Incident>
+<Score et="295.2">Chris Knox(4) lap=1 point=1 t=40.735 et=294.900</Score>
+<Score et="295.6">A DUFFIN(19) lap=1 point=1 t=40.941 et=295.560</Score>
+<TrackLimits Driver="Roberto Guerrero" ID="17" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="296.5">No Further Action</TrackLimits>
+<Score et="297.6">Marky Mark#4445(10) lap=1 point=1 t=-1.000 et=297.520</Score>
+<Score et="299.2">LeBron Raymone James(12) lap=1 point=1 t=40.620 et=299.060</Score>
+<TrackLimits Driver="Marky Mark#4445" ID="10" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="300.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="301.0">No Further Action</TrackLimits>
+<TrackLimits Driver="A DUFFIN" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="307.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Rob Hall" ID="2" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="307.7">No Further Action</TrackLimits>
+<Score et="309.4">Nicolas ElMa(13) lap=1 point=1 t=42.912 et=309.300</Score>
+<TrackLimits Driver="Bregged B" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="309.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Leche Retro" ID="18" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="311.4">No Further Action</TrackLimits>
+<Incident et="311.9">Oliwier Baran(15) reported contact (3532.41) with Immovable</Incident>
+<TrackLimits Driver="Oliwier Baran" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="312.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="319.9">No Further Action</TrackLimits>
+<Penalty Driver="John Smith#8850" ID="6" Penalty="Stop/Go" Time="10" Laps="0" Reason="Speeding In Pitlane" et="321.1">John Smith#8850 received Stop/Go penalty, 10s, 0laps for Speeding In Pitlane. Result: penalties=1, 1st=Stop/Go,10s</Penalty>
+<TrackLimits Driver="LeBron Raymone James" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="332.4">No Further Action</TrackLimits>
+<TrackLimits Driver="LeBron Raymone James" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="336.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="341.1">No Further Action</TrackLimits>
+<TrackLimits Driver="John Smith#8850" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="341.5">No Further Action</TrackLimits>
+<Sector Driver="Leche Retro" ID="18" Sector="2" Class="GT3" et="341.9">Leche Retro(18) set new best for sector 2</Sector>
+<Score et="341.9">Leche Retro(18) lap=1 point=2 t=102.216 et=341.680</Score>
+<Score et="343.4">Kacper Sidor(1) lap=1 point=2 t=102.740 et=343.426</Score>
+<TrackLimits Driver="RDE GHOST" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="344.5">No Further Action</TrackLimits>
+<Score et="346.2">William Lansdell(9) lap=1 point=2 t=-1.000 et=345.920</Score>
+<Score et="347.2">Roberto Guerrero(17) lap=1 point=2 t=104.083 et=347.100</Score>
+<TrackLimits Driver="Bregged B" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="347.6">No Further Action</TrackLimits>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="348.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Roberto Guerrero" ID="17" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="349.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="349.0">No Further Action</TrackLimits>
+<Score et="349.8">Franco Anderlucci(14) lap=1 point=2 t=106.963 et=349.620</Score>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="352.1">No Further Action</TrackLimits>
+<Score et="352.4">Lucca Ribeiro(11) lap=1 point=2 t=105.008 et=352.240</Score>
+<Score et="353.8">Rob Hall(2) lap=1 point=2 t=107.026 et=353.620</Score>
+<Score et="354.8">RDE GHOST(16) lap=1 point=2 t=105.740 et=354.600</Score>
+<Score et="357.4">Chris Knox(4) lap=1 point=2 t=103.046 et=357.220</Score>
+<Score et="357.6">Bregged B(5) lap=1 point=2 t=105.254 et=357.600</Score>
+<TrackLimits Driver="LeBron Raymone James" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="358.3">No Further Action</TrackLimits>
+<Score et="359.0">A DUFFIN(19) lap=1 point=2 t=104.337 et=358.960</Score>
+<Score et="360.4">Marky Mark#4445(10) lap=1 point=2 t=103.951 et=360.360</Score>
+<Score et="368.3">LeBron Raymone James(12) lap=1 point=2 t=109.637 et=368.080</Score>
+<Score et="370.8">Oliwier Baran(15) lap=1 point=2 t=122.982 et=370.700</Score>
+<Score et="375.5">Leche Retro(18) lap=2 point=0 t=135.899 et=375.360</Score>
+<TrackLimits Driver="Nicolas ElMa" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="375.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="376.6">No Further Action</TrackLimits>
+<Score et="377.2">Kacper Sidor(1) lap=2 point=0 t=136.500 et=377.187</Score>
+<Sector Driver="William Lansdell" ID="9" Sector="3" Class="GT3" et="380.3">William Lansdell(9) set new best for sector 3</Sector>
+<Score et="380.3">William Lansdell(9) lap=2 point=0 t=138.135 et=380.000</Score>
+<Score et="380.7">Roberto Guerrero(17) lap=2 point=0 t=137.604 et=380.620</Score>
+<Score et="384.3">Nicolas ElMa(13) lap=1 point=2 t=117.775 et=384.180</Score>
+<Score et="384.6">Franco Anderlucci(14) lap=2 point=0 t=141.777 et=384.440</Score>
+<Score et="386.3">Lucca Ribeiro(11) lap=2 point=0 t=138.923 et=386.140</Score>
+<Score et="388.1">Rob Hall(2) lap=2 point=0 t=141.371 et=387.980</Score>
+<Score et="389.1">RDE GHOST(16) lap=2 point=0 t=140.062 et=388.920</Score>
+<TrackLimits Driver="Marky Mark#4445" ID="10" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="390.4">No Further Action</TrackLimits>
+<Score et="391.0">Chris Knox(4) lap=2 point=0 t=136.621 et=390.780</Score>
+<Score et="391.2">Bregged B(5) lap=2 point=0 t=138.851 et=391.200</Score>
+<Score et="392.4">A DUFFIN(19) lap=2 point=0 t=137.735 et=392.360</Score>
+<Score et="394.4">Marky Mark#4445(10) lap=2 point=0 t=137.950 et=394.360</Score>
+<Score et="402.4">LeBron Raymone James(12) lap=2 point=0 t=143.730 et=402.180</Score>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="403.3">No Further Action</TrackLimits>
+<Score et="404.8">Oliwier Baran(15) lap=2 point=0 t=156.831 et=404.560</Score>
+<Incident et="405.2">Bregged B(5) reported contact (1555.48) with another vehicle A DUFFIN(19)</Incident>
+<Incident et="405.2">A DUFFIN(19) reported contact (1542.96) with another vehicle Bregged B(5)</Incident>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="406.3">No Further Action</TrackLimits>
+<Incident et="406.4">Bregged B(5) reported contact (1080.93) with another vehicle A DUFFIN(19)</Incident>
+<Incident et="406.4">A DUFFIN(19) reported contact (1102.33) with another vehicle Bregged B(5)</Incident>
+<Sector Driver="Leche Retro" ID="18" Sector="1" Class="GT3" et="415.8">Leche Retro(18) set new best for sector 1</Sector>
+<Score et="415.8">Leche Retro(18) lap=2 point=1 t=40.276 et=415.640</Score>
+<Score et="418.1">Kacper Sidor(1) lap=2 point=1 t=40.909 et=418.096</Score>
+<Score et="418.9">Nicolas ElMa(13) lap=2 point=0 t=152.401 et=418.800</Score>
+<Score et="421.2">Roberto Guerrero(17) lap=2 point=1 t=40.525 et=421.140</Score>
+<Score et="421.4">William Lansdell(9) lap=2 point=1 t=41.163 et=421.160</Score>
+<Score et="426.0">Franco Anderlucci(14) lap=2 point=1 t=41.346 et=425.780</Score>
+<TrackLimits Driver="Oliwier Baran" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="426.6">No Further Action</TrackLimits>
+<Score et="428.1">Lucca Ribeiro(11) lap=2 point=1 t=41.831 et=427.980</Score>
+<Score et="429.7">Rob Hall(2) lap=2 point=1 t=41.547 et=429.520</Score>
+<Score et="430.4">RDE GHOST(16) lap=2 point=1 t=41.227 et=430.160</Score>
+<Score et="431.4">Chris Knox(4) lap=2 point=1 t=40.310 et=431.100</Score>
+<Score et="435.6">Marky Mark#4445(10) lap=2 point=1 t=41.215 et=435.580</Score>
+<TrackLimits Driver="Chris Knox" ID="4" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="436.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="437.7">No Further Action</TrackLimits>
+<Score et="438.7">Bregged B(5) lap=2 point=1 t=47.389 et=438.580</Score>
+<Score et="439.1">A DUFFIN(19) lap=2 point=1 t=46.672 et=439.040</Score>
+<TrackLimits Driver="Nicolas ElMa" ID="13" Lap="2" WarningPoints="0.5" CurrentPoints="0.5" Resolution="4" et="439.2">Warning</TrackLimits>
+<Sector Driver="LeBron Raymone James" ID="12" Sector="1" Class="GT3" et="442.6">LeBron Raymone James(12) set new best for sector 1</Sector>
+<Score et="442.6">LeBron Raymone James(12) lap=2 point=1 t=40.231 et=442.420</Score>
+<Score et="446.8">Oliwier Baran(15) lap=2 point=1 t=41.902 et=446.460</Score>
+<TrackLimits Driver="Kacper Sidor" ID="1" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="450.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Bregged B" ID="5" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="452.6">No Further Action</TrackLimits>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="453.2">No Further Action</TrackLimits>
+<Sector et="454.0">Roberto Guerrero(17) reports new suspension damage</Sector>
+<Incident et="454.0">Roberto Guerrero(17) reported contact (925.81) with another vehicle William Lansdell(9)</Incident>
+<Incident et="454.2">William Lansdell(9) reported contact (649.48) with another vehicle Roberto Guerrero(17)</Incident>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="458.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Roberto Guerrero" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="459.6">No Further Action</TrackLimits>
+<Score et="459.8">Nicolas ElMa(13) lap=2 point=1 t=-1.000 et=459.620</Score>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="464.9">No Further Action</TrackLimits>
+<TrackLimits Driver="RDE GHOST" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="466.4">No Further Action</TrackLimits>
+<TrackLimits Driver="A DUFFIN" ID="19" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="470.7">No Further Action</TrackLimits>
+<Incident et="472.2">Bregged B(5) reported contact (342.83) with another vehicle A DUFFIN(19)</Incident>
+<Incident et="472.2">A DUFFIN(19) reported contact (840.58) with another vehicle Bregged B(5)</Incident>
+<TrackLimits Driver="A DUFFIN" ID="19" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="475.7">No Further Action</TrackLimits>
+<Incident et="476.9">Bregged B(5) reported contact (62.48) with another vehicle A DUFFIN(19)</Incident>
+<Incident et="476.9">A DUFFIN(19) reported contact (48.95) with another vehicle Bregged B(5)</Incident>
+<Score et="477.9">Leche Retro(18) lap=2 point=2 t=102.279 et=477.640</Score>
+<Score et="479.8">Kacper Sidor(1) lap=2 point=2 t=102.634 et=479.820</Score>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="481.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Oliwier Baran" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="482.4">No Further Action</TrackLimits>
+<Incident et="483.6">A DUFFIN(19) reported contact (180.70) with another vehicle Bregged B(5)</Incident>
+<Incident et="483.6">Bregged B(5) reported contact (218.34) with another vehicle A DUFFIN(19)</Incident>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="484.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Roberto Guerrero" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="485.5">No Further Action</TrackLimits>
+<Score et="485.6">William Lansdell(9) lap=2 point=2 t=105.236 et=485.240</Score>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="487.2">No Further Action</TrackLimits>
+<Incident et="491.1">Roberto Guerrero(17) reported contact (511.50) with another vehicle RDE GHOST(16)</Incident>
+<Incident et="491.2">RDE GHOST(16) reported contact (594.42) with another vehicle Roberto Guerrero(17)</Incident>
+<Score et="491.4">Franco Anderlucci(14) lap=2 point=2 t=106.715 et=491.160</Score>
+<Score et="491.8">Lucca Ribeiro(11) lap=2 point=2 t=105.495 et=491.640</Score>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="491.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Bregged B" ID="5" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="492.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="493.1">No Further Action</TrackLimits>
+<Score et="493.6">Rob Hall(2) lap=2 point=2 t=105.419 et=493.400</Score>
+<Score et="494.4">Chris Knox(4) lap=2 point=2 t=103.421 et=494.200</Score>
+<Score et="495.4">RDE GHOST(16) lap=2 point=2 t=106.268 et=495.200</Score>
+<TrackLimits Driver="Nicolas ElMa" ID="13" Lap="2" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="495.9">No Further Action</TrackLimits>
+<Score et="500.2">Marky Mark#4445(10) lap=2 point=2 t=105.675 et=500.040</Score>
+<TrackLimits Driver="Roberto Guerrero" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="500.3">No Further Action</TrackLimits>
+<Incident et="501.7">Roberto Guerrero(17) reported contact (570.18) with another vehicle A DUFFIN(19)</Incident>
+<Incident et="502.5">Bregged B(5) reported contact (3869.55) with another vehicle Roberto Guerrero(17)</Incident>
+<Incident et="502.5">Roberto Guerrero(17) reported contact (3905.83) with another vehicle Bregged B(5)</Incident>
+<Incident et="502.6">Bregged B(5) reported contact (343.65) with Wheel</Incident>
+<TrackLimits Driver="Rob Hall" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="502.6">No Further Action</TrackLimits>
+<Score et="502.8">A DUFFIN(19) lap=2 point=2 t=110.373 et=502.740</Score>
+<Sector et="503.8">LeBron Raymone James(12) reports new suspension damage</Sector>
+<Incident et="503.8">Roberto Guerrero(17) reported contact (2507.95) with another vehicle LeBron Raymone James(12)</Incident>
+<Incident et="503.9">LeBron Raymone James(12) reported contact (2295.30) with another vehicle Roberto Guerrero(17)</Incident>
+<Score et="504.2">Bregged B(5) lap=2 point=2 t=112.998 et=504.200</Score>
+<Score et="506.2">LeBron Raymone James(12) lap=2 point=2 t=103.688 et=505.860</Score>
+<Score et="509.7">Roberto Guerrero(17) lap=2 point=2 t=128.974 et=509.600</Score>
+<TrackLimits Driver="Roberto Guerrero" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="510.3">No Further Action</TrackLimits>
+<Score et="511.5">Leche Retro(18) lap=3 point=0 t=135.965 et=511.340</Score>
+<Score et="512.2">Oliwier Baran(15) lap=2 point=2 t=107.494 et=512.040</Score>
+<TrackLimits Driver="LeBron Raymone James" ID="12" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="513.2">No Further Action</TrackLimits>
+<Score et="513.6">Kacper Sidor(1) lap=3 point=0 t=136.372 et=513.558</Score>
+<Score et="519.8">William Lansdell(9) lap=3 point=0 t=139.420 et=519.420</Score>
+<Score et="523.8">Nicolas ElMa(13) lap=2 point=2 t=-1.000 et=523.660</Score>
+<Score et="525.3">Franco Anderlucci(14) lap=3 point=0 t=140.621 et=525.060</Score>
+<Score et="526.3">Lucca Ribeiro(11) lap=3 point=0 t=140.028 et=526.180</Score>
+<Score et="528.1">Chris Knox(4) lap=3 point=0 t=137.083 et=527.880</Score>
+<Score et="529.4">RDE GHOST(16) lap=3 point=0 t=140.145 et=529.060</Score>
+<Score et="530.2">Rob Hall(2) lap=3 point=0 t=142.013 et=529.980</Score>
+<Score et="534.0">Marky Mark#4445(10) lap=3 point=0 t=139.595 et=533.960</Score>
+<TrackLimits Driver="Bregged B" ID="5" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="534.1">No Further Action</TrackLimits>
+<Score et="536.6">A DUFFIN(19) lap=3 point=0 t=144.133 et=536.500</Score>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="539.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Bregged B" ID="5" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="540.2">No Further Action</TrackLimits>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="542.3">No Further Action</TrackLimits>
+<Score et="547.4">Oliwier Baran(15) lap=3 point=0 t=142.794 et=547.340</Score>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="547.5">No Further Action</TrackLimits>
+<Score et="552.2">Leche Retro(18) lap=3 point=1 t=40.712 et=552.040</Score>
+<Score et="552.9">LeBron Raymone James(12) lap=3 point=0 t=150.433 et=552.620</Score>
+<Score et="553.8">Kacper Sidor(1) lap=3 point=1 t=40.277 et=553.835</Score>
+<TrackLimits Driver="Kacper Sidor" ID="1" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="558.9">No Further Action</TrackLimits>
+<Score et="558.9">Nicolas ElMa(13) lap=3 point=0 t=-1.000 et=558.820</Score>
+<Score et="560.4">William Lansdell(9) lap=3 point=1 t=40.646 et=560.060</Score>
+<TrackLimits Driver="Bregged B" ID="5" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="560.5">No Further Action</TrackLimits>
+<Score et="566.0">Franco Anderlucci(14) lap=3 point=1 t=40.763 et=565.820</Score>
+<Score et="568.8">Chris Knox(4) lap=3 point=1 t=40.644 et=568.520</Score>
+<Score et="569.1">Lucca Ribeiro(11) lap=3 point=1 t=42.708 et=568.880</Score>
+<Score et="571.3">RDE GHOST(16) lap=3 point=1 t=41.289 et=570.360</Score>
+<Score et="572.0">Rob Hall(2) lap=3 point=1 t=41.824 et=571.820</Score>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="572.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Bregged B" ID="5" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="574.2">No Further Action</TrackLimits>
+<Score et="574.8">Marky Mark#4445(10) lap=3 point=1 t=40.839 et=574.800</Score>
+<Score et="577.2">A DUFFIN(19) lap=3 point=1 t=40.637 et=577.120</Score>
+<TrackLimits Driver="LeBron Raymone James" ID="12" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="577.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="578.9">No Further Action</TrackLimits>
+<TrackLimits Driver="RDE GHOST" ID="16" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="579.5">No Further Action</TrackLimits>
+<Score et="584.5">Bregged B(5) lap=3 point=0 t=193.257 et=584.440</Score>
+<TrackLimits Driver="Oliwier Baran" ID="15" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="591.8">No Further Action</TrackLimits>
+<Score et="593.1">LeBron Raymone James(12) lap=3 point=1 t=40.336 et=592.940</Score>
+<Score et="597.3">Oliwier Baran(15) lap=3 point=1 t=49.881 et=597.220</Score>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="599.6">No Further Action</TrackLimits>
+<Score et="602.0">Nicolas ElMa(13) lap=3 point=1 t=43.043 et=601.860</Score>
+<TrackLimits Driver="Chris Knox" ID="4" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="602.8">No Further Action</TrackLimits>
+<TrackLimits Driver="LeBron Raymone James" ID="12" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="606.3">No Further Action</TrackLimits>
+<Score et="614.8">Leche Retro(18) lap=3 point=2 t=103.264 et=614.600</Score>
+<Score et="616.7">Kacper Sidor(1) lap=3 point=2 t=103.112 et=616.670</Score>
+<Score et="624.1">William Lansdell(9) lap=3 point=2 t=104.416 et=623.840</Score>
+<Score et="629.7">Franco Anderlucci(14) lap=3 point=2 t=104.388 et=629.440</Score>
+<Incident et="632.2">A DUFFIN(19) reported contact (64.92) with Sign</Incident>
+<Incident et="632.3">A DUFFIN(19) reported contact (64.66) with Sign</Incident>
+<Score et="632.7">Chris Knox(4) lap=3 point=2 t=104.618 et=632.480</Score>
+<Incident et="633.1">A DUFFIN(19) reported contact (1759.08) with Immovable</Incident>
+<Score et="633.7">Lucca Ribeiro(11) lap=3 point=2 t=107.289 et=633.460</Score>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="635.3">No Further Action</TrackLimits>
+<Score et="636.4">Rob Hall(2) lap=3 point=2 t=-1.000 et=636.180</Score>
+<Score et="637.4">RDE GHOST(16) lap=3 point=2 t=108.079 et=637.140</Score>
+<TrackLimits Driver="Rob Hall" ID="2" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="637.9">No Further Action</TrackLimits>
+<Score et="637.9">Marky Mark#4445(10) lap=3 point=2 t=103.831 et=637.800</Score>
+<TrackLimits Driver="Nicolas ElMa" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="638.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="638.9">No Further Action</TrackLimits>
+<TrackLimits Driver="A DUFFIN" ID="19" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="642.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Rob Hall" ID="2" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="645.2">No Further Action</TrackLimits>
+<Score et="648.5">Leche Retro(18) lap=4 point=0 t=136.943 et=648.280</Score>
+<Score et="650.5">Kacper Sidor(1) lap=4 point=0 t=136.896 et=650.455</Score>
+<Score et="651.5">A DUFFIN(19) lap=3 point=2 t=114.914 et=651.400</Score>
+<Score et="656.9">LeBron Raymone James(12) lap=3 point=2 t=104.187 et=656.800</Score>
+<Score et="658.4">William Lansdell(9) lap=4 point=0 t=138.642 et=658.060</Score>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="660.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="660.3">No Further Action</TrackLimits>
+<Score et="661.6">Oliwier Baran(15) lap=3 point=2 t=114.053 et=661.400</Score>
+<Score et="664.8">Franco Anderlucci(14) lap=4 point=0 t=139.423 et=664.480</Score>
+<Score et="666.8">Chris Knox(4) lap=4 point=0 t=138.770 et=666.640</Score>
+<Score et="667.6">Nicolas ElMa(13) lap=3 point=2 t=108.637 et=667.460</Score>
+<Score et="668.2">Lucca Ribeiro(11) lap=4 point=0 t=141.819 et=668.000</Score>
+<Score et="671.8">RDE GHOST(16) lap=4 point=0 t=142.471 et=671.540</Score>
+<Score et="671.9">Rob Hall(2) lap=4 point=0 t=141.711 et=671.700</Score>
+<Score et="672.1">Marky Mark#4445(10) lap=4 point=0 t=138.052 et=672.020</Score>
+<TrackLimits Driver="A DUFFIN" ID="19" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="676.1">No Further Action</TrackLimits>
+<Sector et="681.1">Franco Anderlucci(14) reports new suspension damage</Sector>
+<Incident et="681.1">Franco Anderlucci(14) reported contact (3461.90) with Immovable</Incident>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="681.3">No Further Action</TrackLimits>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="681.4">No Further Action</TrackLimits>
+<Incident et="683.1">Marky Mark#4445(10) reported contact (84.33) with Sign</Incident>
+<Incident et="683.2">Marky Mark#4445(10) reported contact (223.00) with Sign</Incident>
+<Score et="685.4">A DUFFIN(19) lap=4 point=0 t=148.899 et=685.380</Score>
+<TrackLimits Driver="Marky Mark#4445" ID="10" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="686.7">No Further Action</TrackLimits>
+<Score et="689.0">Leche Retro(18) lap=4 point=1 t=40.514 et=688.780</Score>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="690.6">No Further Action</TrackLimits>
+<Score et="691.1">LeBron Raymone James(12) lap=4 point=0 t=138.318 et=690.940</Score>
+<Score et="691.5">Kacper Sidor(1) lap=4 point=1 t=41.042 et=691.496</Score>
+<Score et="696.2">Oliwier Baran(15) lap=4 point=0 t=148.763 et=696.100</Score>
+<Score et="699.9">William Lansdell(9) lap=4 point=1 t=41.619 et=699.680</Score>
+<Score et="702.0">Nicolas ElMa(13) lap=4 point=0 t=143.132 et=701.940</Score>
+<Score et="707.2">Chris Knox(4) lap=4 point=1 t=40.395 et=707.040</Score>
+<TrackLimits Driver="LeBron Raymone James" ID="12" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="708.0">No Further Action</TrackLimits>
+<Score et="712.1">Lucca Ribeiro(11) lap=4 point=1 t=43.898 et=711.900</Score>
+<TrackLimits Driver="A DUFFIN" ID="19" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="712.9">No Further Action</TrackLimits>
+<Score et="714.2">RDE GHOST(16) lap=4 point=1 t=42.570 et=714.100</Score>
+<Score et="714.6">Marky Mark#4445(10) lap=4 point=1 t=42.539 et=714.560</Score>
+<Score et="714.8">Rob Hall(2) lap=4 point=1 t=42.894 et=714.600</Score>
+<Score et="716.1">Franco Anderlucci(14) lap=4 point=1 t=51.367 et=715.860</Score>
+<TrackLimits Driver="LeBron Raymone James" ID="12" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="716.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Leche Retro" ID="18" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="720.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="722.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Nicolas ElMa" ID="13" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="722.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Rob Hall" ID="2" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="725.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="726.4">No Further Action</TrackLimits>
+<Score et="732.5">LeBron Raymone James(12) lap=4 point=1 t=41.418 et=732.340</Score>
+<Score et="736.2">A DUFFIN(19) lap=4 point=1 t=50.612 et=736.000</Score>
+<Score et="743.1">Nicolas ElMa(13) lap=4 point=1 t=41.050 et=743.000</Score>
+<TrackLimits Driver="Oliwier Baran" ID="15" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="743.2">No Further Action</TrackLimits>
+<TrackLimits Driver="LeBron Raymone James" ID="12" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="745.2">No Further Action</TrackLimits>
+<Score et="745.2">Oliwier Baran(15) lap=4 point=1 t=48.926 et=745.040</Score>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="748.5">No Further Action</TrackLimits>
+<Score et="750.9">Leche Retro(18) lap=4 point=2 t=102.499 et=750.780</Score>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="752.6">No Further Action</TrackLimits>
+<Score et="753.7">Kacper Sidor(1) lap=4 point=2 t=103.254 et=753.709</Score>
+<Score et="763.4">William Lansdell(9) lap=4 point=2 t=105.093 et=763.140</Score>
+<TrackLimits Driver="Oliwier Baran" ID="15" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="766.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="768.2">No Further Action</TrackLimits>
+<Sector Driver="Chris Knox" ID="4" Sector="2" Class="GT3" et="768.9">Chris Knox(4) set new best for sector 2</Sector>
+<Score et="768.9">Chris Knox(4) lap=4 point=2 t=102.021 et=768.660</Score>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="770.0">No Further Action</TrackLimits>
+<Score et="777.2">Lucca Ribeiro(11) lap=4 point=2 t=109.100 et=777.100</Score>
+<Score et="778.9">RDE GHOST(16) lap=4 point=2 t=107.115 et=778.660</Score>
+<Score et="780.1">Rob Hall(2) lap=4 point=2 t=108.231 et=779.920</Score>
+<Score et="780.6">Marky Mark#4445(10) lap=4 point=2 t=108.510 et=780.520</Score>
+<Score et="781.6">Franco Anderlucci(14) lap=4 point=2 t=116.939 et=781.420</Score>
+<TrackLimits Driver="Oliwier Baran" ID="15" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="783.4">No Further Action</TrackLimits>
+<Score et="784.6">Leche Retro(18) lap=5 point=0 t=136.137 et=784.420</Score>
+<Score et="787.4">Kacper Sidor(1) lap=5 point=0 t=136.896 et=787.350</Score>
+<TrackLimits Driver="A DUFFIN" ID="19" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="788.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="791.1">No Further Action</TrackLimits>
+<Score et="796.8">LeBron Raymone James(12) lap=4 point=2 t=105.635 et=796.560</Score>
+<TrackLimits Driver="Nicolas ElMa" ID="13" Lap="4" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="797.1">No Further Action</TrackLimits>
+<Score et="797.6">William Lansdell(9) lap=5 point=0 t=139.316 et=797.380</Score>
+<Score et="799.0">A DUFFIN(19) lap=4 point=2 t=113.482 et=798.880</Score>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="802.2">No Further Action</TrackLimits>
+<Score et="803.0">Chris Knox(4) lap=5 point=0 t=136.170 et=802.800</Score>
+<Score et="807.8">Nicolas ElMa(13) lap=4 point=2 t=105.702 et=807.640</Score>
+<Penalty Driver="Bregged B" ID="5" Penalty="Stop/Go" Time="10" Laps="0" Reason="Speeding In Pitlane" et="808.6">Bregged B received Stop/Go penalty, 10s, 0laps for Speeding In Pitlane. Result: penalties=1, 1st=Stop/Go,10s</Penalty>
+<Score et="811.6">Lucca Ribeiro(11) lap=5 point=0 t=143.479 et=811.480</Score>
+<Score et="812.5">Oliwier Baran(15) lap=4 point=2 t=116.025 et=812.140</Score>
+<Score et="813.5">RDE GHOST(16) lap=5 point=0 t=141.815 et=813.360</Score>
+<Score et="814.4">Rob Hall(2) lap=5 point=0 t=142.496 et=814.200</Score>
+<Score et="814.5">Marky Mark#4445(10) lap=5 point=0 t=142.395 et=814.420</Score>
+<Score et="816.9">Franco Anderlucci(14) lap=5 point=0 t=152.285 et=816.760</Score>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="818.0">No Further Action</TrackLimits>
+<Score et="825.2">Leche Retro(18) lap=5 point=1 t=40.492 et=824.900</Score>
+<Score et="827.6">Kacper Sidor(1) lap=5 point=1 t=40.222 et=827.573</Score>
+<Sector Driver="Kacper Sidor" ID="1" Sector="1" Class="GT3" et="827.6">Kacper Sidor(1) set new best for sector 1</Sector>
+<TrackLimits Driver="Rob Hall" ID="2" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="828.4">No Further Action</TrackLimits>
+<Score et="830.7">LeBron Raymone James(12) lap=5 point=0 t=139.560 et=830.500</Score>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="832.3">No Further Action</TrackLimits>
+<Score et="832.4">A DUFFIN(19) lap=5 point=0 t=146.877 et=832.260</Score>
+<TrackLimits Driver="Kacper Sidor" ID="1" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="832.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Bregged B" ID="5" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="833.9">No Further Action</TrackLimits>
+<TrackLimits Driver="RDE GHOST" ID="16" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="834.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Marky Mark#4445" ID="10" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="835.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="837.4">No Further Action</TrackLimits>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="837.8">No Further Action</TrackLimits>
+<Score et="838.7">William Lansdell(9) lap=5 point=1 t=41.021 et=838.400</Score>
+<Score et="841.7">Nicolas ElMa(13) lap=5 point=0 t=139.642 et=841.580</Score>
+<Sector Driver="Chris Knox" ID="4" Sector="1" Class="GT3" et="843.0">Chris Knox(4) set new best for sector 1</Sector>
+<Score et="843.0">Chris Knox(4) lap=5 point=1 t=40.036 et=842.840</Score>
+<Incident et="846.3">Lucca Ribeiro(11) reported contact (38.85) with Post</Incident>
+<Incident et="846.4">Lucca Ribeiro(11) reported contact (41.13) with Post</Incident>
+<Incident et="846.8">Lucca Ribeiro(11) reported contact (89.99) with Post</Incident>
+<Score et="847.2">Oliwier Baran(15) lap=5 point=0 t=150.906 et=847.020</Score>
+<Incident et="847.5">Lucca Ribeiro(11) reported contact (37.24) with Post</Incident>
+<Incident et="847.5">Lucca Ribeiro(11) reported contact (138.64) with Post</Incident>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="849.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="849.4">No Further Action</TrackLimits>
+<Score et="853.0">Lucca Ribeiro(11) lap=5 point=1 t=41.380 et=852.860</Score>
+<Score et="853.3">Bregged B(5) lap=3 point=1 t=268.778 et=853.220</Score>
+<Score et="855.1">RDE GHOST(16) lap=5 point=1 t=41.534 et=854.880</Score>
+<Score et="855.6">Marky Mark#4445(10) lap=5 point=1 t=41.061 et=855.480</Score>
+<Score et="856.5">Rob Hall(2) lap=5 point=1 t=42.141 et=856.340</Score>
+<Score et="859.2">Franco Anderlucci(14) lap=5 point=1 t=42.212 et=858.980</Score>
+<TrackLimits Driver="Kacper Sidor" ID="1" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="863.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="863.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Bregged B" ID="5" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="865.3">No Further Action</TrackLimits>
+<Score et="872.6">A DUFFIN(19) lap=5 point=1 t=40.269 et=872.540</Score>
+<Score et="876.3">LeBron Raymone James(12) lap=5 point=1 t=45.529 et=876.020</Score>
+<TrackLimits Driver="Nicolas ElMa" ID="13" Lap="5" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="877.4">No Further Action</TrackLimits>
+<Sector et="880.5">Bregged B(5) reports new suspension damage</Sector>
+<Incident et="880.5">Bregged B(5) reported contact (973.88) with another vehicle Lucca Ribeiro(11)</Incident>
+<Sector et="880.5">Lucca Ribeiro(11) reports new suspension damage</Sector>
+<Incident et="880.6">Lucca Ribeiro(11) reported contact (187.59) with another vehicle Bregged B(5)</Incident>
+<Incident et="880.9">Lucca Ribeiro(11) reported contact (417.38) with another vehicle Bregged B(5)</Incident>
+<Score et="887.0">Leche Retro(18) lap=5 point=2 t=102.368 et=886.780</Score>
+<TrackLimits Driver="LeBron Raymone James" ID="12" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="888.7">No Further Action</TrackLimits>
+<Score et="889.8">Kacper Sidor(1) lap=5 point=2 t=102.434 et=889.785</Score>
+<TrackLimits Driver="Bregged B" ID="5" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="889.8">No Further Action</TrackLimits>
+<Score et="891.0">Oliwier Baran(15) lap=5 point=1 t=43.854 et=890.860</Score>
+<TrackLimits Driver="Leche Retro" ID="18" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="893.2">No Further Action</TrackLimits>
+<Score et="898.8">Nicolas ElMa(13) lap=5 point=1 t=57.074 et=898.660</Score>
+<Score et="901.8">William Lansdell(9) lap=5 point=2 t=-1.000 et=901.580</Score>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="904.7">No Further Action</TrackLimits>
+<Score et="904.8">Chris Knox(4) lap=5 point=2 t=101.682 et=904.500</Score>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="905.3">No Further Action</TrackLimits>
+<TrackLimits Driver="LeBron Raymone James" ID="12" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="909.0">No Further Action</TrackLimits>
+<Score et="916.6">Lucca Ribeiro(11) lap=5 point=2 t=-1.000 et=916.480</Score>
+<Score et="917.5">Bregged B(5) lap=3 point=2 t=333.028 et=917.480</Score>
+<Score et="918.3">Marky Mark#4445(10) lap=5 point=2 t=103.802 et=918.220</Score>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="918.4">No Further Action</TrackLimits>
+<Score et="919.5">RDE GHOST(16) lap=5 point=2 t=105.951 et=919.300</Score>
+<Score et="920.5">Leche Retro(18) lap=6 point=0 t=135.892 et=920.300</Score>
+<Score et="920.8">Rob Hall(2) lap=5 point=2 t=106.400 et=920.600</Score>
+<TrackLimits Driver="Marky Mark#4445" ID="10" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="922.0">No Further Action</TrackLimits>
+<Score et="922.0">Franco Anderlucci(14) lap=5 point=2 t=105.028 et=921.800</Score>
+<Score et="923.1">Kacper Sidor(1) lap=6 point=0 t=135.782 et=923.132</Score>
+<TrackLimits Driver="RDE GHOST" ID="16" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="926.2">No Further Action</TrackLimits>
+<Score et="934.6">A DUFFIN(19) lap=5 point=2 t=102.277 et=934.540</Score>
+<Score et="935.8">William Lansdell(9) lap=6 point=0 t=138.168 et=935.540</Score>
+<Score et="938.5">Chris Knox(4) lap=6 point=0 t=135.383 et=938.200</Score>
+<Score et="938.6">LeBron Raymone James(12) lap=5 point=2 t=107.922 et=938.420</Score>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="945.7">No Further Action</TrackLimits>
+<Score et="952.0">Marky Mark#4445(10) lap=6 point=0 t=137.594 et=952.000</Score>
+<Score et="952.5">Lucca Ribeiro(11) lap=6 point=0 t=140.857 et=952.340</Score>
+<Score et="953.8">RDE GHOST(16) lap=6 point=0 t=140.125 et=953.480</Score>
+<Score et="954.9">Rob Hall(2) lap=6 point=0 t=140.461 et=954.660</Score>
+<TrackLimits Driver="Chris Knox" ID="4" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="955.0">No Further Action</TrackLimits>
+<Score et="955.6">Oliwier Baran(15) lap=5 point=2 t=108.397 et=955.420</Score>
+<Score et="955.9">Bregged B(5) lap=4 point=0 t=371.455 et=955.900</Score>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="956.0">No Further Action</TrackLimits>
+<Score et="956.3">Franco Anderlucci(14) lap=6 point=0 t=139.367 et=956.140</Score>
+<TrackLimits Driver="Chris Knox" ID="4" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="960.8">No Further Action</TrackLimits>
+<Score et="961.0">Leche Retro(18) lap=6 point=1 t=40.572 et=960.880</Score>
+<Penalty et="963.9">Bregged B served 1st Stop/Go penalty, result: penalties=0, 1st=Stop/Go,10s</Penalty>
+<Score et="964.0">Kacper Sidor(1) lap=6 point=1 t=40.839 et=963.972</Score>
+<Score et="968.1">A DUFFIN(19) lap=6 point=0 t=135.783 et=968.040</Score>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="969.6">No Further Action</TrackLimits>
+<Score et="970.5">Nicolas ElMa(13) lap=5 point=2 t=128.759 et=970.340</Score>
+<TrackLimits Driver="RDE GHOST" ID="16" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="971.3">No Further Action</TrackLimits>
+<Score et="972.7">LeBron Raymone James(12) lap=6 point=0 t=141.929 et=972.420</Score>
+<TrackLimits Driver="Marky Mark#4445" ID="10" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="972.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="973.1">No Further Action</TrackLimits>
+<Score et="977.2">William Lansdell(9) lap=6 point=1 t=41.419 et=976.960</Score>
+<Score et="983.1">Chris Knox(4) lap=6 point=1 t=44.780 et=982.980</Score>
+<TrackLimits Driver="Chris Knox" ID="4" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="989.1">No Further Action</TrackLimits>
+<Score et="990.2">Oliwier Baran(15) lap=6 point=0 t=143.092 et=990.100</Score>
+<Score et="993.8">Lucca Ribeiro(11) lap=6 point=1 t=41.395 et=993.720</Score>
+<Score et="994.5">Marky Mark#4445(10) lap=6 point=1 t=42.422 et=994.420</Score>
+<TrackLimits Driver="Chris Knox" ID="4" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="994.9">No Further Action</TrackLimits>
+<Score et="995.6">RDE GHOST(16) lap=6 point=1 t=41.910 et=995.380</Score>
+<Score et="996.3">Rob Hall(2) lap=6 point=1 t=41.486 et=996.140</Score>
+<Score et="997.5">Franco Anderlucci(14) lap=6 point=1 t=41.086 et=997.220</Score>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1003.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Marky Mark#4445" ID="10" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1003.9">No Further Action</TrackLimits>
+<Score et="1008.6">A DUFFIN(19) lap=6 point=1 t=40.521 et=1008.580</Score>
+<Score et="1009.6">Nicolas ElMa(13) lap=6 point=0 t=167.841 et=1009.420</Score>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1009.7">No Further Action</TrackLimits>
+<Score et="1013.8">LeBron Raymone James(12) lap=6 point=1 t=41.160 et=1013.580</Score>
+<Score et="1023.3">Leche Retro(18) lap=6 point=2 t=102.845 et=1023.140</Score>
+<Score et="1025.9">Kacper Sidor(1) lap=6 point=2 t=102.728 et=1025.861</Score>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1026.7">No Further Action</TrackLimits>
+<Incident et="1028.9">Rob Hall(2) reported contact (826.17) with another vehicle Franco Anderlucci(14)</Incident>
+<Incident et="1029.0">Franco Anderlucci(14) reported contact (657.10) with another vehicle Rob Hall(2)</Incident>
+<Incident et="1030.7">Rob Hall(2) reported contact (1165.83) with another vehicle Franco Anderlucci(14)</Incident>
+<Incident et="1030.8">Franco Anderlucci(14) reported contact (1328.75) with another vehicle Rob Hall(2)</Incident>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1030.9">No Further Action</TrackLimits>
+<Score et="1032.8">Oliwier Baran(15) lap=6 point=1 t=42.628 et=1032.740</Score>
+<Score et="1034.0">Bregged B(5) lap=4 point=1 t=78.101 et=1034.000</Score>
+<Score et="1041.6">William Lansdell(9) lap=6 point=2 t=-1.000 et=1041.340</Score>
+<TrackLimits Driver="A DUFFIN" ID="19" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1042.9">No Further Action</TrackLimits>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1043.6">No Further Action</TrackLimits>
+<Sector Driver="Chris Knox" ID="4" Sector="2" Class="GT3" et="1044.6">Chris Knox(4) set new best for sector 2</Sector>
+<Score et="1044.6">Chris Knox(4) lap=6 point=2 t=106.221 et=1044.420</Score>
+<TrackLimits Driver="A DUFFIN" ID="19" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1045.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Rob Hall" ID="2" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1046.2">No Further Action</TrackLimits>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1048.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Oliwier Baran" ID="15" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1052.1">No Further Action</TrackLimits>
+<Score et="1056.3">Lucca Ribeiro(11) lap=6 point=2 t=103.844 et=1056.180</Score>
+<Score et="1056.8">Marky Mark#4445(10) lap=6 point=2 t=104.701 et=1056.700</Score>
+<Score et="1056.9">Leche Retro(18) lap=7 point=0 t=136.447 et=1056.740</Score>
+<Score et="1059.3">RDE GHOST(16) lap=6 point=2 t=105.654 et=1059.140</Score>
+<Score et="1059.4">Kacper Sidor(1) lap=7 point=0 t=136.260 et=1059.393</Score>
+<Score et="1061.6">Franco Anderlucci(14) lap=6 point=2 t=105.201 et=1061.340</Score>
+<TrackLimits Driver="Marky Mark#4445" ID="10" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1062.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1062.9">No Further Action</TrackLimits>
+<TrackLimits Driver="RDE GHOST" ID="16" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1066.5">No Further Action</TrackLimits>
+<Score et="1074.0">A DUFFIN(19) lap=6 point=2 t=105.873 et=1073.920</Score>
+<Score et="1076.0">William Lansdell(9) lap=7 point=0 t=140.190 et=1075.740</Score>
+<Score et="1076.1">Rob Hall(2) lap=6 point=2 t=121.288 et=1075.940</Score>
+<Score et="1076.7">LeBron Raymone James(12) lap=6 point=2 t=104.032 et=1076.460</Score>
+<Score et="1078.0">Chris Knox(4) lap=7 point=0 t=139.604 et=1077.800</Score>
+<TrackLimits Driver="Nicolas ElMa" ID="13" Lap="6" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1084.5">No Further Action</TrackLimits>
+<Score et="1090.4">Lucca Ribeiro(11) lap=7 point=0 t=137.879 et=1090.220</Score>
+<Score et="1091.1">Marky Mark#4445(10) lap=7 point=0 t=139.033 et=1091.040</Score>
+<Score et="1094.2">RDE GHOST(16) lap=7 point=0 t=140.458 et=1093.940</Score>
+<Score et="1095.6">Franco Anderlucci(14) lap=7 point=0 t=139.218 et=1095.360</Score>
+<Score et="1097.5">Bregged B(5) lap=4 point=2 t=141.541 et=1097.440</Score>
+<Score et="1097.7">Leche Retro(18) lap=7 point=1 t=40.773 et=1097.520</Score>
+<TrackLimits Driver="Bregged B" ID="5" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1098.9">No Further Action</TrackLimits>
+<Score et="1099.4">Oliwier Baran(15) lap=6 point=2 t=109.156 et=1099.260</Score>
+<Score et="1100.1">Kacper Sidor(1) lap=7 point=1 t=40.719 et=1100.112</Score>
+<TrackLimits Driver="Nicolas ElMa" ID="13" Lap="6" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1100.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Chris Knox" ID="4" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1101.9">No Further Action</TrackLimits>
+<Score et="1108.0">A DUFFIN(19) lap=7 point=0 t=139.882 et=1107.940</Score>
+<Score et="1109.9">Rob Hall(2) lap=7 point=0 t=154.987 et=1109.640</Score>
+<Score et="1110.6">LeBron Raymone James(12) lap=7 point=0 t=138.070 et=1110.480</Score>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1113.9">No Further Action</TrackLimits>
+<Score et="1117.9">William Lansdell(9) lap=7 point=1 t=41.911 et=1117.640</Score>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1119.5">No Further Action</TrackLimits>
+<Score et="1123.2">Chris Knox(4) lap=7 point=1 t=45.176 et=1122.980</Score>
+<Score et="1124.0">Nicolas ElMa(13) lap=6 point=1 t=114.444 et=1123.880</Score>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1129.6">No Further Action</TrackLimits>
+<Score et="1131.4">Bregged B(5) lap=5 point=0 t=175.366 et=1131.260</Score>
+<Score et="1131.9">Lucca Ribeiro(11) lap=7 point=1 t=41.484 et=1131.700</Score>
+<Score et="1131.9">Marky Mark#4445(10) lap=7 point=1 t=40.828 et=1131.860</Score>
+<TrackLimits Driver="Nicolas ElMa" ID="13" Lap="6" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1133.8">No Further Action</TrackLimits>
+<Score et="1133.8">Oliwier Baran(15) lap=7 point=0 t=143.554 et=1133.660</Score>
+<TrackLimits Driver="Kacper Sidor" ID="1" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1135.2">No Further Action</TrackLimits>
+<TrackLimits Driver="LeBron Raymone James" ID="12" Lap="7" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="1135.7">Warning</TrackLimits>
+<Score et="1135.9">RDE GHOST(16) lap=7 point=1 t=41.700 et=1135.640</Score>
+<Score et="1137.4">Franco Anderlucci(14) lap=7 point=1 t=41.842 et=1137.200</Score>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1138.4">No Further Action</TrackLimits>
+<Score et="1148.2">A DUFFIN(19) lap=7 point=1 t=40.247 et=1148.180</Score>
+<Score et="1151.3">LeBron Raymone James(12) lap=7 point=1 t=-1.000 et=1151.160</Score>
+<Score et="1151.6">Rob Hall(2) lap=7 point=1 t=41.818 et=1151.460</Score>
+<TrackLimits Driver="Oliwier Baran" ID="15" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1152.9">No Further Action</TrackLimits>
+<Score et="1159.8">Leche Retro(18) lap=7 point=2 t=102.927 et=1159.680</Score>
+<Sector et="1161.9">A DUFFIN(19) reports new suspension damage</Sector>
+<Incident et="1162.0">A DUFFIN(19) reported contact (5681.78) with Immovable</Incident>
+<Score et="1162.1">Kacper Sidor(1) lap=7 point=2 t=102.693 et=1162.085</Score>
+<TrackLimits Driver="Leche Retro" ID="18" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1166.2">No Further Action</TrackLimits>
+<TrackLimits Driver="A DUFFIN" ID="19" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1167.6">No Further Action</TrackLimits>
+<Score et="1172.7">Bregged B(5) lap=5 point=1 t=41.375 et=1172.640</Score>
+<Score et="1175.8">Oliwier Baran(15) lap=7 point=1 t=41.964 et=1175.620</Score>
+<Score et="1180.8">William Lansdell(9) lap=7 point=2 t=104.781 et=1180.520</Score>
+<TrackLimits Driver="Nicolas ElMa" ID="13" Lap="6" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1183.8">No Further Action</TrackLimits>
+<Score et="1184.8">Chris Knox(4) lap=7 point=2 t=106.832 et=1184.620</Score>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1187.0">No Further Action</TrackLimits>
+<TrackLimits Driver="LeBron Raymone James" ID="12" Lap="7" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1187.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="1" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1188.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Rob Hall" ID="2" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1188.2">No Further Action</TrackLimits>
+<Score et="1193.5">Leche Retro(18) lap=8 point=0 t=136.578 et=1193.320</Score>
+<Score et="1195.0">Lucca Ribeiro(11) lap=7 point=2 t=-1.000 et=1194.840</Score>
+<Score et="1195.7">Marky Mark#4445(10) lap=7 point=2 t=104.621 et=1195.660</Score>
+<Score et="1195.8">Kacper Sidor(1) lap=8 point=0 t=136.374 et=1195.766</Score>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1195.9">No Further Action</TrackLimits>
+<Score et="1198.2">Nicolas ElMa(13) lap=6 point=2 t=188.664 et=1198.100</Score>
+<Score et="1199.6">RDE GHOST(16) lap=7 point=2 t=105.497 et=1199.440</Score>
+<Score et="1200.0">Franco Anderlucci(14) lap=7 point=2 t=104.382 et=1199.740</Score>
+<TrackLimits Driver="Nicolas ElMa" ID="13" Lap="6" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1206.2">No Further Action</TrackLimits>
+<TrackLimits Driver="RDE GHOST" ID="16" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1206.4">No Further Action</TrackLimits>
+<Score et="1214.7">LeBron Raymone James(12) lap=7 point=2 t=-1.000 et=1214.400</Score>
+<Score et="1214.8">William Lansdell(9) lap=8 point=0 t=138.828 et=1214.560</Score>
+<Score et="1215.6">Rob Hall(2) lap=7 point=2 t=105.752 et=1215.400</Score>
+<Score et="1217.6">A DUFFIN(19) lap=7 point=2 t=109.636 et=1217.560</Score>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1219.8">No Further Action</TrackLimits>
+<Score et="1220.2">Chris Knox(4) lap=8 point=0 t=142.223 et=1220.020</Score>
+<Score et="1229.5">Lucca Ribeiro(11) lap=8 point=0 t=139.084 et=1229.300</Score>
+<Score et="1229.8">Marky Mark#4445(10) lap=8 point=0 t=138.651 et=1229.680</Score>
+<Score et="1234.2">Franco Anderlucci(14) lap=8 point=0 t=138.634 et=1233.980</Score>
+<Score et="1234.3">Leche Retro(18) lap=8 point=1 t=40.752 et=1234.080</Score>
+<Score et="1234.6">RDE GHOST(16) lap=8 point=0 t=140.460 et=1234.400</Score>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1235.4">No Further Action</TrackLimits>
+<Score et="1237.2">Nicolas ElMa(13) lap=7 point=0 t=227.646 et=1237.080</Score>
+<Score et="1237.4">Kacper Sidor(1) lap=8 point=1 t=41.593 et=1237.359</Score>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1238.6">No Further Action</TrackLimits>
+<Score et="1239.7">Oliwier Baran(15) lap=7 point=2 t=105.898 et=1239.560</Score>
+<TrackLimits Driver="Bregged B" ID="5" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1245.9">No Further Action</TrackLimits>
+<Score et="1247.0">Bregged B(5) lap=5 point=2 t=115.680 et=1246.940</Score>
+<Score et="1248.4">LeBron Raymone James(12) lap=8 point=0 t=-1.000 et=1248.240</Score>
+<Score et="1249.6">Rob Hall(2) lap=8 point=0 t=139.702 et=1249.340</Score>
+<Score et="1251.8">A DUFFIN(19) lap=8 point=0 t=143.772 et=1251.700</Score>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1252.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1253.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Nicolas ElMa" ID="13" Lap="7" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1255.5">No Further Action</TrackLimits>
+<Score et="1256.6">William Lansdell(9) lap=8 point=1 t=41.693 et=1256.260</Score>
+<Score et="1261.1">Chris Knox(4) lap=8 point=1 t=40.890 et=1260.900</Score>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1266.6">No Further Action</TrackLimits>
+<Score et="1270.9">Lucca Ribeiro(11) lap=8 point=1 t=41.483 et=1270.780</Score>
+<Score et="1271.1">Marky Mark#4445(10) lap=8 point=1 t=41.362 et=1271.060</Score>
+<TrackLimits Driver="RDE GHOST" ID="16" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1271.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="1" Lap="8" WarningPoints="0.5" CurrentPoints="0.5" Resolution="4" et="1272.5">Warning</TrackLimits>
+<Score et="1273.7">Oliwier Baran(15) lap=8 point=0 t=139.944 et=1273.600</Score>
+<Incident et="1274.3">Franco Anderlucci(14) reported contact (403.93) with another vehicle RDE GHOST(16)</Incident>
+<Incident et="1274.4">RDE GHOST(16) reported contact (444.88) with another vehicle Franco Anderlucci(14)</Incident>
+<Score et="1276.4">RDE GHOST(16) lap=8 point=1 t=41.812 et=1276.200</Score>
+<Score et="1276.6">Franco Anderlucci(14) lap=8 point=1 t=42.396 et=1276.380</Score>
+<Incident et="1279.8">RDE GHOST(16) reported contact (289.23) with another vehicle Franco Anderlucci(14)</Incident>
+<Incident et="1280.0">Franco Anderlucci(14) reported contact (360.66) with another vehicle RDE GHOST(16)</Incident>
+<Score et="1281.2">Bregged B(5) lap=6 point=0 t=149.804 et=1281.080</Score>
+<Score et="1284.8">Nicolas ElMa(13) lap=7 point=1 t=47.579 et=1284.660</Score>
+<Incident et="1286.9">Lucca Ribeiro(11) reported contact (31.98) with Post</Incident>
+<Incident et="1287.0">Lucca Ribeiro(11) reported contact (46.67) with Post</Incident>
+<Score et="1288.7">LeBron Raymone James(12) lap=8 point=1 t=40.285 et=1288.540</Score>
+<Incident et="1291.3">RDE GHOST(16) reported contact (1066.46) with another vehicle Franco Anderlucci(14)</Incident>
+<Incident et="1291.4">Franco Anderlucci(14) reported contact (896.26) with another vehicle RDE GHOST(16)</Incident>
+<Score et="1291.4">Rob Hall(2) lap=8 point=1 t=41.777 et=1291.120</Score>
+<Incident et="1292.9">RDE GHOST(16) reported contact (6.61) with Post</Incident>
+<Incident et="1293.4">RDE GHOST(16) reported contact (70.53) with Post</Incident>
+<Score et="1293.4">A DUFFIN(19) lap=8 point=1 t=41.641 et=1293.340</Score>
+<Score et="1296.3">Leche Retro(18) lap=8 point=2 t=102.736 et=1296.060</Score>
+<Score et="1299.3">Kacper Sidor(1) lap=8 point=2 t=-1.000 et=1299.273</Score>
+<Incident et="1300.4">Franco Anderlucci(14) reported contact (65.43) with another vehicle RDE GHOST(16)</Incident>
+<TrackLimits Driver="Kacper Sidor" ID="1" Lap="8" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1305.1">No Further Action</TrackLimits>
+<Incident et="1308.4">Rob Hall(2) reported contact (24.27) with Post</Incident>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1310.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Nicolas ElMa" ID="13" Lap="7" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1312.2">No Further Action</TrackLimits>
+<Score et="1315.8">Oliwier Baran(15) lap=8 point=1 t=42.132 et=1315.740</Score>
+<Score et="1319.9">William Lansdell(9) lap=8 point=2 t=-1.000 et=1319.740</Score>
+<TrackLimits Driver="William Lansdell" ID="9" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1322.1">No Further Action</TrackLimits>
+<Score et="1322.5">Bregged B(5) lap=6 point=1 t=41.376 et=1322.440</Score>
+<Score et="1322.6">Chris Knox(4) lap=8 point=2 t=102.458 et=1322.480</Score>
+<TrackLimits Driver="A DUFFIN" ID="19" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1328.7">No Further Action</TrackLimits>
+<Score et="1329.8">Checkered for Leche Retro, laps=9/2147483647, endET=1329.580078/1295.822510, crossedAfterTime=0</Score>
+<Score et="1329.8">Leche Retro(18) lap=9 point=0 t=136.242 et=1329.580</Score>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1331.4">No Further Action</TrackLimits>
+<Score et="1333.2">Kacper Sidor(1) lap=9 point=0 t=-1.000 et=1333.170</Score>
+<Score et="1333.3">Lucca Ribeiro(11) lap=8 point=2 t=103.909 et=1333.200</Score>
+<Score et="1334.2">Marky Mark#4445(10) lap=8 point=2 t=104.456 et=1334.140</Score>
+<ChatMessage et="1336.6">K Sidor: sorry retro for t1 </ChatMessage>
+<TrackLimits Driver="Lucca Ribeiro" ID="11" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1338.6">No Further Action</TrackLimits>
+<Score et="1339.7">Franco Anderlucci(14) lap=8 point=2 t=105.547 et=1339.540</Score>
+<Score et="1340.9">RDE GHOST(16) lap=8 point=2 t=106.276 et=1340.680</Score>
+<TrackLimits Driver="Bregged B" ID="5" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1344.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Franco Anderlucci" ID="14" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1348.1">No Further Action</TrackLimits>
+<Score et="1351.9">LeBron Raymone James(12) lap=8 point=2 t=103.488 et=1351.740</Score>
+<ChatMessage et="1352.2">L Retro: gg np</ChatMessage>
+<TrackLimits Driver="Oliwier Baran" ID="15" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1352.2">No Further Action</TrackLimits>
+<Score et="1354.3">William Lansdell(9) lap=9 point=0 t=139.448 et=1354.000</Score>
+<Score et="1354.5">Rob Hall(2) lap=8 point=2 t=105.032 et=1354.380</Score>
+<ChatMessage et="1355.8">L Retro: good race</ChatMessage>
+<Score et="1356.4">Chris Knox(4) lap=9 point=0 t=136.055 et=1356.080</Score>
+<Score et="1357.4">A DUFFIN(19) lap=8 point=2 t=105.636 et=1357.340</Score>
+</Stream>
+<FormationAndStart>1</FormationAndStart>
+<MostLapsCompleted>9</MostLapsCompleted>
+<Driver>
+<Name>Chris Knox</Name>
+<Connected>1</Connected>
+<VehFile>90_25_MANT767D59F8.VEH</VehFile>
+<UpgradeCode>4a290700 00000000 00000000 00000000</UpgradeCode>
+<VehName>Manthey 2025 #90:LM</VehName>
+<Category>WEC 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>5</CarNumber>
+<TeamName>Manthey 2025 #90</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>17</GridPos>
+<Position>4</Position>
+<ClassGridPos>17</ClassGridPos>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="12" et="95.8225" s1="59.1937" s2="64.6862" s3="34.4532" topspeed="229.72" fuel="0.275" fuelUsed="0.225" ve="0.675" veUsed="0.035" twfl="0.992" twfr="0.992" twrl="0.984" twrr="0.984" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">158.3331</Lap>
+<Lap num="2" p="9" et="254.1599" s1="40.7351" s2="62.3112" s3="33.5748" topspeed="248.64" fuel="0.247" fuelUsed="0.027" ve="0.635" veUsed="0.039" twfl="0.984" twfr="0.984" twrl="0.973" twrr="0.973" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">136.6210</Lap>
+<Lap num="3" p="6" et="390.7800" s1="40.3101" s2="63.1105" s3="33.6630" topspeed="249.09" fuel="0.220" fuelUsed="0.027" ve="0.596" veUsed="0.039" twfl="0.973" twfr="0.976" twrl="0.965" twrr="0.965" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">137.0835</Lap>
+<Lap num="4" p="5" et="527.8799" s1="40.6439" s2="63.9741" s3="34.1516" topspeed="249.09" fuel="0.192" fuelUsed="0.027" ve="0.557" veUsed="0.039" twfl="0.965" twfr="0.969" twrl="0.953" twrr="0.957" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.7697</Lap>
+<Lap num="5" p="4" et="666.6399" s1="40.3951" s2="61.6256" s3="34.1490" topspeed="249.09" fuel="0.165" fuelUsed="0.027" ve="0.518" veUsed="0.039" twfl="0.953" twfr="0.961" twrl="0.945" twrr="0.945" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">136.1697</Lap>
+<Lap num="6" p="4" et="802.8000" s1="40.0363" s2="61.6456" s3="33.7012" topspeed="248.64" fuel="0.133" fuelUsed="0.031" ve="0.478" veUsed="0.039" twfl="0.945" twfr="0.953" twrl="0.933" twrr="0.937" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">135.3830</Lap>
+<Lap num="7" p="4" et="938.2000" s1="44.7800" s2="61.4414" s3="33.3828" topspeed="249.09" fuel="0.106" fuelUsed="0.027" ve="0.439" veUsed="0.039" twfl="0.933" twfr="0.941" twrl="0.918" twrr="0.922" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.6042</Lap>
+<Lap num="8" p="4" et="1077.8000" s1="45.1759" s2="61.6558" s3="35.3917" topspeed="249.54" fuel="0.078" fuelUsed="0.027" ve="0.400" veUsed="0.039" twfl="0.918" twfr="0.929" twrl="0.902" twrr="0.906" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">142.2234</Lap>
+<Lap num="9" p="4" et="1220.0200" s1="40.8900" s2="61.5684" s3="33.5967" topspeed="245.49" fuel="0.051" fuelUsed="0.027" ve="0.361" veUsed="0.039" twfl="0.910" twfr="0.922" twrl="0.894" twrr="0.898" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">136.0551</Lap>
+<BestLapTime>135.3830</BestLapTime>
+<FinishTime>1260.2576</FinishTime>
+<Laps>9</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="9">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>2</CarNumber>
+<TeamName>United Autosports 2025 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>2</GridPos>
+<Position>2</Position>
+<ClassGridPos>2</ClassGridPos>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="2" et="95.8225" s1="48.6042" s2="62.5603" s3="33.6993" topspeed="229.27" fuel="0.271" fuelUsed="0.030" ve="0.376" veUsed="0.044" twfl="0.984" twfr="0.984" twrl="0.988" twrr="0.988" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">144.8637</Lap>
+<Lap num="2" p="2" et="240.6862" s1="40.5377" s2="62.2021" s3="33.7606" topspeed="250.21" fuel="0.247" fuelUsed="0.024" ve="0.341" veUsed="0.035" twfl="0.965" twfr="0.973" twrl="0.980" twrr="0.980" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">136.5004</Lap>
+<Lap num="3" p="2" et="377.1866" s1="40.9091" s2="61.7245" s3="33.7382" topspeed="249.68" fuel="0.220" fuelUsed="0.027" ve="0.302" veUsed="0.039" twfl="0.949" twfr="0.957" twrl="0.969" twrr="0.973" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">136.3718</Lap>
+<Lap num="4" p="2" et="513.5584" s1="40.2769" s2="62.8351" s3="33.7842" topspeed="249.64" fuel="0.196" fuelUsed="0.024" ve="0.267" veUsed="0.035" twfl="0.933" twfr="0.945" twrl="0.961" twrr="0.965" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">136.8961</Lap>
+<Lap num="5" p="2" et="650.4545" s1="41.0417" s2="62.2123" s3="33.6419" topspeed="250.53" fuel="0.169" fuelUsed="0.027" ve="0.231" veUsed="0.035" twfl="0.922" twfr="0.929" twrl="0.953" twrr="0.957" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">136.8959</Lap>
+<Lap num="6" p="2" et="787.3505" s1="40.2224" s2="62.2120" s3="33.3477" topspeed="250.44" fuel="0.145" fuelUsed="0.024" ve="0.192" veUsed="0.039" twfl="0.910" twfr="0.918" twrl="0.945" twrr="0.949" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">135.7820</Lap>
+<Lap num="7" p="2" et="923.1324" s1="40.8391" s2="61.8893" s3="33.5317" topspeed="250.44" fuel="0.122" fuelUsed="0.024" ve="0.157" veUsed="0.035" twfl="0.894" twfr="0.906" twrl="0.937" twrr="0.941" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">136.2601</Lap>
+<Lap num="8" p="2" et="1059.3926" s1="40.7195" s2="61.9731" s3="33.6813" topspeed="250.90" fuel="0.094" fuelUsed="0.027" ve="0.118" veUsed="0.039" twfl="0.882" twfr="0.894" twrl="0.929" twrr="0.933" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">136.3739</Lap>
+<Lap num="9" p="2" et="1195.7665" s1="41.5930" topspeed="250.18" fuel="0.071" fuelUsed="0.024" ve="0.082" veUsed="0.035" twfl="0.867" twfr="0.882" twrl="0.922" twrr="0.925" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">--.----</Lap>
+<BestLapTime>135.7820</BestLapTime>
+<FinishTime>1237.3479</FinishTime>
+<Laps>9</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="9">PlayerControl,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>A DUFFIN</Name>
+<Connected>1</Connected>
+<VehFile>397_25_MCLAREN.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>McLaren Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>20</CarNumber>
+<TeamName>SIM RACING SCOTLAND SRS</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>20</GridPos>
+<Position>11</Position>
+<ClassGridPos>20</ClassGridPos>
+<ClassPosition>11</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="13" et="95.8225" s1="60.1706" s2="64.9703" s3="33.6498" topspeed="229.72" fuel="0.302" fuelUsed="0.198" ve="0.424" veUsed="0.035" twfl="0.988" twfr="0.992" twrl="0.988" twrr="0.988" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">158.7906</Lap>
+<Lap num="2" p="11" et="254.6201" s1="40.9414" s2="63.3957" s3="33.3982" topspeed="250.90" fuel="0.278" fuelUsed="0.024" ve="0.388" veUsed="0.035" twfl="0.976" twfr="0.980" twrl="0.980" twrr="0.980" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">137.7353</Lap>
+<Lap num="3" p="10" et="392.3601" s1="46.6720" s2="63.7008" s3="33.7599" topspeed="248.19" fuel="0.251" fuelUsed="0.027" ve="0.349" veUsed="0.039" twfl="0.965" twfr="0.969" twrl="0.973" twrr="0.973" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">144.1327</Lap>
+<Lap num="4" p="10" et="536.5000" s1="40.6371" s2="74.2773" s3="33.9844" topspeed="244.59" fuel="0.227" fuelUsed="0.024" ve="0.314" veUsed="0.035" twfl="0.949" twfr="0.949" twrl="0.945" twrr="0.925" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">148.8987</Lap>
+<Lap num="5" p="11" et="685.3799" s1="50.6124" s2="62.8698" s3="33.3945" topspeed="247.29" fuel="0.200" fuelUsed="0.027" ve="0.278" veUsed="0.035" twfl="0.933" twfr="0.925" twrl="0.922" twrr="0.890" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">146.8766</Lap>
+<Lap num="6" p="10" et="832.2600" s1="40.2693" s2="62.0075" s3="33.5061" topspeed="248.64" fuel="0.176" fuelUsed="0.024" ve="0.239" veUsed="0.039" twfl="0.918" twfr="0.918" twrl="0.914" twrr="0.878" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">135.7830</Lap>
+<Lap num="7" p="9" et="968.0400" s1="40.5209" s2="65.3524" s3="34.0083" topspeed="249.54" fuel="0.149" fuelUsed="0.027" ve="0.204" veUsed="0.035" twfl="0.890" twfr="0.863" twrl="0.875" twrr="0.800" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.8817</Lap>
+<Lap num="8" p="11" et="1107.9399" s1="40.2473" s2="69.3888" s3="34.1356" topspeed="245.94" fuel="0.125" fuelUsed="0.024" ve="0.169" veUsed="0.035" twfl="0.875" twfr="0.843" twrl="0.859" twrr="0.769" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">143.7717</Lap>
+<BestLapTime>135.7830</BestLapTime>
+<Laps>8</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="8">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Leche Retro</Name>
+<Connected>1</Connected>
+<VehFile>85_24_IRON46E687F1.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Dames 2024 #85:LM</VehName>
+<Category>WEC 2024, GT3, Lamborghini Huracan LMGT3 Evo2</Category>
+<CarType>Lamborghini Huracan LMGT3 Evo2</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>19</CarNumber>
+<TeamName>Iron Dames 2024 #85</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>1</GridPos>
+<Position>1</Position>
+<ClassGridPos>1</ClassGridPos>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="1" et="95.8225" s1="47.9570" s2="62.1361" s3="33.5424" topspeed="231.98" fuel="0.439" fuelUsed="0.061" ve="0.490" veUsed="0.039" twfl="0.980" twfr="0.984" twrl="0.988" twrr="0.988" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">143.6354</Lap>
+<Lap num="2" p="1" et="239.4600" s1="40.4998" s2="61.7166" s3="33.6823" topspeed="250.44" fuel="0.408" fuelUsed="0.031" ve="0.451" veUsed="0.039" twfl="0.957" twfr="0.969" twrl="0.980" twrr="0.980" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">135.8987</Lap>
+<Lap num="3" p="1" et="375.3601" s1="40.2760" s2="62.0026" s3="33.6865" topspeed="251.35" fuel="0.376" fuelUsed="0.031" ve="0.412" veUsed="0.039" twfl="0.933" twfr="0.949" twrl="0.973" twrr="0.973" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">135.9651</Lap>
+<Lap num="4" p="1" et="511.3401" s1="40.7122" s2="62.5514" s3="33.6791" topspeed="251.35" fuel="0.341" fuelUsed="0.035" ve="0.376" veUsed="0.035" twfl="0.918" twfr="0.933" twrl="0.965" twrr="0.965" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">136.9427</Lap>
+<Lap num="5" p="1" et="648.2800" s1="40.5140" s2="61.9845" s3="33.6381" topspeed="251.35" fuel="0.310" fuelUsed="0.031" ve="0.337" veUsed="0.039" twfl="0.894" twfr="0.914" twrl="0.957" twrr="0.957" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">136.1366</Lap>
+<Lap num="6" p="1" et="784.4199" s1="40.4918" s2="61.8765" s3="33.5236" topspeed="251.35" fuel="0.278" fuelUsed="0.031" ve="0.298" veUsed="0.039" twfl="0.875" twfr="0.898" twrl="0.949" twrr="0.949" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">135.8918</Lap>
+<Lap num="7" p="1" et="920.3000" s1="40.5720" s2="62.2729" s3="33.6017" topspeed="251.35" fuel="0.247" fuelUsed="0.031" ve="0.263" veUsed="0.035" twfl="0.851" twfr="0.878" twrl="0.941" twrr="0.941" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">136.4465</Lap>
+<Lap num="8" p="1" et="1056.7400" s1="40.7729" s2="62.1545" s3="33.6509" topspeed="250.90" fuel="0.216" fuelUsed="0.031" ve="0.224" veUsed="0.039" twfl="0.827" twfr="0.863" twrl="0.933" twrr="0.933" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">136.5784</Lap>
+<Lap num="9" p="1" et="1193.3201" s1="40.7520" s2="61.9845" s3="33.5059" topspeed="251.35" fuel="0.180" fuelUsed="0.035" ve="0.188" veUsed="0.035" twfl="0.804" twfr="0.843" twrl="0.925" twrr="0.925" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">136.2423</Lap>
+<BestLapTime>135.8918</BestLapTime>
+<FinishTime>1233.7576</FinishTime>
+<Laps>9</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="9">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Marky Mark#4445</Name>
+<Connected>1</Connected>
+<VehFile>90_25_MANT767D59F8.VEH</VehFile>
+<UpgradeCode>4a290700 00000000 00000000 00000000</UpgradeCode>
+<VehName>Manthey 2025 #90:LM</VehName>
+<Category>WEC 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>11</CarNumber>
+<TeamName>Manthey 2025 #90</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>7</GridPos>
+<Position>6</Position>
+<ClassGridPos>7</ClassGridPos>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="14" et="95.8225" s1="62.1624" s2="64.6806" s3="33.7424" topspeed="232.88" fuel="0.322" fuelUsed="0.178" ve="0.443" veUsed="0.557" twfl="0.980" twfr="0.980" twrl="0.961" twrr="0.965" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">160.5854</Lap>
+<Lap num="2" p="12" et="256.4199" topspeed="250.90" fuel="0.294" fuelUsed="0.027" ve="0.400" veUsed="0.043" twfl="0.961" twfr="0.965" twrl="0.949" twrr="0.949" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">137.9501</Lap>
+<Lap num="3" p="9" et="394.3601" s1="41.2153" s2="64.4595" s3="33.9200" topspeed="250.44" fuel="0.263" fuelUsed="0.031" ve="0.361" veUsed="0.039" twfl="0.941" twfr="0.945" twrl="0.937" twrr="0.937" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.5948</Lap>
+<Lap num="4" p="9" et="533.9600" s1="40.8394" s2="62.9921" s3="34.2209" topspeed="250.44" fuel="0.235" fuelUsed="0.027" ve="0.318" veUsed="0.043" twfl="0.922" twfr="0.929" twrl="0.925" twrr="0.925" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.0524</Lap>
+<Lap num="5" p="8" et="672.0200" s1="42.5392" s2="65.9708" s3="33.8855" topspeed="252.25" fuel="0.208" fuelUsed="0.027" ve="0.278" veUsed="0.039" twfl="0.906" twfr="0.914" twrl="0.914" twrr="0.914" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">142.3954</Lap>
+<Lap num="6" p="5" et="814.4199" s1="41.0609" s2="62.7415" s3="33.7919" topspeed="251.35" fuel="0.180" fuelUsed="0.027" ve="0.239" veUsed="0.039" twfl="0.882" twfr="0.894" twrl="0.902" twrr="0.902" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">137.5942</Lap>
+<Lap num="7" p="6" et="952.0000" s1="42.4218" s2="62.2794" s3="34.3322" topspeed="250.90" fuel="0.149" fuelUsed="0.031" ve="0.200" veUsed="0.039" twfl="0.863" twfr="0.875" twrl="0.886" twrr="0.886" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.0333</Lap>
+<Lap num="8" p="6" et="1091.0400" s1="40.8276" s2="63.7933" s3="34.0298" topspeed="250.90" fuel="0.122" fuelUsed="0.027" ve="0.161" veUsed="0.039" twfl="0.843" twfr="0.855" twrl="0.875" twrr="0.875" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.6508</Lap>
+<BestLapTime>137.5942</BestLapTime>
+<Laps>8</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="8">PlayerControl,ABS=2,Stability=1,AutoShift=3,Braking=1,Clutch,AutoLift,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Roberto Guerrero</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>18</CarNumber>
+<TeamName>Inception Racing 2024 #70</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>13</GridPos>
+<Position>15</Position>
+<ClassGridPos>13</ClassGridPos>
+<ClassPosition>15</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="5" et="95.8225" s1="49.9404" s2="63.0812" s3="34.1617" topspeed="226.57" fuel="0.314" fuelUsed="0.186" ve="0.439" veUsed="0.039" twfl="0.988" twfr="0.988" twrl="0.992" twrr="0.992" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">147.1833</Lap>
+<Lap num="2" p="4" et="243.0200" s1="41.3479" s2="62.7354" s3="33.5207" topspeed="254.50" fuel="0.290" fuelUsed="0.024" ve="0.400" veUsed="0.039" twfl="0.969" twfr="0.973" twrl="0.984" twrr="0.984" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">137.6039</Lap>
+<BestLapTime>137.6039</BestLapTime>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Lucca Ribeiro</Name>
+<Connected>1</Connected>
+<VehFile>397_25_AMG.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Mercedes AMG Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>12</CarNumber>
+<TeamName>Bukas Racing Team</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>12</GridPos>
+<Position>5</Position>
+<ClassGridPos>12</ClassGridPos>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="8" et="95.8225" s1="52.5038" s2="64.5719" s3="34.3183" topspeed="231.53" fuel="0.361" fuelUsed="0.139" ve="0.459" veUsed="0.043" twfl="0.980" twfr="0.984" twrl="0.992" twrr="0.992" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">151.3940</Lap>
+<Lap num="2" p="6" et="247.2200" s1="41.5280" s2="63.4801" s3="33.9148" topspeed="249.99" fuel="0.333" fuelUsed="0.027" ve="0.424" veUsed="0.035" twfl="0.969" twfr="0.976" twrl="0.984" twrr="0.984" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.9229</Lap>
+<Lap num="3" p="5" et="386.1399" s1="41.8310" s2="63.6642" s3="34.5327" topspeed="251.35" fuel="0.306" fuelUsed="0.027" ve="0.384" veUsed="0.039" twfl="0.949" twfr="0.961" twrl="0.976" twrr="0.976" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.0278</Lap>
+<Lap num="4" p="6" et="526.1799" s1="42.7085" s2="64.5801" s3="34.5300" topspeed="250.44" fuel="0.275" fuelUsed="0.031" ve="0.345" veUsed="0.039" twfl="0.925" twfr="0.945" twrl="0.969" twrr="0.973" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">141.8186</Lap>
+<Lap num="5" p="5" et="668.0000" s1="43.8981" s2="65.2023" s3="34.3787" topspeed="251.80" fuel="0.247" fuelUsed="0.027" ve="0.310" veUsed="0.035" twfl="0.902" twfr="0.929" twrl="0.965" twrr="0.965" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">143.4791</Lap>
+<Lap num="6" p="6" et="811.4800" s1="41.3800" topspeed="251.80" fuel="0.220" fuelUsed="0.027" ve="0.275" veUsed="0.035" twfl="0.878" twfr="0.914" twrl="0.957" twrr="0.957" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.8573</Lap>
+<Lap num="7" p="5" et="952.3401" s1="41.3945" s2="62.4500" s3="34.0349" topspeed="249.09" fuel="0.192" fuelUsed="0.027" ve="0.235" veUsed="0.039" twfl="0.863" twfr="0.902" twrl="0.949" twrr="0.953" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">137.8794</Lap>
+<Lap num="8" p="5" et="1090.2200" s1="41.4838" topspeed="251.80" fuel="0.165" fuelUsed="0.027" ve="0.200" veUsed="0.035" twfl="0.843" twfr="0.886" twrl="0.945" twrr="0.945" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.0842</Lap>
+<BestLapTime>137.8794</BestLapTime>
+<Laps>8</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="8">PlayerControl,ABS=2,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>LeBron Raymone James</Name>
+<Connected>1</Connected>
+<VehFile>31_25_WRT_B619D040.VEH</VehFile>
+<UpgradeCode>4a290700 00000000 00000000 00000000</UpgradeCode>
+<VehName>The Bend Team WRT 2025 #31:LM</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>13</CarNumber>
+<TeamName>The Bend Team WRT 2025 #31</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>3</GridPos>
+<Position>9</Position>
+<ClassGridPos>3</ClassGridPos>
+<ClassPosition>9</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="15" et="95.8225" s1="63.4177" s2="64.7181" s3="34.4815" topspeed="231.08" fuel="0.294" fuelUsed="0.206" ve="0.400" veUsed="0.039" twfl="0.969" twfr="0.984" twrl="0.922" twrr="0.949" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">162.6173</Lap>
+<Lap num="2" p="13" et="258.4399" s1="40.6201" s2="69.0172" s3="34.0929" topspeed="249.99" fuel="0.267" fuelUsed="0.027" ve="0.361" veUsed="0.039" twfl="0.961" twfr="0.976" twrl="0.910" twrr="0.929" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">143.7303</Lap>
+<Lap num="3" p="12" et="402.1799" s1="40.2314" s2="63.4569" s3="46.7451" topspeed="250.90" fuel="0.239" fuelUsed="0.027" ve="0.322" veUsed="0.039" twfl="0.945" twfr="0.961" twrl="0.875" twrr="0.875" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">150.4333</Lap>
+<Lap num="4" p="11" et="552.6201" s1="40.3359" s2="63.8516" s3="34.1308" topspeed="247.29" fuel="0.212" fuelUsed="0.027" ve="0.286" veUsed="0.035" twfl="0.933" twfr="0.949" twrl="0.867" twrr="0.867" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.3182</Lap>
+<Lap num="5" p="10" et="690.9399" s1="41.4178" s2="64.2169" s3="33.9249" topspeed="246.84" fuel="0.184" fuelUsed="0.027" ve="0.247" veUsed="0.039" twfl="0.922" twfr="0.941" twrl="0.859" twrr="0.859" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.5595</Lap>
+<Lap num="6" p="11" et="830.5000" s1="45.5289" s2="62.3927" s3="34.0073" topspeed="248.19" fuel="0.157" fuelUsed="0.027" ve="0.208" veUsed="0.039" twfl="0.910" twfr="0.929" twrl="0.851" twrr="0.843" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">141.9289</Lap>
+<Lap num="7" p="11" et="972.4199" s1="41.1604" s2="62.8713" s3="34.0381" topspeed="248.64" fuel="0.129" fuelUsed="0.027" ve="0.169" veUsed="0.039" twfl="0.898" twfr="0.918" twrl="0.843" twrr="0.835" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.0698</Lap>
+<Lap num="8" p="9" et="1110.4800" topspeed="247.74" fuel="0.102" fuelUsed="0.027" ve="0.129" veUsed="0.039" twfl="0.886" twfr="0.910" twrl="0.835" twrr="0.827" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">--.----</Lap>
+<BestLapTime>138.0698</BestLapTime>
+<Laps>8</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="8">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>William Lansdell</Name>
+<Connected>1</Connected>
+<VehFile>85_25_IRON71169233.VEH</VehFile>
+<UpgradeCode>4a290700 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Dames 2025 #85:LM</VehName>
+<Category>WEC 2025, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>10</CarNumber>
+<TeamName>Iron Dames 2025 #85</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>4</GridPos>
+<Position>3</Position>
+<ClassGridPos>4</ClassGridPos>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="3" et="95.8225" s1="48.7068" s2="63.4411" s3="33.8793" topspeed="229.27" fuel="0.702" fuelUsed="-0.202" ve="0.957" veUsed="0.043" twfl="0.976" twfr="0.980" twrl="0.976" twrr="0.980" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">146.0272</Lap>
+<Lap num="2" p="3" et="241.8601" s1="41.2624" topspeed="249.09" fuel="0.675" fuelUsed="0.027" ve="0.914" veUsed="0.043" twfl="0.953" twfr="0.957" twrl="0.961" twrr="0.965" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.1349</Lap>
+<Lap num="3" p="3" et="380.0000" s1="41.1627" s2="64.0734" s3="34.1844" topspeed="248.64" fuel="0.643" fuelUsed="0.031" ve="0.875" veUsed="0.039" twfl="0.925" twfr="0.937" twrl="0.949" twrr="0.949" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.4204</Lap>
+<Lap num="4" p="3" et="519.4199" s1="40.6456" s2="63.7703" s3="34.2257" topspeed="247.74" fuel="0.616" fuelUsed="0.027" ve="0.835" veUsed="0.039" twfl="0.902" twfr="0.914" twrl="0.933" twrr="0.937" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.6416</Lap>
+<Lap num="5" p="3" et="658.0601" s1="41.6191" s2="63.4734" s3="34.2231" topspeed="248.19" fuel="0.588" fuelUsed="0.027" ve="0.792" veUsed="0.043" twfl="0.878" twfr="0.890" twrl="0.918" twrr="0.922" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.3157</Lap>
+<Lap num="6" p="3" et="797.3799" s1="41.0211" topspeed="248.19" fuel="0.557" fuelUsed="0.031" ve="0.753" veUsed="0.039" twfl="0.855" twfr="0.871" twrl="0.902" twrr="0.906" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.1685</Lap>
+<Lap num="7" p="3" et="935.5400" s1="41.4192" topspeed="248.19" fuel="0.529" fuelUsed="0.027" ve="0.714" veUsed="0.039" twfl="0.831" twfr="0.847" twrl="0.886" twrr="0.890" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.1899</Lap>
+<Lap num="8" p="3" et="1075.7400" s1="41.9108" s2="62.8698" s3="34.0474" topspeed="248.19" fuel="0.502" fuelUsed="0.027" ve="0.675" veUsed="0.039" twfl="0.804" twfr="0.824" twrl="0.875" twrr="0.878" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.8279</Lap>
+<Lap num="9" p="3" et="1214.5601" s1="41.6930" topspeed="248.19" fuel="0.475" fuelUsed="0.027" ve="0.635" veUsed="0.039" twfl="0.780" twfr="0.804" twrl="0.863" twrr="0.867" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.4479</Lap>
+<BestLapTime>138.1349</BestLapTime>
+<FinishTime>1258.1775</FinishTime>
+<Laps>9</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="9">PlayerControl,ABS=2,Stability=1,AutoShift=3,Clutch,AutoLift,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Franco Anderlucci</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRON3680959B.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>15</CarNumber>
+<TeamName>Iron Lynx 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>5</GridPos>
+<Position>8</Position>
+<ClassGridPos>5</ClassGridPos>
+<ClassPosition>8</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="4" et="95.8225" s1="48.6137" s2="64.1516" s3="34.0648" topspeed="229.27" fuel="0.263" fuelUsed="0.237" ve="0.337" veUsed="0.043" twfl="0.980" twfr="0.984" twrl="0.980" twrr="0.980" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">146.8301</Lap>
+<Lap num="2" p="5" et="242.6599" s1="41.9777" s2="64.9854" s3="34.8140" topspeed="250.90" fuel="0.235" fuelUsed="0.027" ve="0.298" veUsed="0.039" twfl="0.953" twfr="0.957" twrl="0.969" twrr="0.973" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">141.7771</Lap>
+<Lap num="3" p="4" et="384.4399" s1="41.3464" s2="65.3683" s3="33.9065" topspeed="250.44" fuel="0.208" fuelUsed="0.027" ve="0.263" veUsed="0.035" twfl="0.925" twfr="0.933" twrl="0.961" twrr="0.961" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.6211</Lap>
+<Lap num="4" p="4" et="525.0601" s1="40.7634" s2="63.6243" s3="35.0354" topspeed="251.80" fuel="0.176" fuelUsed="0.031" ve="0.224" veUsed="0.039" twfl="0.910" twfr="0.918" twrl="0.949" twrr="0.949" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.4230</Lap>
+<Lap num="5" p="9" et="664.4800" s1="51.3668" s2="65.5725" s3="35.3454" topspeed="250.90" fuel="0.149" fuelUsed="0.027" ve="0.180" veUsed="0.043" twfl="0.886" twfr="0.902" twrl="0.937" twrr="0.937" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">152.2847</Lap>
+<Lap num="6" p="9" et="816.7600" s1="42.2119" s2="62.8165" s3="34.3391" topspeed="247.29" fuel="0.118" fuelUsed="0.031" ve="0.145" veUsed="0.035" twfl="0.867" twfr="0.886" twrl="0.925" twrr="0.929" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.3674</Lap>
+<Lap num="7" p="8" et="956.1399" s1="41.0863" s2="64.1152" s3="34.0161" topspeed="249.09" fuel="0.090" fuelUsed="0.027" ve="0.106" veUsed="0.039" twfl="0.847" twfr="0.875" twrl="0.918" twrr="0.922" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.2176</Lap>
+<Lap num="8" p="7" et="1095.3601" s1="41.8424" s2="62.5400" s3="34.2515" topspeed="247.29" fuel="0.059" fuelUsed="0.031" ve="0.067" veUsed="0.039" twfl="0.831" twfr="0.859" twrl="0.910" twrr="0.914" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.6339</Lap>
+<BestLapTime>138.6339</BestLapTime>
+<Laps>8</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="8">PlayerControl,ABS=1,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Bregged B</Name>
+<Connected>1</Connected>
+<VehFile>87_25_AKKOA15D50DC.VEH</VehFile>
+<UpgradeCode>4a290700 00000000 00000000 00000000</UpgradeCode>
+<VehName>Akkodis ASP Team 2025 #87:LM</VehName>
+<Category>WEC 2025, GT3, Lexus RCF LMGT3</Category>
+<CarType>Lexus RCF LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>6</CarNumber>
+<TeamName>Akkodis ASP Team 2025 #87</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>15</GridPos>
+<Position>14</Position>
+<ClassGridPos>15</ClassGridPos>
+<ClassPosition>14</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="11" et="95.8225" s1="57.0655" s2="65.4289" s3="34.0151" topspeed="230.17" fuel="0.353" fuelUsed="0.147" ve="0.431" veUsed="0.039" twfl="0.984" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">156.5095</Lap>
+<Lap num="2" p="10" et="252.3401" s1="41.3102" s2="63.9439" s3="33.5966" topspeed="249.54" fuel="0.322" fuelUsed="0.031" ve="0.396" veUsed="0.035" twfl="0.965" twfr="0.973" twrl="0.980" twrr="0.980" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.8507</Lap>
+<Lap num="3" p="14" et="391.2000" s1="47.3889" s2="65.6088" s3="80.2592" topspeed="250.90" fuel="0.294" fuelUsed="0.027" ve="0.365" veUsed="0.031" twfl="0.945" twfr="0.933" twrl="0.906" twrr="0.945" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet" pit="1">193.2568</Lap>
+<Lap num="4" p="14" et="584.4399" s1="268.7781" s2="64.2496" s3="38.4268" topspeed="231.08" fuel="0.263" fuelUsed="0.031" ve="0.333" veUsed="0.031" twfl="0.980" twfr="0.984" twrl="0.988" twrr="0.988" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet" pit="1">371.4546</Lap>
+<Lap num="5" p="14" et="955.8999" s1="78.1013" s2="63.4401" s3="33.8242" topspeed="230.63" fuel="0.235" fuelUsed="0.027" ve="0.298" veUsed="0.035" twfl="0.961" twfr="0.969" twrl="0.980" twrr="0.980" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">175.3655</Lap>
+<Lap num="6" p="14" et="1131.2600" s1="41.3749" s2="74.3048" s3="34.1241" topspeed="250.90" fuel="0.204" fuelUsed="0.031" ve="0.259" veUsed="0.039" twfl="0.933" twfr="0.933" twrl="0.937" twrr="0.937" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">149.8038</Lap>
+<BestLapTime>138.8507</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>2</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">PlayerControl,ABS=2,Stability=1,AutoShift=3,Clutch,Opposite,AutoLift,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Nicolas ElMa</Name>
+<Connected>1</Connected>
+<VehFile>61_25_IRON9E1F4C52.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #61:EC2</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>14</CarNumber>
+<TeamName>Iron Lynx 2025 #61</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>6</GridPos>
+<Position>13</Position>
+<ClassGridPos>6</ClassGridPos>
+<ClassPosition>13</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="16" et="95.8225" s1="70.3096" s2="64.4161" s3="35.8394" topspeed="221.62" fuel="0.227" fuelUsed="0.273" ve="0.361" veUsed="0.039" twfl="0.984" twfr="0.988" twrl="0.980" twrr="0.984" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">170.5652</Lap>
+<Lap num="2" p="15" et="266.3999" s1="42.9122" s2="74.8627" s3="34.6263" topspeed="249.99" fuel="0.200" fuelUsed="0.027" ve="0.322" veUsed="0.039" twfl="0.965" twfr="0.973" twrl="0.953" twrr="0.965" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">152.4011</Lap>
+<Lap num="3" p="13" et="418.8000" topspeed="249.99" fuel="0.173" fuelUsed="0.027" ve="0.286" veUsed="0.035" twfl="0.957" twfr="0.965" twrl="0.949" twrr="0.961" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">--.----</Lap>
+<Lap num="4" p="13" et="558.8201" s1="43.0433" s2="65.5939" s3="34.4951" topspeed="249.54" fuel="0.145" fuelUsed="0.027" ve="0.247" veUsed="0.039" twfl="0.945" twfr="0.957" twrl="0.941" twrr="0.953" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">143.1323</Lap>
+<Lap num="5" p="12" et="701.9399" s1="41.0504" s2="64.6517" s3="33.9399" topspeed="251.35" fuel="0.118" fuelUsed="0.027" ve="0.212" veUsed="0.035" twfl="0.933" twfr="0.949" twrl="0.937" twrr="0.949" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.6420</Lap>
+<Lap num="6" p="13" et="841.5801" s1="57.0738" s2="71.6851" s3="39.0822" topspeed="249.99" fuel="0.094" fuelUsed="0.024" ve="0.180" veUsed="0.031" twfl="0.910" twfr="0.929" twrl="0.918" twrr="0.918" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet" pit="1">167.8410</Lap>
+<Lap num="7" p="13" et="1009.4199" s1="114.4442" s2="74.2200" s3="38.9822" topspeed="219.81" fuel="0.071" fuelUsed="0.024" ve="0.149" veUsed="0.031" twfl="0.984" twfr="0.988" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">227.6464</Lap>
+<BestLapTime>139.6420</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Rob Hall</Name>
+<Connected>1</Connected>
+<VehFile>397_25_AMV.VEH</VehFile>
+<UpgradeCode>4a290700 00000000 00000000 00000000</UpgradeCode>
+<VehName>AMR GT3 Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Aston Martin Vantage AMR LMGT3</Category>
+<CarType>Aston Martin Vantage AMR LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>3</CarNumber>
+<TeamName>Chimera Motorsports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>8</GridPos>
+<Position>10</Position>
+<ClassGridPos>8</ClassGridPos>
+<ClassPosition>10</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="7" et="95.8225" s1="51.5049" s2="64.7955" s3="34.4700" topspeed="228.37" fuel="0.286" fuelUsed="0.214" ve="0.400" veUsed="0.039" twfl="0.992" twfr="0.992" twrl="0.996" twrr="0.996" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">150.7704</Lap>
+<Lap num="2" p="7" et="246.6001" s1="41.4464" s2="65.5793" s3="34.3455" topspeed="249.99" fuel="0.259" fuelUsed="0.027" ve="0.361" veUsed="0.039" twfl="0.976" twfr="0.984" twrl="0.988" twrr="0.988" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">141.3711</Lap>
+<Lap num="3" p="8" et="387.9800" s1="41.5468" s2="63.8723" s3="36.5939" topspeed="251.35" fuel="0.235" fuelUsed="0.024" ve="0.325" veUsed="0.035" twfl="0.961" twfr="0.973" twrl="0.980" twrr="0.984" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">142.0130</Lap>
+<Lap num="4" p="8" et="529.9800" s1="41.8243" topspeed="250.90" fuel="0.208" fuelUsed="0.027" ve="0.290" veUsed="0.035" twfl="0.949" twfr="0.961" twrl="0.976" twrr="0.980" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">141.7109</Lap>
+<Lap num="5" p="7" et="671.7000" s1="42.8943" s2="65.3362" s3="34.2658" topspeed="249.99" fuel="0.184" fuelUsed="0.024" ve="0.251" veUsed="0.039" twfl="0.941" twfr="0.953" twrl="0.973" twrr="0.973" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">142.4964</Lap>
+<Lap num="6" p="8" et="814.2000" s1="42.1410" s2="64.2594" s3="34.0603" topspeed="252.25" fuel="0.157" fuelUsed="0.027" ve="0.216" veUsed="0.035" twfl="0.929" twfr="0.945" twrl="0.969" twrr="0.969" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.4607</Lap>
+<Lap num="7" p="10" et="954.6599" s1="41.4860" s2="79.8019" s3="33.6993" topspeed="251.80" fuel="0.129" fuelUsed="0.027" ve="0.176" veUsed="0.039" twfl="0.914" twfr="0.933" twrl="0.941" twrr="0.937" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">154.9873</Lap>
+<Lap num="8" p="10" et="1109.6399" s1="41.8181" s2="63.9341" s3="33.9498" topspeed="252.25" fuel="0.102" fuelUsed="0.027" ve="0.137" veUsed="0.039" twfl="0.902" twfr="0.922" twrl="0.937" twrr="0.933" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.7020</Lap>
+<BestLapTime>139.7020</BestLapTime>
+<Laps>8</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="8">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Oliwier Baran</Name>
+<Connected>1</Connected>
+<VehFile>61_25_IRON5F647A80.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #61:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>16</CarNumber>
+<TeamName>Iron Lynx 2025 #61</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>14</GridPos>
+<Position>12</Position>
+<ClassGridPos>14</ClassGridPos>
+<ClassPosition>12</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="9" et="95.8225" s1="53.6554" s2="64.0739" s3="34.1594" topspeed="231.08" fuel="0.282" fuelUsed="0.218" ve="0.357" veUsed="0.043" twfl="0.988" twfr="0.992" twrl="0.988" twrr="0.988" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">151.8888</Lap>
+<Lap num="2" p="14" et="247.7200" s1="42.5634" s2="80.4186" s3="33.8489" topspeed="252.70" fuel="0.251" fuelUsed="0.031" ve="0.322" veUsed="0.035" twfl="0.969" twfr="0.976" twrl="0.969" twrr="0.973" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">156.8309</Lap>
+<Lap num="3" p="11" et="404.5601" s1="41.9017" s2="65.5919" s3="35.3007" topspeed="248.64" fuel="0.224" fuelUsed="0.027" ve="0.286" veUsed="0.035" twfl="0.953" twfr="0.965" twrl="0.965" twrr="0.965" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">142.7942</Lap>
+<Lap num="4" p="12" et="547.3401" s1="49.8814" s2="64.1714" s3="34.7103" topspeed="246.39" fuel="0.196" fuelUsed="0.027" ve="0.247" veUsed="0.039" twfl="0.937" twfr="0.957" twrl="0.933" twrr="0.933" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">148.7631</Lap>
+<Lap num="5" p="13" et="696.1001" s1="48.9263" s2="67.0991" s3="34.8807" topspeed="246.84" fuel="0.169" fuelUsed="0.027" ve="0.212" veUsed="0.035" twfl="0.914" twfr="0.945" twrl="0.914" twrr="0.894" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">150.9061</Lap>
+<Lap num="6" p="12" et="847.0200" s1="43.8539" s2="64.5428" s3="34.6951" topspeed="246.84" fuel="0.141" fuelUsed="0.027" ve="0.176" veUsed="0.035" twfl="0.906" twfr="0.937" twrl="0.910" twrr="0.890" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">143.0919</Lap>
+<Lap num="7" p="12" et="990.1001" s1="42.6280" s2="66.5280" s3="34.3976" topspeed="247.29" fuel="0.110" fuelUsed="0.031" ve="0.137" veUsed="0.039" twfl="0.898" twfr="0.933" twrl="0.902" twrr="0.886" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">143.5535</Lap>
+<Lap num="8" p="12" et="1133.6599" s1="41.9637" s2="63.9346" s3="34.0460" topspeed="249.09" fuel="0.082" fuelUsed="0.027" ve="0.102" veUsed="0.035" twfl="0.890" twfr="0.925" twrl="0.898" twrr="0.878" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.9443</Lap>
+<BestLapTime>139.9443</BestLapTime>
+<Laps>8</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="8">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>RDE GHOST</Name>
+<Connected>1</Connected>
+<VehFile>95_25_UNIT9DF0EEED.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #95:WEC</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>17</CarNumber>
+<TeamName>United Autosports 2025 #95</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>11</GridPos>
+<Position>7</Position>
+<ClassGridPos>11</ClassGridPos>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="10" et="95.8225" s1="54.1648" s2="64.5119" s3="34.3522" topspeed="228.82" fuel="0.259" fuelUsed="0.241" ve="0.361" veUsed="0.039" twfl="0.976" twfr="0.980" twrl="0.988" twrr="0.988" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">153.0289</Lap>
+<Lap num="2" p="8" et="248.8601" s1="41.4242" s2="64.3161" s3="34.3220" topspeed="252.25" fuel="0.231" fuelUsed="0.027" ve="0.322" veUsed="0.039" twfl="0.949" twfr="0.953" twrl="0.980" twrr="0.980" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.0623</Lap>
+<Lap num="3" p="7" et="388.9199" s1="41.2270" s2="65.0407" s3="33.8770" topspeed="250.90" fuel="0.204" fuelUsed="0.027" ve="0.282" veUsed="0.039" twfl="0.925" twfr="0.929" twrl="0.969" twrr="0.969" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.1447</Lap>
+<Lap num="4" p="7" et="529.0601" s1="41.2886" s2="66.7906" s3="34.3913" topspeed="252.25" fuel="0.180" fuelUsed="0.024" ve="0.243" veUsed="0.039" twfl="0.902" twfr="0.906" twrl="0.957" twrr="0.957" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">142.4705</Lap>
+<Lap num="5" p="6" et="671.5400" s1="42.5703" s2="64.5444" s3="34.7004" topspeed="251.35" fuel="0.153" fuelUsed="0.027" ve="0.204" veUsed="0.039" twfl="0.878" twfr="0.886" twrl="0.945" twrr="0.945" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">141.8151</Lap>
+<Lap num="6" p="7" et="813.3601" s1="41.5341" s2="64.4171" s3="34.1743" topspeed="251.80" fuel="0.125" fuelUsed="0.027" ve="0.169" veUsed="0.035" twfl="0.851" twfr="0.863" twrl="0.937" twrr="0.937" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.1255</Lap>
+<Lap num="7" p="7" et="953.4800" s1="41.9099" s2="63.7441" s3="34.8042" topspeed="252.25" fuel="0.102" fuelUsed="0.024" ve="0.129" veUsed="0.039" twfl="0.827" twfr="0.839" twrl="0.929" twrr="0.929" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.4581</Lap>
+<Lap num="8" p="8" et="1093.9399" s1="41.7004" s2="63.7968" s3="34.9624" topspeed="251.80" fuel="0.075" fuelUsed="0.027" ve="0.090" veUsed="0.039" twfl="0.796" twfr="0.812" twrl="0.922" twrr="0.918" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.4596</Lap>
+<BestLapTime>140.0623</BestLapTime>
+<Laps>8</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="8">PlayerControl,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>George Gkoudenoudis</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITDF975F11.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:WEC</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>4</CarNumber>
+<TeamName>United Autosports 2025 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>10</GridPos>
+<Position>17</Position>
+<ClassGridPos>10</ClassGridPos>
+<ClassPosition>17</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="6" et="95.8225" s1="50.3864" s2="64.0613" s3="35.9645" topspeed="225.67" fuel="0.686" fuelUsed="-0.186" ve="0.957" veUsed="0.043" twfl="0.980" twfr="0.980" twrl="0.976" twrr="0.976" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">150.4121</Lap>
+<BestLapTime>150.4121</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,ABS=1,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>John Smith#8850</Name>
+<Connected>1</Connected>
+<VehFile>78_25_AKKOF71490E4.VEH</VehFile>
+<UpgradeCode>4a290700 00000000 00000000 00000000</UpgradeCode>
+<VehName>Akkodis ASP Team 2025 #78:LM</VehName>
+<Category>WEC 2025, GT3, Lexus RCF LMGT3</Category>
+<CarType>Lexus RCF LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>7</CarNumber>
+<TeamName>Akkodis ASP Team 2025 #78</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>9</GridPos>
+<Position>16</Position>
+<ClassGridPos>9</ClassGridPos>
+<ClassPosition>16</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="17" et="95.8225" s1="56.4593" s2="73.7333" s3="47.9609" topspeed="215.31" fuel="0.447" fuelUsed="0.053" ve="0.549" veUsed="0.031" twfl="0.976" twfr="0.980" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">178.1535</Lap>
+<BestLapTime>178.1535</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,ABS=1,Stability=1,AutoShift=3,Clutch,AutoLift,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Mariano Tettamanti</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRON3680959B.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>9</CarNumber>
+<TeamName>Iron Lynx 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>19</GridPos>
+<Position>18</Position>
+<ClassGridPos>19</ClassGridPos>
+<ClassPosition>18</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+</Driver>
+<Driver>
+<Name>Cano Oezdemir</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>8</CarNumber>
+<TeamName>United Autosports 2025 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>18</GridPos>
+<Position>19</Position>
+<ClassGridPos>18</ClassGridPos>
+<ClassPosition>19</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+</Driver>
+<Driver>
+<Name>Ziggy Martinez</Name>
+<Connected>1</Connected>
+<VehFile>23_25_UNIT907820FF.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #23:ELMS</VehName>
+<Category>ELMS 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>1</CarNumber>
+<TeamName>United Autosports 2025 #23</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>16</GridPos>
+<Position>20</Position>
+<ClassGridPos>16</ClassGridPos>
+<ClassPosition>20</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+</Driver>
+</Race>
+</RaceResults>
+</rFactorXML>

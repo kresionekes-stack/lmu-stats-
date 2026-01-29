@@ -1,0 +1,819 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Multiplayer</Setting>
+<ServerName></ServerName>
+<ClientFuelVisible>3</ClientFuelVisible>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1766848846</DateTime>
+<TimeString>2025/12/27 16:20:46</TimeString>
+<TrackVenue>Sebring International Raceway</TrackVenue>
+<TrackCourse>Sebring International Raceway</TrackCourse>
+<TrackEvent>1000 Miles of Sebring</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\Sebring_2023\1.21\layoutSebring.mas</TrackData>
+<TrackLength>5820.3</TrackLength>
+<GameVersion>1.2000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>20</RaceTime>
+<MechFailRate>0</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>Ford_Mustang_LMGT3,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>63</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Qualify>
+<DateTime>1766848961</DateTime>
+<TimeString>2025/12/27 16:22:41</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>5</Minutes>
+<Stream>
+<Sector et="59.4">Michael Perkins(9) reports new suspension damage</Sector>
+<Incident et="59.5">Michael Perkins(9) reported contact (182.69) with Immovable</Incident>
+<Score et="60.6">Jayden van Ravenstein(7) lap=1 point=0 t=-1.000 et=60.540</Score>
+<TrackLimits Driver="Michael Perkins" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="61.3">No Further Action</TrackLimits>
+<Score et="62.0">kay Dumont(1) lap=1 point=0 t=-1.000 et=61.880</Score>
+<Score et="63.7">Riech Galstyan(0) lap=1 point=0 t=-1.000 et=63.620</Score>
+<Score et="64.2">Michael Perkins(9) lap=1 point=0 t=-1.000 et=64.140</Score>
+<Score et="64.3">Federico Maugeri(5) lap=1 point=0 t=-1.000 et=64.220</Score>
+<Score et="65.4">Kacper Sidor(10) lap=1 point=0 t=-1.000 et=65.381</Score>
+<Score et="65.8">Christos Libanovnos(2) lap=1 point=0 t=-1.000 et=65.720</Score>
+<Incident et="68.4">Thanos Zorbas(18) reported contact (1278.52) with Immovable</Incident>
+<Score et="71.6">Fred Bxl(12) lap=1 point=0 t=-1.000 et=71.580</Score>
+<Score et="72.9">William Kottas(20) lap=1 point=0 t=-1.000 et=72.860</Score>
+<Score et="73.2">Matteo Zapponi(16) lap=1 point=0 t=-1.000 et=73.160</Score>
+<Score et="73.8">Nate Hills(13) lap=1 point=0 t=-1.000 et=73.680</Score>
+<Score et="74.2">Tamas Csibrany(6) lap=1 point=0 t=-1.000 et=74.040</Score>
+<Score et="74.6">Igor Grzeskow(19) lap=1 point=0 t=-1.000 et=74.440</Score>
+<Score et="87.4">Egor Konov(11) lap=1 point=0 t=-1.000 et=87.320</Score>
+<Score et="89.3">Oscarin Moquete(17) lap=1 point=0 t=-1.000 et=89.160</Score>
+<Incident et="102.8">Baptiste Noctal(3) reported contact (155.03) with Immovable</Incident>
+<Incident et="105.5">Baptiste Noctal(3) reported contact (959.40) with Immovable</Incident>
+<Score et="106.5">Alessio Ricci#6609(8) lap=1 point=0 t=-1.000 et=106.440</Score>
+<Incident et="106.6">Baptiste Noctal(3) reported contact (257.65) with Immovable</Incident>
+<Incident et="106.6">Baptiste Noctal(3) reported contact (357.05) with Immovable</Incident>
+<Sector Driver="Jayden van Ravenstein" ID="7" Sector="1" Class="GT3" et="107.0">Jayden van Ravenstein(7) set new best for sector 1</Sector>
+<Score et="107.0">Jayden van Ravenstein(7) lap=1 point=1 t=46.472 et=107.000</Score>
+<Score et="108.5">kay Dumont(1) lap=1 point=1 t=46.600 et=108.480</Score>
+<TrackLimits Driver="Michael Perkins" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="110.0">No Further Action</TrackLimits>
+<Score et="110.5">Riech Galstyan(0) lap=1 point=1 t=46.817 et=110.440</Score>
+<Score et="111.1">Michael Perkins(9) lap=1 point=1 t=46.891 et=111.020</Score>
+<Score et="111.2">Federico Maugeri(5) lap=1 point=1 t=46.894 et=111.120</Score>
+<Score et="112.6">Christos Libanovnos(2) lap=1 point=1 t=46.841 et=112.560</Score>
+<Score et="113.4">Kacper Sidor(10) lap=1 point=1 t=47.981 et=113.362</Score>
+<Score et="115.1">Emre Apaydin(4) lap=1 point=0 t=-1.000 et=115.060</Score>
+<Score et="118.8">Fred Bxl(12) lap=1 point=1 t=47.176 et=118.740</Score>
+<Score et="120.1">William Kottas(20) lap=1 point=1 t=47.252 et=120.100</Score>
+<Score et="120.9">Nate Hills(13) lap=1 point=1 t=47.175 et=120.840</Score>
+<Score et="121.6">Matteo Zapponi(16) lap=1 point=1 t=48.423 et=121.580</Score>
+<Score et="122.0">Tamas Csibrany(6) lap=1 point=1 t=47.902 et=121.940</Score>
+<Score et="122.6">Igor Grzeskow(19) lap=1 point=1 t=48.154 et=122.580</Score>
+<Score et="134.4">Egor Konov(11) lap=1 point=1 t=46.933 et=134.240</Score>
+<Incident et="135.8">Baptiste Noctal(3) reported contact (98.48) with Immovable</Incident>
+<Score et="136.2">Thanos Zorbas(18) lap=1 point=0 t=-1.000 et=136.140</Score>
+<Score et="136.5">Oscarin Moquete(17) lap=1 point=1 t=47.157 et=136.320</Score>
+<TrackLimits Driver="Baptiste Noctal" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="139.1">No Further Action</TrackLimits>
+<Sector Driver="Jayden van Ravenstein" ID="7" Sector="2" Class="GT3" et="139.9">Jayden van Ravenstein(7) set new best for sector 2</Sector>
+<Score et="140.0">Jayden van Ravenstein(7) lap=1 point=2 t=79.390 et=139.920</Score>
+<Sector Driver="kay Dumont" ID="1" Sector="2" Class="GT3" et="141.2">kay Dumont(1) set new best for sector 2</Sector>
+<Score et="141.2">kay Dumont(1) lap=1 point=2 t=79.275 et=141.140</Score>
+<Score et="143.3">Riech Galstyan(0) lap=1 point=2 t=79.632 et=143.240</Score>
+<TrackLimits Driver="Baptiste Noctal" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="143.9">No Further Action</TrackLimits>
+<Score et="144.1">Michael Perkins(9) lap=1 point=2 t=79.881 et=144.020</Score>
+<Score et="144.4">Federico Maugeri(5) lap=1 point=2 t=80.075 et=144.300</Score>
+<Score et="145.4">Christos Libanovnos(2) lap=1 point=2 t=79.682 et=145.400</Score>
+<Score et="147.3">Kacper Sidor(10) lap=1 point=2 t=81.885 et=147.266</Score>
+<TrackLimits Driver="Igor Grzeskow" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="149.9">No Further Action</TrackLimits>
+<Score et="151.9">Fred Bxl(12) lap=1 point=2 t=80.242 et=151.820</Score>
+<TrackLimits Driver="Riech Galstyan" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="153.0">No Further Action</TrackLimits>
+<Score et="153.1">Alessio Ricci#6609(8) lap=1 point=1 t=46.571 et=153.000</Score>
+<Score et="153.3">William Kottas(20) lap=1 point=2 t=80.426 et=153.280</Score>
+<Score et="154.1">Nate Hills(13) lap=1 point=2 t=80.374 et=154.040</Score>
+<Score et="155.3">Tamas Csibrany(6) lap=1 point=2 t=81.197 et=155.240</Score>
+<Score et="156.2">Igor Grzeskow(19) lap=1 point=2 t=81.627 et=156.060</Score>
+<Score et="157.5">Matteo Zapponi(16) lap=1 point=2 t=84.298 et=157.460</Score>
+<Score et="161.2">Baptiste Noctal(3) lap=1 point=0 t=-1.000 et=161.140</Score>
+<Score et="162.3">Emre Apaydin(4) lap=1 point=1 t=47.209 et=162.280</Score>
+<TrackLimits Driver="Fred Bxl" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="164.1">No Further Action</TrackLimits>
+<Score et="167.4">Egor Konov(11) lap=1 point=2 t=79.980 et=167.300</Score>
+<TrackLimits Driver="Tamas Csibrany" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="169.2">No Further Action</TrackLimits>
+<Score et="169.6">Oscarin Moquete(17) lap=1 point=2 t=80.249 et=169.400</Score>
+<TrackLimits Driver="Igor Grzeskow" ID="19" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="172.4">No Further Action</TrackLimits>
+<Score et="183.1">Thanos Zorbas(18) lap=1 point=1 t=46.887 et=183.040</Score>
+<Sector Driver="Jayden van Ravenstein" ID="7" Sector="3" Class="GT3" et="184.4">Jayden van Ravenstein(7) set new best for sector 3</Sector>
+<Score et="184.4">Jayden van Ravenstein(7) lap=2 point=0 t=123.781 et=184.320</Score>
+<Sector Driver="kay Dumont" ID="1" Sector="3" Class="GT3" et="185.2">kay Dumont(1) set new best for sector 3</Sector>
+<Score et="185.2">kay Dumont(1) lap=2 point=0 t=123.320 et=185.200</Score>
+<Score et="185.9">Alessio Ricci#6609(8) lap=1 point=2 t=79.376 et=185.800</Score>
+<Score et="187.9">Riech Galstyan(0) lap=2 point=0 t=124.275 et=187.880</Score>
+<Score et="188.7">Michael Perkins(9) lap=2 point=0 t=124.499 et=188.640</Score>
+<Score et="189.2">Federico Maugeri(5) lap=2 point=0 t=124.818 et=189.040</Score>
+<Score et="189.9">Christos Libanovnos(2) lap=2 point=0 t=124.172 et=189.900</Score>
+<Score et="192.2">Kacper Sidor(10) lap=2 point=0 t=126.858 et=192.239</Score>
+<Score et="195.2">Emre Apaydin(4) lap=1 point=2 t=80.045 et=195.100</Score>
+<Score et="197.5">Fred Bxl(12) lap=2 point=0 t=125.825 et=197.400</Score>
+<Score et="198.2">William Kottas(20) lap=2 point=0 t=125.270 et=198.120</Score>
+<Score et="199.2">Nate Hills(13) lap=2 point=0 t=125.423 et=199.100</Score>
+<Score et="200.0">Tamas Csibrany(6) lap=2 point=0 t=125.890 et=199.940</Score>
+<Score et="201.1">Igor Grzeskow(19) lap=2 point=0 t=126.610 et=201.040</Score>
+<TrackLimits Driver="Michael Perkins" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="202.0">No Further Action</TrackLimits>
+<Score et="204.0">Matteo Zapponi(16) lap=2 point=0 t=130.740 et=203.900</Score>
+<TrackLimits Driver="Baptiste Noctal" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="207.0">No Further Action</TrackLimits>
+<Score et="208.1">Baptiste Noctal(3) lap=1 point=1 t=46.881 et=208.020</Score>
+<Score et="212.1">Egor Konov(11) lap=2 point=0 t=124.687 et=212.000</Score>
+<Sector et="212.2">Federico Maugeri(5) reports new suspension damage</Sector>
+<Incident et="212.3">Federico Maugeri(5) reported contact (5461.84) with Immovable</Incident>
+<Sector et="212.4">Federico Maugeri(5) reports new suspension damage</Sector>
+<Incident et="213.3">Federico Maugeri(5) reported contact (1602.88) with Immovable</Incident>
+<Incident et="214.2">Federico Maugeri(5) reported contact (636.68) with Immovable</Incident>
+<Score et="214.4">Oscarin Moquete(17) lap=2 point=0 t=125.110 et=214.260</Score>
+<Score et="216.0">Federico Maugeri(5) lap=2 point=1 t=-1.000 et=215.935</Score>
+<Score et="216.0">Federico Maugeri(5) lap=2 point=2 t=-1.000 et=215.935</Score>
+<Score et="216.1">Thanos Zorbas(18) lap=1 point=2 t=79.854 et=216.000</Score>
+<Incident et="224.9">Igor Grzeskow(19) reported contact (707.38) with Immovable</Incident>
+<Incident et="225.0">Igor Grzeskow(19) reported contact (2149.32) with Immovable</Incident>
+<Sector et="225.0">Igor Grzeskow(19) reports new suspension damage</Sector>
+<TrackLimits Driver="Igor Grzeskow" ID="19" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="227.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Thanos Zorbas" ID="18" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="229.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Baptiste Noctal" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="229.8">No Further Action</TrackLimits>
+<Score et="230.3">Alessio Ricci#6609(8) lap=2 point=0 t=123.751 et=230.180</Score>
+<Sector Driver="Jayden van Ravenstein" ID="7" Sector="1" Class="GT3" et="230.7">Jayden van Ravenstein(7) set new best for sector 1</Sector>
+<Score et="230.8">Jayden van Ravenstein(7) lap=2 point=1 t=46.372 et=230.680</Score>
+<Score et="231.6">kay Dumont(1) lap=2 point=1 t=46.378 et=231.560</Score>
+<Score et="234.5">Igor Grzeskow(19) lap=2 point=1 t=-1.000 et=234.082</Score>
+<Score et="234.5">Igor Grzeskow(19) lap=2 point=2 t=-1.000 et=234.082</Score>
+<TrackLimits Driver="Michael Perkins" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="234.6">No Further Action</TrackLimits>
+<Score et="234.7">Riech Galstyan(0) lap=2 point=1 t=46.756 et=234.640</Score>
+<Score et="235.3">Michael Perkins(9) lap=2 point=1 t=46.601 et=235.240</Score>
+<Score et="236.5">Christos Libanovnos(2) lap=2 point=1 t=46.518 et=236.420</Score>
+<Score et="239.6">Emre Apaydin(4) lap=2 point=0 t=124.504 et=239.560</Score>
+<Score et="240.1">Kacper Sidor(10) lap=2 point=1 t=47.875 et=240.115</Score>
+<Score et="244.6">Fred Bxl(12) lap=2 point=1 t=47.093 et=244.500</Score>
+<Score et="244.9">William Kottas(20) lap=2 point=1 t=46.767 et=244.900</Score>
+<Score et="245.8">Nate Hills(13) lap=2 point=1 t=46.637 et=245.740</Score>
+<Score et="247.1">Tamas Csibrany(6) lap=2 point=1 t=47.096 et=247.020</Score>
+<Score et="251.6">Baptiste Noctal(3) lap=1 point=2 t=90.464 et=251.600</Score>
+<Score et="251.8">Matteo Zapponi(16) lap=2 point=1 t=47.789 et=251.680</Score>
+<Score et="258.6">Egor Konov(11) lap=2 point=1 t=46.553 et=258.560</Score>
+<Score et="260.2">Thanos Zorbas(18) lap=2 point=0 t=124.006 et=260.140</Score>
+<Score et="262.4">Oscarin Moquete(17) lap=2 point=1 t=47.950 et=262.220</Score>
+<Score et="263.7">Jayden van Ravenstein(7) lap=2 point=2 t=79.296 et=263.620</Score>
+<Score et="264.5">kay Dumont(1) lap=2 point=2 t=79.271 et=264.460</Score>
+<Score et="267.5">Riech Galstyan(0) lap=2 point=2 t=79.598 et=267.480</Score>
+<Score et="268.2">Michael Perkins(9) lap=2 point=2 t=79.477 et=268.120</Score>
+<Sector Driver="Christos Libanovnos" ID="2" Sector="2" Class="GT3" et="269.1">Christos Libanovnos(2) set new best for sector 2</Sector>
+<Score et="269.1">Christos Libanovnos(2) lap=2 point=2 t=79.155 et=269.040</Score>
+<Score et="273.6">Kacper Sidor(10) lap=2 point=2 t=81.391 et=273.630</Score>
+<Incident et="275.3">Thanos Zorbas(18) reported contact (161.59) with Sign</Incident>
+<Score et="277.1">Alessio Ricci#6609(8) lap=2 point=1 t=46.839 et=277.020</Score>
+<Score et="277.5">Fred Bxl(12) lap=2 point=2 t=80.025 et=277.420</Score>
+<Score et="278.0">William Kottas(20) lap=2 point=2 t=79.860 et=277.980</Score>
+<TrackLimits Driver="kay Dumont" ID="1" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="278.4">No Further Action</TrackLimits>
+<Score et="278.8">Nate Hills(13) lap=2 point=2 t=79.664 et=278.760</Score>
+<TrackLimits Driver="Thanos Zorbas" ID="18" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="279.3">No Further Action</TrackLimits>
+<Score et="280.7">Tamas Csibrany(6) lap=2 point=2 t=80.717 et=280.640</Score>
+<Score et="282.3">Federico Maugeri(5) lap=3 point=0 t=-1.000 et=282.280</Score>
+<Score et="284.3">Thanos Zorbas(18) lap=2 point=1 t=-1.000 et=284.202</Score>
+<Score et="284.3">Thanos Zorbas(18) lap=2 point=2 t=-1.000 et=284.202</Score>
+<Score et="285.5">Matteo Zapponi(16) lap=2 point=2 t=81.523 et=285.420</Score>
+<Score et="286.6">Emre Apaydin(4) lap=2 point=1 t=46.943 et=286.520</Score>
+<TrackLimits Driver="Tamas Csibrany" ID="6" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="290.4">No Further Action</TrackLimits>
+<Score et="291.6">Egor Konov(11) lap=2 point=2 t=79.550 et=291.540</Score>
+<Score et="293.2">Rob Townsend(15) lap=1 point=0 t=-1.000 et=293.140</Score>
+<TrackLimits Driver="Tamas Csibrany" ID="6" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="294.5">No Further Action</TrackLimits>
+<Score et="296.5">Oscarin Moquete(17) lap=2 point=2 t=82.048 et=296.320</Score>
+<Score et="297.1">Baptiste Noctal(3) lap=2 point=0 t=135.925 et=297.060</Score>
+<Score et="307.9">Jayden van Ravenstein(7) lap=3 point=0 t=123.548 et=307.860</Score>
+<Sector Driver="kay Dumont" ID="1" Sector="3" Class="GT3" et="308.5">kay Dumont(1) set new best for sector 3</Sector>
+<Score et="308.5">kay Dumont(1) lap=3 point=0 t=123.224 et=308.420</Score>
+<Score et="310.5">Alessio Ricci#6609(8) lap=2 point=2 t=80.242 et=310.420</Score>
+<Score et="311.8">Riech Galstyan(0) lap=3 point=0 t=123.811 et=311.700</Score>
+<Score et="313.4">Christos Libanovnos(2) lap=3 point=0 t=123.459 et=313.360</Score>
+<Incident et="317.6">Fred Bxl(12) reported contact (14.65) with Immovable</Incident>
+<Incident et="317.6">Fred Bxl(12) reported contact (92.35) with Immovable</Incident>
+<Incident et="317.6">Fred Bxl(12) reported contact (325.85) with Immovable</Incident>
+<Score et="318.1">Kacper Sidor(10) lap=3 point=0 t=125.872 et=318.111</Score>
+<TrackLimits Driver="Fred Bxl" ID="12" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="319.5">No Further Action</TrackLimits>
+<Score et="320.1">Michael Perkins(9) lap=3 point=0 t=131.389 et=320.020</Score>
+<Score et="320.2">Emre Apaydin(4) lap=2 point=2 t=80.599 et=320.160</Score>
+<Score et="322.0">Fred Bxl(12) lap=3 point=0 t=124.495 et=321.900</Score>
+<Score et="323.0">William Kottas(20) lap=3 point=0 t=124.799 et=322.920</Score>
+<Score et="323.3">Nate Hills(13) lap=3 point=0 t=124.111 et=323.200</Score>
+<TrackLimits Driver="Baptiste Noctal" ID="3" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="325.0">No Further Action</TrackLimits>
+<Score et="325.2">Tamas Csibrany(6) lap=3 point=0 t=125.115 et=325.040</Score>
+<Score et="328.8">Kacper Sidor(10) lap=3 point=1 t=-1.000 et=328.831</Score>
+<Score et="328.8">Kacper Sidor(10) lap=3 point=2 t=-1.000 et=328.831</Score>
+<Score et="328.8">Federico Maugeri(5) lap=3 point=1 t=46.626 et=328.900</Score>
+<Score et="331.2">Matteo Zapponi(16) lap=3 point=0 t=127.304 et=331.200</Score>
+<Score et="336.5">Egor Konov(11) lap=3 point=0 t=124.378 et=336.380</Score>
+<Score et="340.0">Rob Townsend(15) lap=1 point=1 t=46.813 et=339.940</Score>
+<Score et="340.9">Oscarin Moquete(17) lap=3 point=0 t=126.492 et=340.760</Score>
+<Score et="343.9">Baptiste Noctal(3) lap=2 point=1 t=46.729 et=343.800</Score>
+<TrackLimits Driver="Nate Hills" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="346.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Egor Konov" ID="11" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="346.8">No Further Action</TrackLimits>
+<Score et="347.9">Fred Bxl(12) lap=3 point=1 t=-1.000 et=347.395</Score>
+<Score et="347.9">Fred Bxl(12) lap=3 point=2 t=-1.000 et=347.395</Score>
+<Score et="348.7">Matteo Zapponi(16) lap=3 point=1 t=-1.000 et=348.575</Score>
+<Score et="348.7">Matteo Zapponi(16) lap=3 point=2 t=-1.000 et=348.575</Score>
+<TrackLimits Driver="Michael Perkins" ID="9" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="348.8">No Further Action</TrackLimits>
+<Sector Driver="Jayden van Ravenstein" ID="7" Sector="1" Class="GT3" et="354.0">Jayden van Ravenstein(7) set new best for sector 1</Sector>
+<Score et="354.0">Jayden van Ravenstein(7) lap=3 point=1 t=46.103 et=353.960</Score>
+<Score et="354.9">kay Dumont(1) lap=3 point=1 t=46.432 et=354.840</Score>
+<Score et="354.9">Alessio Ricci#6609(8) lap=3 point=0 t=124.640 et=354.820</Score>
+<Score et="354.9">Oscarin Moquete(17) lap=3 point=1 t=-1.000 et=354.262</Score>
+<Score et="354.9">Oscarin Moquete(17) lap=3 point=2 t=-1.000 et=354.262</Score>
+<TrackLimits Driver="Baptiste Noctal" ID="3" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="359.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Riech Galstyan" ID="0" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="359.3">No Further Action</TrackLimits>
+<Score et="359.7">Christos Libanovnos(2) lap=3 point=1 t=46.309 et=359.660</Score>
+<Score et="362.2">Federico Maugeri(5) lap=3 point=2 t=79.877 et=362.160</Score>
+<TrackLimits Driver="Michael Perkins" ID="9" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="364.0">No Further Action</TrackLimits>
+<Score et="364.5">Emre Apaydin(4) lap=3 point=0 t=124.873 et=364.440</Score>
+<Score et="364.6">Riech Galstyan(0) lap=3 point=1 t=52.913 et=364.620</Score>
+<TrackLimits Driver="Michael Perkins" ID="9" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="366.0">No Further Action</TrackLimits>
+<Score et="367.1">Michael Perkins(9) lap=3 point=1 t=46.998 et=367.020</Score>
+<Score et="370.0">William Kottas(20) lap=3 point=1 t=47.020 et=369.940</Score>
+<Score et="371.6">Emre Apaydin(4) lap=3 point=1 t=-1.000 et=371.470</Score>
+<Score et="371.6">Emre Apaydin(4) lap=3 point=2 t=-1.000 et=371.470</Score>
+<Score et="372.0">Tamas Csibrany(6) lap=3 point=1 t=46.898 et=371.940</Score>
+<Score et="373.3">Rob Townsend(15) lap=1 point=2 t=80.135 et=373.260</Score>
+<Score et="376.1">Nate Hills(13) lap=3 point=1 t=-1.000 et=375.976</Score>
+<Score et="376.1">Nate Hills(13) lap=3 point=2 t=-1.000 et=375.976</Score>
+<Score et="377.4">Baptiste Noctal(3) lap=2 point=2 t=80.252 et=377.320</Score>
+<Sector Driver="Jayden van Ravenstein" ID="7" Sector="2" Class="GT3" et="386.6">Jayden van Ravenstein(7) set new best for sector 2</Sector>
+<Score et="386.6">Jayden van Ravenstein(7) lap=3 point=2 t=78.732 et=386.600</Score>
+<Score et="387.8">kay Dumont(1) lap=3 point=2 t=79.211 et=387.620</Score>
+<Sector Driver="Christos Libanovnos" ID="2" Sector="2" Class="GT3" et="392.3">Christos Libanovnos(2) set new best for sector 2</Sector>
+<Score et="392.4">Christos Libanovnos(2) lap=3 point=2 t=78.923 et=392.280</Score>
+<Score et="392.9">Alessio Ricci#6609(8) lap=3 point=1 t=-1.000 et=392.822</Score>
+<Score et="392.9">Alessio Ricci#6609(8) lap=3 point=2 t=-1.000 et=392.822</Score>
+<Score et="398.2">Riech Galstyan(0) lap=3 point=2 t=86.486 et=398.180</Score>
+<Score et="400.1">Michael Perkins(9) lap=3 point=2 t=80.045 et=400.080</Score>
+<Score et="403.1">William Kottas(20) lap=3 point=2 t=80.063 et=402.980</Score>
+<Score et="405.2">Tamas Csibrany(6) lap=3 point=2 t=80.143 et=405.180</Score>
+<Score et="406.8">Federico Maugeri(5) lap=4 point=0 t=124.479 et=406.760</Score>
+<Score et="417.7">Rob Townsend(15) lap=2 point=0 t=124.444 et=417.580</Score>
+<TrackLimits Driver="Tamas Csibrany" ID="6" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="419.1">No Further Action</TrackLimits>
+<Score et="420.1">Federico Maugeri(5) lap=4 point=1 t=-1.000 et=419.982</Score>
+<Score et="420.1">Federico Maugeri(5) lap=4 point=2 t=-1.000 et=419.982</Score>
+<Score et="422.1">Baptiste Noctal(3) lap=3 point=0 t=124.950 et=422.020</Score>
+<Score et="430.9">Rob Townsend(15) lap=2 point=1 t=-1.000 et=430.789</Score>
+<Score et="430.9">Rob Townsend(15) lap=2 point=2 t=-1.000 et=430.789</Score>
+<Score et="430.9">Jayden van Ravenstein(7) lap=4 point=0 t=123.007 et=430.860</Score>
+<Score et="431.7">kay Dumont(1) lap=4 point=0 t=123.226 et=431.640</Score>
+<Score et="436.4">Christos Libanovnos(2) lap=4 point=0 t=122.970 et=436.320</Score>
+<Incident et="439.5">Michael Perkins(9) reported contact (831.87) with Immovable</Incident>
+<Score et="440.4">Jayden van Ravenstein(7) lap=4 point=1 t=-1.000 et=440.315</Score>
+<Score et="440.4">Jayden van Ravenstein(7) lap=4 point=2 t=-1.000 et=440.315</Score>
+<Score et="441.0">kay Dumont(1) lap=4 point=1 t=-1.000 et=440.888</Score>
+<Score et="441.0">kay Dumont(1) lap=4 point=2 t=-1.000 et=440.888</Score>
+<TrackLimits Driver="Michael Perkins" ID="9" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="441.4">No Further Action</TrackLimits>
+<Score et="442.5">Riech Galstyan(0) lap=4 point=0 t=130.745 et=442.440</Score>
+<Sector et="442.9">William Kottas(20) reports new suspension damage</Sector>
+<Incident et="443.0">William Kottas(20) reported contact (498.24) with Immovable</Incident>
+<Score et="444.6">Baptiste Noctal(3) lap=3 point=1 t=-1.000 et=444.515</Score>
+<Score et="444.6">Baptiste Noctal(3) lap=3 point=2 t=-1.000 et=444.515</Score>
+<Score et="445.0">Michael Perkins(9) lap=4 point=0 t=124.971 et=445.000</Score>
+<Sector et="445.4">William Kottas(20) reports new suspension damage</Sector>
+<Incident et="445.5">William Kottas(20) reported contact (4254.94) with Immovable</Incident>
+<Incident et="446.1">William Kottas(20) reported contact (29.68) with Cone</Incident>
+<Incident et="446.2">William Kottas(20) reported contact (112.19) with Cone</Incident>
+<Score et="448.8">Christos Libanovnos(2) lap=4 point=1 t=-1.000 et=448.181</Score>
+<Score et="448.8">Christos Libanovnos(2) lap=4 point=2 t=-1.000 et=448.181</Score>
+<Score et="449.7">Tamas Csibrany(6) lap=4 point=0 t=124.581 et=449.620</Score>
+</Stream>
+<MostLapsCompleted>4</MostLapsCompleted>
+<Driver>
+<Name>Christos Libanovnos</Name>
+<Connected>1</Connected>
+<VehFile>88_25_PROTEFF5EDCF.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #88:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>3</CarNumber>
+<TeamName>Proton Competition 2025 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>1</Position>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="7" et="--.---" topspeed="214.41" fuel="0.098" fuelUsed="0.658" ve="0.129" veUsed="0.871" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="3" et="65.7200" s1="46.8415" s2="32.8403" s3="44.4907" topspeed="250.90" fuel="0.071" fuelUsed="0.027" ve="0.090" veUsed="0.039" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.1725</Lap>
+<Lap num="3" p="2" et="189.8999" s1="46.5177" s2="32.6373" s3="44.3044" topspeed="250.90" fuel="0.043" fuelUsed="0.027" ve="0.047" veUsed="0.043" twfl="0.984" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">123.4594</Lap>
+<Lap num="4" p="1" et="313.3601" s1="46.3085" s2="32.6149" s3="44.0463" topspeed="251.35" fuel="0.012" fuelUsed="0.031" ve="0.004" veUsed="0.043" twfl="0.976" twfr="0.980" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">122.9697</Lap>
+<BestLapTime>122.9697</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Jayden van Ravenstein</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>8</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>2</Position>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="1" et="--.---" topspeed="213.96" fuel="0.145" fuelUsed="0.611" ve="0.192" veUsed="0.808" twfl="0.996" twfr="1.000" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="1" et="60.5400" s1="46.4716" s2="32.9189" s3="44.3904" topspeed="250.44" fuel="0.114" fuelUsed="0.031" ve="0.149" veUsed="0.043" twfl="0.984" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">123.7808</Lap>
+<Lap num="3" p="2" et="184.3201" s1="46.3725" s2="32.9233" s3="44.2523" topspeed="251.35" fuel="0.086" fuelUsed="0.027" ve="0.106" veUsed="0.043" twfl="0.973" twfr="0.980" twrl="0.980" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">123.5480</Lap>
+<Lap num="4" p="1" et="307.8601" s1="46.1032" s2="32.6291" s3="44.2749" topspeed="249.99" fuel="0.059" fuelUsed="0.027" ve="0.063" veUsed="0.043" twfl="0.961" twfr="0.969" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">123.0072</Lap>
+<BestLapTime>123.0072</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>kay Dumont</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>2</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>3</Position>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="2" et="--.---" topspeed="212.16" fuel="0.122" fuelUsed="0.635" ve="0.161" veUsed="0.839" twfl="1.000" twfr="1.000" twrl="0.996" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="1" et="61.8799" s1="46.5997" s2="32.6748" s3="44.0450" topspeed="251.35" fuel="0.094" fuelUsed="0.027" ve="0.118" veUsed="0.043" twfl="0.988" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">123.3195</Lap>
+<Lap num="3" p="1" et="185.2000" s1="46.3775" s2="32.8936" s3="43.9529" topspeed="251.35" fuel="0.067" fuelUsed="0.027" ve="0.078" veUsed="0.039" twfl="0.976" twfr="0.984" twrl="0.984" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">123.2239</Lap>
+<Lap num="4" p="2" et="308.4199" s1="46.4324" s2="32.7781" s3="44.0152" topspeed="251.35" fuel="0.039" fuelUsed="0.027" ve="0.035" veUsed="0.043" twfl="0.969" twfr="0.976" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">123.2258</Lap>
+<BestLapTime>123.2239</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Alessio Ricci#6609</Name>
+<Connected>1</Connected>
+<VehFile>88_24_PROT935AB9F2.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #88:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>9</CarNumber>
+<TeamName>Proton Racing 2024 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>4</Position>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="16" et="--.---" topspeed="213.96" fuel="0.129" fuelUsed="0.627" ve="0.173" veUsed="0.827" twfl="0.996" twfr="0.996" twrl="0.996" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="2" et="106.4399" s1="46.5709" s2="32.8053" s3="44.3746" topspeed="250.90" fuel="0.098" fuelUsed="0.031" ve="0.129" veUsed="0.043" twfl="0.984" twfr="0.988" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">123.7508</Lap>
+<Lap num="3" p="4" et="230.1799" s1="46.8393" s2="33.4023" s3="44.3987" topspeed="249.54" fuel="0.071" fuelUsed="0.027" ve="0.086" veUsed="0.043" twfl="0.973" twfr="0.980" twrl="0.984" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.6403</Lap>
+<BestLapTime>123.7508</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Riech Galstyan</Name>
+<Connected>1</Connected>
+<VehFile>88_24_PROT4E2114E8.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #88:US</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>1</CarNumber>
+<TeamName>Proton Racing 2024 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>5</Position>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="3" et="--.---" topspeed="211.71" fuel="0.180" fuelUsed="0.576" ve="0.243" veUsed="0.757" twfl="0.996" twfr="1.000" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="3" et="63.6201" s1="46.8172" s2="32.8151" s3="44.6432" topspeed="247.74" fuel="0.153" fuelUsed="0.027" ve="0.200" veUsed="0.043" twfl="0.984" twfr="0.988" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.2754</Lap>
+<Lap num="3" p="4" et="187.8799" s1="46.7563" s2="32.8413" s3="44.2132" topspeed="249.99" fuel="0.125" fuelUsed="0.027" ve="0.157" veUsed="0.043" twfl="0.976" twfr="0.980" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">123.8108</Lap>
+<Lap num="4" p="5" et="311.7000" s1="52.9133" s2="33.5732" s3="44.2586" topspeed="248.64" fuel="0.098" fuelUsed="0.027" ve="0.114" veUsed="0.043" twfl="0.965" twfr="0.973" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">130.7451</Lap>
+<BestLapTime>123.8108</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=2,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Thanos Zorbas</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>19</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>6</Position>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="18" et="--.---" topspeed="213.96" fuel="0.063" fuelUsed="0.694" ve="0.102" veUsed="0.898" twfl="0.996" twfr="1.000" twrl="0.996" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="4" et="136.1399" s1="46.8869" s2="32.9672" s3="44.1518" topspeed="248.64" fuel="0.035" fuelUsed="0.027" ve="0.059" veUsed="0.043" twfl="0.984" twfr="0.988" twrl="0.988" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.0059</Lap>
+<BestLapTime>124.0059</BestLapTime>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,ABS=2,Stability=1,Clutch,Opposite,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Nate Hills</Name>
+<Connected>1</Connected>
+<VehFile>397_24_MUSTANG.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Mustang Custom Team 2024 #397</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>14</CarNumber>
+<TeamName>Proelium Team Proelium Racing Team </TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>7</Position>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="11" et="--.---" topspeed="212.61" fuel="0.090" fuelUsed="0.666" ve="0.122" veUsed="0.878" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="8" et="73.6799" s1="47.1748" s2="33.1993" s3="45.0492" topspeed="249.99" fuel="0.063" fuelUsed="0.027" ve="0.078" veUsed="0.043" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.4232</Lap>
+<Lap num="3" p="7" et="199.1001" s1="46.6370" s2="33.0274" s3="44.4461" topspeed="249.54" fuel="0.031" fuelUsed="0.031" ve="0.035" veUsed="0.043" twfl="0.980" twfr="0.984" twrl="0.984" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.1105</Lap>
+<BestLapTime>124.1105</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Egor Konov</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>12</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>8</Position>
+<ClassPosition>8</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="14" et="--.---" topspeed="212.61" fuel="0.114" fuelUsed="0.643" ve="0.153" veUsed="0.847" twfl="0.996" twfr="1.000" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="6" et="87.3201" s1="46.9332" s2="33.0464" s3="44.7069" topspeed="249.54" fuel="0.086" fuelUsed="0.027" ve="0.110" veUsed="0.043" twfl="0.988" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.6865</Lap>
+<Lap num="3" p="8" et="212.0000" s1="46.5531" s2="32.9966" s3="44.8279" topspeed="249.54" fuel="0.059" fuelUsed="0.027" ve="0.067" veUsed="0.043" twfl="0.980" twfr="0.984" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.3775</Lap>
+<BestLapTime>124.3775</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,ABS=1,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Rob Townsend</Name>
+<Connected>1</Connected>
+<VehFile>88_25_PROT96BF1930.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #88:WEC</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>16</CarNumber>
+<TeamName>Proton Competition 2025 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>9</Position>
+<ClassPosition>9</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="20" et="--.---" topspeed="214.41" fuel="0.059" fuelUsed="0.698" ve="0.082" veUsed="0.918" twfl="0.996" twfr="1.000" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="9" et="293.1399" s1="46.8134" s2="33.3218" s3="44.3084" topspeed="251.35" fuel="0.031" fuelUsed="0.027" ve="0.039" veUsed="0.043" twfl="0.984" twfr="0.988" twrl="0.988" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.4436</Lap>
+<BestLapTime>124.4436</BestLapTime>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Federico Maugeri</Name>
+<Connected>1</Connected>
+<VehFile>44_24_PROT92DCFAD4.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #44:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>6</CarNumber>
+<TeamName>Proton Racing 2024 #44</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>10</Position>
+<ClassPosition>10</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="5" et="--.---" topspeed="211.71" fuel="0.106" fuelUsed="0.651" ve="0.141" veUsed="0.859" twfl="0.996" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="5" et="64.2200" s1="46.8941" s2="33.1814" s3="44.7429" topspeed="247.74" fuel="0.078" fuelUsed="0.027" ve="0.102" veUsed="0.039" twfl="0.984" twfr="0.988" twrl="0.988" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.8184</Lap>
+<Lap num="3" p="10" et="189.0400" topspeed="241.44" fuel="0.106" fuelUsed="-0.027" ve="0.141" veUsed="-0.039" twfl="0.980" twfr="0.984" twrl="0.984" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="4" p="9" et="282.2800" s1="46.6258" s2="33.2509" s3="44.6026" topspeed="247.29" fuel="0.078" fuelUsed="0.027" ve="0.102" veUsed="0.039" twfl="0.969" twfr="0.973" twrl="0.976" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.4792</Lap>
+<BestLapTime>124.4792</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=2,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Fred Bxl</Name>
+<Connected>1</Connected>
+<VehFile>88_25_PROT96BF1930.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #88:WEC</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>13</CarNumber>
+<TeamName>Proton Competition 2025 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>11</Position>
+<ClassPosition>11</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="8" et="--.---" topspeed="212.61" fuel="0.102" fuelUsed="0.655" ve="0.141" veUsed="0.859" twfl="0.996" twfr="1.000" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="7" et="71.5801" s1="47.1759" s2="33.0663" s3="45.5823" topspeed="247.29" fuel="0.075" fuelUsed="0.027" ve="0.098" veUsed="0.043" twfl="0.980" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.8245</Lap>
+<Lap num="3" p="7" et="197.3999" s1="47.0935" s2="32.9314" s3="44.4704" topspeed="249.99" fuel="0.043" fuelUsed="0.031" ve="0.051" veUsed="0.047" twfl="0.965" twfr="0.976" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.4953</Lap>
+<BestLapTime>124.4953</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Michael Perkins</Name>
+<Connected>1</Connected>
+<VehFile>397_25_MUSTANG.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Mustang Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>10</CarNumber>
+<TeamName>Ork Team Perksy</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>12</Position>
+<ClassPosition>12</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="4" et="--.---" topspeed="215.31" fuel="0.110" fuelUsed="0.647" ve="0.149" veUsed="0.851" twfl="0.996" twfr="1.000" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="4" et="64.1399" s1="46.8908" s2="32.9903" s3="44.6181" topspeed="251.35" fuel="0.082" fuelUsed="0.027" ve="0.110" veUsed="0.039" twfl="0.988" twfr="0.988" twrl="0.988" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.4992</Lap>
+<Lap num="3" p="7" et="188.6399" s1="46.6008" s2="32.8762" s3="51.9124" topspeed="250.90" fuel="0.055" fuelUsed="0.027" ve="0.067" veUsed="0.043" twfl="0.941" twfr="0.976" twrl="0.945" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">131.3895</Lap>
+<Lap num="4" p="12" et="320.0200" s1="46.9984" s2="33.0465" s3="44.9258" topspeed="251.35" fuel="0.027" fuelUsed="0.027" ve="0.024" veUsed="0.043" twfl="0.929" twfr="0.965" twrl="0.941" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.9707</Lap>
+<BestLapTime>124.4992</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Emre Apaydin</Name>
+<Connected>1</Connected>
+<VehFile>397_25_MUSTANG.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Mustang Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>5</CarNumber>
+<TeamName>Raem</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>13</Position>
+<ClassPosition>13</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="17" et="--.---" topspeed="213.06" fuel="0.071" fuelUsed="0.686" ve="0.090" veUsed="0.910" twfl="0.996" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="7" et="115.0601" s1="47.2089" s2="32.8357" s3="44.4599" topspeed="249.99" fuel="0.039" fuelUsed="0.031" ve="0.051" veUsed="0.039" twfl="0.988" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.5045</Lap>
+<Lap num="3" p="11" et="239.5601" s1="46.9432" s2="33.6557" s3="44.2741" topspeed="250.44" fuel="0.012" fuelUsed="0.027" ve="0.008" veUsed="0.043" twfl="0.976" twfr="0.984" twrl="0.984" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.8730</Lap>
+<BestLapTime>124.5045</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Tamas Csibrany</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>7</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>14</Position>
+<ClassPosition>14</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="12" et="--.---" topspeed="213.96" fuel="0.114" fuelUsed="0.643" ve="0.153" veUsed="0.847" twfl="0.996" twfr="1.000" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="10" et="74.0400" s1="47.9023" s2="33.2951" s3="44.6924" topspeed="251.35" fuel="0.086" fuelUsed="0.027" ve="0.110" veUsed="0.043" twfl="0.980" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.8897</Lap>
+<Lap num="3" p="15" et="199.9399" s1="47.0960" s2="33.6206" s3="44.3979" topspeed="251.35" fuel="0.059" fuelUsed="0.027" ve="0.067" veUsed="0.043" twfl="0.969" twfr="0.976" twrl="0.980" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.1145</Lap>
+<Lap num="4" p="14" et="325.0400" s1="46.8979" s2="33.2451" s3="44.4377" topspeed="250.44" fuel="0.031" fuelUsed="0.027" ve="0.024" veUsed="0.043" twfl="0.957" twfr="0.969" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.5807</Lap>
+<BestLapTime>124.5807</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>William Kottas</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>21</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>15</Position>
+<ClassPosition>15</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="9" et="--.---" topspeed="212.16" fuel="0.129" fuelUsed="0.627" ve="0.173" veUsed="0.827" twfl="0.996" twfr="1.000" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="7" et="72.8601" s1="47.2517" s2="33.1738" s3="44.8441" topspeed="250.90" fuel="0.098" fuelUsed="0.031" ve="0.125" veUsed="0.047" twfl="0.984" twfr="0.988" twrl="0.988" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.2697</Lap>
+<Lap num="3" p="11" et="198.1201" s1="46.7668" s2="33.0935" s3="44.9386" topspeed="248.19" fuel="0.071" fuelUsed="0.027" ve="0.082" veUsed="0.043" twfl="0.973" twfr="0.980" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.7988</Lap>
+<BestLapTime>124.7988</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,ABS=2,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Baptiste Noctal</Name>
+<Connected>1</Connected>
+<VehFile>397_24_MUSTANG.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Mustang Custom Team 2024 #397</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>4</CarNumber>
+<TeamName>Noctal Motorsport Racing NMR2</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>16</Position>
+<ClassPosition>16</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="19" et="--.---" topspeed="214.41" fuel="0.165" fuelUsed="0.592" ve="0.220" veUsed="0.780" twfl="0.996" twfr="1.000" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="19" et="161.1399" s1="46.8813" s2="43.5829" s3="45.4610" topspeed="247.74" fuel="0.141" fuelUsed="0.024" ve="0.180" veUsed="0.039" twfl="0.984" twfr="0.992" twrl="0.976" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">135.9253</Lap>
+<Lap num="3" p="15" et="297.0601" s1="46.7285" s2="33.5230" s3="44.6982" topspeed="249.99" fuel="0.110" fuelUsed="0.031" ve="0.141" veUsed="0.039" twfl="0.973" twfr="0.984" twrl="0.973" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">124.9497</Lap>
+<BestLapTime>124.9497</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Oscarin Moquete</Name>
+<Connected>1</Connected>
+<VehFile>88_24_PROT935AB9F2.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #88:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>18</CarNumber>
+<TeamName>Proton Racing 2024 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>17</Position>
+<ClassPosition>17</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="15" et="--.---" topspeed="213.96" fuel="0.114" fuelUsed="0.643" ve="0.153" veUsed="0.847" twfl="0.996" twfr="1.000" twrl="0.996" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="8" et="89.1599" s1="47.1572" s2="33.0921" s3="44.8604" topspeed="250.90" fuel="0.086" fuelUsed="0.027" ve="0.106" veUsed="0.047" twfl="0.980" twfr="0.984" twrl="0.988" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.1097</Lap>
+<Lap num="3" p="14" et="214.2600" s1="47.9503" s2="34.0974" s3="44.4443" topspeed="250.90" fuel="0.055" fuelUsed="0.031" ve="0.063" veUsed="0.043" twfl="0.965" twfr="0.973" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.4920</Lap>
+<BestLapTime>125.1097</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>11</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>18</Position>
+<ClassPosition>18</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="6" et="--.---" topspeed="213.18" fuel="0.075" fuelUsed="0.682" ve="0.102" veUsed="0.008" twfl="1.000" twfr="1.000" twrl="0.996" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="7" et="65.3811" s1="47.9807" s2="33.9039" s3="44.9735" topspeed="248.19" fuel="0.047" fuelUsed="0.027" ve="0.063" veUsed="0.039" twfl="0.996" twfr="0.996" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.8582</Lap>
+<Lap num="3" p="15" et="192.2392" s1="47.8755" s2="33.5158" s3="44.4805" topspeed="248.86" fuel="0.020" fuelUsed="0.027" ve="0.020" veUsed="0.043" twfl="0.988" twfr="0.988" twrl="0.984" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">125.8717</Lap>
+<BestLapTime>125.8717</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Igor Grzeskow</Name>
+<Connected>1</Connected>
+<VehFile>397_24_MUSTANG.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Mustang Custom Team 2024 #397</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>20</CarNumber>
+<TeamName>Bogatynia Motorsport</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>19</Position>
+<ClassPosition>19</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="13" et="--.---" topspeed="211.71" fuel="0.145" fuelUsed="0.611" ve="0.192" veUsed="0.808" twfl="0.996" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="11" et="74.4399" s1="48.1542" s2="33.4726" s3="44.9835" topspeed="249.09" fuel="0.114" fuelUsed="0.031" ve="0.149" veUsed="0.043" twfl="0.988" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">126.6103</Lap>
+<BestLapTime>126.6103</BestLapTime>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Matteo Zapponi</Name>
+<Connected>1</Connected>
+<VehFile>88_25_PROTEFF5EDCF.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #88:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>17</CarNumber>
+<TeamName>Proton Competition 2025 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>20</Position>
+<ClassPosition>20</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="10" et="--.---" topspeed="213.51" fuel="0.165" fuelUsed="0.592" ve="0.220" veUsed="0.780" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="13" et="73.1599" s1="48.4232" s2="35.8751" s3="46.4420" topspeed="249.54" fuel="0.137" fuelUsed="0.027" ve="0.180" veUsed="0.039" twfl="0.984" twfr="0.992" twrl="0.992" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">130.7403</Lap>
+<Lap num="3" p="18" et="203.8999" s1="47.7894" s2="33.7337" s3="45.7807" topspeed="249.09" fuel="0.110" fuelUsed="0.027" ve="0.137" veUsed="0.043" twfl="0.973" twfr="0.984" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">127.3038</Lap>
+<BestLapTime>127.3038</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Simone Sarraino</Name>
+<Connected>1</Connected>
+<VehFile>44_24_PROT92DCFAD4.VEH</VehFile>
+<UpgradeCode>00000100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #44:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>15</CarNumber>
+<TeamName>Proton Racing 2024 #44</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>21</Position>
+<ClassPosition>21</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+</Driver>
+</Qualify>
+</RaceResults>
+</rFactorXML>
