@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Multiplayer</Setting>
+<ServerName></ServerName>
+<ClientFuelVisible>3</ClientFuelVisible>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1769628506</DateTime>
+<TimeString>2026/01/28 20:28:26</TimeString>
+<TrackVenue>Fuji Speedway</TrackVenue>
+<TrackCourse>Fuji Speedway</TrackCourse>
+<TrackEvent>6 Hours of Fuji</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\FujiWEC_2023\1.21\layoutFuji.mas</TrackData>
+<TrackLength>4535.8</TrackLength>
+<GameVersion>1.2000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>60</RaceTime>
+<MechFailRate>0</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>LMP2_ELMS,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>0</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Practice1>
+<DateTime>1769628508</DateTime>
+<TimeString>2026/01/28 20:28:28</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>13</Minutes>
+<Stream>
+<Score et="117.2">Danila Batilov(0) lap=0 point=1 t=-1.000 et=117.200</Score>
+<Score et="124.8">M Marcin(1) lap=0 point=1 t=-1.000 et=124.700</Score>
+<Score et="143.4">Danila Batilov(0) lap=0 point=2 t=-1.000 et=143.220</Score>
+<TrackLimits Driver="M Marcin" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="149.9">No Further Action</TrackLimits>
+<Score et="153.7">M Marcin(1) lap=0 point=2 t=-1.000 et=153.600</Score>
+<TrackLimits Driver="ivan poladura" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="161.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Danila Batilov" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="162.3">No Further Action</TrackLimits>
+<Score et="166.8">Yoni Meire(3) lap=0 point=1 t=-1.000 et=166.780</Score>
+<TrackLimits Driver="Zer0 Grip" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="168.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="172.4">No Further Action</TrackLimits>
+<TrackLimits Driver="ivan poladura" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="178.5">No Further Action</TrackLimits>
+<Score et="179.1">Kacper Sidor(5) lap=0 point=1 t=-1.000 et=179.067</Score>
+<Score et="180.1">Darren Labelle(4) lap=0 point=1 t=-1.000 et=179.900</Score>
+<TrackLimits Driver="ivan poladura" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="180.5">No Further Action</TrackLimits>
+<TrackLimits Driver="ivan poladura" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="185.9">No Further Action</TrackLimits>
+<Score et="189.2">Danila Batilov(0) lap=1 point=0 t=-1.000 et=189.180</Score>
+<Score et="189.5">M Marcin(1) lap=1 point=0 t=-1.000 et=189.420</Score>
+<Score et="190.1">Zer0 Grip(6) lap=0 point=1 t=-1.000 et=190.180</Score>
+<Score et="193.0">Yoni Meire(3) lap=0 point=2 t=-1.000 et=192.940</Score>
+<TrackLimits Driver="M Marcin" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="205.7">No Further Action</TrackLimits>
+<Score et="206.1">Kacper Sidor(5) lap=0 point=2 t=-1.000 et=206.064</Score>
+<Score et="207.2">Darren Labelle(4) lap=0 point=2 t=-1.000 et=207.000</Score>
+<TrackLimits Driver="Danila Batilov" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="214.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Darren Labelle" ID="4" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="215.0">No Further Action</TrackLimits>
+<Score et="217.1">Kacper Sidor(5) lap=1 point=0 t=-1.000 et=217.137</Score>
+</Stream>
+<MostLapsCompleted>1</MostLapsCompleted>
+<Driver>
+<Name>Danila Batilov</Name>
+<Connected>1</Connected>
+<VehFile>99_25_AO_E58B41E50.VEH</VehFile>
+<UpgradeCode>08083100 00000000 00000000 00000000</UpgradeCode>
+<VehName>AO by TF #99:ELMS25</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>99</CarNumber>
+<TeamName>AO by TF</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>1</Position>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>9</LapRankIncludingDiscos>
+<Lap num="1" p="1" et="--.---" topspeed="272.07" fuel="0.278" fuelUsed="0.722" twfl="0.984" twfr="0.925" twrl="0.894" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>M Marcin</Name>
+<Connected>1</Connected>
+<VehFile>3_25_DKR_EA051AD3A.VEH</VehFile>
+<UpgradeCode>08083100 00000000 00000000 00000000</UpgradeCode>
+<VehName>DKR Engineering #3:ELMS25</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>3</CarNumber>
+<TeamName>DKR Engineering</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>2</Position>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>9</LapRankIncludingDiscos>
+<Lap num="1" p="2" et="--.---" topspeed="273.42" fuel="0.361" fuelUsed="0.639" twfl="0.996" twfr="0.996" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>43_25_INTEDD73CA23.VEH</VehFile>
+<UpgradeCode>08083100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inter Europol Competition #43:ELMS25</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>43</CarNumber>
+<TeamName>Inter Europol Competition</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>3</Position>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>9</LapRankIncludingDiscos>
+<Lap num="1" p="5" et="--.---" topspeed="255.98" fuel="1.000" fuelUsed="0.000" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Yoni Meire</Name>
+<Connected>1</Connected>
+<VehFile>10_25_VECTEBE95FDC.VEH</VehFile>
+<UpgradeCode>08083100 00000000 00000000 00000000</UpgradeCode>
+<VehName>Vector Sport #10:ELMS25</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>10</CarNumber>
+<TeamName>Vector Sport</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>4</Position>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>9</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Darren Labelle</Name>
+<Connected>1</Connected>
+<VehFile>37_25_CLX_96DE8167.VEH</VehFile>
+<UpgradeCode>08083100 00000000 00000000 00000000</UpgradeCode>
+<VehName>CLX - Pure Rxcing #37:ELMS25</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>37</CarNumber>
+<TeamName>CLX - Pure Rxcing</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>5</Position>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>9</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Zer0 Grip</Name>
+<Connected>1</Connected>
+<VehFile>83_25_AFCODD58D0A5.VEH</VehFile>
+<UpgradeCode>08083100 00000000 00000000 00000000</UpgradeCode>
+<VehName>AF Corse #83:ELMS25</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>83</CarNumber>
+<TeamName>AF Corse</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>6</Position>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>9</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>ivan poladura</Name>
+<Connected>1</Connected>
+<VehFile>3_25_DKR_EA051AD3A.VEH</VehFile>
+<UpgradeCode>08083100 00000000 00000000 00000000</UpgradeCode>
+<VehName>DKR Engineering #3:ELMS25</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>3</CarNumber>
+<TeamName>DKR Engineering</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>7</Position>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>9</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Cayetano Gallo</Name>
+<Connected>1</Connected>
+<VehFile>11_25_EURO50DECB8E.VEH</VehFile>
+<UpgradeCode>00640000 00000000 00000000 00000000</UpgradeCode>
+<VehName>EuroInternational #11:ELMS25</VehName>
+<Category>ELMS 2025, LMP3, Ligier JS P325</Category>
+<CarType>Ligier JS P325</CarType>
+<CarClass>LMP3</CarClass>
+<CarNumber>11</CarNumber>
+<TeamName>EuroInternational</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>8</Position>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>9</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+</Practice1>
+</RaceResults>
+</rFactorXML>
