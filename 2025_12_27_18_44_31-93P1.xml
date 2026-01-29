@@ -1,0 +1,437 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Multiplayer</Setting>
+<ServerName></ServerName>
+<ClientFuelVisible>3</ClientFuelVisible>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1766856985</DateTime>
+<TimeString>2025/12/27 18:36:25</TimeString>
+<TrackVenue>Autodromo Nazionale Monza</TrackVenue>
+<TrackCourse>Autodromo Nazionale Monza</TrackCourse>
+<TrackEvent>6 Hours of Monza</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\Monza_2023\1.21\layoutMonza.mas</TrackData>
+<TrackLength>5780.6</TrackLength>
+<GameVersion>1.2000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>60</RaceTime>
+<MechFailRate>0</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>2</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>LMP2_ELMS,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>63</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Practice1>
+<DateTime>1766856988</DateTime>
+<TimeString>2025/12/27 18:36:28</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>10</Minutes>
+<Stream>
+<Score et="127.4">Fynn Schmitz(0) lap=0 point=1 t=-1.000 et=127.240</Score>
+<TrackLimits Driver="Fynn Schmitz" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="146.5">No Further Action</TrackLimits>
+<Score et="164.2">Fynn Schmitz(0) lap=0 point=2 t=-1.000 et=164.040</Score>
+<TrackLimits Driver="Joffrey Torres" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="186.4">No Further Action</TrackLimits>
+<Score et="187.4">Kacper Sidor(2) lap=0 point=1 t=-1.000 et=187.362</Score>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="197.8">No Further Action</TrackLimits>
+<Score et="198.6">Fynn Schmitz(0) lap=1 point=0 t=-1.000 et=198.560</Score>
+<Score et="203.7">Joffrey Torres(1) lap=0 point=1 t=-1.000 et=203.620</Score>
+<TrackLimits Driver="Joffrey Torres" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="228.0">No Further Action</TrackLimits>
+<Score et="232.9">Kacper Sidor(2) lap=0 point=2 t=-1.000 et=232.933</Score>
+<Sector Driver="Fynn Schmitz" ID="0" Sector="1" Class="LMP2_ELMS" et="233.0">Fynn Schmitz(0) set new best for sector 1</Sector>
+<Score et="233.0">Fynn Schmitz(0) lap=1 point=1 t=34.433 et=233.000</Score>
+<Score et="240.1">Joffrey Torres(1) lap=0 point=2 t=-1.000 et=240.060</Score>
+<TrackLimits Driver="Fynn Schmitz" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="241.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="248.3">No Further Action</TrackLimits>
+<Score et="250.4">Timo Krause(3) lap=0 point=1 t=-1.000 et=250.300</Score>
+<TrackLimits Driver="Fynn Schmitz" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="257.3">No Further Action</TrackLimits>
+<Sector Driver="Fynn Schmitz" ID="0" Sector="2" Class="LMP2_ELMS" et="268.4">Fynn Schmitz(0) set new best for sector 2</Sector>
+<Score et="268.4">Fynn Schmitz(0) lap=1 point=2 t=69.779 et=268.340</Score>
+<Score et="273.8">Joffrey Torres(1) lap=1 point=0 t=-1.000 et=273.700</Score>
+<TrackLimits Driver="Timo Krause" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="274.9">No Further Action</TrackLimits>
+<Score et="286.5">Timo Krause(3) lap=0 point=2 t=-1.000 et=286.420</Score>
+<Score et="286.9">Gerardo Espeso(4) lap=0 point=1 t=-1.000 et=287.000</Score>
+<Score et="289.4">Kacper Sidor(2) lap=1 point=0 t=-1.000 et=289.352</Score>
+<TrackLimits Driver="Timo Krause" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="291.3">No Further Action</TrackLimits>
+<Incident et="291.9">Gerardo Espeso(4) reported contact (307.48) with Immovable</Incident>
+<TrackLimits Driver="Joffrey Torres" ID="1" Lap="1" WarningPoints="3" CurrentPoints="3" Resolution="5" et="294.3">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="1" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="296.8">Invalid Lap Cut Track</TrackLimits>
+<Sector Driver="Fynn Schmitz" ID="0" Sector="3" Class="LMP2_ELMS" et="301.9">Fynn Schmitz(0) set new best for sector 3</Sector>
+<Score et="302.0">Fynn Schmitz(0) lap=2 point=0 t=103.295 et=301.860</Score>
+<TrackLimits Driver="Gerardo Espeso" ID="4" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="305.4">No Further Action</TrackLimits>
+<Score et="306.9">Joffrey Torres(1) lap=1 point=1 t=-1.000 et=306.820</Score>
+<Score et="320.6">Timo Krause(3) lap=1 point=0 t=-1.000 et=320.560</Score>
+<TrackLimits Driver="Joffrey Torres" ID="1" Lap="1" WarningPoints="0" CurrentPoints="3" Resolution="7" et="329.8">No Further Action</TrackLimits>
+<Score et="336.0">Gerardo Espeso(4) lap=0 point=2 t=-1.000 et=335.940</Score>
+<Sector Driver="Fynn Schmitz" ID="0" Sector="1" Class="LMP2_ELMS" et="336.1">Fynn Schmitz(0) set new best for sector 1</Sector>
+<Score et="336.1">Fynn Schmitz(0) lap=2 point=1 t=34.183 et=336.040</Score>
+<Score et="341.0">Joffrey Torres(1) lap=1 point=2 t=-1.000 et=340.920</Score>
+<TrackLimits Driver="Gerardo Espeso" ID="4" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="341.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Fynn Schmitz" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="344.1">No Further Action</TrackLimits>
+<Sector Driver="Timo Krause" ID="3" Sector="1" Class="LMP2_ELMS" et="354.5">Timo Krause(3) set new best for sector 1</Sector>
+<Score et="354.6">Timo Krause(3) lap=1 point=1 t=33.964 et=354.520</Score>
+<TrackLimits Driver="Fynn Schmitz" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="360.6">No Further Action</TrackLimits>
+<Score et="364.5">Enzo Hinoo(6) lap=0 point=1 t=-1.000 et=364.420</Score>
+<Score et="366.8">Kacper Sidor(2) lap=1 point=1 t=-1.000 et=366.831</Score>
+<TrackLimits Driver="Timo Krause" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="371.8">No Further Action</TrackLimits>
+<Score et="371.9">Fynn Schmitz(0) lap=2 point=2 t=69.941 et=371.800</Score>
+<Score et="371.9">Gerardo Espeso(4) lap=1 point=0 t=-1.000 et=371.860</Score>
+<TrackLimits Driver="Gerardo Espeso" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="372.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="1" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="373.3">No Further Action</TrackLimits>
+<Score et="373.6">Joffrey Torres(1) lap=2 point=0 t=-1.000 et=373.480</Score>
+<TrackLimits Driver="Fynn Schmitz" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="376.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Timo Krause" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="377.8">No Further Action</TrackLimits>
+<Sector Driver="Timo Krause" ID="3" Sector="2" Class="LMP2_ELMS" et="388.9">Timo Krause(3) set new best for sector 2</Sector>
+<Score et="388.9">Timo Krause(3) lap=1 point=2 t=68.272 et=388.840</Score>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="1" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="392.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Timo Krause" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="394.4">No Further Action</TrackLimits>
+<Score et="400.5">Enzo Hinoo(6) lap=0 point=2 t=-1.000 et=400.460</Score>
+<Score et="403.7">Kacper Sidor(2) lap=1 point=2 t=-1.000 et=403.671</Score>
+<Score et="405.6">Fynn Schmitz(0) lap=3 point=0 t=103.647 et=405.500</Score>
+<Score et="406.0">Gerardo Espeso(4) lap=1 point=1 t=34.087 et=405.960</Score>
+<Sector Driver="Joffrey Torres" ID="1" Sector="1" Class="LMP2_ELMS" et="406.7">Joffrey Torres(1) set new best for sector 1</Sector>
+<Score et="406.8">Joffrey Torres(1) lap=2 point=1 t=33.187 et=406.660</Score>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="1" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="408.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Fynn Schmitz" ID="0" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="421.6">No Further Action</TrackLimits>
+<Score et="422.4">Timo Krause(3) lap=2 point=0 t=101.836 et=422.400</Score>
+<TrackLimits Driver="Joffrey Torres" ID="1" Lap="2" WarningPoints="0" CurrentPoints="3" Resolution="7" et="423.7">No Further Action</TrackLimits>
+<Score et="434.5">Enzo Hinoo(6) lap=1 point=0 t=-1.000 et=434.420</Score>
+<Score et="438.4">Kacper Sidor(2) lap=2 point=0 t=-1.000 et=438.406</Score>
+<Score et="439.9">Fynn Schmitz(0) lap=3 point=1 t=34.352 et=439.860</Score>
+<Sector Driver="Joffrey Torres" ID="1" Sector="2" Class="LMP2_ELMS" et="440.5">Joffrey Torres(1) set new best for sector 2</Sector>
+<Score et="440.5">Joffrey Torres(1) lap=2 point=2 t=66.966 et=440.440</Score>
+<Score et="442.6">Gerardo Espeso(4) lap=1 point=2 t=70.635 et=442.500</Score>
+<TrackLimits Driver="Gerardo Espeso" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="447.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Fynn Schmitz" ID="0" Lap="3" WarningPoints="0.75" CurrentPoints="0.75" Resolution="5" et="448.5">Invalid Lap Cut Track</TrackLimits>
+<Score et="453.0">Craig Stewart(5) lap=0 point=1 t=-1.000 et=452.960</Score>
+<Score et="455.4">Andrea Giberti(7) lap=0 point=1 t=-1.000 et=455.320</Score>
+<Score et="456.0">Timo Krause(3) lap=2 point=1 t=33.492 et=455.900</Score>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="458.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Fynn Schmitz" ID="0" Lap="3" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="462.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Andrea Giberti" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="464.3">No Further Action</TrackLimits>
+<Score et="468.6">Enzo Hinoo(6) lap=1 point=1 t=34.181 et=468.600</Score>
+<Sector Driver="Joffrey Torres" ID="1" Sector="3" Class="LMP2_ELMS" et="472.5">Joffrey Torres(1) set new best for sector 3</Sector>
+<Score et="472.5">Joffrey Torres(1) lap=3 point=0 t=98.967 et=472.440</Score>
+<Score et="473.9">Fynn Schmitz(0) lap=3 point=2 t=-1.000 et=473.900</Score>
+<Score et="476.4">Gerardo Espeso(4) lap=2 point=0 t=104.484 et=476.360</Score>
+<Score et="477.5">Kacper Sidor(2) lap=2 point=1 t=39.124 et=477.530</Score>
+<TrackLimits Driver="Craig Stewart" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="477.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Timo Krause" ID="3" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="479.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Andrea Giberti" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="481.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Riccardo Graziotin" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="481.9">No Further Action</TrackLimits>
+<Incident et="485.2">Riccardo Graziotin(9) reported contact (299.23) with Sign</Incident>
+<Incident et="485.2">Riccardo Graziotin(9) reported contact (293.58) with Sign</Incident>
+<Incident et="486.2">Riccardo Graziotin(9) reported contact (340.96) with Sign</Incident>
+<Incident et="486.2">Riccardo Graziotin(9) reported contact (220.58) with Sign</Incident>
+<TrackLimits Driver="Riccardo Graziotin" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="489.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Joffrey Torres" ID="1" Lap="3" WarningPoints="0" CurrentPoints="3" Resolution="7" et="490.2">No Further Action</TrackLimits>
+<Score et="490.4">Timo Krause(3) lap=2 point=2 t=67.820 et=490.220</Score>
+<TrackLimits Driver="Enzo Hinoo" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="490.4">No Further Action</TrackLimits>
+<Score et="491.2">Craig Stewart(5) lap=0 point=2 t=-1.000 et=491.120</Score>
+<Score et="492.9">Pedro Janardo(8) lap=0 point=1 t=-1.000 et=492.582</Score>
+<Score et="492.9">Pedro Janardo(8) lap=0 point=2 t=-1.000 et=492.582</Score>
+<Score et="492.9">Pedro Janardo(8) lap=1 point=0 t=-1.000 et=492.582</Score>
+<TrackLimits Driver="Timo Krause" ID="3" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="495.4">No Further Action</TrackLimits>
+<Score et="495.5">Andrea Giberti(7) lap=0 point=2 t=-1.000 et=495.480</Score>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="502.3">No Further Action</TrackLimits>
+<Score et="503.1">Riccardo Graziotin(9) lap=0 point=1 t=-1.000 et=503.080</Score>
+<Score et="503.7">Enzo Hinoo(6) lap=1 point=2 t=69.169 et=503.600</Score>
+<Sector Driver="Joffrey Torres" ID="1" Sector="1" Class="LMP2_ELMS" et="505.6">Joffrey Torres(1) set new best for sector 1</Sector>
+<Score et="505.6">Joffrey Torres(1) lap=3 point=1 t=33.122 et=505.560</Score>
+<TrackLimits Driver="Andrea Giberti" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="506.7">No Further Action</TrackLimits>
+<Score et="507.2">Fynn Schmitz(0) lap=4 point=0 t=-1.000 et=507.060</Score>
+<TrackLimits Driver="Enzo Hinoo" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="508.4">No Further Action</TrackLimits>
+<Score et="510.4">Gerardo Espeso(4) lap=2 point=1 t=33.913 et=510.260</Score>
+<TrackLimits Driver="Riccardo Graziotin" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="511.9">No Further Action</TrackLimits>
+<Score et="513.4">Kacper Sidor(2) lap=2 point=2 t=74.947 et=513.353</Score>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="518.3">No Further Action</TrackLimits>
+<Score et="523.2">Timo Krause(3) lap=3 point=0 t=100.657 et=523.060</Score>
+<Score et="525.9">Craig Stewart(5) lap=1 point=0 t=-1.000 et=525.820</Score>
+<Score et="531.3">Andrea Giberti(7) lap=1 point=0 t=-1.000 et=531.240</Score>
+<TrackLimits Driver="Gerardo Espeso" ID="4" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="534.1">No Further Action</TrackLimits>
+<Score et="536.4">Enzo Hinoo(6) lap=2 point=0 t=101.980 et=536.400</Score>
+<Sector Driver="Joffrey Torres" ID="1" Sector="2" Class="LMP2_ELMS" et="538.8">Joffrey Torres(1) set new best for sector 2</Sector>
+<Score et="538.8">Joffrey Torres(1) lap=3 point=2 t=66.338 et=538.780</Score>
+<Score et="539.7">Riccardo Graziotin(9) lap=0 point=2 t=-1.000 et=539.580</Score>
+<Score et="540.8">Fynn Schmitz(0) lap=4 point=1 t=33.610 et=540.660</Score>
+<TrackLimits Driver="Riccardo Graziotin" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="545.6">No Further Action</TrackLimits>
+<Score et="545.9">Gerardo Espeso(4) lap=2 point=2 t=69.507 et=545.860</Score>
+<Score et="547.3">Kacper Sidor(2) lap=3 point=0 t=108.893 et=547.299</Score>
+<Score et="555.8">Kacper Sidor(2) lap=3 point=1 t=-1.000 et=555.889</Score>
+<Score et="555.8">Kacper Sidor(2) lap=3 point=2 t=-1.000 et=555.889</Score>
+<Score et="555.8">Kacper Sidor(2) lap=4 point=0 t=-1.000 et=555.889</Score>
+<Score et="556.4">Timo Krause(3) lap=3 point=1 t=33.228 et=556.280</Score>
+<Score et="559.7">Craig Stewart(5) lap=1 point=1 t=33.748 et=559.560</Score>
+<TrackLimits Driver="Fynn Schmitz" ID="0" Lap="4" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="564.2">No Further Action</TrackLimits>
+<Sector et="564.6">Leon Clover(10) reports new suspension damage</Sector>
+<Incident et="564.6">Leon Clover(10) reported contact (721.06) with Immovable</Incident>
+<Incident et="565.6">Leon Clover(10) reported contact (48.64) with Sign</Incident>
+<Incident et="566.5">Leon Clover(10) reported contact (383.46) with Sign</Incident>
+<Incident et="566.6">Leon Clover(10) reported contact (746.57) with Sign</Incident>
+<Incident et="566.6">Leon Clover(10) reported contact (1559.14) with Immovable</Incident>
+<Incident et="566.7">Leon Clover(10) reported contact (337.60) with Sign</Incident>
+<Sector Driver="Andrea Giberti" ID="7" Sector="1" Class="LMP3" et="567.0">Andrea Giberti(7) set new best for sector 1</Sector>
+<Score et="567.1">Andrea Giberti(7) lap=1 point=1 t=35.722 et=566.960</Score>
+<Incident et="567.9">Leon Clover(10) reported contact (2165.24) with Immovable</Incident>
+<Incident et="568.6">Leon Clover(10) reported contact (16.63) with Sign</Incident>
+<Incident et="568.7">Leon Clover(10) reported contact (91.11) with Sign</Incident>
+<Incident et="569.3">Leon Clover(10) reported contact (300.14) with Immovable</Incident>
+<Incident et="569.4">Leon Clover(10) reported contact (129.43) with Sign</Incident>
+<Score et="570.1">Enzo Hinoo(6) lap=2 point=1 t=33.673 et=570.080</Score>
+<Sector Driver="Joffrey Torres" ID="1" Sector="3" Class="LMP2_ELMS" et="570.7">Joffrey Torres(1) set new best for sector 3</Sector>
+<Score et="570.8">Joffrey Torres(1) lap=4 point=0 t=98.229 et=570.680</Score>
+<Incident et="572.7">Leon Clover(10) reported contact (295.35) with Immovable</Incident>
+<Incident et="572.9">Leon Clover(10) reported contact (1428.63) with Immovable</Incident>
+<Sector et="572.9">Leon Clover(10) reports new suspension damage</Sector>
+<Incident et="574.0">Leon Clover(10) reported contact (250.17) with Immovable</Incident>
+<TrackLimits Driver="Andrea Giberti" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="574.1">No Further Action</TrackLimits>
+<Score et="574.2">Riccardo Graziotin(9) lap=1 point=0 t=-1.000 et=574.060</Score>
+<Incident et="574.9">Leon Clover(10) reported contact (196.15) with Immovable</Incident>
+<Score et="575.3">Fynn Schmitz(0) lap=4 point=2 t=68.205 et=575.260</Score>
+<Score et="575.7">Craig Stewart(5) lap=1 point=2 t=-1.000 et=575.537</Score>
+<Score et="575.7">Craig Stewart(5) lap=2 point=0 t=-1.000 et=575.537</Score>
+<Incident et="576.2">Leon Clover(10) reported contact (27.85) with Immovable</Incident>
+<Incident et="576.3">Leon Clover(10) reported contact (174.06) with Immovable</Incident>
+<Incident et="576.7">Leon Clover(10) reported contact (335.67) with Immovable</Incident>
+<Incident et="576.7">Leon Clover(10) reported contact (335.67) with Immovable</Incident>
+<Incident et="577.9">Leon Clover(10) reported contact (190.60) with Immovable</Incident>
+<TrackLimits Driver="Timo Krause" ID="3" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="578.8">No Further Action</TrackLimits>
+<Incident et="579.1">Leon Clover(10) reported contact (205.20) with Immovable</Incident>
+<Score et="579.1">Gerardo Espeso(4) lap=3 point=0 t=102.646 et=579.000</Score>
+<TrackLimits Driver="Fynn Schmitz" ID="0" Lap="4" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="580.2">No Further Action</TrackLimits>
+<Score et="587.8">Riccardo Graziotin(9) lap=1 point=1 t=-1.000 et=587.691</Score>
+<Score et="587.8">Riccardo Graziotin(9) lap=1 point=2 t=-1.000 et=587.691</Score>
+<Score et="587.8">Riccardo Graziotin(9) lap=2 point=0 t=-1.000 et=587.691</Score>
+<Score et="590.0">Timo Krause(3) lap=3 point=2 t=66.889 et=589.940</Score>
+</Stream>
+<MostLapsCompleted>4</MostLapsCompleted>
+<Driver>
+<Name>Joffrey Torres</Name>
+<Connected>1</Connected>
+<VehFile>9_25_IRONL246BF580.VEH</VehFile>
+<UpgradeCode>44c62800 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx - Proton #9:ELMS25</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>9</CarNumber>
+<TeamName>Iron Lynx - Proton</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>1</Position>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>10</LapRankIncludingDiscos>
+<Lap num="1" p="2" et="--.---" topspeed="282.88" fuel="0.361" fuelUsed="0.639" twfl="0.992" twfr="0.992" twrl="0.973" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="2" et="273.7000" topspeed="294.59" fuel="0.286" fuelUsed="0.075" twfl="0.984" twfr="0.980" twrl="0.965" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="3" p="1" et="373.4800" s1="33.1871" s2="33.7786" s3="32.0010" topspeed="295.04" fuel="0.212" fuelUsed="0.075" twfl="0.980" twfr="0.980" twrl="0.961" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">98.9667</Lap>
+<Lap num="4" p="1" et="472.4399" s1="33.1222" s2="33.2158" s3="31.8914" topspeed="295.94" fuel="0.137" fuelUsed="0.075" twfl="0.973" twfr="0.976" twrl="0.957" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">98.2293</Lap>
+<BestLapTime>98.2293</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Timo Krause</Name>
+<Connected>1</Connected>
+<VehFile>83_25_AFCODD58D0A5.VEH</VehFile>
+<UpgradeCode>44c62800 00000000 00000000 00000000</UpgradeCode>
+<VehName>AF Corse #83:ELMS25</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>83</CarNumber>
+<TeamName>AF Corse</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>2</Position>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>10</LapRankIncludingDiscos>
+<Lap num="1" p="4" et="--.---" topspeed="283.78" fuel="0.925" fuelUsed="0.075" twfl="0.996" twfr="0.996" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="1" et="320.5601" s1="33.9642" s2="34.3078" s3="33.5645" topspeed="293.69" fuel="0.847" fuelUsed="0.078" twfl="0.988" twfr="0.992" twrl="0.984" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.8365</Lap>
+<Lap num="3" p="2" et="422.3999" s1="33.4919" s2="34.3286" s3="32.8362" topspeed="294.14" fuel="0.773" fuelUsed="0.075" twfl="0.984" twfr="0.988" twrl="0.980" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.6566</Lap>
+<BestLapTime>100.6566</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Enzo Hinoo</Name>
+<Connected>1</Connected>
+<VehFile>10_25_VECTEBE95FDC.VEH</VehFile>
+<UpgradeCode>44c62800 00000000 00000000 00000000</UpgradeCode>
+<VehName>Vector Sport #10:ELMS25</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>10</CarNumber>
+<TeamName>Vector Sport</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>3</Position>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>10</LapRankIncludingDiscos>
+<Lap num="1" p="6" et="--.---" topspeed="285.58" fuel="0.498" fuelUsed="0.502" twfl="0.992" twfr="0.996" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="3" et="434.4199" s1="34.1811" s2="34.9880" s3="32.8113" topspeed="292.79" fuel="0.424" fuelUsed="0.075" twfl="0.988" twfr="0.992" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.9805</Lap>
+<BestLapTime>101.9805</BestLapTime>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Gerardo Espeso</Name>
+<Connected>1</Connected>
+<VehFile>10_25_VECTEBE95FDC.VEH</VehFile>
+<UpgradeCode>44c62800 00000000 00000000 00000000</UpgradeCode>
+<VehName>Vector Sport #10:ELMS25</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>10</CarNumber>
+<TeamName>Vector Sport</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>4</Position>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>10</LapRankIncludingDiscos>
+<Lap num="1" p="5" et="--.---" topspeed="281.52" fuel="0.459" fuelUsed="0.541" twfl="0.980" twfr="0.992" twrl="0.980" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="4" et="371.8601" s1="34.0874" s2="36.5480" s3="33.8484" topspeed="292.34" fuel="0.384" fuelUsed="0.075" twfl="0.976" twfr="0.988" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">104.4838</Lap>
+<Lap num="3" p="4" et="476.3601" s1="33.9132" s2="35.5939" s3="33.1390" topspeed="294.59" fuel="0.310" fuelUsed="0.075" twfl="0.973" twfr="0.988" twrl="0.976" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.6461</Lap>
+<BestLapTime>102.6461</BestLapTime>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Fynn Schmitz</Name>
+<Connected>1</Connected>
+<VehFile>99_25_AO_E58B41E50.VEH</VehFile>
+<UpgradeCode>44c62800 00000000 00000000 00000000</UpgradeCode>
+<VehName>AO by TF #99:ELMS25</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>99</CarNumber>
+<TeamName>AO by TF</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>5</Position>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>10</LapRankIncludingDiscos>
+<Lap num="1" p="1" et="--.---" topspeed="284.68" fuel="0.925" fuelUsed="0.075" twfl="0.992" twfr="0.996" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="1" et="198.5601" s1="34.4332" s2="35.3455" s3="33.5165" topspeed="289.63" fuel="0.847" fuelUsed="0.078" twfl="0.988" twfr="0.992" twrl="0.984" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.2952</Lap>
+<Lap num="3" p="1" et="301.8601" s1="34.1827" s2="35.7584" s3="33.7057" topspeed="294.14" fuel="0.773" fuelUsed="0.075" twfl="0.984" twfr="0.988" twrl="0.980" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.6469</Lap>
+<Lap num="4" p="3" et="405.5000" s1="34.3516" topspeed="294.59" fuel="0.698" fuelUsed="0.075" twfl="0.980" twfr="0.988" twrl="0.965" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>103.2952</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>43_25_INTEDD73CA23.VEH</VehFile>
+<UpgradeCode>44c62800 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inter Europol Competition #43:ELMS25</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>43</CarNumber>
+<TeamName>Inter Europol Competition</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>6</Position>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>10</LapRankIncludingDiscos>
+<Lap num="1" p="3" et="--.---" topspeed="279.72" fuel="0.925" fuelUsed="0.075" twfl="0.949" twfr="0.929" twrl="0.949" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<Lap num="2" p="4" et="289.3523" topspeed="283.33" fuel="0.851" fuelUsed="0.075" twfl="0.996" twfr="0.996" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="3" p="6" et="438.4059" s1="39.1244" s2="35.8229" s3="33.9455" topspeed="293.88" fuel="0.773" fuelUsed="0.078" twfl="0.984" twfr="0.992" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">108.8928</Lap>
+<Lap num="4" p="6" et="547.2987" topspeed="269.53" fuel="1.000" fuelUsed="-0.227" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>108.8928</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+<Swap startLap="1" endLap="1">Tom Dillmann</Swap>
+<Swap startLap="2" endLap="4">Kacper Sidor</Swap>
+</Driver>
+<Driver>
+<Name>Riccardo Graziotin</Name>
+<Connected>1</Connected>
+<VehFile>20_25_APR_712FB5CD.VEH</VehFile>
+<UpgradeCode>44c62800 00000000 00000000 00000000</UpgradeCode>
+<VehName>Algarve Pro Racing #20:ELMS25</VehName>
+<Category>ELMS 2025, LMP2_ELMS, Oreca 07</Category>
+<CarType>Oreca 07</CarType>
+<CarClass>LMP2_ELMS</CarClass>
+<CarNumber>20</CarNumber>
+<TeamName>Algarve Pro Racing</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>7</Position>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>10</LapRankIncludingDiscos>
+<Lap num="1" p="9" et="--.---" topspeed="276.12" fuel="0.929" fuelUsed="0.071" twfl="0.992" twfr="0.992" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="8" et="574.0601" topspeed="280.62" fuel="1.000" fuelUsed="-0.071" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Andrea Giberti</Name>
+<Connected>1</Connected>
+<VehFile>4_25_DKR_E8E7FBE8C.VEH</VehFile>
+<UpgradeCode>01530000 00000000 00000000 00000000</UpgradeCode>
+<VehName>DKR Engineering #4:ELMS25</VehName>
+<Category>ELMS 2025, LMP3, Ginetta G61-LT-P325 Evo</Category>
+<CarType>Ginetta G61-LT-P325 Evo</CarType>
+<CarClass>LMP3</CarClass>
+<CarNumber>4</CarNumber>
+<TeamName>DKR Engineering</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>8</Position>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>10</LapRankIncludingDiscos>
+<Lap num="1" p="8" et="--.---" topspeed="262.16" fuel="0.263" fuelUsed="0.737" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Leon Clover</Name>
+<Connected>1</Connected>
+<VehFile>4_25_DKR_E8E7FBE8C.VEH</VehFile>
+<UpgradeCode>01530000 00000000 00000000 00000000</UpgradeCode>
+<VehName>DKR Engineering #4:ELMS25</VehName>
+<Category>ELMS 2025, LMP3, Ginetta G61-LT-P325 Evo</Category>
+<CarType>Ginetta G61-LT-P325 Evo</CarType>
+<CarClass>LMP3</CarClass>
+<CarNumber>4</CarNumber>
+<TeamName>DKR Engineering</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>9</Position>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>10</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+</Practice1>
+</RaceResults>
+</rFactorXML>

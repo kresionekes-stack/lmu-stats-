@@ -1,0 +1,1809 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Multiplayer</Setting>
+<ServerName></ServerName>
+<ClientFuelVisible>3</ClientFuelVisible>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1767534046</DateTime>
+<TimeString>2026/01/04 14:40:46</TimeString>
+<TrackVenue>Fuji Speedway</TrackVenue>
+<TrackCourse>Fuji Speedway Classic</TrackCourse>
+<TrackEvent>Fuji Speedway Classic</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\FujiWEC_2023\1.21\layoutFujiCl.mas</TrackData>
+<TrackLength>4502.0</TrackLength>
+<GameVersion>1.2000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>20</RaceTime>
+<MechFailRate>0</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>Mercedes_AMG_GT3,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>63</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Race>
+<DateTime>1767534598</DateTime>
+<TimeString>2026/01/04 14:49:58</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>20</Minutes>
+<Stream>
+<Incident et="116.7">SERGIO ALBERO(0) reported contact (96.22) with another vehicle Savage Justin(17)</Incident>
+<Incident et="116.7">Savage Justin(17) reported contact (359.01) with another vehicle Roberto Chiriac(8)</Incident>
+<Incident et="116.7">Roberto Chiriac(8) reported contact (169.00) with another vehicle Savage Justin(17)</Incident>
+<Incident et="116.7">SERGIO ALBERO(0) reported contact (129.45) with another vehicle Savage Justin(17)</Incident>
+<Incident et="116.8">Savage Justin(17) reported contact (125.87) with another vehicle SERGIO ALBERO(0)</Incident>
+<Incident et="121.2">V GhostRiderV4(2) reported contact (965.00) with another vehicle Savage Justin(17)</Incident>
+<Incident et="121.2">Savage Justin(17) reported contact (743.69) with another vehicle V GhostRiderV4(2)</Incident>
+<Incident et="121.3">Florian Lehnert(11) reported contact (549.59) with another vehicle Macaronie Tout Garni(20)</Incident>
+<Incident et="121.4">Macaronie Tout Garni(20) reported contact (507.09) with another vehicle Florian Lehnert(11)</Incident>
+<Incident et="122.5">Mads Rossen(12) reported contact (18.55) with another vehicle Catalin Stanciu(7)</Incident>
+<Incident et="122.6">Tobias Knight(16) reported contact (106.19) with another vehicle Andre Khoury(6)</Incident>
+<Incident et="122.7">Andre Khoury(6) reported contact (108.51) with another vehicle Tobias Knight(16)</Incident>
+<TrackLimits Driver="Roberto Chiriac" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="124.6">No Further Action</TrackLimits>
+<TrackLimits Driver="NippleJohn TheThird" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="126.1">No Further Action</TrackLimits>
+<TrackLimits Driver="V GhostRiderV4" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="133.0">No Further Action</TrackLimits>
+<Incident et="135.6">Florian Lehnert(11) reported contact (99.99) with another vehicle Aurelien Norel(9)</Incident>
+<Incident et="135.6">Aurelien Norel(9) reported contact (389.56) with another vehicle Florian Lehnert(11)</Incident>
+<Incident et="137.3">Philipp Sattler(19) reported contact (897.86) with another vehicle Luca Behringer#3329(14)</Incident>
+<Incident et="137.4">Luca Behringer#3329(14) reported contact (547.09) with another vehicle Philipp Sattler(19)</Incident>
+<TrackLimits Driver="Philipp Sattler" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="140.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Aurelien Norel" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="142.2">No Further Action</TrackLimits>
+<Sector Driver="SERGIO ALBERO" ID="0" Sector="1" Class="GT3" et="144.7">SERGIO ALBERO(0) set new best for sector 1</Sector>
+<Score et="144.7">SERGIO ALBERO(0) lap=0 point=1 t=44.191 et=144.580</Score>
+<Score et="145.0">Roberto Chiriac(8) lap=0 point=1 t=44.537 et=144.920</Score>
+<Score et="145.4">Savage Justin(17) lap=0 point=1 t=44.890 et=145.280</Score>
+<Score et="145.6">Catalin Stanciu(7) lap=0 point=1 t=45.192 et=145.580</Score>
+<Score et="145.9">Mads Rossen(12) lap=0 point=1 t=45.461 et=145.860</Score>
+<Score et="146.6">Tobias Knight(16) lap=0 point=1 t=46.047 et=146.440</Score>
+<Score et="147.2">Rob Holmes(3) lap=0 point=1 t=46.786 et=147.180</Score>
+<Score et="147.4">Andre Khoury(6) lap=0 point=1 t=46.949 et=147.340</Score>
+<Score et="147.8">Bastian Gerbes(1) lap=0 point=1 t=47.372 et=147.760</Score>
+<Incident et="147.9">Philipp Sattler(19) reported contact (85.99) with another vehicle NippleJohn TheThird(10)</Incident>
+<Incident et="147.9">Philipp Sattler(19) reported contact (94.29) with another vehicle NippleJohn TheThird(10)</Incident>
+<Incident et="147.9">NippleJohn TheThird(10) reported contact (70.58) with another vehicle Philipp Sattler(19)</Incident>
+<Score et="148.3">Florian Lehnert(11) lap=0 point=1 t=47.864 et=148.260</Score>
+<Score et="148.8">John Agel(5) lap=0 point=1 t=48.341 et=148.740</Score>
+<Score et="149.5">Aurelien Norel(9) lap=0 point=1 t=48.972 et=149.360</Score>
+<Score et="149.5">Lauri Mira(13) lap=0 point=1 t=49.097 et=149.480</Score>
+<Score et="149.7">Macaronie Tout Garni(20) lap=0 point=1 t=49.211 et=149.600</Score>
+<Score et="149.9">Luca Behringer#3329(14) lap=0 point=1 t=49.285 et=149.680</Score>
+<Score et="150.0">NippleJohn TheThird(10) lap=0 point=1 t=49.592 et=149.980</Score>
+<Score et="150.8">Maroc Danderfluff(18) lap=0 point=1 t=50.348 et=150.740</Score>
+<Score et="151.1">Philipp Sattler(19) lap=0 point=1 t=50.624 et=151.020</Score>
+<Score et="153.7">Shak Speed(4) lap=0 point=1 t=53.214 et=153.600</Score>
+<Score et="155.1">Kacper Sidor(15) lap=0 point=1 t=54.700 et=155.083</Score>
+<Incident et="156.1">Lauri Mira(13) reported contact (42.21) with another vehicle Aurelien Norel(9)</Incident>
+<Incident et="156.1">Lauri Mira(13) reported contact (159.56) with another vehicle Aurelien Norel(9)</Incident>
+<Incident et="156.1">Aurelien Norel(9) reported contact (25.34) with another vehicle Lauri Mira(13)</Incident>
+<Incident et="156.1">Aurelien Norel(9) reported contact (76.61) with another vehicle Lauri Mira(13)</Incident>
+<Incident et="159.3">Lauri Mira(13) reported contact (86.96) with another vehicle Aurelien Norel(9)</Incident>
+<Incident et="159.3">Aurelien Norel(9) reported contact (59.35) with another vehicle Lauri Mira(13)</Incident>
+<Score et="160.2">V GhostRiderV4(2) lap=0 point=1 t=59.757 et=160.140</Score>
+<Incident et="161.0">Lauri Mira(13) reported contact (377.22) with another vehicle Aurelien Norel(9)</Incident>
+<Incident et="161.0">Aurelien Norel(9) reported contact (393.81) with another vehicle Lauri Mira(13)</Incident>
+<Incident et="167.2">Aurelien Norel(9) reported contact (736.40) with Immovable</Incident>
+<Sector Driver="SERGIO ALBERO" ID="0" Sector="2" Class="GT3" et="168.7">SERGIO ALBERO(0) set new best for sector 2</Sector>
+<Score et="168.7">SERGIO ALBERO(0) lap=0 point=2 t=68.211 et=168.600</Score>
+<Score et="169.1">Roberto Chiriac(8) lap=0 point=2 t=68.621 et=169.020</Score>
+<TrackLimits Driver="Aurelien Norel" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="169.1">No Further Action</TrackLimits>
+<Score et="169.8">Savage Justin(17) lap=0 point=2 t=69.286 et=169.680</Score>
+<TrackLimits Driver="Philipp Sattler" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="170.2">No Further Action</TrackLimits>
+<Score et="170.2">Catalin Stanciu(7) lap=0 point=2 t=69.774 et=170.160</Score>
+<Score et="170.3">Mads Rossen(12) lap=0 point=2 t=69.868 et=170.260</Score>
+<Score et="170.8">Tobias Knight(16) lap=0 point=2 t=70.234 et=170.620</Score>
+<Incident et="171.3">Lauri Mira(13) reported contact (685.57) with another vehicle Luca Behringer#3329(14)</Incident>
+<Incident et="171.4">Luca Behringer#3329(14) reported contact (692.27) with another vehicle Lauri Mira(13)</Incident>
+<Score et="171.8">Rob Holmes(3) lap=0 point=2 t=71.308 et=171.700</Score>
+<Score et="172.3">Andre Khoury(6) lap=0 point=2 t=71.751 et=172.140</Score>
+<Score et="172.4">Bastian Gerbes(1) lap=0 point=2 t=71.953 et=172.340</Score>
+<Score et="173.0">Florian Lehnert(11) lap=0 point=2 t=72.435 et=172.820</Score>
+<Score et="173.2">John Agel(5) lap=0 point=2 t=72.803 et=173.200</Score>
+<Score et="174.8">Macaronie Tout Garni(20) lap=0 point=2 t=74.371 et=174.760</Score>
+<Incident et="175.4">Mads Rossen(12) reported contact (40.95) with another vehicle Catalin Stanciu(7)</Incident>
+<Incident et="175.5">Mads Rossen(12) reported contact (68.30) with another vehicle Catalin Stanciu(7)</Incident>
+<Incident et="175.5">Catalin Stanciu(7) reported contact (11.36) with another vehicle Mads Rossen(12)</Incident>
+<Incident et="175.5">Catalin Stanciu(7) reported contact (28.71) with another vehicle Mads Rossen(12)</Incident>
+<Incident et="175.5">Catalin Stanciu(7) reported contact (69.05) with another vehicle Mads Rossen(12)</Incident>
+<Score et="176.0">Lauri Mira(13) lap=0 point=2 t=75.534 et=175.920</Score>
+<Incident et="176.3">Catalin Stanciu(7) reported contact (67.33) with another vehicle Mads Rossen(12)</Incident>
+<Score et="176.3">NippleJohn TheThird(10) lap=0 point=2 t=75.828 et=176.220</Score>
+<TrackLimits Driver="Luca Behringer#3329" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="176.8">No Further Action</TrackLimits>
+<Score et="177.0">Maroc Danderfluff(18) lap=0 point=2 t=76.568 et=176.960</Score>
+<Score et="178.6">Shak Speed(4) lap=0 point=2 t=78.030 et=178.420</Score>
+<ChatMessage et="179.2">L Behringer#332: nice one</ChatMessage>
+<Score et="179.7">Kacper Sidor(15) lap=0 point=2 t=79.268 et=179.651</Score>
+<Score et="179.9">Luca Behringer#3329(14) lap=0 point=2 t=79.213 et=179.600</Score>
+<Incident et="182.1">Catalin Stanciu(7) reported contact (451.03) with another vehicle Mads Rossen(12)</Incident>
+<Incident et="182.1">Mads Rossen(12) reported contact (416.42) with another vehicle Catalin Stanciu(7)</Incident>
+<Score et="182.8">Aurelien Norel(9) lap=0 point=2 t=82.246 et=182.640</Score>
+<Score et="185.4">V GhostRiderV4(2) lap=0 point=2 t=84.877 et=185.260</Score>
+<Incident et="185.4">Mads Rossen(12) reported contact (144.16) with another vehicle Catalin Stanciu(7)</Incident>
+<Incident et="185.4">Catalin Stanciu(7) reported contact (470.11) with another vehicle Mads Rossen(12)</Incident>
+<TrackLimits Driver="Rob Holmes" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="188.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Bastian Gerbes" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="189.7">No Further Action</TrackLimits>
+<TrackLimits Driver="NippleJohn TheThird" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="194.3">No Further Action</TrackLimits>
+<Score et="198.2">Philipp Sattler(19) lap=0 point=2 t=97.760 et=198.160</Score>
+<TrackLimits Driver="John Agel" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="199.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Macaronie Tout Garni" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="200.8">No Further Action</TrackLimits>
+<Sector Driver="SERGIO ALBERO" ID="0" Sector="3" Class="GT3" et="206.6">SERGIO ALBERO(0) set new best for sector 3</Sector>
+<Score et="206.7">SERGIO ALBERO(0) lap=1 point=0 t=106.195 et=206.580</Score>
+<Sector Driver="Roberto Chiriac" ID="8" Sector="3" Class="GT3" et="206.8">Roberto Chiriac(8) set new best for sector 3</Sector>
+<Score et="206.8">Roberto Chiriac(8) lap=1 point=0 t=106.326 et=206.720</Score>
+<Score et="208.0">Savage Justin(17) lap=1 point=0 t=107.516 et=207.900</Score>
+<Score et="208.9">Catalin Stanciu(7) lap=1 point=0 t=108.415 et=208.800</Score>
+<Score et="209.1">Mads Rossen(12) lap=1 point=0 t=108.640 et=209.040</Score>
+<Score et="209.6">Tobias Knight(16) lap=1 point=0 t=109.108 et=209.500</Score>
+<Score et="209.8">Rob Holmes(3) lap=1 point=0 t=109.393 et=209.780</Score>
+<Score et="210.5">Andre Khoury(6) lap=1 point=0 t=109.963 et=210.360</Score>
+<Score et="212.0">Bastian Gerbes(1) lap=1 point=0 t=111.591 et=211.980</Score>
+<Score et="212.1">John Agel(5) lap=1 point=0 t=111.648 et=212.040</Score>
+<Score et="212.2">Florian Lehnert(11) lap=1 point=0 t=111.740 et=212.140</Score>
+<Score et="213.0">Macaronie Tout Garni(20) lap=1 point=0 t=112.524 et=212.920</Score>
+<Score et="214.2">Lauri Mira(13) lap=1 point=0 t=113.802 et=214.200</Score>
+<Score et="216.0">NippleJohn TheThird(10) lap=1 point=0 t=115.578 et=215.980</Score>
+<Score et="216.3">Maroc Danderfluff(18) lap=1 point=0 t=115.829 et=216.220</Score>
+<Score et="217.9">Shak Speed(4) lap=1 point=0 t=117.238 et=217.640</Score>
+<Score et="218.3">Kacper Sidor(15) lap=1 point=0 t=117.957 et=218.340</Score>
+<ChatMessage et="218.6">L Behringer#332: pitted 2 people</ChatMessage>
+<Score et="219.4">Luca Behringer#3329(14) lap=1 point=0 t=118.717 et=219.100</Score>
+<Score et="221.2">Aurelien Norel(9) lap=1 point=0 t=120.657 et=221.040</Score>
+<Score et="223.5">V GhostRiderV4(2) lap=1 point=0 t=123.015 et=223.400</Score>
+<Incident et="225.3">John Agel(5) reported contact (759.61) with another vehicle Bastian Gerbes(1)</Incident>
+<Incident et="225.3">Bastian Gerbes(1) reported contact (820.26) with another vehicle John Agel(5)</Incident>
+<TrackLimits Driver="Tobias Knight" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="227.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Bastian Gerbes" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="229.6">No Further Action</TrackLimits>
+<Score et="236.5">Philipp Sattler(19) lap=1 point=0 t=136.031 et=236.420</Score>
+<TrackLimits Driver="Florian Lehnert" ID="11" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="243.0">No Further Action</TrackLimits>
+<Sector Driver="SERGIO ALBERO" ID="0" Sector="1" Class="GT3" et="244.2">SERGIO ALBERO(0) set new best for sector 1</Sector>
+<Score et="244.2">SERGIO ALBERO(0) lap=1 point=1 t=37.526 et=244.120</Score>
+<Score et="244.6">Roberto Chiriac(8) lap=1 point=1 t=37.755 et=244.480</Score>
+<Sector Driver="Savage Justin" ID="17" Sector="1" Class="GT3" et="245.4">Savage Justin(17) set new best for sector 1</Sector>
+<Score et="245.4">Savage Justin(17) lap=1 point=1 t=37.408 et=245.320</Score>
+<TrackLimits Driver="Macaronie Tout Garni" ID="20" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="245.8">No Further Action</TrackLimits>
+<Sector Driver="Mads Rossen" ID="12" Sector="1" Class="GT3" et="246.4">Mads Rossen(12) set new best for sector 1</Sector>
+<Score et="246.4">Mads Rossen(12) lap=1 point=1 t=37.311 et=246.340</Score>
+<Score et="247.0">Catalin Stanciu(7) lap=1 point=1 t=38.174 et=246.980</Score>
+<Score et="247.8">Tobias Knight(16) lap=1 point=1 t=38.209 et=247.700</Score>
+<Score et="248.4">Rob Holmes(3) lap=1 point=1 t=38.617 et=248.400</Score>
+<Score et="248.8">Andre Khoury(6) lap=1 point=1 t=38.251 et=248.600</Score>
+<Score et="250.3">John Agel(5) lap=1 point=1 t=38.189 et=250.220</Score>
+<Score et="250.8">Bastian Gerbes(1) lap=1 point=1 t=38.760 et=250.740</Score>
+<TrackLimits Driver="Luca Behringer#3329" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="250.9">No Further Action</TrackLimits>
+<Score et="251.4">Florian Lehnert(11) lap=1 point=1 t=39.156 et=251.280</Score>
+<Score et="251.8">Macaronie Tout Garni(20) lap=1 point=1 t=38.768 et=251.680</Score>
+<Score et="252.0">Lauri Mira(13) lap=1 point=1 t=37.742 et=251.940</Score>
+<Score et="254.1">NippleJohn TheThird(10) lap=1 point=1 t=38.044 et=254.020</Score>
+<Score et="254.9">Maroc Danderfluff(18) lap=1 point=1 t=38.603 et=254.820</Score>
+<Score et="255.9">Shak Speed(4) lap=1 point=1 t=38.136 et=255.760</Score>
+<Score et="256.4">Kacper Sidor(15) lap=1 point=1 t=38.017 et=256.356</Score>
+<TrackLimits Driver="Luca Behringer#3329" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="256.8">No Further Action</TrackLimits>
+<Score et="259.4">Aurelien Norel(9) lap=1 point=1 t=38.282 et=259.340</Score>
+<Score et="261.2">V GhostRiderV4(2) lap=1 point=1 t=37.744 et=261.160</Score>
+<ChatMessage et="263.2">L Behringer#332: Go Right</ChatMessage>
+<Sector Driver="SERGIO ALBERO" ID="0" Sector="2" Class="GT3" et="268.1">SERGIO ALBERO(0) set new best for sector 2</Sector>
+<Score et="268.1">SERGIO ALBERO(0) lap=1 point=2 t=61.425 et=268.020</Score>
+<Sector Driver="Roberto Chiriac" ID="8" Sector="2" Class="GT3" et="268.5">Roberto Chiriac(8) set new best for sector 2</Sector>
+<Score et="268.5">Roberto Chiriac(8) lap=1 point=2 t=61.638 et=268.360</Score>
+<Score et="269.6">Savage Justin(17) lap=1 point=2 t=61.581 et=269.480</Score>
+<Score et="270.4">Mads Rossen(12) lap=1 point=2 t=61.285 et=270.320</Score>
+<Score et="271.1">Catalin Stanciu(7) lap=1 point=2 t=62.247 et=271.060</Score>
+<Score et="272.4">Tobias Knight(16) lap=1 point=2 t=62.800 et=272.300</Score>
+<TrackLimits Driver="Tobias Knight" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="272.5">No Further Action</TrackLimits>
+<Score et="273.0">Rob Holmes(3) lap=1 point=2 t=63.142 et=272.920</Score>
+<Score et="273.3">Andre Khoury(6) lap=1 point=2 t=62.798 et=273.160</Score>
+<Score et="274.5">Philipp Sattler(19) lap=1 point=1 t=38.005 et=274.420</Score>
+<Score et="274.6">John Agel(5) lap=1 point=2 t=62.439 et=274.480</Score>
+<Score et="275.1">Bastian Gerbes(1) lap=1 point=2 t=63.110 et=275.100</Score>
+<Score et="275.6">Florian Lehnert(11) lap=1 point=2 t=63.370 et=275.500</Score>
+<Score et="276.1">Macaronie Tout Garni(20) lap=1 point=2 t=63.129 et=276.040</Score>
+<Score et="276.8">Lauri Mira(13) lap=1 point=2 t=62.511 et=276.700</Score>
+<Score et="278.8">NippleJohn TheThird(10) lap=1 point=2 t=62.717 et=278.680</Score>
+<Score et="279.6">Maroc Danderfluff(18) lap=1 point=2 t=63.233 et=279.460</Score>
+<Score et="280.4">Shak Speed(4) lap=1 point=2 t=62.596 et=280.220</Score>
+<Score et="280.8">Kacper Sidor(15) lap=1 point=2 t=62.447 et=280.787</Score>
+<Score et="283.7">Aurelien Norel(9) lap=1 point=2 t=62.561 et=283.620</Score>
+<TrackLimits Driver="SERGIO ALBERO" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="284.9">No Further Action</TrackLimits>
+<Score et="285.3">V GhostRiderV4(2) lap=1 point=2 t=61.862 et=285.280</Score>
+<TrackLimits Driver="Tobias Knight" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="289.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Macaronie Tout Garni" ID="20" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="294.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Macaronie Tout Garni" ID="20" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="302.2">No Further Action</TrackLimits>
+<Score et="306.3">SERGIO ALBERO(0) lap=2 point=0 t=99.622 et=306.200</Score>
+<Score et="306.8">Roberto Chiriac(8) lap=2 point=0 t=99.994 et=306.720</Score>
+<Score et="307.7">Savage Justin(17) lap=2 point=0 t=99.642 et=307.560</Score>
+<Sector Driver="Mads Rossen" ID="12" Sector="3" Class="GT3" et="308.1">Mads Rossen(12) set new best for sector 3</Sector>
+<Score et="308.2">Mads Rossen(12) lap=2 point=0 t=98.958 et=308.000</Score>
+<Sector Driver="Catalin Stanciu" ID="7" Sector="3" Class="GT3" et="308.8">Catalin Stanciu(7) set new best for sector 3</Sector>
+<Score et="308.8">Catalin Stanciu(7) lap=2 point=0 t=99.908 et=308.720</Score>
+<Score et="310.7">Tobias Knight(16) lap=2 point=0 t=101.146 et=310.640</Score>
+<Score et="311.1">Rob Holmes(3) lap=2 point=0 t=101.253 et=311.040</Score>
+<Score et="311.5">Andre Khoury(6) lap=2 point=0 t=100.973 et=311.320</Score>
+<Score et="312.4">John Agel(5) lap=2 point=0 t=100.204 et=312.240</Score>
+<Score et="313.2">Bastian Gerbes(1) lap=2 point=0 t=101.028 et=313.020</Score>
+<Score et="313.5">Florian Lehnert(11) lap=2 point=0 t=101.371 et=313.500</Score>
+<Score et="314.5">Macaronie Tout Garni(20) lap=2 point=0 t=101.491 et=314.400</Score>
+<Score et="314.6">Lauri Mira(13) lap=2 point=0 t=100.340 et=314.540</Score>
+<Score et="317.2">NippleJohn TheThird(10) lap=2 point=0 t=101.163 et=317.140</Score>
+<Score et="318.6">Maroc Danderfluff(18) lap=2 point=0 t=102.280 et=318.500</Score>
+<Score et="318.8">Shak Speed(4) lap=2 point=0 t=101.005 et=318.640</Score>
+<Score et="319.1">Kacper Sidor(15) lap=2 point=0 t=100.787 et=319.127</Score>
+<Score et="321.8">Aurelien Norel(9) lap=2 point=0 t=100.713 et=321.760</Score>
+<Score et="323.0">V GhostRiderV4(2) lap=2 point=0 t=99.534 et=322.940</Score>
+<TrackLimits Driver="Macaronie Tout Garni" ID="20" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="332.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Roberto Chiriac" ID="8" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="334.6">No Further Action</TrackLimits>
+<TrackLimits Driver="NippleJohn TheThird" ID="10" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="334.6">No Further Action</TrackLimits>
+<Incident et="336.7">Lauri Mira(13) reported contact (226.32) with another vehicle Macaronie Tout Garni(20)</Incident>
+<Incident et="336.7">Macaronie Tout Garni(20) reported contact (133.41) with another vehicle Lauri Mira(13)</Incident>
+<TrackLimits Driver="Bastian Gerbes" ID="1" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="340.8">No Further Action</TrackLimits>
+<Score et="343.7">SERGIO ALBERO(0) lap=2 point=1 t=37.364 et=343.580</Score>
+<Score et="344.2">Roberto Chiriac(8) lap=2 point=1 t=37.406 et=344.120</Score>
+<Score et="345.0">Savage Justin(17) lap=2 point=1 t=37.324 et=344.880</Score>
+<TrackLimits Driver="NippleJohn TheThird" ID="10" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="345.2">No Further Action</TrackLimits>
+<Sector Driver="Mads Rossen" ID="12" Sector="1" Class="GT3" et="345.3">Mads Rossen(12) set new best for sector 1</Sector>
+<Score et="345.4">Mads Rossen(12) lap=2 point=1 t=37.280 et=345.280</Score>
+<TrackLimits Driver="Florian Lehnert" ID="11" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="346.1">No Further Action</TrackLimits>
+<Score et="346.2">Catalin Stanciu(7) lap=2 point=1 t=37.363 et=346.080</Score>
+<Score et="348.4">Tobias Knight(16) lap=2 point=1 t=37.653 et=348.300</Score>
+<Score et="348.8">Rob Holmes(3) lap=2 point=1 t=37.748 et=348.780</Score>
+<Score et="349.3">Andre Khoury(6) lap=2 point=1 t=37.762 et=349.100</Score>
+<Score et="349.8">John Agel(5) lap=2 point=1 t=37.461 et=349.700</Score>
+<TrackLimits Driver="V GhostRiderV4" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="350.7">No Further Action</TrackLimits>
+<Score et="350.8">Bastian Gerbes(1) lap=2 point=1 t=37.624 et=350.640</Score>
+<Score et="351.6">Florian Lehnert(11) lap=2 point=1 t=38.043 et=351.540</Score>
+<Score et="353.9">Lauri Mira(13) lap=2 point=1 t=39.324 et=353.860</Score>
+<Score et="354.2">Macaronie Tout Garni(20) lap=2 point=1 t=39.695 et=354.100</Score>
+<Score et="355.2">NippleJohn TheThird(10) lap=2 point=1 t=38.005 et=355.140</Score>
+<Score et="357.0">Shak Speed(4) lap=2 point=1 t=38.160 et=356.800</Score>
+<Score et="357.4">Maroc Danderfluff(18) lap=2 point=1 t=38.846 et=357.340</Score>
+<Score et="357.6">Kacper Sidor(15) lap=2 point=1 t=38.440 et=357.567</Score>
+<Score et="359.6">Aurelien Norel(9) lap=2 point=1 t=37.713 et=359.480</Score>
+<Score et="360.7">V GhostRiderV4(2) lap=2 point=1 t=37.670 et=360.620</Score>
+<TrackLimits Driver="Kacper Sidor" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="363.8">No Further Action</TrackLimits>
+<Score et="367.8">SERGIO ALBERO(0) lap=2 point=2 t=61.435 et=367.640</Score>
+<Score et="368.2">Roberto Chiriac(8) lap=2 point=2 t=61.430 et=368.140</Score>
+<Score et="369.1">Savage Justin(17) lap=2 point=2 t=61.388 et=368.940</Score>
+<Score et="369.3">Mads Rossen(12) lap=2 point=2 t=61.255 et=369.240</Score>
+<Score et="370.3">Catalin Stanciu(7) lap=2 point=2 t=61.564 et=370.280</Score>
+<Score et="372.8">Tobias Knight(16) lap=2 point=2 t=-1.000 et=372.680</Score>
+<Score et="373.1">Rob Holmes(3) lap=2 point=2 t=62.067 et=373.100</Score>
+<Score et="373.7">Andre Khoury(6) lap=2 point=2 t=62.245 et=373.580</Score>
+<Score et="374.7">John Agel(5) lap=2 point=2 t=62.355 et=374.600</Score>
+<Score et="375.0">Bastian Gerbes(1) lap=2 point=2 t=61.888 et=374.900</Score>
+<TrackLimits Driver="Tobias Knight" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="375.4">No Further Action</TrackLimits>
+<Score et="376.2">Florian Lehnert(11) lap=2 point=2 t=62.597 et=376.100</Score>
+<Score et="378.2">Lauri Mira(13) lap=2 point=2 t=63.545 et=378.080</Score>
+<Score et="378.9">Macaronie Tout Garni(20) lap=2 point=2 t=64.296 et=378.700</Score>
+<Score et="379.8">NippleJohn TheThird(10) lap=2 point=2 t=62.623 et=379.760</Score>
+<Score et="381.1">Shak Speed(4) lap=2 point=2 t=62.249 et=380.880</Score>
+<Score et="381.8">Maroc Danderfluff(18) lap=2 point=2 t=63.268 et=381.760</Score>
+<Score et="382.4">Kacper Sidor(15) lap=2 point=2 t=63.308 et=382.435</Score>
+<Score et="383.8">Aurelien Norel(9) lap=2 point=2 t=61.881 et=383.640</Score>
+<Score et="384.7">V GhostRiderV4(2) lap=2 point=2 t=61.697 et=384.640</Score>
+<TrackLimits Driver="Lauri Mira" ID="13" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="394.9">No Further Action</TrackLimits>
+<TrackLimits Driver="NippleJohn TheThird" ID="10" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="396.5">No Further Action</TrackLimits>
+<TrackLimits Driver="V GhostRiderV4" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="399.4">No Further Action</TrackLimits>
+<Score et="405.8">SERGIO ALBERO(0) lap=3 point=0 t=99.537 et=405.740</Score>
+<Score et="406.0">Roberto Chiriac(8) lap=3 point=0 t=99.182 et=405.900</Score>
+<TrackLimits Driver="V GhostRiderV4" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="406.2">No Further Action</TrackLimits>
+<Score et="406.8">Savage Justin(17) lap=3 point=0 t=99.069 et=406.620</Score>
+<Score et="407.2">Mads Rossen(12) lap=3 point=0 t=99.152 et=407.140</Score>
+<Score et="408.2">Catalin Stanciu(7) lap=3 point=0 t=99.417 et=408.140</Score>
+<Sector Driver="Tobias Knight" ID="16" Sector="3" Class="GT3" et="410.5">Tobias Knight(16) set new best for sector 3</Sector>
+<Score et="410.5">Tobias Knight(16) lap=3 point=0 t=99.814 et=410.460</Score>
+<Score et="411.0">Rob Holmes(3) lap=3 point=0 t=99.891 et=410.920</Score>
+<Score et="411.8">Andre Khoury(6) lap=3 point=0 t=100.289 et=411.620</Score>
+<Score et="412.5">John Agel(5) lap=3 point=0 t=100.151 et=412.400</Score>
+<Score et="413.0">Bastian Gerbes(1) lap=3 point=0 t=99.873 et=412.880</Score>
+<Score et="414.0">Florian Lehnert(11) lap=3 point=0 t=100.505 et=414.000</Score>
+<Score et="416.4">Lauri Mira(13) lap=3 point=0 t=101.853 et=416.380</Score>
+<Score et="416.7">Macaronie Tout Garni(20) lap=3 point=0 t=102.179 et=416.580</Score>
+<Score et="418.2">NippleJohn TheThird(10) lap=3 point=0 t=101.022 et=418.160</Score>
+<Score et="419.0">Shak Speed(4) lap=3 point=0 t=100.238 et=418.880</Score>
+<Score et="420.0">Maroc Danderfluff(18) lap=3 point=0 t=101.407 et=419.900</Score>
+<Score et="420.5">Kacper Sidor(15) lap=3 point=0 t=101.357 et=420.484</Score>
+<Score et="422.0">Aurelien Norel(9) lap=3 point=0 t=100.137 et=421.900</Score>
+<Score et="428.6">V GhostRiderV4(2) lap=3 point=0 t=105.642 et=428.580</Score>
+<TrackLimits Driver="Florian Lehnert" ID="11" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="431.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Tobias Knight" ID="16" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="438.1">No Further Action</TrackLimits>
+<Score et="443.5">SERGIO ALBERO(0) lap=3 point=1 t=37.652 et=443.400</Score>
+<Score et="443.9">Roberto Chiriac(8) lap=3 point=1 t=37.898 et=443.800</Score>
+<Score et="444.5">Savage Justin(17) lap=3 point=1 t=37.752 et=444.380</Score>
+<Score et="444.6">Mads Rossen(12) lap=3 point=1 t=37.413 et=444.560</Score>
+<Score et="446.1">Catalin Stanciu(7) lap=3 point=1 t=37.876 et=446.000</Score>
+<TrackLimits Driver="Tobias Knight" ID="16" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="448.1">No Further Action</TrackLimits>
+<Score et="448.6">Rob Holmes(3) lap=3 point=1 t=37.589 et=448.520</Score>
+<Score et="449.4">Tobias Knight(16) lap=3 point=1 t=38.900 et=449.360</Score>
+<Score et="449.6">Andre Khoury(6) lap=3 point=1 t=37.868 et=449.480</Score>
+<Score et="450.0">John Agel(5) lap=3 point=1 t=37.508 et=449.900</Score>
+<Score et="451.0">Bastian Gerbes(1) lap=3 point=1 t=38.113 et=451.000</Score>
+<Score et="452.3">Florian Lehnert(11) lap=3 point=1 t=38.247 et=452.260</Score>
+<Incident et="452.9">Andre Khoury(6) reported contact (151.71) with another vehicle Tobias Knight(16)</Incident>
+<Incident et="452.9">Andre Khoury(6) reported contact (374.46) with another vehicle Tobias Knight(16)</Incident>
+<Incident et="453.0">Tobias Knight(16) reported contact (13.74) with another vehicle Andre Khoury(6)</Incident>
+<Incident et="453.0">Tobias Knight(16) reported contact (42.46) with another vehicle Andre Khoury(6)</Incident>
+<Incident et="453.2">John Agel(5) reported contact (1306.07) with another vehicle Tobias Knight(16)</Incident>
+<Incident et="453.2">Tobias Knight(16) reported contact (1320.50) with another vehicle John Agel(5)</Incident>
+<Score et="454.9">Macaronie Tout Garni(20) lap=3 point=1 t=38.258 et=454.840</Score>
+<Incident et="455.3">Tobias Knight(16) reported contact (414.45) with another vehicle John Agel(5)</Incident>
+<Incident et="455.3">John Agel(5) reported contact (439.74) with another vehicle Tobias Knight(16)</Incident>
+<Score et="455.6">Lauri Mira(13) lap=3 point=1 t=39.157 et=455.540</Score>
+<Score et="456.2">NippleJohn TheThird(10) lap=3 point=1 t=37.947 et=456.100</Score>
+<Score et="457.3">Shak Speed(4) lap=3 point=1 t=38.226 et=457.100</Score>
+<Score et="458.0">Maroc Danderfluff(18) lap=3 point=1 t=38.049 et=457.960</Score>
+<Score et="458.4">Kacper Sidor(15) lap=3 point=1 t=37.890 et=458.374</Score>
+<Score et="459.6">Aurelien Norel(9) lap=3 point=1 t=37.581 et=459.480</Score>
+<TrackLimits Driver="Kacper Sidor" ID="15" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="464.2">No Further Action</TrackLimits>
+<Sector Driver="V GhostRiderV4" ID="2" Sector="1" Class="GT3" et="465.9">V GhostRiderV4(2) set new best for sector 1</Sector>
+<Score et="465.9">V GhostRiderV4(2) lap=3 point=1 t=37.266 et=465.860</Score>
+<Score et="467.4">SERGIO ALBERO(0) lap=3 point=2 t=61.623 et=467.360</Score>
+<Score et="468.0">Roberto Chiriac(8) lap=3 point=2 t=62.015 et=467.900</Score>
+<TrackLimits Driver="Roberto Chiriac" ID="8" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="468.1">No Further Action</TrackLimits>
+<Sector Driver="Mads Rossen" ID="12" Sector="2" Class="GT3" et="468.5">Mads Rossen(12) set new best for sector 2</Sector>
+<Score et="468.5">Mads Rossen(12) lap=3 point=2 t=61.287 et=468.440</Score>
+<Score et="469.1">Savage Justin(17) lap=3 point=2 t=62.410 et=469.020</Score>
+<Score et="470.0">Catalin Stanciu(7) lap=3 point=2 t=61.853 et=469.980</Score>
+<Score et="472.8">Rob Holmes(3) lap=3 point=2 t=61.781 et=472.720</Score>
+<Score et="474.4">Andre Khoury(6) lap=3 point=2 t=62.746 et=474.360</Score>
+<Score et="475.1">Tobias Knight(16) lap=3 point=2 t=64.564 et=475.020</Score>
+<Score et="475.6">John Agel(5) lap=3 point=2 t=63.055 et=475.460</Score>
+<Score et="475.8">Bastian Gerbes(1) lap=3 point=2 t=62.877 et=475.760</Score>
+<Score et="476.4">Florian Lehnert(11) lap=3 point=2 t=62.287 et=476.300</Score>
+<Score et="479.2">Macaronie Tout Garni(20) lap=3 point=2 t=62.443 et=479.020</Score>
+<Score et="479.6">Lauri Mira(13) lap=3 point=2 t=63.165 et=479.560</Score>
+<Score et="481.0">NippleJohn TheThird(10) lap=3 point=2 t=62.824 et=480.980</Score>
+<Score et="481.4">Shak Speed(4) lap=3 point=2 t=62.376 et=481.260</Score>
+<Score et="482.5">Maroc Danderfluff(18) lap=3 point=2 t=62.525 et=482.440</Score>
+<Score et="482.7">Kacper Sidor(15) lap=3 point=2 t=62.205 et=482.690</Score>
+<Score et="483.9">Aurelien Norel(9) lap=3 point=2 t=61.916 et=483.820</Score>
+<TrackLimits Driver="SERGIO ALBERO" ID="0" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="484.2">No Further Action</TrackLimits>
+<Score et="490.1">V GhostRiderV4(2) lap=3 point=2 t=61.493 et=490.080</Score>
+<TrackLimits Driver="Florian Lehnert" ID="11" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="493.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Aurelien Norel" ID="9" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="500.6">No Further Action</TrackLimits>
+<Score et="505.2">SERGIO ALBERO(0) lap=4 point=0 t=99.402 et=505.140</Score>
+<Score et="505.6">Roberto Chiriac(8) lap=4 point=0 t=99.592 et=505.480</Score>
+<Score et="506.3">Mads Rossen(12) lap=4 point=0 t=99.085 et=506.220</Score>
+<Score et="507.0">Savage Justin(17) lap=4 point=0 t=100.211 et=506.840</Score>
+<Score et="508.2">Catalin Stanciu(7) lap=4 point=0 t=99.888 et=508.020</Score>
+<Score et="510.6">Rob Holmes(3) lap=4 point=0 t=99.667 et=510.600</Score>
+<Score et="512.0">Andre Khoury(6) lap=4 point=0 t=100.308 et=511.920</Score>
+<Score et="513.0">Tobias Knight(16) lap=4 point=0 t=102.485 et=512.940</Score>
+<Score et="513.6">John Agel(5) lap=4 point=0 t=101.158 et=513.560</Score>
+<Score et="514.5">Bastian Gerbes(1) lap=4 point=0 t=101.578 et=514.460</Score>
+<Score et="514.6">Florian Lehnert(11) lap=4 point=0 t=100.467 et=514.480</Score>
+<Score et="516.8">Macaronie Tout Garni(20) lap=4 point=0 t=100.149 et=516.740</Score>
+<Score et="517.5">Lauri Mira(13) lap=4 point=0 t=101.031 et=517.420</Score>
+<Score et="519.7">NippleJohn TheThird(10) lap=4 point=0 t=101.492 et=519.640</Score>
+<Score et="519.8">Shak Speed(4) lap=4 point=0 t=100.706 et=519.580</Score>
+<Score et="521.3">Maroc Danderfluff(18) lap=4 point=0 t=101.367 et=521.280</Score>
+<Score et="521.4">Kacper Sidor(15) lap=4 point=0 t=100.883 et=521.367</Score>
+<Score et="521.8">Aurelien Norel(9) lap=4 point=0 t=99.769 et=521.660</Score>
+<Score et="528.3">V GhostRiderV4(2) lap=4 point=0 t=99.614 et=528.200</Score>
+<TrackLimits Driver="Savage Justin" ID="17" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="531.3">No Further Action</TrackLimits>
+<TrackLimits Driver="SERGIO ALBERO" ID="0" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="532.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Roberto Chiriac" ID="8" Lap="4" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="534.7">Warning</TrackLimits>
+<TrackLimits Driver="Mads Rossen" ID="12" Lap="4" WarningPoints="0.5" CurrentPoints="0.5" Resolution="4" et="535.5">Warning</TrackLimits>
+<Score et="542.6">SERGIO ALBERO(0) lap=4 point=1 t=37.323 et=542.480</Score>
+<Score et="542.9">Roberto Chiriac(8) lap=4 point=1 t=-1.000 et=542.820</Score>
+<Score et="543.5">Mads Rossen(12) lap=4 point=1 t=-1.000 et=543.420</Score>
+<TrackLimits Driver="Florian Lehnert" ID="11" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="544.8">No Further Action</TrackLimits>
+<Score et="545.7">Catalin Stanciu(7) lap=4 point=1 t=37.578 et=545.600</Score>
+<Sector Driver="Rob Holmes" ID="3" Sector="1" Class="GT3" et="547.9">Rob Holmes(3) set new best for sector 1</Sector>
+<Score et="547.9">Rob Holmes(3) lap=4 point=1 t=37.220 et=547.820</Score>
+<Score et="549.9">Andre Khoury(6) lap=4 point=1 t=37.798 et=549.720</Score>
+<Score et="550.5">Tobias Knight(16) lap=4 point=1 t=37.470 et=550.420</Score>
+<Score et="551.4">John Agel(5) lap=4 point=1 t=37.728 et=551.280</Score>
+<Score et="552.8">Bastian Gerbes(1) lap=4 point=1 t=38.266 et=552.720</Score>
+<Score et="553.2">Florian Lehnert(11) lap=4 point=1 t=38.660 et=553.140</Score>
+<Score et="554.6">Macaronie Tout Garni(20) lap=4 point=1 t=37.773 et=554.500</Score>
+<Score et="555.0">Savage Justin(17) lap=4 point=1 t=48.027 et=554.860</Score>
+<Score et="555.8">Lauri Mira(13) lap=4 point=1 t=38.313 et=555.740</Score>
+<Score et="557.4">Shak Speed(4) lap=4 point=1 t=37.723 et=557.300</Score>
+<Score et="557.9">NippleJohn TheThird(10) lap=4 point=1 t=38.152 et=557.800</Score>
+<Score et="558.9">Kacper Sidor(15) lap=4 point=1 t=37.503 et=558.870</Score>
+<Score et="559.6">Maroc Danderfluff(18) lap=4 point=1 t=38.200 et=559.480</Score>
+<Score et="560.2">Aurelien Norel(9) lap=4 point=1 t=38.332 et=560.000</Score>
+<Score et="565.5">V GhostRiderV4(2) lap=4 point=1 t=37.233 et=565.440</Score>
+<Score et="566.4">SERGIO ALBERO(0) lap=4 point=2 t=61.233 et=566.380</Score>
+<Score et="566.8">Roberto Chiriac(8) lap=4 point=2 t=-1.000 et=566.720</Score>
+<Score et="567.4">Mads Rossen(12) lap=4 point=2 t=-1.000 et=567.280</Score>
+<Score et="569.7">Catalin Stanciu(7) lap=4 point=2 t=61.658 et=569.680</Score>
+<Score et="572.0">Rob Holmes(3) lap=4 point=2 t=61.352 et=571.940</Score>
+<Score et="574.1">Andre Khoury(6) lap=4 point=2 t=61.993 et=573.920</Score>
+<Score et="574.8">Tobias Knight(16) lap=4 point=2 t=61.802 et=574.740</Score>
+<TrackLimits Driver="Roberto Chiriac" ID="8" Lap="4" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="575.2">No Further Action</TrackLimits>
+<Score et="575.6">John Agel(5) lap=4 point=2 t=62.023 et=575.580</Score>
+<Score et="576.8">Bastian Gerbes(1) lap=4 point=2 t=62.285 et=576.740</Score>
+<Score et="577.3">Florian Lehnert(11) lap=4 point=2 t=62.768 et=577.240</Score>
+<Score et="579.0">Macaronie Tout Garni(20) lap=4 point=2 t=62.172 et=578.900</Score>
+<Score et="579.5">Savage Justin(17) lap=4 point=2 t=72.524 et=579.360</Score>
+<Score et="580.2">Lauri Mira(13) lap=4 point=2 t=62.706 et=580.120</Score>
+<Score et="582.1">Shak Speed(4) lap=4 point=2 t=62.313 et=581.900</Score>
+<Score et="582.7">NippleJohn TheThird(10) lap=4 point=2 t=62.972 et=582.620</Score>
+<Score et="582.9">Kacper Sidor(15) lap=4 point=2 t=-1.000 et=582.885</Score>
+<Score et="583.8">Maroc Danderfluff(18) lap=4 point=2 t=62.478 et=583.760</Score>
+<Score et="584.4">Aurelien Norel(9) lap=4 point=2 t=62.573 et=584.240</Score>
+<TrackLimits Driver="Kacper Sidor" ID="15" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="585.8">No Further Action</TrackLimits>
+<Incident et="588.5">Tobias Knight(16) reported contact (495.39) with another vehicle John Agel(5)</Incident>
+<Incident et="588.5">John Agel(5) reported contact (595.20) with another vehicle Tobias Knight(16)</Incident>
+<Score et="589.6">V GhostRiderV4(2) lap=4 point=2 t=61.408 et=589.600</Score>
+<TrackLimits Driver="Macaronie Tout Garni" ID="20" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="592.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Shak Speed" ID="4" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="595.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Macaronie Tout Garni" ID="20" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="598.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Maroc Danderfluff" ID="18" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="601.0">No Further Action</TrackLimits>
+<Score et="604.2">SERGIO ALBERO(0) lap=5 point=0 t=99.001 et=604.140</Score>
+<Score et="604.8">Roberto Chiriac(8) lap=5 point=0 t=-1.000 et=604.620</Score>
+<Score et="605.0">Mads Rossen(12) lap=5 point=0 t=-1.000 et=604.980</Score>
+<TrackLimits Driver="NippleJohn TheThird" ID="10" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="606.7">No Further Action</TrackLimits>
+<Score et="607.8">Catalin Stanciu(7) lap=5 point=0 t=99.723 et=607.740</Score>
+<Incident et="609.0">Kacper Sidor(15) reported contact (83.40) with another vehicle NippleJohn TheThird(10)</Incident>
+<Incident et="609.0">NippleJohn TheThird(10) reported contact (126.57) with another vehicle Kacper Sidor(15)</Incident>
+<Score et="609.8">Rob Holmes(3) lap=5 point=0 t=99.165 et=609.760</Score>
+<Score et="611.9">Andre Khoury(6) lap=5 point=0 t=99.847 et=611.780</Score>
+<Score et="613.8">Tobias Knight(16) lap=5 point=0 t=100.782 et=613.720</Score>
+<Score et="613.9">John Agel(5) lap=5 point=0 t=100.292 et=613.840</Score>
+<Score et="615.1">Bastian Gerbes(1) lap=5 point=0 t=100.524 et=614.980</Score>
+<Score et="615.3">Florian Lehnert(11) lap=5 point=0 t=100.765 et=615.240</Score>
+<Score et="617.5">Macaronie Tout Garni(20) lap=5 point=0 t=100.697 et=617.440</Score>
+<Score et="617.8">Savage Justin(17) lap=5 point=0 t=110.847 et=617.680</Score>
+<Score et="618.0">Lauri Mira(13) lap=5 point=0 t=100.439 et=617.860</Score>
+<Incident et="618.0">Mads Rossen(12) reported contact (327.16) with another vehicle Roberto Chiriac(8)</Incident>
+<Incident et="618.0">Roberto Chiriac(8) reported contact (773.64) with another vehicle Mads Rossen(12)</Incident>
+<Score et="621.1">Shak Speed(4) lap=5 point=0 t=101.362 et=620.940</Score>
+<Score et="621.8">Kacper Sidor(15) lap=5 point=0 t=100.398 et=621.765</Score>
+<Score et="622.0">NippleJohn TheThird(10) lap=5 point=0 t=102.335 et=621.980</Score>
+<Score et="622.2">Maroc Danderfluff(18) lap=5 point=0 t=100.864 et=622.140</Score>
+<Score et="622.6">Aurelien Norel(9) lap=5 point=0 t=100.897 et=622.560</Score>
+<Incident et="627.5">Tobias Knight(16) reported contact (94.81) with another vehicle John Agel(5)</Incident>
+<Incident et="627.5">Tobias Knight(16) reported contact (107.22) with another vehicle John Agel(5)</Incident>
+<Incident et="627.5">John Agel(5) reported contact (58.91) with another vehicle Tobias Knight(16)</Incident>
+<Score et="627.8">V GhostRiderV4(2) lap=5 point=0 t=99.527 et=627.720</Score>
+<Incident et="628.9">Macaronie Tout Garni(20) reported contact (970.87) with another vehicle Savage Justin(17)</Incident>
+<Incident et="628.9">Savage Justin(17) reported contact (1053.86) with another vehicle Macaronie Tout Garni(20)</Incident>
+<TrackLimits Driver="SERGIO ALBERO" ID="0" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="632.0">No Further Action</TrackLimits>
+<Sector et="633.7">Maroc Danderfluff(18) reports new suspension damage</Sector>
+<Sector et="633.7">Shak Speed(4) reports new suspension damage</Sector>
+<Incident et="633.8">Maroc Danderfluff(18) reported contact (3022.93) with another vehicle Shak Speed(4)</Incident>
+<Incident et="633.8">Shak Speed(4) reported contact (3028.21) with another vehicle Maroc Danderfluff(18)</Incident>
+<Incident et="634.6">Kacper Sidor(15) reported contact (438.55) with another vehicle NippleJohn TheThird(10)</Incident>
+<Incident et="634.6">NippleJohn TheThird(10) reported contact (481.49) with another vehicle Kacper Sidor(15)</Incident>
+<TrackLimits Driver="Savage Justin" ID="17" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="634.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Macaronie Tout Garni" ID="20" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="635.3">No Further Action</TrackLimits>
+<ChatMessage et="637.3">S Justin: Sorry</ChatMessage>
+<ChatMessage et="637.4">M T Garni: wtf</ChatMessage>
+<TrackLimits Driver="Andre Khoury" ID="6" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="640.0">No Further Action</TrackLimits>
+<Score et="641.8">SERGIO ALBERO(0) lap=5 point=1 t=37.556 et=641.700</Score>
+<Sector Driver="Mads Rossen" ID="12" Sector="1" Class="GT3" et="642.1">Mads Rossen(12) set new best for sector 1</Sector>
+<Score et="642.2">Mads Rossen(12) lap=5 point=1 t=37.119 et=642.100</Score>
+<Score et="642.5">Roberto Chiriac(8) lap=5 point=1 t=37.830 et=642.460</Score>
+<TrackLimits Driver="Bastian Gerbes" ID="1" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="643.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Tobias Knight" ID="16" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="644.4">No Further Action</TrackLimits>
+<Score et="645.2">Catalin Stanciu(7) lap=5 point=1 t=37.402 et=645.140</Score>
+<TrackLimits Driver="Shak Speed" ID="4" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="645.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Macaronie Tout Garni" ID="20" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="646.7">No Further Action</TrackLimits>
+<TrackLimits Driver="John Agel" ID="5" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="647.1">No Further Action</TrackLimits>
+<Score et="647.2">Rob Holmes(3) lap=5 point=1 t=37.420 et=647.180</Score>
+<Score et="649.9">Andre Khoury(6) lap=5 point=1 t=38.081 et=649.860</Score>
+<Score et="652.2">Tobias Knight(16) lap=5 point=1 t=38.402 et=652.140</Score>
+<Score et="652.4">John Agel(5) lap=5 point=1 t=38.464 et=652.300</Score>
+<Score et="653.0">Bastian Gerbes(1) lap=5 point=1 t=37.943 et=652.920</Score>
+<Score et="653.5">Florian Lehnert(11) lap=5 point=1 t=38.188 et=653.420</Score>
+<TrackLimits Driver="Roberto Chiriac" ID="8" Lap="5" WarningPoints="0.25" CurrentPoints="0.5" Resolution="4" et="653.9">Warning</TrackLimits>
+<Score et="656.0">Lauri Mira(13) lap=5 point=1 t=38.107 et=655.960</Score>
+<Score et="656.9">Savage Justin(17) lap=5 point=1 t=39.053 et=656.740</Score>
+<Score et="657.0">Macaronie Tout Garni(20) lap=5 point=1 t=39.427 et=656.860</Score>
+<Score et="660.6">NippleJohn TheThird(10) lap=5 point=1 t=38.607 et=660.580</Score>
+<Score et="660.9">Maroc Danderfluff(18) lap=5 point=1 t=38.685 et=660.820</Score>
+<Score et="661.3">Kacper Sidor(15) lap=5 point=1 t=39.529 et=661.294</Score>
+<Score et="661.7">Aurelien Norel(9) lap=5 point=1 t=39.059 et=661.620</Score>
+<Score et="665.3">V GhostRiderV4(2) lap=5 point=1 t=37.491 et=665.220</Score>
+<Incident et="665.7">Savage Justin(17) reported contact (571.38) with another vehicle Macaronie Tout Garni(20)</Incident>
+<Incident et="665.8">Macaronie Tout Garni(20) reported contact (334.44) with another vehicle Savage Justin(17)</Incident>
+<Score et="665.8">SERGIO ALBERO(0) lap=5 point=2 t=61.563 et=665.720</Score>
+<Score et="666.2">Mads Rossen(12) lap=5 point=2 t=61.132 et=666.100</Score>
+<Incident et="666.6">Macaronie Tout Garni(20) reported contact (1083.53) with another vehicle Savage Justin(17)</Incident>
+<Incident et="666.6">Savage Justin(17) reported contact (835.77) with another vehicle Macaronie Tout Garni(20)</Incident>
+<Score et="666.8">Roberto Chiriac(8) lap=5 point=2 t=-1.000 et=666.800</Score>
+<Score et="669.4">Catalin Stanciu(7) lap=5 point=2 t=61.612 et=669.360</Score>
+<Score et="669.6">Shak Speed(4) lap=5 point=1 t=48.450 et=669.400</Score>
+<Score et="671.3">Rob Holmes(3) lap=5 point=2 t=61.451 et=671.220</Score>
+<TrackLimits Driver="Catalin Stanciu" ID="7" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="672.5">No Further Action</TrackLimits>
+<ChatMessage et="673.4">M T Garni: man</ChatMessage>
+<Score et="674.0">Andre Khoury(6) lap=5 point=2 t=62.120 et=673.900</Score>
+<Score et="676.4">Tobias Knight(16) lap=5 point=2 t=62.635 et=676.360</Score>
+<Score et="676.8">John Agel(5) lap=5 point=2 t=-1.000 et=676.780</Score>
+<TrackLimits Driver="John Agel" ID="5" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="677.1">No Further Action</TrackLimits>
+<Score et="677.3">Bastian Gerbes(1) lap=5 point=2 t=62.230 et=677.220</Score>
+<Score et="677.7">Florian Lehnert(11) lap=5 point=2 t=62.402 et=677.640</Score>
+<Score et="680.2">Lauri Mira(13) lap=5 point=2 t=62.268 et=680.120</Score>
+<Score et="682.0">Savage Justin(17) lap=5 point=2 t=64.250 et=681.920</Score>
+<Score et="682.9">Macaronie Tout Garni(20) lap=5 point=2 t=65.372 et=682.800</Score>
+<Incident et="683.0">NippleJohn TheThird(10) reported contact (218.11) with another vehicle Maroc Danderfluff(18)</Incident>
+<Incident et="683.0">Maroc Danderfluff(18) reported contact (87.76) with another vehicle NippleJohn TheThird(10)</Incident>
+<Score et="686.0">Kacper Sidor(15) lap=5 point=2 t=64.182 et=685.948</Score>
+<Score et="686.0">NippleJohn TheThird(10) lap=5 point=2 t=63.937 et=685.920</Score>
+<Score et="686.0">Maroc Danderfluff(18) lap=5 point=2 t=63.802 et=685.940</Score>
+<Incident et="686.0">Kacper Sidor(15) reported contact (614.90) with another vehicle NippleJohn TheThird(10)</Incident>
+<Incident et="686.0">NippleJohn TheThird(10) reported contact (518.56) with another vehicle Kacper Sidor(15)</Incident>
+<Incident et="686.4">NippleJohn TheThird(10) reported contact (15.67) with another vehicle Maroc Danderfluff(18)</Incident>
+<Incident et="686.4">Maroc Danderfluff(18) reported contact (71.10) with another vehicle NippleJohn TheThird(10)</Incident>
+<Incident et="686.4">NippleJohn TheThird(10) reported contact (48.15) with another vehicle Maroc Danderfluff(18)</Incident>
+<Score et="686.4">Aurelien Norel(9) lap=5 point=2 t=63.766 et=686.340</Score>
+<Incident et="687.6">Maroc Danderfluff(18) reported contact (422.27) with another vehicle NippleJohn TheThird(10)</Incident>
+<Incident et="687.6">NippleJohn TheThird(10) reported contact (304.43) with another vehicle Maroc Danderfluff(18)</Incident>
+<TrackLimits Driver="Rob Holmes" ID="3" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="687.9">No Further Action</TrackLimits>
+<Sector et="688.3">Kacper Sidor(15) reports new suspension damage</Sector>
+<Sector et="688.3">Kacper Sidor(15) reports new suspension damage</Sector>
+<Incident et="688.4">Kacper Sidor(15) reported contact (4467.88) with Immovable</Incident>
+<Score et="689.4">V GhostRiderV4(2) lap=5 point=2 t=61.613 et=689.340</Score>
+<Incident et="690.2">NippleJohn TheThird(10) reported contact (483.95) with another vehicle Maroc Danderfluff(18)</Incident>
+<Incident et="690.2">Maroc Danderfluff(18) reported contact (506.44) with another vehicle NippleJohn TheThird(10)</Incident>
+<TrackLimits Driver="Kacper Sidor" ID="15" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="692.7">No Further Action</TrackLimits>
+<Incident et="693.2">Maroc Danderfluff(18) reported contact (321.32) with another vehicle NippleJohn TheThird(10)</Incident>
+<Incident et="693.2">NippleJohn TheThird(10) reported contact (366.65) with another vehicle Maroc Danderfluff(18)</Incident>
+<TrackLimits Driver="Florian Lehnert" ID="11" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="694.3">No Further Action</TrackLimits>
+<Score et="697.5">Shak Speed(4) lap=5 point=2 t=76.306 et=697.240</Score>
+<Incident et="699.1">NippleJohn TheThird(10) reported contact (31.93) with another vehicle Maroc Danderfluff(18)</Incident>
+<Incident et="699.2">Maroc Danderfluff(18) reported contact (31.84) with another vehicle NippleJohn TheThird(10)</Incident>
+<Incident et="699.2">NippleJohn TheThird(10) reported contact (81.54) with another vehicle Maroc Danderfluff(18)</Incident>
+<Score et="703.6">SERGIO ALBERO(0) lap=6 point=0 t=99.337 et=703.480</Score>
+<TrackLimits Driver="Maroc Danderfluff" ID="18" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="703.7">No Further Action</TrackLimits>
+<Score et="703.9">Mads Rossen(12) lap=6 point=0 t=98.862 et=703.840</Score>
+<Score et="704.6">Roberto Chiriac(8) lap=6 point=0 t=-1.000 et=704.460</Score>
+<Incident et="706.4">Kacper Sidor(15) reported contact (2616.46) with Immovable</Incident>
+<Score et="708.2">Catalin Stanciu(7) lap=6 point=0 t=100.408 et=708.160</Score>
+<Score et="709.4">Rob Holmes(3) lap=6 point=0 t=99.628 et=709.380</Score>
+<Score et="711.8">Andre Khoury(6) lap=6 point=0 t=99.873 et=711.640</Score>
+<ChatMessage et="713.9">M T Garni: reported</ChatMessage>
+<TrackLimits Driver="Kacper Sidor" ID="15" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="714.2">No Further Action</TrackLimits>
+<Score et="714.3">Tobias Knight(16) lap=6 point=0 t=100.556 et=714.280</Score>
+<Score et="714.5">John Agel(5) lap=6 point=0 t=100.580 et=714.420</Score>
+<Score et="715.6">Bastian Gerbes(1) lap=6 point=0 t=100.540 et=715.520</Score>
+<Score et="716.4">Florian Lehnert(11) lap=6 point=0 t=101.126 et=716.360</Score>
+<Score et="717.9">Lauri Mira(13) lap=6 point=0 t=99.965 et=717.820</Score>
+<Score et="719.4">Savage Justin(17) lap=6 point=0 t=101.617 et=719.300</Score>
+<Score et="720.6">Macaronie Tout Garni(20) lap=6 point=0 t=103.007 et=720.440</Score>
+<Score et="725.6">Maroc Danderfluff(18) lap=6 point=0 t=103.331 et=725.460</Score>
+<Score et="725.8">NippleJohn TheThird(10) lap=6 point=0 t=103.633 et=725.620</Score>
+<Score et="725.8">Aurelien Norel(9) lap=6 point=0 t=103.126 et=725.700</Score>
+<Score et="728.1">V GhostRiderV4(2) lap=6 point=0 t=100.287 et=728.020</Score>
+<TrackLimits Driver="John Agel" ID="5" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="729.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Roberto Chiriac" ID="8" Lap="6" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="734.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Mads Rossen" ID="12" Lap="6" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="736.2">No Further Action</TrackLimits>
+<Score et="741.6">Mads Rossen(12) lap=6 point=1 t=37.743 et=741.580</Score>
+<Score et="741.9">SERGIO ALBERO(0) lap=6 point=1 t=38.311 et=741.800</Score>
+<Score et="742.3">Roberto Chiriac(8) lap=6 point=1 t=37.740 et=742.200</Score>
+<Incident et="744.1">SERGIO ALBERO(0) reported contact (97.43) with another vehicle Mads Rossen(12)</Incident>
+<Incident et="744.2">Mads Rossen(12) reported contact (152.70) with another vehicle SERGIO ALBERO(0)</Incident>
+<Incident et="744.2">Mads Rossen(12) reported contact (242.66) with another vehicle SERGIO ALBERO(0)</Incident>
+<Incident et="744.2">SERGIO ALBERO(0) reported contact (209.83) with another vehicle Mads Rossen(12)</Incident>
+<Score et="745.5">Catalin Stanciu(7) lap=6 point=1 t=37.236 et=745.380</Score>
+<Score et="746.8">Shak Speed(4) lap=6 point=0 t=125.672 et=746.620</Score>
+<Score et="746.9">Rob Holmes(3) lap=6 point=1 t=37.436 et=746.820</Score>
+<Incident et="746.9">SERGIO ALBERO(0) reported contact (24.82) with another vehicle Mads Rossen(12)</Incident>
+<Score et="747.4">Kacper Sidor(15) lap=6 point=0 t=125.622 et=747.388</Score>
+<Incident et="747.7">SERGIO ALBERO(0) reported contact (131.72) with another vehicle Mads Rossen(12)</Incident>
+<Incident et="747.8">Mads Rossen(12) reported contact (156.73) with another vehicle SERGIO ALBERO(0)</Incident>
+<Score et="749.5">Andre Khoury(6) lap=6 point=1 t=37.728 et=749.380</Score>
+<Score et="752.4">Tobias Knight(16) lap=6 point=1 t=38.096 et=752.380</Score>
+<Score et="753.3">Bastian Gerbes(1) lap=6 point=1 t=37.690 et=753.220</Score>
+<Score et="754.0">John Agel(5) lap=6 point=1 t=39.524 et=753.940</Score>
+<Score et="754.3">Florian Lehnert(11) lap=6 point=1 t=37.884 et=754.260</Score>
+<TrackLimits Driver="NippleJohn TheThird" ID="10" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="755.3">No Further Action</TrackLimits>
+<Score et="755.6">Lauri Mira(13) lap=6 point=1 t=37.785 et=755.600</Score>
+<Score et="756.8">Savage Justin(17) lap=6 point=1 t=37.337 et=756.640</Score>
+<Incident et="762.5">Roberto Chiriac(8) reported contact (1217.37) with another vehicle Mads Rossen(12)</Incident>
+<Incident et="762.5">Mads Rossen(12) reported contact (1226.14) with another vehicle Roberto Chiriac(8)</Incident>
+<Score et="763.2">NippleJohn TheThird(10) lap=6 point=1 t=37.548 et=763.160</Score>
+<TrackLimits Driver="Macaronie Tout Garni" ID="20" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="763.2">No Further Action</TrackLimits>
+<Score et="763.7">Maroc Danderfluff(18) lap=6 point=1 t=38.184 et=763.660</Score>
+<Score et="764.2">Aurelien Norel(9) lap=6 point=1 t=38.312 et=764.000</Score>
+<Score et="764.2">Macaronie Tout Garni(20) lap=6 point=1 t=43.692 et=764.120</Score>
+<Score et="765.6">V GhostRiderV4(2) lap=6 point=1 t=37.478 et=765.480</Score>
+<Score et="767.8">Mads Rossen(12) lap=6 point=2 t=63.862 et=767.700</Score>
+<Score et="767.9">SERGIO ALBERO(0) lap=6 point=2 t=64.291 et=767.780</Score>
+<TrackLimits Driver="Mads Rossen" ID="12" Lap="6" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="768.4">No Further Action</TrackLimits>
+<Score et="769.5">Catalin Stanciu(7) lap=6 point=2 t=61.281 et=769.440</Score>
+<TrackLimits Driver="Roberto Chiriac" ID="8" Lap="6" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="771.1">No Further Action</TrackLimits>
+<Score et="771.2">Rob Holmes(3) lap=6 point=2 t=61.783 et=771.180</Score>
+<Score et="773.2">Roberto Chiriac(8) lap=6 point=2 t=68.662 et=773.120</Score>
+<Score et="773.5">Andre Khoury(6) lap=6 point=2 t=61.722 et=773.360</Score>
+<Score et="776.6">Tobias Knight(16) lap=6 point=2 t=62.244 et=776.520</Score>
+<Score et="777.5">Bastian Gerbes(1) lap=6 point=2 t=61.892 et=777.420</Score>
+<Score et="778.0">John Agel(5) lap=6 point=2 t=63.574 et=778.000</Score>
+<Score et="778.6">Florian Lehnert(11) lap=6 point=2 t=62.153 et=778.520</Score>
+<Score et="779.8">Lauri Mira(13) lap=6 point=2 t=61.809 et=779.640</Score>
+<Score et="780.7">Savage Justin(17) lap=6 point=2 t=61.321 et=780.620</Score>
+<TrackLimits Driver="Mads Rossen" ID="12" Lap="6" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="785.5">No Further Action</TrackLimits>
+<Score et="787.8">NippleJohn TheThird(10) lap=6 point=2 t=62.101 et=787.720</Score>
+<Score et="788.2">Maroc Danderfluff(18) lap=6 point=2 t=62.667 et=788.140</Score>
+<Score et="788.6">Aurelien Norel(9) lap=6 point=2 t=62.874 et=788.560</Score>
+<Score et="789.2">Macaronie Tout Garni(20) lap=6 point=2 t=68.613 et=789.060</Score>
+<Score et="789.6">V GhostRiderV4(2) lap=6 point=2 t=61.573 et=789.580</Score>
+<TrackLimits Driver="Macaronie Tout Garni" ID="20" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="802.0">No Further Action</TrackLimits>
+<TrackLimits Driver="NippleJohn TheThird" ID="10" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="804.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Aurelien Norel" ID="9" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="805.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Macaronie Tout Garni" ID="20" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="805.7">No Further Action</TrackLimits>
+<Score et="807.1">SERGIO ALBERO(0) lap=7 point=0 t=103.523 et=807.000</Score>
+<Score et="807.2">Mads Rossen(12) lap=7 point=0 t=103.213 et=807.060</Score>
+<Score et="808.0">Catalin Stanciu(7) lap=7 point=0 t=99.799 et=807.940</Score>
+<Score et="809.1">Rob Holmes(3) lap=7 point=0 t=99.641 et=809.040</Score>
+<Score et="811.4">Andre Khoury(6) lap=7 point=0 t=99.657 et=811.300</Score>
+<Score et="811.9">Roberto Chiriac(8) lap=7 point=0 t=107.347 et=811.800</Score>
+<Score et="815.2">Tobias Knight(16) lap=7 point=0 t=100.824 et=815.100</Score>
+<Score et="815.9">John Agel(5) lap=7 point=0 t=101.397 et=815.820</Score>
+<Score et="816.2">Bastian Gerbes(1) lap=7 point=0 t=100.479 et=816.000</Score>
+<Score et="816.5">Florian Lehnert(11) lap=7 point=0 t=100.050 et=816.420</Score>
+<Score et="818.0">Lauri Mira(13) lap=7 point=0 t=100.125 et=817.940</Score>
+<Score et="818.4">Savage Justin(17) lap=7 point=0 t=99.012 et=818.300</Score>
+<TrackLimits Driver="Mads Rossen" ID="12" Lap="7" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="821.9">No Further Action</TrackLimits>
+<Score et="826.3">NippleJohn TheThird(10) lap=7 point=0 t=100.599 et=826.220</Score>
+<Score et="826.6">Maroc Danderfluff(18) lap=7 point=0 t=101.118 et=826.580</Score>
+<Score et="827.0">Aurelien Norel(9) lap=7 point=0 t=101.174 et=826.860</Score>
+<Score et="827.0">Macaronie Tout Garni(20) lap=7 point=0 t=106.430 et=826.860</Score>
+<Score et="827.4">V GhostRiderV4(2) lap=7 point=0 t=99.307 et=827.320</Score>
+<Incident et="840.2">V GhostRiderV4(2) reported contact (928.97) with another vehicle Maroc Danderfluff(18)</Incident>
+<Incident et="840.2">Maroc Danderfluff(18) reported contact (932.63) with another vehicle V GhostRiderV4(2)</Incident>
+<TrackLimits Driver="Macaronie Tout Garni" ID="20" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="841.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Andre Khoury" ID="6" Lap="7" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="843.7">Warning</TrackLimits>
+<Score et="844.6">SERGIO ALBERO(0) lap=7 point=1 t=37.536 et=844.540</Score>
+<Score et="844.8">Mads Rossen(12) lap=7 point=1 t=37.725 et=844.780</Score>
+<TrackLimits Driver="John Agel" ID="5" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="845.3">No Further Action</TrackLimits>
+<TrackLimits Driver="V GhostRiderV4" ID="2" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="845.3">No Further Action</TrackLimits>
+<Score et="845.6">Catalin Stanciu(7) lap=7 point=1 t=37.488 et=845.440</Score>
+<Score et="846.5">Rob Holmes(3) lap=7 point=1 t=37.377 et=846.400</Score>
+<Incident et="848.5">Mads Rossen(12) reported contact (164.22) with another vehicle SERGIO ALBERO(0)</Incident>
+<Incident et="848.5">SERGIO ALBERO(0) reported contact (119.42) with another vehicle Mads Rossen(12)</Incident>
+<Incident et="848.6">Mads Rossen(12) reported contact (303.01) with another vehicle SERGIO ALBERO(0)</Incident>
+<Incident et="848.6">SERGIO ALBERO(0) reported contact (226.89) with another vehicle Mads Rossen(12)</Incident>
+<Incident et="848.6">SERGIO ALBERO(0) reported contact (226.89) with another vehicle Mads Rossen(12)</Incident>
+<Incident et="848.7">Mads Rossen(12) reported contact (303.01) with another vehicle SERGIO ALBERO(0)</Incident>
+<Score et="849.1">Andre Khoury(6) lap=7 point=1 t=-1.000 et=849.000</Score>
+<Score et="849.3">Roberto Chiriac(8) lap=7 point=1 t=37.379 et=849.180</Score>
+<Incident et="851.2">Andre Khoury(6) reported contact (1000.64) with another vehicle Roberto Chiriac(8)</Incident>
+<Incident et="851.2">Roberto Chiriac(8) reported contact (1048.06) with another vehicle Andre Khoury(6)</Incident>
+<Score et="853.2">Tobias Knight(16) lap=7 point=1 t=38.005 et=853.120</Score>
+<Score et="853.4">John Agel(5) lap=7 point=1 t=37.484 et=853.300</Score>
+<Score et="853.8">Bastian Gerbes(1) lap=7 point=1 t=37.643 et=853.640</Score>
+<Score et="854.2">Florian Lehnert(11) lap=7 point=1 t=37.772 et=854.180</Score>
+<Score et="856.0">Savage Justin(17) lap=7 point=1 t=37.635 et=855.940</Score>
+<Score et="856.6">Lauri Mira(13) lap=7 point=1 t=38.499 et=856.440</Score>
+<TrackLimits Driver="NippleJohn TheThird" ID="10" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="856.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Macaronie Tout Garni" ID="20" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="859.7">No Further Action</TrackLimits>
+<Score et="864.6">NippleJohn TheThird(10) lap=7 point=1 t=38.349 et=864.560</Score>
+<Score et="865.2">Macaronie Tout Garni(20) lap=7 point=1 t=38.281 et=865.140</Score>
+<Score et="865.6">Maroc Danderfluff(18) lap=7 point=1 t=38.930 et=865.520</Score>
+<Score et="866.1">Aurelien Norel(9) lap=7 point=1 t=39.067 et=865.940</Score>
+<Score et="869.2">Mads Rossen(12) lap=7 point=2 t=62.101 et=869.160</Score>
+<Score et="869.6">SERGIO ALBERO(0) lap=7 point=2 t=62.551 et=869.560</Score>
+<Score et="869.8">Catalin Stanciu(7) lap=7 point=2 t=61.783 et=869.740</Score>
+<Score et="870.8">Rob Holmes(3) lap=7 point=2 t=61.584 et=870.620</Score>
+<Score et="873.6">Roberto Chiriac(8) lap=7 point=2 t=61.745 et=873.540</Score>
+<Score et="874.1">Andre Khoury(6) lap=7 point=2 t=-1.000 et=873.940</Score>
+<Score et="874.2">V GhostRiderV4(2) lap=7 point=1 t=46.774 et=874.100</Score>
+<Score et="878.1">Tobias Knight(16) lap=7 point=2 t=62.946 et=878.060</Score>
+<Score et="878.4">John Agel(5) lap=7 point=2 t=62.525 et=878.340</Score>
+<Score et="878.4">Bastian Gerbes(1) lap=7 point=2 t=62.360 et=878.360</Score>
+<Score et="878.8">Florian Lehnert(11) lap=7 point=2 t=62.273 et=878.680</Score>
+<Score et="880.0">Savage Justin(17) lap=7 point=2 t=61.537 et=879.840</Score>
+<Score et="880.5">Lauri Mira(13) lap=7 point=2 t=62.485 et=880.440</Score>
+<Score et="881.1">Kacper Sidor(15) lap=6 point=1 t=133.664 et=881.051</Score>
+<Incident et="881.3">SERGIO ALBERO(0) reported contact (498.20) with another vehicle Mads Rossen(12)</Incident>
+<TrackLimits Driver="John Agel" ID="5" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="887.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="15" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="887.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Catalin Stanciu" ID="7" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="887.9">No Further Action</TrackLimits>
+<TrackLimits Driver="NippleJohn TheThird" ID="10" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="888.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Mads Rossen" ID="12" Lap="7" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="888.9">No Further Action</TrackLimits>
+<Score et="890.0">Macaronie Tout Garni(20) lap=7 point=2 t=63.093 et=889.960</Score>
+<TrackLimits Driver="Roberto Chiriac" ID="8" Lap="7" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="890.2">No Further Action</TrackLimits>
+<Score et="890.3">NippleJohn TheThird(10) lap=7 point=2 t=64.036 et=890.260</Score>
+<Score et="890.5">Aurelien Norel(9) lap=7 point=2 t=63.540 et=890.400</Score>
+<Score et="890.9">Maroc Danderfluff(18) lap=7 point=2 t=64.271 et=890.860</Score>
+<Incident et="895.0">Rob Holmes(3) reported contact (212.35) with Immovable</Incident>
+<Score et="898.1">V GhostRiderV4(2) lap=7 point=2 t=70.766 et=898.080</Score>
+<TrackLimits Driver="Florian Lehnert" ID="11" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="898.5">No Further Action</TrackLimits>
+<Incident et="899.8">Aurelien Norel(9) reported contact (1554.27) with Immovable</Incident>
+<TrackLimits Driver="Macaronie Tout Garni" ID="20" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="900.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Rob Holmes" ID="3" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="901.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Aurelien Norel" ID="9" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="905.3">No Further Action</TrackLimits>
+<Score et="906.3">Kacper Sidor(15) lap=6 point=2 t=158.866 et=906.254</Score>
+<Score et="909.6">Catalin Stanciu(7) lap=8 point=0 t=101.586 et=909.540</Score>
+<Score et="912.0">Roberto Chiriac(8) lap=8 point=0 t=100.198 et=912.000</Score>
+<Score et="912.2">Andre Khoury(6) lap=8 point=0 t=-1.000 et=911.960</Score>
+<Score et="912.3">SERGIO ALBERO(0) lap=8 point=0 t=105.224 et=912.240</Score>
+<Score et="914.6">Mads Rossen(12) lap=8 point=0 t=107.370 et=914.420</Score>
+<TrackLimits Driver="V GhostRiderV4" ID="2" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="914.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Macaronie Tout Garni" ID="20" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="916.0">No Further Action</TrackLimits>
+<Score et="916.3">Tobias Knight(16) lap=8 point=0 t=101.123 et=916.240</Score>
+<Score et="916.6">John Agel(5) lap=8 point=0 t=100.550 et=916.380</Score>
+<Score et="917.4">Bastian Gerbes(1) lap=8 point=0 t=101.322 et=917.320</Score>
+<Score et="918.1">Savage Justin(17) lap=8 point=0 t=99.634 et=917.940</Score>
+<Score et="918.2">Florian Lehnert(11) lap=8 point=0 t=101.710 et=918.120</Score>
+<Score et="919.2">Lauri Mira(13) lap=8 point=0 t=101.156 et=919.100</Score>
+<Incident et="923.9">SERGIO ALBERO(0) reported contact (1055.01) with another vehicle Andre Khoury(6)</Incident>
+<Incident et="924.0">Andre Khoury(6) reported contact (179.52) with another vehicle SERGIO ALBERO(0)</Incident>
+<Incident et="924.1">Andre Khoury(6) reported contact (221.12) with another vehicle SERGIO ALBERO(0)</Incident>
+<Incident et="925.4">Roberto Chiriac(8) reported contact (2210.75) with another vehicle SERGIO ALBERO(0)</Incident>
+<Incident et="925.4">SERGIO ALBERO(0) reported contact (2139.41) with another vehicle Roberto Chiriac(8)</Incident>
+<Incident et="926.6">Roberto Chiriac(8) reported contact (97.46) with another vehicle SERGIO ALBERO(0)</Incident>
+<Incident et="926.6">SERGIO ALBERO(0) reported contact (96.85) with another vehicle Roberto Chiriac(8)</Incident>
+<Score et="926.8">Rob Holmes(3) lap=8 point=0 t=117.763 et=926.800</Score>
+<Incident et="927.1">Roberto Chiriac(8) reported contact (281.72) with another vehicle SERGIO ALBERO(0)</Incident>
+<Incident et="927.1">SERGIO ALBERO(0) reported contact (329.78) with another vehicle Roberto Chiriac(8)</Incident>
+<Score et="927.9">Macaronie Tout Garni(20) lap=8 point=0 t=101.001 et=927.860</Score>
+<Score et="929.6">NippleJohn TheThird(10) lap=8 point=0 t=103.268 et=929.480</Score>
+<Score et="929.8">Maroc Danderfluff(18) lap=8 point=0 t=103.190 et=929.780</Score>
+<TrackLimits Driver="Roberto Chiriac" ID="8" Lap="8" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="930.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Andre Khoury" ID="6" Lap="8" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="932.7">No Further Action</TrackLimits>
+<TrackLimits Driver="John Agel" ID="5" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="933.4">No Further Action</TrackLimits>
+<Incident et="935.5">Bastian Gerbes(1) reported contact (713.44) with another vehicle Andre Khoury(6)</Incident>
+<Incident et="935.6">Andre Khoury(6) reported contact (563.34) with another vehicle Bastian Gerbes(1)</Incident>
+<Score et="936.2">V GhostRiderV4(2) lap=8 point=0 t=108.891 et=936.200</Score>
+<Incident et="937.5">Bastian Gerbes(1) reported contact (83.80) with Immovable</Incident>
+<Incident et="937.6">Bastian Gerbes(1) reported contact (948.36) with Immovable</Incident>
+<Sector et="937.6">Bastian Gerbes(1) reports new suspension damage</Sector>
+<TrackLimits Driver="Bastian Gerbes" ID="1" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="939.4">No Further Action</TrackLimits>
+<Score et="941.6">Aurelien Norel(9) lap=8 point=0 t=114.677 et=941.540</Score>
+<TrackLimits Driver="Mads Rossen" ID="12" Lap="8" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="942.4">No Further Action</TrackLimits>
+<TrackLimits Driver="John Agel" ID="5" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="944.8">No Further Action</TrackLimits>
+<Score et="945.1">Kacper Sidor(15) lap=7 point=0 t=197.737 et=945.125</Score>
+<Score et="947.3">Catalin Stanciu(7) lap=8 point=1 t=37.726 et=947.260</Score>
+<Score et="950.9">SERGIO ALBERO(0) lap=8 point=1 t=38.627 et=950.860</Score>
+<Score et="951.4">Roberto Chiriac(8) lap=8 point=1 t=39.369 et=951.360</Score>
+<Score et="952.2">Mads Rossen(12) lap=8 point=1 t=37.712 et=952.140</Score>
+<Score et="954.4">Tobias Knight(16) lap=8 point=1 t=38.167 et=954.400</Score>
+<Score et="954.8">John Agel(5) lap=8 point=1 t=38.337 et=954.700</Score>
+<TrackLimits Driver="Catalin Stanciu" ID="7" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="955.8">No Further Action</TrackLimits>
+<Score et="956.2">Savage Justin(17) lap=8 point=1 t=38.106 et=956.040</Score>
+<Score et="957.2">Florian Lehnert(11) lap=8 point=1 t=38.922 et=957.040</Score>
+<Score et="957.2">Andre Khoury(6) lap=8 point=1 t=45.074 et=957.040</Score>
+<Score et="957.4">Lauri Mira(13) lap=8 point=1 t=38.190 et=957.300</Score>
+<Score et="958.4">Bastian Gerbes(1) lap=8 point=1 t=41.053 et=958.380</Score>
+<TrackLimits Driver="Macaronie Tout Garni" ID="20" Lap="8" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="960.0">Warning</TrackLimits>
+<TrackLimits Driver="NippleJohn TheThird" ID="10" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="961.1">No Further Action</TrackLimits>
+<Score et="964.2">Rob Holmes(3) lap=8 point=1 t=37.300 et=964.100</Score>
+<Score et="965.5">Macaronie Tout Garni(20) lap=8 point=1 t=-1.000 et=965.460</Score>
+<Score et="967.5">NippleJohn TheThird(10) lap=8 point=1 t=37.918 et=967.400</Score>
+<Score et="967.8">Maroc Danderfluff(18) lap=8 point=1 t=38.001 et=967.780</Score>
+<Score et="973.5">V GhostRiderV4(2) lap=8 point=1 t=37.217 et=973.420</Score>
+<Score et="975.2">SERGIO ALBERO(0) lap=8 point=2 t=62.900 et=975.140</Score>
+<Score et="975.8">Roberto Chiriac(8) lap=8 point=2 t=-1.000 et=975.700</Score>
+<TrackLimits Driver="Roberto Chiriac" ID="8" Lap="8" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="976.1">No Further Action</TrackLimits>
+<Score et="976.2">Mads Rossen(12) lap=8 point=2 t=61.649 et=976.080</Score>
+<Score et="978.0">Catalin Stanciu(7) lap=8 point=2 t=68.363 et=977.900</Score>
+<Score et="978.6">Tobias Knight(16) lap=8 point=2 t=-1.000 et=978.580</Score>
+<Score et="979.2">John Agel(5) lap=8 point=2 t=62.799 et=979.180</Score>
+<TrackLimits Driver="Tobias Knight" ID="16" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="979.3">No Further Action</TrackLimits>
+<Incident et="979.4">Roberto Chiriac(8) reported contact (751.14) with another vehicle Mads Rossen(12)</Incident>
+<Incident et="979.4">Mads Rossen(12) reported contact (852.72) with another vehicle Roberto Chiriac(8)</Incident>
+<Score et="979.8">Aurelien Norel(9) lap=8 point=1 t=38.141 et=979.680</Score>
+<Score et="980.1">Savage Justin(17) lap=8 point=2 t=62.043 et=979.980</Score>
+<Score et="982.1">Andre Khoury(6) lap=8 point=2 t=69.992 et=981.960</Score>
+<Score et="982.2">Lauri Mira(13) lap=8 point=2 t=63.098 et=982.200</Score>
+<Score et="982.4">Florian Lehnert(11) lap=8 point=2 t=64.280 et=982.400</Score>
+<Score et="982.7">Kacper Sidor(15) lap=7 point=1 t=37.592 et=982.717</Score>
+<Score et="982.8">Bastian Gerbes(1) lap=8 point=2 t=65.403 et=982.740</Score>
+<Score et="988.1">Rob Holmes(3) lap=8 point=2 t=61.301 et=988.100</Score>
+<Score et="989.5">Macaronie Tout Garni(20) lap=8 point=2 t=-1.000 et=989.340</Score>
+<TrackLimits Driver="Mads Rossen" ID="12" Lap="8" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="991.4">No Further Action</TrackLimits>
+<Score et="991.8">NippleJohn TheThird(10) lap=8 point=2 t=62.298 et=991.780</Score>
+<Score et="992.2">Maroc Danderfluff(18) lap=8 point=2 t=62.392 et=992.160</Score>
+<Score et="997.4">V GhostRiderV4(2) lap=8 point=2 t=61.200 et=997.400</Score>
+<Score et="1004.0">Aurelien Norel(9) lap=8 point=2 t=62.320 et=1003.860</Score>
+<TrackLimits Driver="Rob Holmes" ID="3" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1005.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Savage Justin" ID="17" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1006.1">No Further Action</TrackLimits>
+<Score et="1007.6">Kacper Sidor(15) lap=7 point=2 t=62.430 et=1007.554</Score>
+<TrackLimits Driver="Macaronie Tout Garni" ID="20" Lap="8" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1008.2">No Further Action</TrackLimits>
+<TrackLimits Driver="NippleJohn TheThird" ID="10" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1008.8">No Further Action</TrackLimits>
+<Score et="1012.9">SERGIO ALBERO(0) lap=9 point=0 t=100.599 et=1012.840</Score>
+<Score et="1015.2">Roberto Chiriac(8) lap=9 point=0 t=103.106 et=1015.100</Score>
+<Score et="1016.2">Catalin Stanciu(7) lap=9 point=0 t=106.560 et=1016.100</Score>
+<Score et="1017.0">Tobias Knight(16) lap=9 point=0 t=100.672 et=1016.900</Score>
+<Score et="1017.5">John Agel(5) lap=9 point=0 t=101.111 et=1017.480</Score>
+<Score et="1018.2">Savage Justin(17) lap=9 point=0 t=100.171 et=1018.120</Score>
+<Score et="1020.0">Andre Khoury(6) lap=9 point=0 t=107.905 et=1019.860</Score>
+<Score et="1020.6">Lauri Mira(13) lap=9 point=0 t=101.424 et=1020.520</Score>
+<Score et="1020.8">Florian Lehnert(11) lap=9 point=0 t=102.616 et=1020.740</Score>
+<Score et="1021.2">Bastian Gerbes(1) lap=9 point=0 t=103.882 et=1021.200</Score>
+<Incident et="1023.6">Maroc Danderfluff(18) reported contact (22.45) with another vehicle NippleJohn TheThird(10)</Incident>
+<Incident et="1023.6">Maroc Danderfluff(18) reported contact (75.23) with another vehicle NippleJohn TheThird(10)</Incident>
+<Incident et="1023.6">NippleJohn TheThird(10) reported contact (27.40) with another vehicle Maroc Danderfluff(18)</Incident>
+<Incident et="1023.7">NippleJohn TheThird(10) reported contact (52.80) with another vehicle Maroc Danderfluff(18)</Incident>
+<Score et="1023.8">Mads Rossen(12) lap=9 point=0 t=109.325 et=1023.740</Score>
+<Score et="1026.0">Rob Holmes(3) lap=9 point=0 t=99.172 et=1025.960</Score>
+<Score et="1027.2">Macaronie Tout Garni(20) lap=9 point=0 t=-1.000 et=1027.140</Score>
+<Score et="1030.6">Maroc Danderfluff(18) lap=9 point=0 t=100.766 et=1030.540</Score>
+<Score et="1030.6">NippleJohn TheThird(10) lap=9 point=0 t=101.098 et=1030.580</Score>
+<TrackLimits Driver="Roberto Chiriac" ID="8" Lap="9" WarningPoints="0.25" CurrentPoints="0.75" Resolution="4" et="1035.2">Warning</TrackLimits>
+<Score et="1035.3">V GhostRiderV4(2) lap=9 point=0 t=99.096 et=1035.300</Score>
+<TrackLimits Driver="Lauri Mira" ID="13" Lap="9" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1035.5">No Further Action</TrackLimits>
+<Score et="1042.3">Aurelien Norel(9) lap=9 point=0 t=100.640 et=1042.180</Score>
+<Score et="1046.0">Kacper Sidor(15) lap=8 point=0 t=100.859 et=1045.984</Score>
+<TrackLimits Driver="Tobias Knight" ID="16" Lap="9" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1046.6">No Further Action</TrackLimits>
+<Incident et="1049.1">Lauri Mira(13) reported contact (642.00) with another vehicle Bastian Gerbes(1)</Incident>
+<Incident et="1049.2">Bastian Gerbes(1) reported contact (655.82) with another vehicle Lauri Mira(13)</Incident>
+<Score et="1050.4">SERGIO ALBERO(0) lap=9 point=1 t=37.453 et=1050.280</Score>
+<TrackLimits Driver="Florian Lehnert" ID="11" Lap="9" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1050.9">No Further Action</TrackLimits>
+<Score et="1053.0">Roberto Chiriac(8) lap=9 point=1 t=-1.000 et=1052.960</Score>
+<Score et="1053.6">Catalin Stanciu(7) lap=9 point=1 t=37.509 et=1053.600</Score>
+<Score et="1055.1">Tobias Knight(16) lap=9 point=1 t=38.112 et=1055.020</Score>
+<Score et="1055.3">John Agel(5) lap=9 point=1 t=37.701 et=1055.180</Score>
+<Score et="1056.0">Savage Justin(17) lap=9 point=1 t=37.798 et=1055.900</Score>
+<Score et="1058.5">Andre Khoury(6) lap=9 point=1 t=38.495 et=1058.360</Score>
+<Score et="1059.4">Florian Lehnert(11) lap=9 point=1 t=38.624 et=1059.360</Score>
+<Score et="1059.8">Bastian Gerbes(1) lap=9 point=1 t=38.589 et=1059.800</Score>
+<TrackLimits Driver="Lauri Mira" ID="13" Lap="9" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1059.9">No Further Action</TrackLimits>
+<Score et="1061.2">Mads Rossen(12) lap=9 point=1 t=37.317 et=1061.060</Score>
+<TrackLimits Driver="NippleJohn TheThird" ID="10" Lap="9" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1061.6">No Further Action</TrackLimits>
+<Score et="1063.4">Rob Holmes(3) lap=9 point=1 t=37.313 et=1063.280</Score>
+<Score et="1064.8">Macaronie Tout Garni(20) lap=9 point=1 t=37.576 et=1064.700</Score>
+<Score et="1070.4">NippleJohn TheThird(10) lap=9 point=1 t=40.528 et=1071.100</Score>
+<Score et="1070.5">Maroc Danderfluff(18) lap=9 point=1 t=39.935 et=1070.480</Score>
+<Score et="1072.6">V GhostRiderV4(2) lap=9 point=1 t=37.170 et=1072.480</Score>
+<Score et="1073.9">Lauri Mira(13) lap=9 point=1 t=53.350 et=1073.880</Score>
+<Score et="1074.4">SERGIO ALBERO(0) lap=9 point=2 t=61.451 et=1074.280</Score>
+<Score et="1077.1">Roberto Chiriac(8) lap=9 point=2 t=-1.000 et=1077.000</Score>
+<Sector Driver="Catalin Stanciu" ID="7" Sector="2" Class="GT3" et="1077.5">Catalin Stanciu(7) set new best for sector 2</Sector>
+<Score et="1077.5">Catalin Stanciu(7) lap=9 point=2 t=61.324 et=1077.420</Score>
+<Score et="1080.2">Aurelien Norel(9) lap=9 point=1 t=37.947 et=1080.120</Score>
+<Score et="1080.2">John Agel(5) lap=9 point=2 t=62.701 et=1080.180</Score>
+<Score et="1080.8">Savage Justin(17) lap=9 point=2 t=62.614 et=1080.720</Score>
+<Score et="1081.0">Tobias Knight(16) lap=9 point=2 t=64.044 et=1080.940</Score>
+<Score et="1082.5">Andre Khoury(6) lap=9 point=2 t=62.533 et=1082.400</Score>
+<Score et="1083.8">Florian Lehnert(11) lap=9 point=2 t=62.955 et=1083.700</Score>
+<Score et="1083.9">Kacper Sidor(15) lap=8 point=1 t=37.955 et=1083.939</Score>
+<Score et="1084.2">Bastian Gerbes(1) lap=9 point=2 t=62.964 et=1084.180</Score>
+<Score et="1084.9">Mads Rossen(12) lap=9 point=2 t=61.081 et=1084.820</Score>
+<Sector Driver="Mads Rossen" ID="12" Sector="2" Class="GT3" et="1084.9">Mads Rossen(12) set new best for sector 2</Sector>
+<Score et="1087.5">Rob Holmes(3) lap=9 point=2 t=61.447 et=1087.420</Score>
+<Score et="1088.9">Macaronie Tout Garni(20) lap=9 point=2 t=61.648 et=1088.780</Score>
+<TrackLimits Driver="Tobias Knight" ID="16" Lap="9" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1094.0">No Further Action</TrackLimits>
+<Score et="1095.3">Maroc Danderfluff(18) lap=9 point=2 t=64.661 et=1095.200</Score>
+<Score et="1095.6">NippleJohn TheThird(10) lap=9 point=2 t=65.307 et=1095.880</Score>
+<Score et="1096.6">V GhostRiderV4(2) lap=9 point=2 t=61.245 et=1096.540</Score>
+<TrackLimits Driver="Macaronie Tout Garni" ID="20" Lap="9" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1098.3">No Further Action</TrackLimits>
+<Score et="1098.7">Lauri Mira(13) lap=9 point=2 t=78.116 et=1098.640</Score>
+<TrackLimits Driver="Florian Lehnert" ID="11" Lap="9" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1100.6">No Further Action</TrackLimits>
+<Score et="1104.4">Aurelien Norel(9) lap=9 point=2 t=62.152 et=1104.340</Score>
+<Incident et="1105.9">Andre Khoury(6) reported contact (285.17) with another vehicle Tobias Knight(16)</Incident>
+<Incident et="1105.9">Tobias Knight(16) reported contact (519.32) with another vehicle Andre Khoury(6)</Incident>
+<Score et="1109.0">Kacper Sidor(15) lap=8 point=2 t=63.004 et=1108.988</Score>
+<TrackLimits Driver="Florian Lehnert" ID="11" Lap="9" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1109.6">No Further Action</TrackLimits>
+<Score et="1112.2">SERGIO ALBERO(0) lap=10 point=0 t=99.267 et=1112.100</Score>
+<TrackLimits Driver="NippleJohn TheThird" ID="10" Lap="9" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1112.7">No Further Action</TrackLimits>
+<Score et="1115.4">Roberto Chiriac(8) lap=10 point=0 t=-1.000 et=1115.320</Score>
+<Score et="1115.7">Catalin Stanciu(7) lap=10 point=0 t=99.551 et=1115.640</Score>
+<Score et="1118.0">John Agel(5) lap=10 point=0 t=100.421 et=1117.900</Score>
+<Score et="1118.8">Savage Justin(17) lap=10 point=0 t=100.570 et=1118.680</Score>
+<Score et="1120.7">Tobias Knight(16) lap=10 point=0 t=103.751 et=1120.660</Score>
+<Score et="1121.2">Andre Khoury(6) lap=10 point=0 t=101.179 et=1121.040</Score>
+<Score et="1122.3">Florian Lehnert(11) lap=10 point=0 t=101.479 et=1122.220</Score>
+<Score et="1122.5">Bastian Gerbes(1) lap=10 point=0 t=101.261 et=1122.460</Score>
+<Score et="1123.0">Mads Rossen(12) lap=10 point=0 t=99.179 et=1122.920</Score>
+<Score et="1125.2">Rob Holmes(3) lap=10 point=0 t=99.220 et=1125.180</Score>
+<Score et="1126.6">Macaronie Tout Garni(20) lap=10 point=0 t=99.302 et=1126.440</Score>
+<Incident et="1126.6">Catalin Stanciu(7) reported contact (625.60) with another vehicle Roberto Chiriac(8)</Incident>
+<Incident et="1126.7">Roberto Chiriac(8) reported contact (746.64) with another vehicle Catalin Stanciu(7)</Incident>
+<Incident et="1128.4">Roberto Chiriac(8) reported contact (598.92) with another vehicle Catalin Stanciu(7)</Incident>
+<Incident et="1128.4">Catalin Stanciu(7) reported contact (650.60) with another vehicle Roberto Chiriac(8)</Incident>
+<Score et="1133.6">Maroc Danderfluff(18) lap=10 point=0 t=102.932 et=1133.480</Score>
+<Score et="1134.2">NippleJohn TheThird(10) lap=10 point=0 t=103.715 et=1134.300</Score>
+<Score et="1134.5">V GhostRiderV4(2) lap=10 point=0 t=99.111 et=1134.420</Score>
+<Incident et="1137.0">Mads Rossen(12) reported contact (240.76) with another vehicle Bastian Gerbes(1)</Incident>
+<Incident et="1137.0">Bastian Gerbes(1) reported contact (405.91) with another vehicle Mads Rossen(12)</Incident>
+<Score et="1137.2">Lauri Mira(13) lap=10 point=0 t=116.664 et=1137.200</Score>
+<Score et="1143.0">Aurelien Norel(9) lap=10 point=0 t=100.671 et=1142.860</Score>
+<Score et="1147.9">Kacper Sidor(15) lap=9 point=0 t=101.917 et=1147.901</Score>
+<TrackLimits Driver="Andre Khoury" ID="6" Lap="10" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1149.1">No Further Action</TrackLimits>
+<Score et="1149.5">SERGIO ALBERO(0) lap=10 point=1 t=37.371 et=1149.460</Score>
+<TrackLimits Driver="Bastian Gerbes" ID="1" Lap="10" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1150.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Andre Khoury" ID="6" Lap="10" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1152.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Tobias Knight" ID="16" Lap="10" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1152.9">No Further Action</TrackLimits>
+<Score et="1152.9">Roberto Chiriac(8) lap=10 point=1 t=37.574 et=1152.880</Score>
+<Score et="1153.8">Catalin Stanciu(7) lap=10 point=1 t=38.123 et=1153.760</Score>
+<TrackLimits Driver="Florian Lehnert" ID="11" Lap="10" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1154.9">No Further Action</TrackLimits>
+<Score et="1155.4">John Agel(5) lap=10 point=1 t=37.428 et=1155.340</Score>
+<Score et="1156.3">Savage Justin(17) lap=10 point=1 t=37.503 et=1156.180</Score>
+<Score et="1158.7">Tobias Knight(16) lap=10 point=1 t=37.979 et=1158.640</Score>
+<Score et="1159.1">Andre Khoury(6) lap=10 point=1 t=37.915 et=1158.960</Score>
+<Score et="1160.2">Florian Lehnert(11) lap=10 point=1 t=37.823 et=1160.040</Score>
+<Score et="1160.6">Bastian Gerbes(1) lap=10 point=1 t=38.034 et=1160.500</Score>
+<Score et="1160.9">Mads Rossen(12) lap=10 point=1 t=37.902 et=1160.820</Score>
+<TrackLimits Driver="V GhostRiderV4" ID="2" Lap="10" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1162.4">No Further Action</TrackLimits>
+<Score et="1162.6">Rob Holmes(3) lap=10 point=1 t=37.382 et=1162.560</Score>
+<Score et="1164.5">Macaronie Tout Garni(20) lap=10 point=1 t=37.921 et=1164.360</Score>
+<Score et="1171.8">Maroc Danderfluff(18) lap=10 point=1 t=38.321 et=1171.800</Score>
+<Score et="1172.3">V GhostRiderV4(2) lap=10 point=1 t=37.853 et=1172.260</Score>
+<Score et="1172.6">NippleJohn TheThird(10) lap=10 point=1 t=-1.000 et=1172.560</Score>
+<Score et="1173.8">SERGIO ALBERO(0) lap=10 point=2 t=61.547 et=1173.640</Score>
+<Incident et="1174.3">Bastian Gerbes(1) reported contact (228.42) with another vehicle Mads Rossen(12)</Incident>
+<Incident et="1174.3">Mads Rossen(12) reported contact (181.38) with another vehicle Bastian Gerbes(1)</Incident>
+<Score et="1175.8">Lauri Mira(13) lap=10 point=1 t=38.555 et=1175.740</Score>
+<Score et="1177.0">Roberto Chiriac(8) lap=10 point=2 t=61.557 et=1176.860</Score>
+<TrackLimits Driver="NippleJohn TheThird" ID="10" Lap="10" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1178.1">No Further Action</TrackLimits>
+<Score et="1178.2">Catalin Stanciu(7) lap=10 point=2 t=62.526 et=1178.180</Score>
+<Score et="1179.6">John Agel(5) lap=10 point=2 t=61.544 et=1179.440</Score>
+<Score et="1180.4">Savage Justin(17) lap=10 point=2 t=61.558 et=1180.240</Score>
+<Score et="1180.9">Aurelien Norel(9) lap=10 point=1 t=37.916 et=1180.780</Score>
+<Score et="1183.1">Tobias Knight(16) lap=10 point=2 t=62.413 et=1183.060</Score>
+<Score et="1183.6">Andre Khoury(6) lap=10 point=2 t=62.473 et=1183.520</Score>
+<Score et="1184.4">Florian Lehnert(11) lap=10 point=2 t=-1.000 et=1184.340</Score>
+<Score et="1185.2">Bastian Gerbes(1) lap=10 point=2 t=62.673 et=1185.140</Score>
+<TrackLimits Driver="Florian Lehnert" ID="11" Lap="10" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1185.2">No Further Action</TrackLimits>
+<Score et="1185.5">Mads Rossen(12) lap=10 point=2 t=62.501 et=1185.420</Score>
+<Score et="1186.1">Kacper Sidor(15) lap=9 point=1 t=38.207 et=1186.109</Score>
+<Score et="1186.8">Rob Holmes(3) lap=10 point=2 t=61.603 et=1186.780</Score>
+<Score et="1188.8">Macaronie Tout Garni(20) lap=10 point=2 t=62.280 et=1188.720</Score>
+<TrackLimits Driver="Kacper Sidor" ID="15" Lap="9" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1192.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Catalin Stanciu" ID="7" Lap="10" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1195.2">No Further Action</TrackLimits>
+<Score et="1196.4">Maroc Danderfluff(18) lap=10 point=2 t=62.894 et=1196.380</Score>
+<Score et="1197.0">V GhostRiderV4(2) lap=10 point=2 t=62.579 et=1197.000</Score>
+<Score et="1198.5">NippleJohn TheThird(10) lap=10 point=2 t=64.173 et=1198.460</Score>
+<Score et="1200.8">Lauri Mira(13) lap=10 point=2 t=63.605 et=1200.800</Score>
+<TrackLimits Driver="Bastian Gerbes" ID="1" Lap="10" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1201.8">No Further Action</TrackLimits>
+<Score et="1205.0">Aurelien Norel(9) lap=10 point=2 t=62.128 et=1204.980</Score>
+<Score et="1210.7">Kacper Sidor(15) lap=9 point=2 t=62.813 et=1210.715</Score>
+<Score et="1211.6">SERGIO ALBERO(0) lap=11 point=0 t=99.382 et=1211.480</Score>
+<TrackLimits Driver="Rob Holmes" ID="3" Lap="10" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1212.7">No Further Action</TrackLimits>
+<Score et="1214.9">Roberto Chiriac(8) lap=11 point=0 t=99.513 et=1214.820</Score>
+<TrackLimits Driver="NippleJohn TheThird" ID="10" Lap="10" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1215.8">No Further Action</TrackLimits>
+<Score et="1216.4">Catalin Stanciu(7) lap=11 point=0 t=100.685 et=1216.340</Score>
+<Score et="1217.1">John Agel(5) lap=11 point=0 t=99.186 et=1217.080</Score>
+<Score et="1218.1">Savage Justin(17) lap=11 point=0 t=99.338 et=1218.020</Score>
+<Score et="1221.6">Tobias Knight(16) lap=11 point=0 t=100.938 et=1221.600</Score>
+<Score et="1222.0">Andre Khoury(6) lap=11 point=0 t=100.815 et=1221.860</Score>
+<Score et="1222.8">Florian Lehnert(11) lap=11 point=0 t=100.512 et=1222.740</Score>
+<Score et="1224.0">Mads Rossen(12) lap=11 point=0 t=100.936 et=1223.860</Score>
+<Score et="1224.2">Bastian Gerbes(1) lap=11 point=0 t=101.637 et=1224.100</Score>
+<Score et="1224.9">Rob Holmes(3) lap=11 point=0 t=99.663 et=1224.840</Score>
+<Score et="1226.5">Macaronie Tout Garni(20) lap=11 point=0 t=99.955 et=1226.400</Score>
+<Score et="1234.6">Maroc Danderfluff(18) lap=11 point=0 t=101.086 et=1234.560</Score>
+<Score et="1235.1">V GhostRiderV4(2) lap=11 point=0 t=100.595 et=1235.020</Score>
+<Incident et="1235.5">Bastian Gerbes(1) reported contact (678.86) with another vehicle Mads Rossen(12)</Incident>
+<Incident et="1235.6">Mads Rossen(12) reported contact (520.54) with another vehicle Bastian Gerbes(1)</Incident>
+<Score et="1237.0">NippleJohn TheThird(10) lap=11 point=0 t=102.561 et=1236.860</Score>
+<Score et="1239.6">Lauri Mira(13) lap=11 point=0 t=102.294 et=1239.480</Score>
+<Score et="1243.4">Aurelien Norel(9) lap=11 point=0 t=100.415 et=1243.260</Score>
+<Score et="1249.1">SERGIO ALBERO(0) lap=11 point=1 t=37.553 et=1249.040</Score>
+<Score et="1249.3">Kacper Sidor(15) lap=10 point=0 t=101.419 et=1249.320</Score>
+<TrackLimits Driver="Florian Lehnert" ID="11" Lap="11" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1252.4">No Further Action</TrackLimits>
+<Score et="1252.7">Roberto Chiriac(8) lap=11 point=1 t=37.810 et=1252.640</Score>
+<TrackLimits Driver="Bastian Gerbes" ID="1" Lap="11" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1252.9">No Further Action</TrackLimits>
+<Score et="1254.0">Catalin Stanciu(7) lap=11 point=1 t=37.612 et=1253.940</Score>
+<TrackLimits Driver="Macaronie Tout Garni" ID="20" Lap="11" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1254.2">No Further Action</TrackLimits>
+<Score et="1254.6">John Agel(5) lap=11 point=1 t=37.468 et=1254.560</Score>
+<Score et="1255.5">Savage Justin(17) lap=11 point=1 t=37.405 et=1255.420</Score>
+<Score et="1259.6">Tobias Knight(16) lap=11 point=1 t=37.943 et=1259.540</Score>
+<Score et="1260.1">Andre Khoury(6) lap=11 point=1 t=38.044 et=1259.900</Score>
+<Score et="1260.6">Florian Lehnert(11) lap=11 point=1 t=37.770 et=1260.500</Score>
+<Score et="1262.0">Mads Rossen(12) lap=11 point=1 t=38.128 et=1261.980</Score>
+<Score et="1262.6">Rob Holmes(3) lap=11 point=1 t=37.680 et=1262.520</Score>
+<Score et="1263.0">Bastian Gerbes(1) lap=11 point=1 t=38.889 et=1263.000</Score>
+<Score et="1264.2">Macaronie Tout Garni(20) lap=11 point=1 t=37.705 et=1264.100</Score>
+<TrackLimits Driver="Mads Rossen" ID="12" Lap="11" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1267.7">No Further Action</TrackLimits>
+<Score et="1272.8">V GhostRiderV4(2) lap=11 point=1 t=37.757 et=1272.760</Score>
+<Score et="1273.2">SERGIO ALBERO(0) lap=11 point=2 t=61.646 et=1273.120</Score>
+<Score et="1273.3">Maroc Danderfluff(18) lap=11 point=1 t=38.682 et=1273.240</Score>
+<TrackLimits Driver="NippleJohn TheThird" ID="10" Lap="11" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1276.0">No Further Action</TrackLimits>
+<Score et="1276.6">NippleJohn TheThird(10) lap=11 point=1 t=39.624 et=1276.480</Score>
+<Score et="1276.7">Roberto Chiriac(8) lap=11 point=2 t=61.812 et=1276.640</Score>
+<Score et="1277.8">Lauri Mira(13) lap=11 point=1 t=38.147 et=1277.640</Score>
+<TrackLimits Driver="Catalin Stanciu" ID="7" Lap="11" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1278.5">No Further Action</TrackLimits>
+<Score et="1278.6">John Agel(5) lap=11 point=2 t=61.453 et=1278.540</Score>
+<Score et="1278.7">Catalin Stanciu(7) lap=11 point=2 t=62.315 et=1278.640</Score>
+<Score et="1279.4">Savage Justin(17) lap=11 point=2 t=61.282 et=1279.300</Score>
+<Score et="1281.3">Aurelien Norel(9) lap=11 point=1 t=37.937 et=1281.200</Score>
+<Incident et="1282.4">Catalin Stanciu(7) reported contact (886.33) with another vehicle John Agel(5)</Incident>
+<Incident et="1282.4">John Agel(5) reported contact (851.29) with another vehicle Catalin Stanciu(7)</Incident>
+<Score et="1283.8">Tobias Knight(16) lap=11 point=2 t=62.081 et=1283.680</Score>
+<Incident et="1283.8">John Agel(5) reported contact (961.79) with another vehicle Catalin Stanciu(7)</Incident>
+<Incident et="1283.8">Catalin Stanciu(7) reported contact (933.61) with another vehicle John Agel(5)</Incident>
+<Score et="1284.4">Andre Khoury(6) lap=11 point=2 t=62.448 et=1284.320</Score>
+<Score et="1285.2">Florian Lehnert(11) lap=11 point=2 t=62.441 et=1285.180</Score>
+<TrackLimits Driver="Florian Lehnert" ID="11" Lap="11" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1285.3">No Further Action</TrackLimits>
+<Score et="1286.3">Mads Rossen(12) lap=11 point=2 t=62.349 et=1286.220</Score>
+<Score et="1286.8">Rob Holmes(3) lap=11 point=2 t=61.799 et=1286.640</Score>
+<Score et="1287.1">Kacper Sidor(15) lap=10 point=1 t=37.763 et=1287.083</Score>
+<Score et="1287.5">Bastian Gerbes(1) lap=11 point=2 t=63.349 et=1287.460</Score>
+<Score et="1288.6">Macaronie Tout Garni(20) lap=11 point=2 t=62.023 et=1288.420</Score>
+<TrackLimits Driver="Roberto Chiriac" ID="8" Lap="11" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1293.1">No Further Action</TrackLimits>
+<Score et="1297.1">V GhostRiderV4(2) lap=11 point=2 t=62.015 et=1297.020</Score>
+<Score et="1297.7">Maroc Danderfluff(18) lap=11 point=2 t=63.071 et=1297.640</Score>
+<Score et="1301.9">NippleJohn TheThird(10) lap=11 point=2 t=-1.000 et=1301.840</Score>
+<Score et="1302.2">Lauri Mira(13) lap=11 point=2 t=62.669 et=1302.160</Score>
+<TrackLimits Driver="Mads Rossen" ID="12" Lap="11" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="1303.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Rob Holmes" ID="3" Lap="11" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1303.5">No Further Action</TrackLimits>
+<TrackLimits Driver="NippleJohn TheThird" ID="10" Lap="11" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1303.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Catalin Stanciu" ID="7" Lap="11" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1304.7">No Further Action</TrackLimits>
+<Score et="1305.6">Aurelien Norel(9) lap=11 point=2 t=62.297 et=1305.560</Score>
+<TrackLimits Driver="Tobias Knight" ID="16" Lap="11" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1310.5">No Further Action</TrackLimits>
+<Score et="1311.3">Checkered for SERGIO ALBERO, laps=12/2147483647, endET=1311.219971/1300.382446, crossedAfterTime=0</Score>
+<Score et="1311.3">SERGIO ALBERO(0) lap=12 point=0 t=99.735 et=1311.220</Score>
+<Score et="1312.1">Kacper Sidor(15) lap=10 point=2 t=62.804 et=1312.124</Score>
+<Score et="1314.7">Roberto Chiriac(8) lap=12 point=0 t=99.741 et=1314.560</Score>
+<Score et="1317.6">Savage Justin(17) lap=12 point=0 t=99.430 et=1317.440</Score>
+<Score et="1323.2">Tobias Knight(16) lap=12 point=0 t=101.472 et=1323.060</Score>
+<Score et="1323.4">Andre Khoury(6) lap=12 point=0 t=101.271 et=1323.140</Score>
+<Score et="1323.7">Florian Lehnert(11) lap=12 point=0 t=100.853 et=1323.580</Score>
+<Score et="1324.4">Mads Rossen(12) lap=12 point=0 t=100.380 et=1324.240</Score>
+<Score et="1324.9">John Agel(5) lap=12 point=0 t=107.786 et=1324.880</Score>
+<Score et="1325.0">Rob Holmes(3) lap=12 point=0 t=100.102 et=1324.940</Score>
+<Score et="1325.7">Bastian Gerbes(1) lap=12 point=0 t=101.527 et=1325.640</Score>
+<Score et="1326.3">Macaronie Tout Garni(20) lap=12 point=0 t=99.786 et=1326.180</Score>
+<Score et="1328.0">Catalin Stanciu(7) lap=12 point=0 t=111.578 et=1327.900</Score>
+<Sector et="1335.0">Tobias Knight(16) reports new suspension damage</Sector>
+<Sector et="1335.0">Bastian Gerbes(1) reports new suspension damage</Sector>
+<Incident et="1335.0">Tobias Knight(16) reported contact (5311.26) with another vehicle Bastian Gerbes(1)</Incident>
+<Incident et="1335.0">Bastian Gerbes(1) reported contact (5282.48) with another vehicle Tobias Knight(16)</Incident>
+<Score et="1335.1">V GhostRiderV4(2) lap=12 point=0 t=100.002 et=1335.020</Score>
+<Incident et="1335.6">Tobias Knight(16) reported contact (2334.94) with another vehicle SERGIO ALBERO(0)</Incident>
+<Incident et="1335.6">SERGIO ALBERO(0) reported contact (2362.16) with another vehicle Tobias Knight(16)</Incident>
+<Incident et="1335.8">Tobias Knight(16) reported contact (582.04) with another vehicle Bastian Gerbes(1)</Incident>
+<Incident et="1335.8">Bastian Gerbes(1) reported contact (485.15) with another vehicle Tobias Knight(16)</Incident>
+<Score et="1335.9">Maroc Danderfluff(18) lap=12 point=0 t=101.240 et=1335.800</Score>
+<Score et="1340.8">NippleJohn TheThird(10) lap=12 point=0 t=103.818 et=1340.680</Score>
+<ChatMessage et="1341.0">R Chiriac: Albero finirannio per cecchinarti se continui a cambiare traiettoria in frenata</ChatMessage>
+<Score et="1341.1">Lauri Mira(13) lap=12 point=0 t=101.564 et=1341.040</Score>
+<Score et="1344.3">Aurelien Norel(9) lap=12 point=0 t=100.952 et=1344.220</Score>
+<Score et="1350.8">Kacper Sidor(15) lap=11 point=0 t=101.446 et=1350.767</Score>
+</Stream>
+<FormationAndStart>1</FormationAndStart>
+<MostLapsCompleted>12</MostLapsCompleted>
+<Driver>
+<Name>Mads Rossen</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRON3680959B.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>13</CarNumber>
+<TeamName>Iron Lynx 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>8</GridPos>
+<Position>7</Position>
+<ClassGridPos>8</ClassGridPos>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="5" et="100.3825" s1="45.4614" s2="24.4070" s3="38.7719" topspeed="242.34" fuel="0.388" fuelUsed="0.112" ve="0.514" veUsed="0.035" twfl="0.929" twfr="0.969" twrl="0.949" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">108.6403</Lap>
+<Lap num="2" p="4" et="209.0400" s1="37.3112" s2="23.9742" s3="37.6731" topspeed="264.41" fuel="0.365" fuelUsed="0.024" ve="0.482" veUsed="0.031" twfl="0.918" twfr="0.965" twrl="0.945" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">98.9585</Lap>
+<Lap num="3" p="4" et="308.0000" s1="37.2802" s2="23.9748" s3="37.8969" topspeed="263.06" fuel="0.341" fuelUsed="0.024" ve="0.451" veUsed="0.031" twfl="0.910" twfr="0.957" twrl="0.941" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.1519</Lap>
+<Lap num="4" p="3" et="407.1399" s1="37.4130" s2="23.8744" s3="37.7979" topspeed="262.61" fuel="0.322" fuelUsed="0.020" ve="0.420" veUsed="0.031" twfl="0.902" twfr="0.949" twrl="0.933" twrr="0.937" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.0852</Lap>
+<Lap num="5" p="3" et="506.2200" topspeed="262.16" fuel="0.298" fuelUsed="0.024" ve="0.392" veUsed="0.027" twfl="0.894" twfr="0.941" twrl="0.929" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="6" p="2" et="604.9800" s1="37.1194" s2="24.0121" s3="37.7310" topspeed="263.96" fuel="0.275" fuelUsed="0.024" ve="0.361" veUsed="0.031" twfl="0.882" twfr="0.933" twrl="0.925" twrr="0.925" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">98.8625</Lap>
+<Lap num="7" p="2" et="703.8401" s1="37.7432" s2="26.1188" s3="39.3505" topspeed="263.96" fuel="0.251" fuelUsed="0.024" ve="0.329" veUsed="0.031" twfl="0.875" twfr="0.925" twrl="0.918" twrr="0.918" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.2125</Lap>
+<Lap num="8" p="5" et="807.0601" s1="37.7255" s2="24.3752" s3="45.2697" topspeed="260.80" fuel="0.227" fuelUsed="0.024" ve="0.298" veUsed="0.031" twfl="0.859" twfr="0.898" twrl="0.906" twrr="0.882" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">107.3703</Lap>
+<Lap num="9" p="11" et="914.4199" s1="37.7122" s2="23.9369" s3="47.6760" topspeed="261.71" fuel="0.204" fuelUsed="0.024" ve="0.267" veUsed="0.031" twfl="0.839" twfr="0.890" twrl="0.890" twrr="0.871" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">109.3251</Lap>
+<Lap num="10" p="10" et="1023.7400" s1="37.3168" s2="23.7640" s3="38.0985" topspeed="261.71" fuel="0.180" fuelUsed="0.024" ve="0.235" veUsed="0.031" twfl="0.831" twfr="0.882" twrl="0.882" twrr="0.863" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.1794</Lap>
+<Lap num="11" p="9" et="1122.9199" s1="37.9016" s2="24.5990" s3="38.4351" topspeed="262.61" fuel="0.157" fuelUsed="0.024" ve="0.204" veUsed="0.031" twfl="0.824" twfr="0.875" twrl="0.878" twrr="0.859" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.9357</Lap>
+<Lap num="12" p="7" et="1223.8601" s1="38.1278" s2="24.2211" s3="38.0308" topspeed="261.71" fuel="0.133" fuelUsed="0.024" ve="0.176" veUsed="0.027" twfl="0.812" twfr="0.867" twrl="0.875" twrr="0.855" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.3796</Lap>
+<BestLapTime>98.8625</BestLapTime>
+<FinishTime>1223.8575</FinishTime>
+<Laps>12</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="12">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>SERGIO ALBERO</Name>
+<Connected>1</Connected>
+<VehFile>61_25_IRONCD7DD0C0.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #61:WEC</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>1</CarNumber>
+<TeamName>Iron Lynx 2025 #61</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>1</GridPos>
+<Position>1</Position>
+<ClassGridPos>1</ClassGridPos>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="1" et="100.3825" s1="44.1907" s2="24.0203" s3="37.9842" topspeed="240.53" fuel="0.314" fuelUsed="0.186" ve="0.416" veUsed="0.035" twfl="0.992" twfr="0.992" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">106.1952</Lap>
+<Lap num="2" p="1" et="206.5801" s1="37.5261" s2="23.8990" s3="38.1965" topspeed="262.61" fuel="0.290" fuelUsed="0.024" ve="0.384" veUsed="0.031" twfl="0.980" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.6216</Lap>
+<Lap num="3" p="1" et="306.2000" s1="37.3640" s2="24.0710" s3="38.1021" topspeed="263.06" fuel="0.267" fuelUsed="0.024" ve="0.353" veUsed="0.031" twfl="0.973" twfr="0.980" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.5371</Lap>
+<Lap num="4" p="1" et="405.7400" s1="37.6518" s2="23.9714" s3="37.7784" topspeed="262.16" fuel="0.247" fuelUsed="0.020" ve="0.325" veUsed="0.027" twfl="0.965" twfr="0.976" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.4017</Lap>
+<Lap num="5" p="1" et="505.1399" s1="37.3225" s2="23.9103" s3="37.7684" topspeed="263.51" fuel="0.224" fuelUsed="0.024" ve="0.294" veUsed="0.031" twfl="0.957" twfr="0.969" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.0012</Lap>
+<Lap num="6" p="1" et="604.1399" s1="37.5563" s2="24.0065" s3="37.7739" topspeed="263.06" fuel="0.200" fuelUsed="0.024" ve="0.263" veUsed="0.031" twfl="0.945" twfr="0.961" twrl="0.969" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.3366</Lap>
+<Lap num="7" p="1" et="703.4800" s1="38.3106" s2="25.9808" s3="39.2312" topspeed="263.06" fuel="0.176" fuelUsed="0.024" ve="0.231" veUsed="0.031" twfl="0.937" twfr="0.957" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.5226</Lap>
+<Lap num="8" p="4" et="807.0000" s1="37.5359" s2="25.0148" s3="42.6729" topspeed="261.71" fuel="0.153" fuelUsed="0.024" ve="0.200" veUsed="0.031" twfl="0.929" twfr="0.945" twrl="0.949" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.2236</Lap>
+<Lap num="9" p="1" et="912.2400" s1="38.6272" s2="24.2727" s3="37.6995" topspeed="266.66" fuel="0.129" fuelUsed="0.024" ve="0.169" veUsed="0.031" twfl="0.918" twfr="0.937" twrl="0.945" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.5994</Lap>
+<Lap num="10" p="1" et="1012.8401" s1="37.4533" s2="23.9973" s3="37.8163" topspeed="263.51" fuel="0.106" fuelUsed="0.024" ve="0.137" veUsed="0.031" twfl="0.906" twfr="0.929" twrl="0.941" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.2669</Lap>
+<Lap num="11" p="1" et="1112.1001" s1="37.3710" s2="24.1757" s3="37.8356" topspeed="263.51" fuel="0.082" fuelUsed="0.024" ve="0.110" veUsed="0.027" twfl="0.894" twfr="0.922" twrl="0.933" twrr="0.933" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.3822</Lap>
+<Lap num="12" p="1" et="1211.4800" s1="37.5529" s2="24.0931" s3="38.0889" topspeed="263.51" fuel="0.059" fuelUsed="0.024" ve="0.078" veUsed="0.031" twfl="0.882" twfr="0.918" twrl="0.929" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.7349</Lap>
+<BestLapTime>99.0012</BestLapTime>
+<FinishTime>1210.8375</FinishTime>
+<Laps>12</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="12">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Savage Justin</Name>
+<Connected>1</Connected>
+<VehFile>63_25_IRON3E8BB8AD.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #63:ELMS</VehName>
+<Category>ELMS 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>18</CarNumber>
+<TeamName>Iron Lynx 2025 #63</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>3</GridPos>
+<Position>3</Position>
+<ClassGridPos>3</ClassGridPos>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="3" et="100.3825" s1="44.8904" s2="24.3957" s3="38.2298" topspeed="240.53" fuel="0.337" fuelUsed="0.163" ve="0.443" veUsed="0.035" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">107.5159</Lap>
+<Lap num="2" p="3" et="207.8999" s1="37.4084" s2="24.1728" s3="38.0610" topspeed="262.61" fuel="0.314" fuelUsed="0.024" ve="0.412" veUsed="0.031" twfl="0.988" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.6422</Lap>
+<Lap num="3" p="3" et="307.5601" s1="37.3238" s2="24.0639" s3="37.6815" topspeed="262.61" fuel="0.290" fuelUsed="0.024" ve="0.380" veUsed="0.031" twfl="0.980" twfr="0.984" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.0692</Lap>
+<Lap num="4" p="4" et="406.6201" s1="37.7519" s2="24.6577" s3="37.8009" topspeed="262.61" fuel="0.267" fuelUsed="0.024" ve="0.349" veUsed="0.031" twfl="0.976" twfr="0.980" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.2105</Lap>
+<Lap num="5" p="12" et="506.8401" s1="48.0269" s2="24.4976" s3="38.3226" topspeed="263.51" fuel="0.243" fuelUsed="0.024" ve="0.318" veUsed="0.031" twfl="0.965" twfr="0.976" twrl="0.961" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">110.8471</Lap>
+<Lap num="6" p="12" et="617.6799" s1="39.0534" s2="25.1965" s3="37.3676" topspeed="266.21" fuel="0.220" fuelUsed="0.024" ve="0.286" veUsed="0.031" twfl="0.957" twfr="0.969" twrl="0.953" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.6174</Lap>
+<Lap num="7" p="12" et="719.3000" s1="37.3370" s2="23.9844" s3="37.6907" topspeed="262.16" fuel="0.196" fuelUsed="0.024" ve="0.259" veUsed="0.027" twfl="0.953" twfr="0.965" twrl="0.949" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.0121</Lap>
+<Lap num="8" p="9" et="818.3000" s1="37.6348" s2="23.9022" s3="38.0970" topspeed="263.96" fuel="0.173" fuelUsed="0.024" ve="0.227" veUsed="0.031" twfl="0.945" twfr="0.961" twrl="0.945" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.6340</Lap>
+<Lap num="9" p="6" et="917.9399" s1="38.1061" s2="23.9374" s3="38.1278" topspeed="261.26" fuel="0.149" fuelUsed="0.024" ve="0.196" veUsed="0.031" twfl="0.941" twfr="0.953" twrl="0.941" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.1713</Lap>
+<Lap num="10" p="5" et="1018.1201" s1="37.7977" s2="24.8163" s3="37.9562" topspeed="262.61" fuel="0.125" fuelUsed="0.024" ve="0.165" veUsed="0.031" twfl="0.933" twfr="0.949" twrl="0.937" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.5701</Lap>
+<Lap num="11" p="5" et="1118.6799" s1="37.5032" s2="24.0552" s3="37.7794" topspeed="262.16" fuel="0.106" fuelUsed="0.020" ve="0.133" veUsed="0.031" twfl="0.929" twfr="0.941" twrl="0.933" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.3378</Lap>
+<Lap num="12" p="3" et="1218.0200" s1="37.4047" s2="23.8771" s3="38.1481" topspeed="261.71" fuel="0.082" fuelUsed="0.024" ve="0.102" veUsed="0.031" twfl="0.922" twfr="0.937" twrl="0.929" twrr="0.937" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.4298</Lap>
+<BestLapTime>99.0121</BestLapTime>
+<FinishTime>1217.0574</FinishTime>
+<Laps>12</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="12">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>V GhostRiderV4</Name>
+<Connected>1</Connected>
+<VehFile>61_25_IRON5F647A80.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #61:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>3</CarNumber>
+<TeamName>Iron Lynx 2025 #61</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>5</GridPos>
+<Position>13</Position>
+<ClassGridPos>5</ClassGridPos>
+<ClassPosition>13</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="20" et="100.3825" s1="59.7567" s2="25.1205" s3="38.1380" topspeed="240.53" fuel="0.314" fuelUsed="0.186" ve="0.416" veUsed="0.035" twfl="0.992" twfr="0.996" twrl="0.992" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">123.0153</Lap>
+<Lap num="2" p="19" et="223.3999" s1="37.7437" s2="24.1186" s3="37.6721" topspeed="262.61" fuel="0.294" fuelUsed="0.020" ve="0.388" veUsed="0.027" twfl="0.988" twfr="0.992" twrl="0.988" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.5345</Lap>
+<Lap num="3" p="19" et="322.9399" s1="37.6700" s2="24.0266" s3="43.9455" topspeed="262.61" fuel="0.271" fuelUsed="0.024" ve="0.357" veUsed="0.031" twfl="0.980" twfr="0.984" twrl="0.984" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">105.6421</Lap>
+<Lap num="4" p="19" et="428.5801" s1="37.2664" s2="24.2266" s3="38.1213" topspeed="262.61" fuel="0.251" fuelUsed="0.020" ve="0.329" veUsed="0.027" twfl="0.976" twfr="0.980" twrl="0.980" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.6142</Lap>
+<Lap num="5" p="19" et="528.2000" s1="37.2331" s2="24.1754" s3="38.1183" topspeed="262.61" fuel="0.227" fuelUsed="0.024" ve="0.302" veUsed="0.027" twfl="0.969" twfr="0.976" twrl="0.976" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.5267</Lap>
+<Lap num="6" p="17" et="627.7200" s1="37.4908" s2="24.1224" s3="38.6735" topspeed="262.61" fuel="0.208" fuelUsed="0.020" ve="0.275" veUsed="0.027" twfl="0.965" twfr="0.973" twrl="0.973" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.2867</Lap>
+<Lap num="7" p="17" et="728.0200" s1="37.4779" s2="24.0952" s3="37.7334" topspeed="263.06" fuel="0.184" fuelUsed="0.024" ve="0.243" veUsed="0.031" twfl="0.957" twfr="0.969" twrl="0.969" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.3065</Lap>
+<Lap num="8" p="16" et="827.3201" s1="46.7737" s2="23.9927" s3="38.1243" topspeed="264.41" fuel="0.165" fuelUsed="0.020" ve="0.216" veUsed="0.027" twfl="0.949" twfr="0.961" twrl="0.953" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">108.8906</Lap>
+<Lap num="9" p="16" et="936.2000" s1="37.2166" s2="23.9834" s3="37.8959" topspeed="263.06" fuel="0.141" fuelUsed="0.024" ve="0.188" veUsed="0.027" twfl="0.941" twfr="0.957" twrl="0.949" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.0959</Lap>
+<Lap num="10" p="15" et="1035.3000" s1="37.1702" s2="24.0745" s3="37.8662" topspeed="262.61" fuel="0.122" fuelUsed="0.020" ve="0.157" veUsed="0.031" twfl="0.937" twfr="0.953" twrl="0.945" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.1108</Lap>
+<Lap num="11" p="14" et="1134.4199" s1="37.8525" s2="24.7261" s3="38.0168" topspeed="264.41" fuel="0.098" fuelUsed="0.024" ve="0.129" veUsed="0.027" twfl="0.929" twfr="0.949" twrl="0.941" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.5955</Lap>
+<Lap num="12" p="13" et="1235.0200" s1="37.7566" s2="24.2582" s3="37.9872" topspeed="264.41" fuel="0.078" fuelUsed="0.020" ve="0.098" veUsed="0.031" twfl="0.925" twfr="0.941" twrl="0.937" twrr="0.937" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.0020</Lap>
+<BestLapTime>99.0959</BestLapTime>
+<FinishTime>1234.6375</FinishTime>
+<Laps>12</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="12">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Rob Holmes</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRON37F74D7D.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:WEC3</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>4</CarNumber>
+<TeamName>Iron Lynx 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>6</GridPos>
+<Position>9</Position>
+<ClassGridPos>6</ClassGridPos>
+<ClassPosition>9</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="7" et="100.3825" s1="46.7855" s2="24.5223" s3="38.0853" topspeed="242.79" fuel="0.310" fuelUsed="0.190" ve="0.408" veUsed="0.043" twfl="0.976" twfr="0.980" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">109.3930</Lap>
+<Lap num="2" p="7" et="209.7800" s1="38.6168" s2="24.5252" s3="38.1111" topspeed="264.41" fuel="0.286" fuelUsed="0.024" ve="0.380" veUsed="0.027" twfl="0.973" twfr="0.976" twrl="0.980" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.2531</Lap>
+<Lap num="3" p="7" et="311.0400" s1="37.7482" s2="24.3190" s3="37.8236" topspeed="263.51" fuel="0.267" fuelUsed="0.020" ve="0.349" veUsed="0.031" twfl="0.969" twfr="0.973" twrl="0.976" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.8908</Lap>
+<Lap num="4" p="6" et="410.9199" s1="37.5890" s2="24.1922" s3="37.8858" topspeed="264.41" fuel="0.243" fuelUsed="0.024" ve="0.318" veUsed="0.031" twfl="0.965" twfr="0.969" twrl="0.969" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.6670</Lap>
+<Lap num="5" p="5" et="510.6001" s1="37.2197" s2="24.1327" s3="37.8122" topspeed="263.51" fuel="0.220" fuelUsed="0.024" ve="0.290" veUsed="0.027" twfl="0.957" twfr="0.965" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.1646</Lap>
+<Lap num="6" p="5" et="609.7600" s1="37.4200" s2="24.0314" s3="38.1762" topspeed="263.51" fuel="0.196" fuelUsed="0.024" ve="0.259" veUsed="0.031" twfl="0.953" twfr="0.957" twrl="0.961" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.6276</Lap>
+<Lap num="7" p="4" et="709.3799" s1="37.4360" s2="24.3470" s3="37.8585" topspeed="263.06" fuel="0.173" fuelUsed="0.024" ve="0.227" veUsed="0.031" twfl="0.945" twfr="0.953" twrl="0.957" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.6415</Lap>
+<Lap num="8" p="12" et="809.0400" s1="37.3772" s2="24.2070" s3="56.1783" topspeed="263.51" fuel="0.149" fuelUsed="0.024" ve="0.196" veUsed="0.031" twfl="0.937" twfr="0.949" twrl="0.949" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">117.7626</Lap>
+<Lap num="9" p="12" et="926.8000" s1="37.3005" s2="24.0005" s3="37.8712" topspeed="263.51" fuel="0.129" fuelUsed="0.020" ve="0.169" veUsed="0.027" twfl="0.933" twfr="0.945" twrl="0.945" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.1722</Lap>
+<Lap num="10" p="11" et="1025.9600" s1="37.3132" s2="24.1339" s3="37.7729" topspeed="263.51" fuel="0.106" fuelUsed="0.024" ve="0.137" veUsed="0.031" twfl="0.925" twfr="0.937" twrl="0.941" twrr="0.937" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.2201</Lap>
+<Lap num="11" p="11" et="1125.1799" s1="37.3816" s2="24.2212" s3="38.0601" topspeed="263.51" fuel="0.082" fuelUsed="0.024" ve="0.106" veUsed="0.031" twfl="0.922" twfr="0.933" twrl="0.937" twrr="0.933" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.6628</Lap>
+<Lap num="12" p="9" et="1224.8401" s1="37.6797" s2="24.1190" s3="38.3030" topspeed="263.06" fuel="0.063" fuelUsed="0.020" ve="0.078" veUsed="0.027" twfl="0.914" twfr="0.929" twrl="0.933" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.1017</Lap>
+<BestLapTime>99.1646</BestLapTime>
+<FinishTime>1224.5574</FinishTime>
+<Laps>12</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="12">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Roberto Chiriac</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRON3680959B.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>9</CarNumber>
+<TeamName>Iron Lynx 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>2</GridPos>
+<Position>2</Position>
+<ClassGridPos>2</ClassGridPos>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="2" et="100.3825" s1="44.5372" s2="24.0836" s3="37.7050" topspeed="243.69" fuel="0.290" fuelUsed="0.210" ve="0.384" veUsed="0.035" twfl="0.988" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">106.3259</Lap>
+<Lap num="2" p="2" et="206.7200" s1="37.7548" s2="23.8831" s3="38.3558" topspeed="265.31" fuel="0.271" fuelUsed="0.020" ve="0.357" veUsed="0.027" twfl="0.976" twfr="0.984" twrl="0.984" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.9938</Lap>
+<Lap num="3" p="2" et="306.7200" s1="37.4055" s2="24.0240" s3="37.7528" topspeed="263.96" fuel="0.247" fuelUsed="0.024" ve="0.325" veUsed="0.031" twfl="0.965" twfr="0.973" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.1823</Lap>
+<Lap num="4" p="2" et="405.8999" s1="37.8983" s2="24.1167" s3="37.5772" topspeed="264.86" fuel="0.227" fuelUsed="0.020" ve="0.298" veUsed="0.027" twfl="0.949" twfr="0.965" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.5922</Lap>
+<Lap num="5" p="2" et="505.4800" topspeed="265.31" fuel="0.204" fuelUsed="0.024" ve="0.267" veUsed="0.031" twfl="0.937" twfr="0.957" twrl="0.965" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="6" p="3" et="604.6201" s1="37.8304" topspeed="263.51" fuel="0.180" fuelUsed="0.024" ve="0.239" veUsed="0.027" twfl="0.922" twfr="0.945" twrl="0.961" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="7" p="6" et="704.4600" s1="37.7401" s2="30.9217" s3="38.6854" topspeed="262.16" fuel="0.157" fuelUsed="0.024" ve="0.208" veUsed="0.031" twfl="0.894" twfr="0.937" twrl="0.933" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">107.3472</Lap>
+<Lap num="8" p="3" et="811.8000" s1="37.3789" s2="24.3665" s3="38.4529" topspeed="262.61" fuel="0.137" fuelUsed="0.020" ve="0.176" veUsed="0.031" twfl="0.878" twfr="0.925" twrl="0.925" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.1984</Lap>
+<Lap num="9" p="2" et="912.0000" s1="39.3687" topspeed="261.26" fuel="0.114" fuelUsed="0.024" ve="0.149" veUsed="0.027" twfl="0.863" twfr="0.918" twrl="0.914" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.1059</Lap>
+<Lap num="10" p="2" et="1015.1001" topspeed="259.45" fuel="0.090" fuelUsed="0.024" ve="0.118" veUsed="0.031" twfl="0.847" twfr="0.910" twrl="0.910" twrr="0.925" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="11" p="2" et="1115.3201" s1="37.5736" s2="23.9834" s3="37.9563" topspeed="260.80" fuel="0.071" fuelUsed="0.020" ve="0.086" veUsed="0.031" twfl="0.831" twfr="0.898" twrl="0.902" twrr="0.918" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.5133</Lap>
+<Lap num="12" p="2" et="1214.8201" s1="37.8097" s2="24.0028" s3="37.9283" topspeed="260.80" fuel="0.047" fuelUsed="0.024" ve="0.059" veUsed="0.027" twfl="0.816" twfr="0.890" twrl="0.898" twrr="0.910" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.7408</Lap>
+<BestLapTime>99.1823</BestLapTime>
+<FinishTime>1214.1776</FinishTime>
+<Laps>12</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="12">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>John Agel</Name>
+<Connected>1</Connected>
+<VehFile>61_25_IRON5F647A80.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #61:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>6</CarNumber>
+<TeamName>Iron Lynx 2025 #61</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>14</GridPos>
+<Position>8</Position>
+<ClassGridPos>14</ClassGridPos>
+<ClassPosition>8</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="10" et="100.3825" s1="48.3407" s2="24.4622" s3="38.8446" topspeed="239.63" fuel="0.333" fuelUsed="0.167" ve="0.439" veUsed="0.039" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">111.6475</Lap>
+<Lap num="2" p="9" et="212.0400" s1="38.1893" s2="24.2495" s3="37.7651" topspeed="261.71" fuel="0.310" fuelUsed="0.024" ve="0.412" veUsed="0.027" twfl="0.988" twfr="0.988" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.2040</Lap>
+<Lap num="3" p="9" et="312.2400" s1="37.4615" s2="24.8931" s3="37.7967" topspeed="262.61" fuel="0.290" fuelUsed="0.020" ve="0.380" veUsed="0.031" twfl="0.980" twfr="0.984" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.1513</Lap>
+<Lap num="4" p="9" et="412.3999" s1="37.5078" s2="25.5475" s3="38.1026" topspeed="262.61" fuel="0.267" fuelUsed="0.024" ve="0.349" veUsed="0.031" twfl="0.976" twfr="0.980" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.1579</Lap>
+<Lap num="5" p="8" et="513.5601" s1="37.7283" s2="24.2946" s3="38.2690" topspeed="261.26" fuel="0.243" fuelUsed="0.024" ve="0.322" veUsed="0.027" twfl="0.969" twfr="0.976" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.2919</Lap>
+<Lap num="6" p="8" et="613.8401" s1="38.4637" topspeed="263.51" fuel="0.224" fuelUsed="0.020" ve="0.290" veUsed="0.031" twfl="0.965" twfr="0.973" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.5803</Lap>
+<Lap num="7" p="8" et="714.4199" s1="39.5236" s2="24.0505" s3="37.8228" topspeed="263.06" fuel="0.200" fuelUsed="0.024" ve="0.263" veUsed="0.027" twfl="0.957" twfr="0.965" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.3969</Lap>
+<Lap num="8" p="7" et="815.8201" s1="37.4838" s2="25.0411" s3="38.0248" topspeed="261.71" fuel="0.176" fuelUsed="0.024" ve="0.231" veUsed="0.031" twfl="0.949" twfr="0.961" twrl="0.969" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.5497</Lap>
+<Lap num="9" p="5" et="916.3799" s1="38.3373" s2="24.4615" s3="38.3117" topspeed="263.96" fuel="0.157" fuelUsed="0.020" ve="0.200" veUsed="0.031" twfl="0.941" twfr="0.953" twrl="0.965" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.1105</Lap>
+<Lap num="10" p="4" et="1017.4800" s1="37.7011" s2="24.9994" s3="37.7201" topspeed="261.71" fuel="0.133" fuelUsed="0.024" ve="0.173" veUsed="0.027" twfl="0.933" twfr="0.949" twrl="0.961" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.4206</Lap>
+<Lap num="11" p="4" et="1117.8999" s1="37.4280" s2="24.1160" s3="37.6422" topspeed="262.16" fuel="0.110" fuelUsed="0.024" ve="0.141" veUsed="0.031" twfl="0.925" twfr="0.941" twrl="0.957" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.1862</Lap>
+<Lap num="12" p="8" et="1217.0801" s1="37.4684" s2="23.9841" s3="46.3337" topspeed="262.16" fuel="0.090" fuelUsed="0.020" ve="0.110" veUsed="0.031" twfl="0.902" twfr="0.929" twrl="0.937" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">107.7863</Lap>
+<BestLapTime>99.1862</BestLapTime>
+<FinishTime>1224.4974</FinishTime>
+<Laps>12</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="12">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Macaronie Tout Garni</Name>
+<Connected>1</Connected>
+<VehFile>63_25_IRON3E8BB8AD.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #63:ELMS</VehName>
+<Category>ELMS 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>21</CarNumber>
+<TeamName>Iron Lynx 2025 #63</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>13</GridPos>
+<Position>11</Position>
+<ClassGridPos>13</ClassGridPos>
+<ClassPosition>11</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="12" et="100.3825" s1="49.2112" s2="25.1601" s3="38.1526" topspeed="240.08" fuel="0.302" fuelUsed="0.198" ve="0.400" veUsed="0.039" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">112.5239</Lap>
+<Lap num="2" p="12" et="212.9199" s1="38.7685" s2="24.3608" s3="38.3617" topspeed="261.71" fuel="0.278" fuelUsed="0.024" ve="0.369" veUsed="0.031" twfl="0.988" twfr="0.992" twrl="0.992" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.4910</Lap>
+<Lap num="3" p="13" et="314.3999" s1="39.6949" s2="24.6010" s3="37.8826" topspeed="261.71" fuel="0.255" fuelUsed="0.024" ve="0.337" veUsed="0.031" twfl="0.984" twfr="0.988" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.1785</Lap>
+<Lap num="4" p="12" et="416.5801" s1="38.2582" s2="24.1845" s3="37.7061" topspeed="264.41" fuel="0.231" fuelUsed="0.024" ve="0.306" veUsed="0.031" twfl="0.980" twfr="0.984" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.1489</Lap>
+<Lap num="5" p="11" et="516.7400" s1="37.7725" s2="24.3998" s3="38.5244" topspeed="263.06" fuel="0.208" fuelUsed="0.024" ve="0.275" veUsed="0.031" twfl="0.973" twfr="0.976" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.6967</Lap>
+<Lap num="6" p="13" et="617.4399" s1="39.4272" s2="25.9451" s3="37.6343" topspeed="263.06" fuel="0.184" fuelUsed="0.024" ve="0.243" veUsed="0.031" twfl="0.969" twfr="0.973" twrl="0.973" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.0066</Lap>
+<Lap num="7" p="16" et="720.4399" s1="43.6918" s2="24.9214" s3="37.8166" topspeed="262.61" fuel="0.161" fuelUsed="0.024" ve="0.212" veUsed="0.031" twfl="0.929" twfr="0.953" twrl="0.965" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">106.4298</Lap>
+<Lap num="8" p="13" et="826.8601" s1="38.2814" s2="24.8112" s3="37.9081" topspeed="265.76" fuel="0.137" fuelUsed="0.024" ve="0.180" veUsed="0.031" twfl="0.922" twfr="0.949" twrl="0.961" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.0007</Lap>
+<Lap num="9" p="13" et="927.8601" topspeed="262.61" fuel="0.114" fuelUsed="0.024" ve="0.149" veUsed="0.031" twfl="0.918" twfr="0.945" twrl="0.957" twrr="0.937" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="10" p="12" et="1027.1399" s1="37.5760" s2="24.0715" s3="37.6542" topspeed="262.16" fuel="0.090" fuelUsed="0.024" ve="0.122" veUsed="0.027" twfl="0.910" twfr="0.937" twrl="0.953" twrr="0.933" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.3018</Lap>
+<Lap num="11" p="12" et="1126.4399" s1="37.9209" s2="24.3589" s3="37.6750" topspeed="263.51" fuel="0.067" fuelUsed="0.024" ve="0.090" veUsed="0.031" twfl="0.902" twfr="0.933" twrl="0.949" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.9548</Lap>
+<Lap num="12" p="11" et="1226.3999" s1="37.7052" s2="24.3182" s3="37.7623" topspeed="261.71" fuel="0.043" fuelUsed="0.024" ve="0.059" veUsed="0.031" twfl="0.898" twfr="0.929" twrl="0.945" twrr="0.922" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.7858</Lap>
+<BestLapTime>99.3018</BestLapTime>
+<FinishTime>1225.7974</FinishTime>
+<Laps>12</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="12">PlayerControl,ABS=2,Clutch,Opposite,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Catalin Stanciu</Name>
+<Connected>1</Connected>
+<VehFile>61_25_IRONCD7DD0C0.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #61:WEC</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>8</CarNumber>
+<TeamName>Iron Lynx 2025 #61</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>4</GridPos>
+<Position>12</Position>
+<ClassGridPos>4</ClassGridPos>
+<ClassPosition>12</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="4" et="100.3825" s1="45.1917" s2="24.5826" s3="38.6410" topspeed="240.08" fuel="0.267" fuelUsed="0.233" ve="0.965" veUsed="0.035" twfl="0.992" twfr="0.996" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">108.4153</Lap>
+<Lap num="2" p="5" et="208.8000" s1="38.1739" s2="24.0732" s3="37.6605" topspeed="262.16" fuel="0.243" fuelUsed="0.024" ve="0.937" veUsed="0.027" twfl="0.988" twfr="0.992" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.9075</Lap>
+<Lap num="3" p="5" et="308.7200" s1="37.3634" s2="24.2009" s3="37.8529" topspeed="262.61" fuel="0.220" fuelUsed="0.024" ve="0.906" veUsed="0.031" twfl="0.980" twfr="0.984" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.4172</Lap>
+<Lap num="4" p="5" et="408.1399" s1="37.8762" s2="23.9767" s3="38.0349" topspeed="262.16" fuel="0.200" fuelUsed="0.020" ve="0.878" veUsed="0.027" twfl="0.973" twfr="0.980" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.8879</Lap>
+<Lap num="5" p="4" et="508.0200" s1="37.5777" s2="24.0803" s3="38.0645" topspeed="262.16" fuel="0.176" fuelUsed="0.024" ve="0.847" veUsed="0.031" twfl="0.969" twfr="0.976" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.7225</Lap>
+<Lap num="6" p="4" et="607.7400" s1="37.4017" s2="24.2100" s3="38.7964" topspeed="262.16" fuel="0.157" fuelUsed="0.020" ve="0.820" veUsed="0.027" twfl="0.961" twfr="0.973" twrl="0.969" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.4081</Lap>
+<Lap num="7" p="3" et="708.1599" s1="37.2363" s2="24.0450" s3="38.5175" topspeed="262.61" fuel="0.133" fuelUsed="0.024" ve="0.792" veUsed="0.027" twfl="0.953" twfr="0.969" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.7988</Lap>
+<Lap num="8" p="1" et="807.9399" s1="37.4883" s2="24.2943" s3="39.8030" topspeed="261.71" fuel="0.110" fuelUsed="0.024" ve="0.761" veUsed="0.031" twfl="0.949" twfr="0.961" twrl="0.961" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.5856</Lap>
+<Lap num="9" p="3" et="909.5400" s1="37.7257" s2="30.6375" s3="38.1965" topspeed="262.16" fuel="0.086" fuelUsed="0.024" ve="0.729" veUsed="0.031" twfl="0.937" twfr="0.933" twrl="0.941" twrr="0.922" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">106.5596</Lap>
+<Lap num="10" p="3" et="1016.1001" s1="37.5087" s2="23.8149" s3="38.2272" topspeed="263.06" fuel="0.067" fuelUsed="0.020" ve="0.702" veUsed="0.027" twfl="0.933" twfr="0.929" twrl="0.933" twrr="0.918" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.5508</Lap>
+<Lap num="11" p="3" et="1115.6399" s1="38.1226" s2="24.4032" s3="38.1588" topspeed="264.41" fuel="0.043" fuelUsed="0.024" ve="0.671" veUsed="0.031" twfl="0.925" twfr="0.925" twrl="0.929" twrr="0.914" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.6846</Lap>
+<Lap num="12" p="12" et="1216.3401" s1="37.6123" s2="24.7031" s3="49.2629" topspeed="261.26" fuel="0.020" fuelUsed="0.024" ve="0.643" veUsed="0.027" twfl="0.914" twfr="0.910" twrl="0.886" twrr="0.871" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">111.5784</Lap>
+<BestLapTime>99.4172</BestLapTime>
+<FinishTime>1227.5174</FinishTime>
+<Laps>12</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="12">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Andre Khoury</Name>
+<Connected>1</Connected>
+<VehFile>63_25_IRON3E8BB8AD.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #63:ELMS</VehName>
+<Category>ELMS 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>7</CarNumber>
+<TeamName>Iron Lynx 2025 #63</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>7</GridPos>
+<Position>5</Position>
+<ClassGridPos>7</ClassGridPos>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="8" et="100.3825" s1="46.9485" s2="24.8028" s3="38.2117" topspeed="240.08" fuel="0.729" fuelUsed="-0.229" ve="0.965" veUsed="0.035" twfl="0.953" twfr="0.969" twrl="0.969" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">109.9630</Lap>
+<Lap num="2" p="8" et="210.3601" s1="38.2510" s2="24.5470" s3="38.1751" topspeed="262.61" fuel="0.706" fuelUsed="0.024" ve="0.933" veUsed="0.031" twfl="0.945" twfr="0.961" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.9731</Lap>
+<Lap num="3" p="8" et="311.3201" s1="37.7623" s2="24.4828" s3="38.0435" topspeed="263.96" fuel="0.686" fuelUsed="0.020" ve="0.906" veUsed="0.027" twfl="0.933" twfr="0.957" twrl="0.961" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.2885</Lap>
+<Lap num="4" p="7" et="411.6201" s1="37.8679" s2="24.8783" s3="37.5622" topspeed="262.16" fuel="0.663" fuelUsed="0.024" ve="0.875" veUsed="0.031" twfl="0.925" twfr="0.949" twrl="0.953" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.3084</Lap>
+<Lap num="5" p="6" et="511.9199" s1="37.7985" s2="24.1945" s3="37.8542" topspeed="261.71" fuel="0.639" fuelUsed="0.024" ve="0.843" veUsed="0.031" twfl="0.914" twfr="0.941" twrl="0.949" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.8471</Lap>
+<Lap num="6" p="6" et="611.7800" s1="38.0811" s2="24.0385" s3="37.7535" topspeed="261.71" fuel="0.616" fuelUsed="0.024" ve="0.812" veUsed="0.031" twfl="0.902" twfr="0.933" twrl="0.945" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.8731</Lap>
+<Lap num="7" p="5" et="711.6399" s1="37.7282" s2="23.9938" s3="37.9348" topspeed="262.16" fuel="0.592" fuelUsed="0.024" ve="0.780" veUsed="0.031" twfl="0.890" twfr="0.925" twrl="0.937" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.6568</Lap>
+<Lap num="8" p="3" et="811.3000" topspeed="262.16" fuel="0.569" fuelUsed="0.024" ve="0.749" veUsed="0.031" twfl="0.878" twfr="0.918" twrl="0.933" twrr="0.933" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="9" p="7" et="911.9600" s1="45.0739" s2="24.9182" s3="37.9132" topspeed="260.35" fuel="0.545" fuelUsed="0.024" ve="0.718" veUsed="0.031" twfl="0.867" twfr="0.910" twrl="0.914" twrr="0.925" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">107.9053</Lap>
+<Lap num="10" p="7" et="1019.8601" s1="38.4953" s2="24.0380" s3="38.6459" topspeed="260.80" fuel="0.522" fuelUsed="0.024" ve="0.686" veUsed="0.031" twfl="0.855" twfr="0.902" twrl="0.910" twrr="0.918" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.1791</Lap>
+<Lap num="11" p="7" et="1121.0400" s1="37.9152" s2="24.5580" s3="38.3423" topspeed="262.16" fuel="0.502" fuelUsed="0.020" ve="0.659" veUsed="0.027" twfl="0.843" twfr="0.894" twrl="0.902" twrr="0.914" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.8154</Lap>
+<Lap num="12" p="5" et="1221.8601" s1="38.0438" s2="24.4037" s3="38.8230" topspeed="263.06" fuel="0.478" fuelUsed="0.024" ve="0.627" veUsed="0.031" twfl="0.831" twfr="0.886" twrl="0.898" twrr="0.910" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.2705</Lap>
+<BestLapTime>99.6568</BestLapTime>
+<FinishTime>1222.7574</FinishTime>
+<Laps>12</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="12">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Aurelien Norel</Name>
+<Connected>1</Connected>
+<VehFile>63_25_IRON3E8BB8AD.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #63:ELMS</VehName>
+<Category>ELMS 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>10</CarNumber>
+<TeamName>Iron Lynx 2025 #63</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>11</GridPos>
+<Position>17</Position>
+<ClassGridPos>11</ClassGridPos>
+<ClassPosition>17</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="19" et="100.3825" s1="48.9723" s2="33.2740" s3="38.4111" topspeed="240.08" fuel="0.314" fuelUsed="0.186" ve="0.416" veUsed="0.035" twfl="0.945" twfr="0.984" twrl="0.902" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">120.6574</Lap>
+<Lap num="2" p="18" et="221.0400" s1="38.2822" s2="24.2787" s3="38.1525" topspeed="262.16" fuel="0.290" fuelUsed="0.024" ve="0.384" veUsed="0.031" twfl="0.937" twfr="0.976" twrl="0.898" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.7134</Lap>
+<Lap num="3" p="18" et="321.7600" s1="37.7125" s2="24.1684" s3="38.2559" topspeed="262.16" fuel="0.271" fuelUsed="0.020" ve="0.357" veUsed="0.027" twfl="0.933" twfr="0.973" twrl="0.894" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.1369</Lap>
+<Lap num="4" p="18" et="421.8999" s1="37.5811" s2="24.3347" s3="37.8534" topspeed="262.16" fuel="0.247" fuelUsed="0.024" ve="0.325" veUsed="0.031" twfl="0.929" twfr="0.969" twrl="0.890" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.7693</Lap>
+<Lap num="5" p="18" et="521.6599" s1="38.3317" s2="24.2414" s3="38.3236" topspeed="263.96" fuel="0.224" fuelUsed="0.024" ve="0.294" veUsed="0.031" twfl="0.922" twfr="0.965" twrl="0.886" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.8967</Lap>
+<Lap num="6" p="16" et="622.5601" s1="39.0590" s2="24.7073" s3="39.3599" topspeed="263.06" fuel="0.200" fuelUsed="0.024" ve="0.267" veUsed="0.027" twfl="0.918" twfr="0.957" twrl="0.882" twrr="0.937" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.1262</Lap>
+<Lap num="7" p="15" et="725.7000" s1="38.3121" s2="24.5615" s3="38.3002" topspeed="257.65" fuel="0.180" fuelUsed="0.020" ve="0.235" veUsed="0.031" twfl="0.910" twfr="0.953" twrl="0.878" twrr="0.933" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.1738</Lap>
+<Lap num="8" p="17" et="826.8601" s1="39.0674" s2="24.4722" s3="51.1369" topspeed="261.26" fuel="0.157" fuelUsed="0.024" ve="0.204" veUsed="0.031" twfl="0.898" twfr="0.949" twrl="0.851" twrr="0.922" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">114.6766</Lap>
+<Lap num="9" p="17" et="941.5400" s1="38.1406" s2="24.1794" s3="38.3204" topspeed="260.35" fuel="0.133" fuelUsed="0.024" ve="0.176" veUsed="0.027" twfl="0.890" twfr="0.945" twrl="0.847" twrr="0.918" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.6404</Lap>
+<Lap num="10" p="17" et="1042.1799" s1="37.9467" s2="24.2054" s3="38.5192" topspeed="260.80" fuel="0.110" fuelUsed="0.024" ve="0.145" veUsed="0.031" twfl="0.886" twfr="0.941" twrl="0.843" twrr="0.914" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.6713</Lap>
+<Lap num="11" p="17" et="1142.8601" s1="37.9161" s2="24.2114" s3="38.2870" topspeed="260.80" fuel="0.086" fuelUsed="0.024" ve="0.114" veUsed="0.031" twfl="0.878" twfr="0.933" twrl="0.839" twrr="0.910" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.4146</Lap>
+<Lap num="12" p="17" et="1243.2600" s1="37.9373" s2="24.3597" s3="38.6550" topspeed="261.26" fuel="0.067" fuelUsed="0.020" ve="0.082" veUsed="0.031" twfl="0.875" twfr="0.929" twrl="0.835" twrr="0.906" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.9520</Lap>
+<BestLapTime>99.7693</BestLapTime>
+<FinishTime>1243.8375</FinishTime>
+<Laps>12</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="12">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Tobias Knight</Name>
+<Connected>1</Connected>
+<VehFile>63_25_IRON3E8BB8AD.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #63:ELMS</VehName>
+<Category>ELMS 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>17</CarNumber>
+<TeamName>Iron Lynx 2025 #63</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>9</GridPos>
+<Position>4</Position>
+<ClassGridPos>9</ClassGridPos>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="6" et="100.3825" s1="46.0468" s2="24.1875" s3="38.8739" topspeed="240.99" fuel="0.443" fuelUsed="0.057" ve="0.584" veUsed="0.035" twfl="0.949" twfr="0.961" twrl="0.973" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">109.1081</Lap>
+<Lap num="2" p="6" et="209.5000" s1="38.2089" s2="24.5911" s3="38.3459" topspeed="263.06" fuel="0.420" fuelUsed="0.024" ve="0.553" veUsed="0.031" twfl="0.937" twfr="0.949" twrl="0.965" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.1458</Lap>
+<Lap num="3" p="6" et="310.6399" s1="37.6526" topspeed="262.16" fuel="0.396" fuelUsed="0.024" ve="0.522" veUsed="0.031" twfl="0.925" twfr="0.941" twrl="0.961" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.8142</Lap>
+<Lap num="4" p="8" et="410.4600" s1="38.8997" s2="25.6647" s3="37.9210" topspeed="263.06" fuel="0.373" fuelUsed="0.024" ve="0.490" veUsed="0.031" twfl="0.914" twfr="0.933" twrl="0.953" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.4854</Lap>
+<Lap num="5" p="7" et="512.9399" s1="37.4696" s2="24.3323" s3="38.9800" topspeed="262.16" fuel="0.349" fuelUsed="0.024" ve="0.459" veUsed="0.031" twfl="0.898" twfr="0.922" twrl="0.949" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.7819</Lap>
+<Lap num="6" p="7" et="613.7200" s1="38.4025" s2="24.2327" s3="37.9204" topspeed="260.80" fuel="0.325" fuelUsed="0.024" ve="0.427" veUsed="0.031" twfl="0.886" twfr="0.910" twrl="0.945" twrr="0.937" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.5556</Lap>
+<Lap num="7" p="7" et="714.2800" s1="38.0965" s2="24.1472" s3="38.5807" topspeed="261.26" fuel="0.302" fuelUsed="0.024" ve="0.396" veUsed="0.031" twfl="0.875" twfr="0.902" twrl="0.937" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.8243</Lap>
+<Lap num="8" p="6" et="815.1001" s1="38.0054" s2="24.9406" s3="38.1770" topspeed="261.26" fuel="0.278" fuelUsed="0.024" ve="0.365" veUsed="0.031" twfl="0.863" twfr="0.890" twrl="0.933" twrr="0.925" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.1230</Lap>
+<Lap num="9" p="4" et="916.2400" s1="38.1671" topspeed="261.71" fuel="0.255" fuelUsed="0.024" ve="0.333" veUsed="0.031" twfl="0.851" twfr="0.882" twrl="0.929" twrr="0.922" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.6724</Lap>
+<Lap num="10" p="6" et="1016.8999" s1="38.1115" s2="25.9325" s3="39.7074" topspeed="261.71" fuel="0.231" fuelUsed="0.024" ve="0.302" veUsed="0.031" twfl="0.835" twfr="0.871" twrl="0.925" twrr="0.914" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.7514</Lap>
+<Lap num="11" p="6" et="1120.6599" s1="37.9791" s2="24.4343" s3="38.5247" topspeed="262.16" fuel="0.208" fuelUsed="0.024" ve="0.271" veUsed="0.031" twfl="0.824" twfr="0.863" twrl="0.918" twrr="0.910" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.9381</Lap>
+<Lap num="12" p="4" et="1221.6001" s1="37.9430" s2="24.1377" s3="39.3909" topspeed="261.26" fuel="0.184" fuelUsed="0.024" ve="0.239" veUsed="0.031" twfl="0.808" twfr="0.851" twrl="0.914" twrr="0.906" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.4716</Lap>
+<BestLapTime>99.8142</BestLapTime>
+<FinishTime>1222.6776</FinishTime>
+<Laps>12</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="12">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Bastian Gerbes</Name>
+<Connected>1</Connected>
+<VehFile>397_25_AMG.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Mercedes AMG Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>2</CarNumber>
+<TeamName>Motorsport Gerbes</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>10</GridPos>
+<Position>10</Position>
+<ClassGridPos>10</ClassGridPos>
+<ClassPosition>10</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="9" et="100.3825" s1="47.3719" s2="24.5812" s3="39.6377" topspeed="238.73" fuel="0.290" fuelUsed="0.210" ve="0.384" veUsed="0.035" twfl="0.965" twfr="0.980" twrl="0.988" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">111.5908</Lap>
+<Lap num="2" p="10" et="211.9800" s1="38.7596" s2="24.3500" s3="37.9188" topspeed="260.35" fuel="0.271" fuelUsed="0.020" ve="0.357" veUsed="0.027" twfl="0.953" twfr="0.973" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.0284</Lap>
+<Lap num="3" p="10" et="313.0200" s1="37.6240" s2="24.2635" s3="37.9857" topspeed="261.71" fuel="0.251" fuelUsed="0.020" ve="0.329" veUsed="0.027" twfl="0.941" twfr="0.969" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.8733</Lap>
+<Lap num="4" p="10" et="412.8799" s1="38.1133" s2="24.7638" s3="38.7006" topspeed="259.90" fuel="0.227" fuelUsed="0.024" ve="0.302" veUsed="0.027" twfl="0.933" twfr="0.961" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.5777</Lap>
+<Lap num="5" p="9" et="514.4600" s1="38.2658" s2="24.0197" s3="38.2381" topspeed="261.71" fuel="0.208" fuelUsed="0.020" ve="0.271" veUsed="0.031" twfl="0.922" twfr="0.953" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.5236</Lap>
+<Lap num="6" p="9" et="614.9800" s1="37.9432" s2="24.2868" s3="38.3099" topspeed="261.71" fuel="0.184" fuelUsed="0.024" ve="0.243" veUsed="0.027" twfl="0.910" twfr="0.949" twrl="0.969" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.5399</Lap>
+<Lap num="7" p="9" et="715.5200" s1="37.6904" s2="24.2012" s3="38.5874" topspeed="262.61" fuel="0.165" fuelUsed="0.020" ve="0.216" veUsed="0.027" twfl="0.898" twfr="0.941" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.4790</Lap>
+<Lap num="8" p="8" et="816.0000" s1="37.6434" s2="24.7167" s3="38.9620" topspeed="262.16" fuel="0.141" fuelUsed="0.024" ve="0.184" veUsed="0.031" twfl="0.890" twfr="0.937" twrl="0.965" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.3221</Lap>
+<Lap num="9" p="10" et="917.3201" s1="41.0526" s2="24.3508" s3="38.4783" topspeed="261.71" fuel="0.122" fuelUsed="0.020" ve="0.157" veUsed="0.027" twfl="0.878" twfr="0.929" twrl="0.957" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.8817</Lap>
+<Lap num="10" p="9" et="1021.2000" s1="38.5891" s2="24.3754" s3="38.2961" topspeed="261.71" fuel="0.098" fuelUsed="0.024" ve="0.129" veUsed="0.027" twfl="0.871" twfr="0.922" twrl="0.953" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.2606</Lap>
+<Lap num="11" p="10" et="1122.4600" s1="38.0339" s2="24.6395" s3="38.9634" topspeed="263.06" fuel="0.078" fuelUsed="0.020" ve="0.098" veUsed="0.031" twfl="0.863" twfr="0.914" twrl="0.949" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.6368</Lap>
+<Lap num="12" p="10" et="1224.1001" s1="38.8887" s2="24.4601" s3="38.1786" topspeed="263.51" fuel="0.055" fuelUsed="0.024" ve="0.071" veUsed="0.027" twfl="0.847" twfr="0.906" twrl="0.949" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.5273</Lap>
+<BestLapTime>99.8733</BestLapTime>
+<FinishTime>1225.2574</FinishTime>
+<Laps>12</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="12">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Lauri Mira</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRON37F74D7D.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:WEC3</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>14</CarNumber>
+<TeamName>Iron Lynx 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>15</GridPos>
+<Position>16</Position>
+<ClassGridPos>15</ClassGridPos>
+<ClassPosition>16</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="13" et="100.3825" s1="49.0973" s2="26.4368" s3="38.2678" topspeed="240.08" fuel="0.298" fuelUsed="0.202" ve="0.392" veUsed="0.039" twfl="0.992" twfr="0.992" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">113.8019</Lap>
+<Lap num="2" p="13" et="214.2000" s1="37.7418" s2="24.7692" s3="37.8291" topspeed="262.16" fuel="0.275" fuelUsed="0.024" ve="0.361" veUsed="0.031" twfl="0.984" twfr="0.984" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.3400</Lap>
+<Lap num="3" p="12" et="314.5400" s1="39.3240" s2="24.2206" s3="38.3086" topspeed="262.16" fuel="0.251" fuelUsed="0.024" ve="0.333" veUsed="0.027" twfl="0.976" twfr="0.976" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.8531</Lap>
+<Lap num="4" p="13" et="416.3799" s1="39.1572" s2="24.0081" s3="37.8652" topspeed="261.26" fuel="0.227" fuelUsed="0.024" ve="0.302" veUsed="0.031" twfl="0.969" twfr="0.969" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.0305</Lap>
+<Lap num="5" p="13" et="517.4199" s1="38.3128" s2="24.3934" s3="37.7329" topspeed="261.26" fuel="0.204" fuelUsed="0.024" ve="0.271" veUsed="0.031" twfl="0.961" twfr="0.961" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.4391</Lap>
+<Lap num="6" p="11" et="617.8601" s1="38.1072" s2="24.1609" s3="37.6965" topspeed="262.16" fuel="0.180" fuelUsed="0.024" ve="0.239" veUsed="0.031" twfl="0.949" twfr="0.953" twrl="0.969" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">99.9647</Lap>
+<Lap num="7" p="11" et="717.8201" s1="37.7853" s2="24.0232" s3="38.3162" topspeed="261.71" fuel="0.157" fuelUsed="0.024" ve="0.208" veUsed="0.031" twfl="0.941" twfr="0.945" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.1248</Lap>
+<Lap num="8" p="11" et="817.9399" s1="38.4988" s2="23.9858" s3="38.6716" topspeed="261.26" fuel="0.133" fuelUsed="0.024" ve="0.180" veUsed="0.027" twfl="0.929" twfr="0.937" twrl="0.961" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.1562</Lap>
+<Lap num="9" p="8" et="919.1001" s1="38.1901" s2="24.9077" s3="38.3260" topspeed="261.71" fuel="0.110" fuelUsed="0.024" ve="0.149" veUsed="0.031" twfl="0.925" twfr="0.929" twrl="0.957" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.4238</Lap>
+<Lap num="10" p="16" et="1020.5200" s1="53.3498" s2="24.7665" s3="38.5472" topspeed="261.26" fuel="0.086" fuelUsed="0.024" ve="0.118" veUsed="0.031" twfl="0.890" twfr="0.914" twrl="0.867" twrr="0.910" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">116.6635</Lap>
+<Lap num="11" p="16" et="1137.2000" s1="38.5549" s2="25.0497" s3="38.6893" topspeed="262.16" fuel="0.063" fuelUsed="0.024" ve="0.086" veUsed="0.031" twfl="0.882" twfr="0.906" twrl="0.859" twrr="0.906" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.2939</Lap>
+<Lap num="12" p="16" et="1239.4800" s1="38.1472" s2="24.5222" s3="38.8947" topspeed="261.26" fuel="0.039" fuelUsed="0.024" ve="0.055" veUsed="0.031" twfl="0.871" twfr="0.894" twrl="0.855" twrr="0.902" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.5641</Lap>
+<BestLapTime>99.9647</BestLapTime>
+<FinishTime>1240.6575</FinishTime>
+<Laps>12</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="12">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Florian Lehnert</Name>
+<Connected>1</Connected>
+<VehFile>61_25_IRON5F647A80.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #61:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>12</CarNumber>
+<TeamName>Iron Lynx 2025 #61</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>12</GridPos>
+<Position>6</Position>
+<ClassGridPos>12</ClassGridPos>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="11" et="100.3825" s1="47.8636" s2="24.5711" s3="39.3055" topspeed="241.44" fuel="0.278" fuelUsed="0.222" ve="0.365" veUsed="0.035" twfl="0.992" twfr="0.992" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">111.7402</Lap>
+<Lap num="2" p="11" et="212.1399" s1="39.1561" s2="24.2140" s3="38.0005" topspeed="259.90" fuel="0.255" fuelUsed="0.024" ve="0.337" veUsed="0.027" twfl="0.984" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.3707</Lap>
+<Lap num="3" p="11" et="313.5000" s1="38.0425" s2="24.5549" s3="37.9073" topspeed="262.61" fuel="0.235" fuelUsed="0.020" ve="0.310" veUsed="0.027" twfl="0.976" twfr="0.980" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.5047</Lap>
+<Lap num="4" p="11" et="414.0000" s1="38.2470" s2="24.0401" s3="38.1796" topspeed="261.26" fuel="0.216" fuelUsed="0.020" ve="0.282" veUsed="0.027" twfl="0.969" twfr="0.973" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.4667</Lap>
+<Lap num="5" p="10" et="514.4800" s1="38.6600" s2="24.1082" s3="37.9971" topspeed="261.26" fuel="0.192" fuelUsed="0.024" ve="0.255" veUsed="0.027" twfl="0.961" twfr="0.969" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.7652</Lap>
+<Lap num="6" p="10" et="615.2400" s1="38.1884" s2="24.2139" s3="38.7241" topspeed="264.41" fuel="0.173" fuelUsed="0.020" ve="0.227" veUsed="0.027" twfl="0.953" twfr="0.961" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.1264</Lap>
+<Lap num="7" p="10" et="716.3601" s1="37.8842" s2="24.2688" s3="37.8972" topspeed="262.16" fuel="0.149" fuelUsed="0.024" ve="0.200" veUsed="0.027" twfl="0.945" twfr="0.953" twrl="0.973" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.0501</Lap>
+<Lap num="8" p="10" et="816.4199" s1="37.7720" s2="24.5015" s3="39.4362" topspeed="263.06" fuel="0.129" fuelUsed="0.020" ve="0.173" veUsed="0.027" twfl="0.937" twfr="0.949" twrl="0.969" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.7097</Lap>
+<Lap num="9" p="9" et="918.1201" s1="38.9216" s2="25.3588" s3="38.3355" topspeed="262.16" fuel="0.110" fuelUsed="0.020" ve="0.145" veUsed="0.027" twfl="0.929" twfr="0.945" twrl="0.965" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.6160</Lap>
+<Lap num="10" p="8" et="1020.7400" s1="38.6237" s2="24.3308" s3="38.5242" topspeed="265.76" fuel="0.086" fuelUsed="0.024" ve="0.114" veUsed="0.031" twfl="0.922" twfr="0.937" twrl="0.961" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.4787</Lap>
+<Lap num="11" p="8" et="1122.2200" s1="37.8228" topspeed="261.71" fuel="0.067" fuelUsed="0.020" ve="0.086" veUsed="0.027" twfl="0.914" twfr="0.929" twrl="0.957" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.5116</Lap>
+<Lap num="12" p="6" et="1222.7400" s1="37.7703" s2="24.6711" s3="38.4115" topspeed="262.16" fuel="0.043" fuelUsed="0.024" ve="0.059" veUsed="0.027" twfl="0.906" twfr="0.922" twrl="0.953" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.8529</Lap>
+<BestLapTime>100.0501</BestLapTime>
+<FinishTime>1223.1976</FinishTime>
+<Laps>12</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="12">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Shak Speed</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRON3680959B.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>5</CarNumber>
+<TeamName>Iron Lynx 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>20</GridPos>
+<Position>19</Position>
+<ClassGridPos>20</ClassGridPos>
+<ClassPosition>19</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="16" et="100.3825" s1="53.2136" s2="24.8168" s3="39.2071" topspeed="239.18" fuel="0.267" fuelUsed="0.233" ve="0.353" veUsed="0.027" twfl="0.988" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">117.2375</Lap>
+<Lap num="2" p="16" et="217.6399" s1="38.1360" s2="24.4604" s3="38.4089" topspeed="262.61" fuel="0.243" fuelUsed="0.024" ve="0.322" veUsed="0.031" twfl="0.984" twfr="0.984" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.0054</Lap>
+<Lap num="3" p="15" et="318.6399" s1="38.1599" s2="24.0889" s3="37.9895" topspeed="264.41" fuel="0.220" fuelUsed="0.024" ve="0.290" veUsed="0.031" twfl="0.973" twfr="0.980" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.2383</Lap>
+<Lap num="4" p="14" et="418.8799" s1="38.2257" s2="24.1507" s3="38.3301" topspeed="263.06" fuel="0.196" fuelUsed="0.024" ve="0.263" veUsed="0.027" twfl="0.969" twfr="0.973" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.7065</Lap>
+<Lap num="5" p="14" et="519.5801" s1="37.7227" s2="24.5903" s3="39.0495" topspeed="262.16" fuel="0.173" fuelUsed="0.024" ve="0.231" veUsed="0.031" twfl="0.961" twfr="0.969" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.3625</Lap>
+<Lap num="6" p="18" et="620.9399" s1="48.4500" s2="27.8558" s3="49.3666" topspeed="263.06" fuel="0.157" fuelUsed="0.016" ve="0.208" veUsed="0.024" twfl="0.953" twfr="0.965" twrl="0.961" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">125.6723</Lap>
+<BestLapTime>100.2383</BestLapTime>
+<Laps>6</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+<ControlAndAids startLap="1" endLap="6">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRONC4D9EC57.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:EC2</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>16</CarNumber>
+<TeamName>Iron Lynx 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>19</GridPos>
+<Position>18</Position>
+<ClassGridPos>19</ClassGridPos>
+<ClassPosition>18</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="17" et="100.3825" s1="54.7000" s2="24.5680" s3="38.6890" topspeed="239.40" fuel="0.294" fuelUsed="0.464" ve="0.392" veUsed="0.028" twfl="0.996" twfr="0.996" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">117.9571</Lap>
+<Lap num="2" p="17" et="218.3396" s1="38.0168" s2="24.4303" s3="38.3403" topspeed="262.16" fuel="0.275" fuelUsed="0.020" ve="0.365" veUsed="0.027" twfl="0.992" twfr="0.992" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.7874</Lap>
+<Lap num="3" p="17" et="319.1270" s1="38.4396" s2="24.8680" s3="38.0497" topspeed="262.83" fuel="0.251" fuelUsed="0.024" ve="0.333" veUsed="0.031" twfl="0.984" twfr="0.988" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.3572</Lap>
+<Lap num="4" p="17" et="420.4842" s1="37.8898" s2="24.3155" s3="38.6774" topspeed="262.72" fuel="0.231" fuelUsed="0.020" ve="0.306" veUsed="0.027" twfl="0.980" twfr="0.984" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.8828</Lap>
+<Lap num="5" p="15" et="521.3669" s1="37.5031" topspeed="262.77" fuel="0.208" fuelUsed="0.024" ve="0.275" veUsed="0.031" twfl="0.973" twfr="0.976" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.3983</Lap>
+<Lap num="6" p="19" et="621.7652" s1="39.5289" s2="24.6535" s3="61.4401" topspeed="262.37" fuel="0.184" fuelUsed="0.024" ve="0.247" veUsed="0.027" twfl="0.961" twfr="0.957" twrl="0.965" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">125.6225</Lap>
+<Lap num="7" p="18" et="747.3877" s1="133.6637" s2="25.2026" s3="38.8708" topspeed="239.39" fuel="0.165" fuelUsed="0.020" ve="0.220" veUsed="0.027" twfl="0.957" twfr="0.996" twrl="0.957" twrr="0.933" fcompound="1,Wet" rcompound="0,Medium" FL="0,Medium" FR="1,Wet" RL="0,Medium" RR="0,Medium">197.7371</Lap>
+<Lap num="8" p="18" et="945.1248" s1="37.5920" s2="24.8376" s3="38.4294" topspeed="262.16" fuel="0.141" fuelUsed="0.024" ve="0.188" veUsed="0.031" twfl="0.949" twfr="0.984" twrl="0.953" twrr="0.929" fcompound="1,Wet" rcompound="0,Medium" FL="0,Medium" FR="1,Wet" RL="0,Medium" RR="0,Medium">100.8590</Lap>
+<Lap num="9" p="18" et="1045.9838" s1="37.9551" s2="25.0488" s3="38.9136" topspeed="262.23" fuel="0.118" fuelUsed="0.024" ve="0.161" veUsed="0.027" twfl="0.941" twfr="0.980" twrl="0.949" twrr="0.925" fcompound="1,Wet" rcompound="0,Medium" FL="0,Medium" FR="1,Wet" RL="0,Medium" RR="0,Medium">101.9175</Lap>
+<Lap num="10" p="18" et="1147.9012" s1="38.2074" s2="24.6060" s3="38.6057" topspeed="263.51" fuel="0.098" fuelUsed="0.020" ve="0.129" veUsed="0.031" twfl="0.937" twfr="0.973" twrl="0.949" twrr="0.922" fcompound="1,Wet" rcompound="0,Medium" FL="0,Medium" FR="1,Wet" RL="0,Medium" RR="0,Medium">101.4191</Lap>
+<Lap num="11" p="18" et="1249.3203" s1="37.7626" s2="25.0410" s3="38.6427" topspeed="262.25" fuel="0.075" fuelUsed="0.024" ve="0.102" veUsed="0.027" twfl="0.929" twfr="0.965" twrl="0.945" twrr="0.922" fcompound="1,Wet" rcompound="0,Medium" FL="0,Medium" FR="1,Wet" RL="0,Medium" RR="0,Medium">101.4463</Lap>
+<BestLapTime>100.3983</BestLapTime>
+<FinishTime>1250.3841</FinishTime>
+<Laps>11</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="11">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>NippleJohn TheThird</Name>
+<Connected>1</Connected>
+<VehFile>63_25_IRON3E8BB8AD.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #63:ELMS</VehName>
+<Category>ELMS 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>11</CarNumber>
+<TeamName>Iron Lynx 2025 #63</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>21</GridPos>
+<Position>15</Position>
+<ClassGridPos>21</ClassGridPos>
+<ClassPosition>15</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="14" et="100.3825" s1="49.5922" s2="26.2361" s3="39.7496" topspeed="237.83" fuel="0.729" fuelUsed="-0.229" ve="0.965" veUsed="0.035" twfl="0.961" twfr="0.894" twrl="0.961" twrr="0.933" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">115.5779</Lap>
+<Lap num="2" p="14" et="215.9800" s1="38.0443" s2="24.6731" s3="38.4455" topspeed="261.71" fuel="0.710" fuelUsed="0.020" ve="0.933" veUsed="0.031" twfl="0.945" twfr="0.882" twrl="0.957" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.1629</Lap>
+<Lap num="3" p="14" et="317.1399" s1="38.0048" s2="24.6178" s3="38.3993" topspeed="261.71" fuel="0.686" fuelUsed="0.024" ve="0.906" veUsed="0.027" twfl="0.933" twfr="0.875" twrl="0.953" twrr="0.925" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.0219</Lap>
+<Lap num="4" p="15" et="418.1599" s1="37.9470" s2="24.8774" s3="38.6678" topspeed="262.16" fuel="0.667" fuelUsed="0.020" ve="0.875" veUsed="0.031" twfl="0.918" twfr="0.863" twrl="0.945" twrr="0.918" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.4922</Lap>
+<Lap num="5" p="16" et="519.6399" s1="38.1521" s2="24.8199" s3="39.3632" topspeed="262.16" fuel="0.643" fuelUsed="0.024" ve="0.843" veUsed="0.031" twfl="0.906" twfr="0.855" twrl="0.941" twrr="0.914" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.3353</Lap>
+<Lap num="6" p="15" et="621.9800" s1="38.6066" s2="25.3300" s3="39.6965" topspeed="263.96" fuel="0.620" fuelUsed="0.024" ve="0.816" veUsed="0.027" twfl="0.890" twfr="0.847" twrl="0.937" twrr="0.910" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.6331</Lap>
+<Lap num="7" p="13" et="725.6201" s1="37.5477" s2="24.5532" s3="38.4979" topspeed="263.51" fuel="0.596" fuelUsed="0.024" ve="0.784" veUsed="0.031" twfl="0.878" twfr="0.835" twrl="0.933" twrr="0.906" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.5988</Lap>
+<Lap num="8" p="14" et="826.2200" s1="38.3489" s2="25.6873" s3="39.2322" topspeed="262.16" fuel="0.576" fuelUsed="0.020" ve="0.753" veUsed="0.031" twfl="0.863" twfr="0.827" twrl="0.929" twrr="0.902" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.2684</Lap>
+<Lap num="9" p="15" et="929.4800" s1="37.9175" s2="24.3809" s3="38.7999" topspeed="261.71" fuel="0.553" fuelUsed="0.024" ve="0.725" veUsed="0.027" twfl="0.847" twfr="0.816" twrl="0.922" twrr="0.898" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.0984</Lap>
+<Lap num="10" p="14" et="1030.5801" s1="40.5282" s2="24.7787" s3="38.4082" topspeed="261.26" fuel="0.529" fuelUsed="0.024" ve="0.694" veUsed="0.031" twfl="0.835" twfr="0.804" twrl="0.918" twrr="0.890" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.7151</Lap>
+<Lap num="11" p="15" et="1134.3000" topspeed="261.26" fuel="0.510" fuelUsed="0.020" ve="0.663" veUsed="0.031" twfl="0.816" twfr="0.796" twrl="0.914" twrr="0.886" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.5607</Lap>
+<Lap num="12" p="15" et="1236.8601" s1="39.6243" topspeed="261.71" fuel="0.486" fuelUsed="0.024" ve="0.635" veUsed="0.027" twfl="0.804" twfr="0.784" twrl="0.910" twrr="0.882" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.8177</Lap>
+<BestLapTime>100.5988</BestLapTime>
+<FinishTime>1240.2974</FinishTime>
+<Laps>12</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="12">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Maroc Danderfluff</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRON3680959B.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>19</CarNumber>
+<TeamName>Iron Lynx 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>17</GridPos>
+<Position>14</Position>
+<ClassGridPos>17</ClassGridPos>
+<ClassPosition>14</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="15" et="100.3825" s1="50.3476" s2="26.2208" s3="39.2607" topspeed="240.08" fuel="0.341" fuelUsed="0.159" ve="0.451" veUsed="0.039" twfl="0.996" twfr="0.996" twrl="0.996" twrr="0.996" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">115.8291</Lap>
+<Lap num="2" p="15" et="216.2200" s1="38.6028" s2="24.6298" s3="39.0471" topspeed="263.51" fuel="0.318" fuelUsed="0.024" ve="0.420" veUsed="0.031" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.2796</Lap>
+<Lap num="3" p="16" et="318.5000" s1="38.8463" s2="24.4214" s3="38.1392" topspeed="262.16" fuel="0.294" fuelUsed="0.024" ve="0.388" veUsed="0.031" twfl="0.988" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.4069</Lap>
+<Lap num="4" p="16" et="419.8999" s1="38.0490" s2="24.4762" s3="38.8417" topspeed="263.06" fuel="0.271" fuelUsed="0.024" ve="0.357" veUsed="0.031" twfl="0.980" twfr="0.984" twrl="0.988" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.3668</Lap>
+<Lap num="5" p="17" et="521.2800" s1="38.2000" s2="24.2778" s3="38.3857" topspeed="263.06" fuel="0.247" fuelUsed="0.024" ve="0.325" veUsed="0.031" twfl="0.976" twfr="0.980" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.8635</Lap>
+<Lap num="6" p="14" et="622.1399" s1="38.6854" s2="25.1163" s3="39.5294" topspeed="267.56" fuel="0.220" fuelUsed="0.027" ve="0.294" veUsed="0.031" twfl="0.973" twfr="0.976" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.3311</Lap>
+<Lap num="7" p="14" et="725.4600" s1="38.1838" s2="24.4828" s3="38.4510" topspeed="261.26" fuel="0.196" fuelUsed="0.024" ve="0.263" veUsed="0.031" twfl="0.965" twfr="0.973" twrl="0.976" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.1176</Lap>
+<Lap num="8" p="15" et="826.5801" s1="38.9304" s2="25.3402" s3="38.9197" topspeed="263.06" fuel="0.173" fuelUsed="0.024" ve="0.231" veUsed="0.031" twfl="0.965" twfr="0.969" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">103.1903</Lap>
+<Lap num="9" p="14" et="929.7800" s1="38.0014" s2="24.3906" s3="38.3744" topspeed="263.06" fuel="0.149" fuelUsed="0.024" ve="0.200" veUsed="0.031" twfl="0.957" twfr="0.965" twrl="0.969" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">100.7664</Lap>
+<Lap num="10" p="13" et="1030.5400" s1="39.9348" s2="24.7261" s3="38.2714" topspeed="259.00" fuel="0.125" fuelUsed="0.024" ve="0.169" veUsed="0.031" twfl="0.953" twfr="0.961" twrl="0.969" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">102.9323</Lap>
+<Lap num="11" p="13" et="1133.4800" s1="38.3208" s2="24.5732" s3="38.1923" topspeed="261.71" fuel="0.102" fuelUsed="0.024" ve="0.137" veUsed="0.031" twfl="0.949" twfr="0.957" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.0863</Lap>
+<Lap num="12" p="14" et="1234.5601" s1="38.6823" s2="24.3883" s3="38.1698" topspeed="261.71" fuel="0.078" fuelUsed="0.024" ve="0.106" veUsed="0.031" twfl="0.945" twfr="0.953" twrl="0.961" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">101.2404</Lap>
+<BestLapTime>100.7664</BestLapTime>
+<FinishTime>1235.4175</FinishTime>
+<Laps>12</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="12">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Luca Behringer#3329</Name>
+<Connected>1</Connected>
+<VehFile>61_25_IRON5F647A80.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #61:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>15</CarNumber>
+<TeamName>Iron Lynx 2025 #61</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>16</GridPos>
+<Position>20</Position>
+<ClassGridPos>16</ClassGridPos>
+<ClassPosition>20</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="18" et="100.3825" s1="49.2854" s2="29.9274" s3="39.5046" topspeed="236.93" fuel="0.722" fuelUsed="-0.222" ve="0.965" veUsed="0.035" twfl="0.980" twfr="0.984" twrl="0.965" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">118.7174</Lap>
+<BestLapTime>118.7174</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Philipp Sattler</Name>
+<Connected>1</Connected>
+<VehFile>61_25_IRON5F647A80.VEH</VehFile>
+<UpgradeCode>524a0c00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #61:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>20</CarNumber>
+<TeamName>Iron Lynx 2025 #61</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>18</GridPos>
+<Position>21</Position>
+<ClassGridPos>18</ClassGridPos>
+<ClassPosition>21</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="21" et="100.3825" s1="50.6243" s2="47.1360" s3="38.2702" topspeed="239.63" fuel="0.341" fuelUsed="0.159" ve="0.451" veUsed="0.039" twfl="0.945" twfr="0.973" twrl="0.937" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">136.0305</Lap>
+<BestLapTime>136.0305</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+<ControlAndAids startLap="1" endLap="1">PlayerControl</ControlAndAids>
+</Driver>
+</Race>
+</RaceResults>
+</rFactorXML>

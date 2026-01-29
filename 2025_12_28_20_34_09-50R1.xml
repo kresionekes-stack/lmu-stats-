@@ -1,0 +1,1589 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Multiplayer</Setting>
+<ServerName></ServerName>
+<ClientFuelVisible>3</ClientFuelVisible>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1766948434</DateTime>
+<TimeString>2025/12/28 20:00:34</TimeString>
+<TrackVenue>Bahrain International Circuit</TrackVenue>
+<TrackCourse>Bahrain International Circuit</TrackCourse>
+<TrackEvent>8 Hours of Bahrain</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\BahrainWEC_2023\1.21\layoutBahrain.mas</TrackData>
+<TrackLength>5386.8</TrackLength>
+<GameVersion>1.2000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>20</RaceTime>
+<MechFailRate>0</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>BMW_M4_LMGT3,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>63</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Race>
+<DateTime>1766949066</DateTime>
+<TimeString>2025/12/28 20:11:06</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>20</Minutes>
+<Stream>
+<Incident et="53.1">Ayrton Leclerc(1) reported contact (380.65) with Immovable</Incident>
+<Incident et="69.6">Ayrton Leclerc(1) reported contact (515.65) with Immovable</Incident>
+<Penalty Driver="Jona Reinemann" ID="6" Penalty="Time" Time="10" Laps="0" Reason="Erratic driving" et="101.1">Jona Reinemann received Time penalty, 10s, 0laps for Erratic driving. Result: penalties=1, 1st=Time,10s</Penalty>
+<Penalty Driver="Demetrius Augusto" ID="16" Penalty="Drive Thru" Time="0" Laps="0" Reason="Speeding" et="101.1">Demetrius Augusto received Drive Thru penalty, 0s, 0laps for Speeding. Result: penalties=1, 1st=Drive Thru,0s</Penalty>
+<Penalty Driver="Ayrton Leclerc" ID="1" Penalty="Disqualify" et="114.2">Disqualify</Penalty>
+<Incident et="120.0">Stefan David(20) reported contact (20.46) with Post</Incident>
+<Incident et="120.0">Stefan David(20) reported contact (21.27) with Post</Incident>
+<Incident et="120.1">Valentin Dugal(5) reported contact (907.02) with another vehicle yao Zhou(15)</Incident>
+<Incident et="120.3">yao Zhou(15) reported contact (937.61) with another vehicle Valentin Dugal(5)</Incident>
+<Incident et="121.2">Stefan David(20) reported contact (59.24) with Post</Incident>
+<Incident et="121.3">Stefan David(20) reported contact (59.24) with Post</Incident>
+<Incident et="122.4">Stefano Capo(12) reported contact (1658.99) with another vehicle yao Zhou(15)</Incident>
+<Incident et="122.6">yao Zhou(15) reported contact (1542.11) with another vehicle Stefano Capo(12)</Incident>
+<Incident et="122.9">Jona Reinemann(6) reported contact (2498.80) with another vehicle yao Zhou(15)</Incident>
+<Sector et="122.9">yao Zhou(15) reports new suspension damage</Sector>
+<Incident et="122.9">Stefano Capo(12) reported contact (115.97) with Post</Incident>
+<Incident et="123.0">yao Zhou(15) reported contact (1680.30) with another vehicle Jona Reinemann(6)</Incident>
+<Incident et="125.2">Valentin Dugal(5) reported contact (1189.64) with another vehicle Stefan David(20)</Incident>
+<Incident et="125.2">Stefan David(20) reported contact (1185.31) with another vehicle Valentin Dugal(5)</Incident>
+<Incident et="125.8">Kacper Sidor(2) reported contact (450.67) with another vehicle yao Zhou(15)</Incident>
+<Incident et="126.0">yao Zhou(15) reported contact (20.51) with Post</Incident>
+<Incident et="126.1">yao Zhou(15) reported contact (89.14) with another vehicle Kacper Sidor(2)</Incident>
+<Incident et="126.1">yao Zhou(15) reported contact (183.28) with another vehicle Kacper Sidor(2)</Incident>
+<TrackLimits Driver="Valentin Dugal" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="126.3">No Further Action</TrackLimits>
+<Incident et="126.5">yao Zhou(15) reported contact (39.82) with another vehicle Kacper Sidor(2)</Incident>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="126.6">No Further Action</TrackLimits>
+<Sector et="127.4">Edgars Gutmanis(17) reports new suspension damage</Sector>
+<Incident et="127.5">Kacper Sidor(2) reported contact (206.96) with another vehicle Edgars Gutmanis(17)</Incident>
+<Incident et="127.5">Edgars Gutmanis(17) reported contact (136.52) with another vehicle Kacper Sidor(2)</Incident>
+<Incident et="127.5">Edgars Gutmanis(17) reported contact (152.62) with another vehicle Kacper Sidor(2)</Incident>
+<Incident et="127.8">jiri vojtek(9) reported contact (70.23) with Post</Incident>
+<Incident et="127.9">Kacper Sidor(2) reported contact (379.50) with another vehicle Edgars Gutmanis(17)</Incident>
+<Incident et="128.0">Kacper Sidor(2) reported contact (439.24) with another vehicle yao Zhou(15)</Incident>
+<Incident et="128.0">Edgars Gutmanis(17) reported contact (358.07) with another vehicle Kacper Sidor(2)</Incident>
+<Incident et="128.2">yao Zhou(15) reported contact (531.51) with another vehicle Kacper Sidor(2)</Incident>
+<Incident et="129.0">Kacper Sidor(2) reported contact (31.52) with another vehicle yao Zhou(15)</Incident>
+<TrackLimits Driver="Edgars Gutmanis" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="129.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Stefan David" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="130.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Demetrius Augusto" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="132.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Wawro Bart" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="133.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Edgars Gutmanis" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="134.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="135.0">No Further Action</TrackLimits>
+<TrackLimits Driver="yao Zhou" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="135.4">No Further Action</TrackLimits>
+<Incident et="135.5">Wawro Bart(7) reported contact (51.42) with Post</Incident>
+<Incident et="135.6">Wawro Bart(7) reported contact (55.39) with Post</Incident>
+<TrackLimits Driver="Wawro Bart" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="137.4">No Further Action</TrackLimits>
+<Sector Driver="Valentin Dugal" ID="5" Sector="1" Class="GT3" et="147.7">Valentin Dugal(5) set new best for sector 1</Sector>
+<Score et="147.8">Valentin Dugal(5) lap=0 point=1 t=46.479 et=147.640</Score>
+<Score et="148.0">Stefan David(20) lap=0 point=1 t=46.739 et=147.900</Score>
+<Score et="148.8">Freddi Madsen(4) lap=0 point=1 t=47.532 et=148.680</Score>
+<Score et="149.1">Stefano Capo(12) lap=0 point=1 t=47.913 et=149.060</Score>
+<Score et="149.6">Joe Lambourne(0) lap=0 point=1 t=48.408 et=149.560</Score>
+<Score et="150.4">Jona Reinemann(6) lap=0 point=1 t=-1.000 et=150.340</Score>
+<Score et="151.2">Yoann Bertrand(3) lap=0 point=1 t=50.051 et=151.200</Score>
+<Score et="151.4">Demetrius Augusto(16) lap=0 point=1 t=-1.000 et=151.080</Score>
+<Score et="153.7">Kacper Sidor(2) lap=0 point=1 t=52.569 et=153.712</Score>
+<Score et="154.0">Edgars Gutmanis(17) lap=0 point=1 t=52.768 et=153.920</Score>
+<Score et="155.0">Adam Musial(13) lap=0 point=1 t=53.756 et=154.900</Score>
+<Score et="155.8">Sergey Sokol(14) lap=0 point=1 t=54.474 et=155.620</Score>
+<Score et="155.9">yao Zhou(15) lap=0 point=1 t=54.546 et=155.700</Score>
+<Score et="156.8">Laszlo J(11) lap=0 point=1 t=55.546 et=156.700</Score>
+<Score et="157.0">jiri vojtek(9) lap=0 point=1 t=55.814 et=156.960</Score>
+<Score et="158.2">Wawro Bart(7) lap=0 point=1 t=56.977 et=158.120</Score>
+<Incident et="159.3">Adam Musial(13) reported contact (3640.90) with another vehicle yao Zhou(15)</Incident>
+<Incident et="159.4">yao Zhou(15) reported contact (2358.05) with another vehicle Adam Musial(13)</Incident>
+<Score et="159.8">Robert Meadows(10) lap=0 point=1 t=58.438 et=159.600</Score>
+<TrackLimits Driver="Sergey Sokol" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="161.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Demetrius Augusto" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="161.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="162.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="163.1">No Further Action</TrackLimits>
+<Incident et="166.4">Valentin Dugal(5) reported contact (250.90) with another vehicle Stefan David(20)</Incident>
+<Incident et="166.4">Stefan David(20) reported contact (287.25) with another vehicle Valentin Dugal(5)</Incident>
+<Incident et="166.9">Stefan David(20) reported contact (348.54) with another vehicle Valentin Dugal(5)</Incident>
+<Incident et="167.1">Valentin Dugal(5) reported contact (197.35) with another vehicle Stefan David(20)</Incident>
+<Incident et="167.2">Valentin Dugal(5) reported contact (321.06) with another vehicle Stefan David(20)</Incident>
+<Incident et="169.6">Valentin Dugal(5) reported contact (2681.94) with Immovable</Incident>
+<TrackLimits Driver="Valentin Dugal" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="170.5">No Further Action</TrackLimits>
+<TrackLimits Driver="yao Zhou" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="176.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Valentin Dugal" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="180.1">No Further Action</TrackLimits>
+<Sector et="182.8">Kacper Sidor(2) reports new suspension damage</Sector>
+<Incident et="182.9">Kacper Sidor(2) reported contact (288.70) with another vehicle Valentin Dugal(5)</Incident>
+<Incident et="182.9">Valentin Dugal(5) reported contact (234.46) with another vehicle Kacper Sidor(2)</Incident>
+<Incident et="183.2">Kacper Sidor(2) reported contact (508.54) with another vehicle Valentin Dugal(5)</Incident>
+<Incident et="183.2">Valentin Dugal(5) reported contact (581.50) with another vehicle Kacper Sidor(2)</Incident>
+<Sector et="183.2">Valentin Dugal(5) reports new suspension damage</Sector>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="185.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="188.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Sergey Sokol" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="188.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Valentin Dugal" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="190.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Laszlo J" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="190.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Edgars Gutmanis" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="191.4">No Further Action</TrackLimits>
+<Incident et="193.5">jiri vojtek(9) reported contact (403.47) with another vehicle Wawro Bart(7)</Incident>
+<Incident et="193.5">Wawro Bart(7) reported contact (280.52) with another vehicle jiri vojtek(9)</Incident>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="196.1">No Further Action</TrackLimits>
+<ChatMessage et="198.5">K Sidor: wtf was that lexus</ChatMessage>
+<TrackLimits Driver="Stefan David" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="201.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Valentin Dugal" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="205.3">No Further Action</TrackLimits>
+<Sector Driver="Stefan David" ID="20" Sector="2" Class="GT3" et="211.0">Stefan David(20) set new best for sector 2</Sector>
+<Score et="211.0">Stefan David(20) lap=0 point=2 t=109.783 et=210.940</Score>
+<Sector Driver="Freddi Madsen" ID="4" Sector="2" Class="GT3" et="211.4">Freddi Madsen(4) set new best for sector 2</Sector>
+<Score et="211.5">Freddi Madsen(4) lap=0 point=2 t=110.211 et=211.360</Score>
+<Sector Driver="Stefano Capo" ID="12" Sector="2" Class="GT3" et="211.6">Stefano Capo(12) set new best for sector 2</Sector>
+<Score et="211.7">Stefano Capo(12) lap=0 point=2 t=110.455 et=211.600</Score>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="212.9">No Further Action</TrackLimits>
+<Score et="213.2">Joe Lambourne(0) lap=0 point=2 t=111.860 et=213.020</Score>
+<Score et="213.4">Demetrius Augusto(16) lap=0 point=2 t=-1.000 et=213.120</Score>
+<Score et="214.0">Jona Reinemann(6) lap=0 point=2 t=-1.000 et=213.840</Score>
+<Score et="215.0">Yoann Bertrand(3) lap=0 point=2 t=113.850 et=215.000</Score>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="215.4">No Further Action</TrackLimits>
+<Score et="218.0">Edgars Gutmanis(17) lap=0 point=2 t=116.806 et=217.960</Score>
+<Score et="218.5">Kacper Sidor(2) lap=0 point=2 t=117.309 et=218.451</Score>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="218.6">No Further Action</TrackLimits>
+<Score et="219.3">Adam Musial(13) lap=0 point=2 t=118.141 et=219.300</Score>
+<TrackLimits Driver="Demetrius Augusto" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="219.6">No Further Action</TrackLimits>
+<Score et="220.2">Sergey Sokol(14) lap=0 point=2 t=118.952 et=220.100</Score>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="220.2">No Further Action</TrackLimits>
+<Score et="220.5">Laszlo J(11) lap=0 point=2 t=119.322 et=220.480</Score>
+<Score et="225.0">Valentin Dugal(5) lap=0 point=2 t=123.740 et=224.900</Score>
+<Score et="225.4">Robert Meadows(10) lap=0 point=2 t=124.069 et=225.220</Score>
+<Score et="226.6">Wawro Bart(7) lap=0 point=2 t=125.345 et=226.500</Score>
+<TrackLimits Driver="Valentin Dugal" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="228.9">No Further Action</TrackLimits>
+<Score et="230.2">jiri vojtek(9) lap=0 point=2 t=129.014 et=230.160</Score>
+<Score et="233.0">yao Zhou(15) lap=0 point=2 t=131.567 et=232.720</Score>
+<TrackLimits Driver="Valentin Dugal" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="238.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Stefano Capo" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="238.5">No Further Action</TrackLimits>
+<Sector et="242.7">Valentin Dugal(5) reports new suspension damage</Sector>
+<Incident et="242.7">Valentin Dugal(5) reported contact (916.74) with Immovable</Incident>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="0" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="243.1">Warning</TrackLimits>
+<Sector Driver="Stefan David" ID="20" Sector="3" Class="GT3" et="244.6">Stefan David(20) set new best for sector 3</Sector>
+<Score et="244.7">Stefan David(20) lap=1 point=0 t=143.427 et=244.580</Score>
+<Score et="245.4">Freddi Madsen(4) lap=1 point=0 t=-1.000 et=245.300</Score>
+<Score et="245.4">Stefano Capo(12) lap=1 point=0 t=144.172 et=245.320</Score>
+<TrackLimits Driver="Valentin Dugal" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="246.5">No Further Action</TrackLimits>
+<Score et="247.4">Demetrius Augusto(16) lap=1 point=0 t=-1.000 et=247.040</Score>
+<Score et="247.7">Joe Lambourne(0) lap=1 point=0 t=146.511 et=247.660</Score>
+<Score et="248.9">Jona Reinemann(6) lap=1 point=0 t=-1.000 et=248.800</Score>
+<Score et="249.8">Yoann Bertrand(3) lap=1 point=0 t=148.462 et=249.620</Score>
+<TrackLimits Driver="Wawro Bart" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="251.4">No Further Action</TrackLimits>
+<Score et="252.1">Kacper Sidor(2) lap=1 point=0 t=150.957 et=252.100</Score>
+<Score et="252.1">Edgars Gutmanis(17) lap=1 point=0 t=150.844 et=252.000</Score>
+<Score et="253.2">Adam Musial(13) lap=1 point=0 t=152.016 et=253.160</Score>
+<Score et="254.1">Sergey Sokol(14) lap=1 point=0 t=152.840 et=254.000</Score>
+<Score et="254.5">Laszlo J(11) lap=1 point=0 t=153.242 et=254.400</Score>
+<Incident et="256.8">Freddi Madsen(4) reported contact (649.88) with another vehicle Stefan David(20)</Incident>
+<Incident et="256.8">Stefan David(20) reported contact (1798.73) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="259.8">Stefan David(20) reported contact (1070.43) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="259.8">Freddi Madsen(4) reported contact (1826.16) with another vehicle Stefan David(20)</Incident>
+<Score et="260.1">Robert Meadows(10) lap=1 point=0 t=158.767 et=259.920</Score>
+<Score et="260.5">Wawro Bart(7) lap=1 point=0 t=159.271 et=260.420</Score>
+<TrackLimits Driver="Valentin Dugal" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="264.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="265.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Stefan David" ID="20" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="266.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="266.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="266.4">No Further Action</TrackLimits>
+<Score et="267.4">yao Zhou(15) lap=1 point=0 t=165.980 et=267.140</Score>
+<Score et="267.8">jiri vojtek(9) lap=1 point=0 t=166.479 et=267.640</Score>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="269.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Stefan David" ID="20" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="270.1">No Further Action</TrackLimits>
+<Incident et="270.5">Laszlo J(11) reported contact (1267.77) with another vehicle Sergey Sokol(14)</Incident>
+<Incident et="270.6">Sergey Sokol(14) reported contact (1304.52) with another vehicle Laszlo J(11)</Incident>
+<TrackLimits Driver="Adam Musial" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="274.4">No Further Action</TrackLimits>
+<Incident et="275.0">Demetrius Augusto(16) reported contact (73.04) with another vehicle Freddi Madsen(4)</Incident>
+<Score et="277.2">Valentin Dugal(5) lap=1 point=0 t=175.981 et=277.140</Score>
+<Sector Driver="Stefano Capo" ID="12" Sector="1" Class="GT3" et="285.1">Stefano Capo(12) set new best for sector 1</Sector>
+<Score et="285.1">Stefano Capo(12) lap=1 point=1 t=39.715 et=285.040</Score>
+<Score et="288.4">Demetrius Augusto(16) lap=1 point=1 t=41.177 et=288.220</Score>
+<Score et="288.6">Freddi Madsen(4) lap=1 point=1 t=43.184 et=288.500</Score>
+<Score et="289.8">Joe Lambourne(0) lap=1 point=1 t=42.137 et=289.800</Score>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="290.2">No Further Action</TrackLimits>
+<Score et="291.2">Yoann Bertrand(3) lap=1 point=1 t=41.426 et=291.040</Score>
+<Score et="291.4">Stefan David(20) lap=1 point=1 t=46.721 et=291.300</Score>
+<Score et="291.5">Jona Reinemann(6) lap=1 point=1 t=42.696 et=291.480</Score>
+<Incident et="291.7">Freddi Madsen(4) reported contact (1351.49) with another vehicle Demetrius Augusto(16)</Incident>
+<Incident et="291.8">Demetrius Augusto(16) reported contact (1014.70) with another vehicle Freddi Madsen(4)</Incident>
+<Score et="293.3">Kacper Sidor(2) lap=1 point=1 t=41.157 et=293.257</Score>
+<Incident et="293.6">Jona Reinemann(6) reported contact (61.27) with Post</Incident>
+<Incident et="294.2">Jona Reinemann(6) reported contact (1386.49) with another vehicle Stefan David(20)</Incident>
+<Incident et="294.2">Stefan David(20) reported contact (1345.07) with another vehicle Jona Reinemann(6)</Incident>
+<Score et="294.5">Edgars Gutmanis(17) lap=1 point=1 t=42.445 et=294.440</Score>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="295.2">No Further Action</TrackLimits>
+<Score et="295.5">Adam Musial(13) lap=1 point=1 t=42.217 et=295.380</Score>
+<Score et="296.3">Laszlo J(11) lap=1 point=1 t=41.800 et=296.200</Score>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="296.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="299.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="300.5">No Further Action</TrackLimits>
+<Score et="301.3">Robert Meadows(10) lap=1 point=1 t=41.195 et=301.120</Score>
+<Score et="302.2">Wawro Bart(7) lap=1 point=1 t=41.620 et=302.040</Score>
+<Score et="303.6">Sergey Sokol(14) lap=1 point=1 t=49.450 et=303.440</Score>
+<Score et="308.3">yao Zhou(15) lap=1 point=1 t=40.775 et=307.900</Score>
+<Score et="314.3">jiri vojtek(9) lap=1 point=1 t=46.568 et=314.200</Score>
+<TrackLimits Driver="Demetrius Augusto" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="322.9">No Further Action</TrackLimits>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="325.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="325.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="326.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Edgars Gutmanis" ID="17" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="328.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Edgars Gutmanis" ID="17" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="330.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Laszlo J" ID="11" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="331.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Sergey Sokol" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="337.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Wawro Bart" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="339.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Demetrius Augusto" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="342.1">No Further Action</TrackLimits>
+<Sector Driver="Stefano Capo" ID="12" Sector="2" Class="GT3" et="346.7">Stefano Capo(12) set new best for sector 2</Sector>
+<Score et="346.7">Stefano Capo(12) lap=1 point=2 t=101.296 et=346.620</Score>
+<TrackLimits Driver="Edgars Gutmanis" ID="17" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="348.1">No Further Action</TrackLimits>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="349.5">No Further Action</TrackLimits>
+<Score et="352.1">Demetrius Augusto(16) lap=1 point=2 t=104.771 et=351.820</Score>
+<Score et="353.6">Joe Lambourne(0) lap=1 point=2 t=105.877 et=353.540</Score>
+<Score et="354.4">Yoann Bertrand(3) lap=1 point=2 t=104.744 et=354.360</Score>
+<Score et="355.2">Stefan David(20) lap=1 point=2 t=110.510 et=355.080</Score>
+<Score et="355.7">Freddi Madsen(4) lap=1 point=2 t=110.280 et=355.580</Score>
+<Score et="356.4">Jona Reinemann(6) lap=1 point=2 t=107.491 et=356.280</Score>
+<Score et="356.6">Kacper Sidor(2) lap=1 point=2 t=104.492 et=356.591</Score>
+<TrackLimits Driver="Sergey Sokol" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="357.5">No Further Action</TrackLimits>
+<Score et="358.3">Adam Musial(13) lap=1 point=2 t=105.063 et=358.240</Score>
+<Score et="359.0">Edgars Gutmanis(17) lap=1 point=2 t=106.820 et=358.820</Score>
+<Score et="359.2">Laszlo J(11) lap=1 point=2 t=104.744 et=359.140</Score>
+<Score et="364.4">Robert Meadows(10) lap=1 point=2 t=104.400 et=364.320</Score>
+<Score et="366.6">Wawro Bart(7) lap=1 point=2 t=106.045 et=366.460</Score>
+<TrackLimits Driver="Edgars Gutmanis" ID="17" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="368.4">No Further Action</TrackLimits>
+<Score et="368.6">Sergey Sokol(14) lap=1 point=2 t=114.577 et=368.560</Score>
+<Score et="370.4">yao Zhou(15) lap=1 point=2 t=102.999 et=370.140</Score>
+<TrackLimits Driver="Edgars Gutmanis" ID="17" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="371.5">No Further Action</TrackLimits>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="374.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Wawro Bart" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="378.3">No Further Action</TrackLimits>
+<Incident et="379.8">Joe Lambourne(0) reported contact (1643.74) with another vehicle Yoann Bertrand(3)</Incident>
+<Incident et="379.8">Yoann Bertrand(3) reported contact (1655.58) with another vehicle Joe Lambourne(0)</Incident>
+<Sector Driver="Stefano Capo" ID="12" Sector="3" Class="GT3" et="379.8">Stefano Capo(12) set new best for sector 3</Sector>
+<Score et="379.9">Stefano Capo(12) lap=2 point=0 t=134.472 et=379.800</Score>
+<TrackLimits Driver="Sergey Sokol" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="380.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="380.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Stefan David" ID="20" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="384.4">No Further Action</TrackLimits>
+<Score et="386.2">Demetrius Augusto(16) lap=2 point=0 t=138.983 et=386.040</Score>
+<Score et="387.1">jiri vojtek(9) lap=1 point=2 t=119.450 et=387.080</Score>
+<Score et="389.0">Joe Lambourne(0) lap=2 point=0 t=141.293 et=388.960</Score>
+<Score et="389.4">Yoann Bertrand(3) lap=2 point=0 t=139.639 et=389.260</Score>
+<Score et="389.6">Freddi Madsen(4) lap=2 point=0 t=144.246 et=389.560</Score>
+<Score et="389.8">Stefan David(20) lap=2 point=0 t=145.145 et=389.720</Score>
+<Score et="390.6">Jona Reinemann(6) lap=2 point=0 t=141.709 et=390.500</Score>
+<Score et="390.7">Kacper Sidor(2) lap=2 point=0 t=138.640 et=390.740</Score>
+<Score et="392.3">Adam Musial(13) lap=2 point=0 t=139.078 et=392.240</Score>
+<Score et="393.2">Laszlo J(11) lap=2 point=0 t=138.715 et=393.100</Score>
+<Score et="398.4">Robert Meadows(10) lap=2 point=0 t=138.286 et=398.200</Score>
+<TrackLimits Driver="yao Zhou" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="400.2">No Further Action</TrackLimits>
+<Score et="400.9">Wawro Bart(7) lap=2 point=0 t=140.324 et=400.740</Score>
+<Score et="402.6">Sergey Sokol(14) lap=2 point=0 t=148.560 et=402.560</Score>
+<Incident et="403.1">Kacper Sidor(2) reported contact (497.10) with another vehicle Jona Reinemann(6)</Incident>
+<Incident et="403.2">Jona Reinemann(6) reported contact (389.03) with another vehicle Kacper Sidor(2)</Incident>
+<Score et="404.1">yao Zhou(15) lap=2 point=0 t=136.665 et=403.800</Score>
+<TrackLimits Driver="Yoann Bertrand" ID="3" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="405.3">No Further Action</TrackLimits>
+<Score et="406.5">Edgars Gutmanis(17) lap=2 point=0 t=154.402 et=406.400</Score>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="407.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Stefan David" ID="20" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="408.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="2" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="410.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="410.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="411.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="411.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Adam Musial" ID="13" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="413.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Stefan David" ID="20" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="413.6">No Further Action</TrackLimits>
+<Score et="420.0">Stefano Capo(12) lap=2 point=1 t=40.132 et=419.920</Score>
+<Incident et="420.0">Kacper Sidor(2) reported contact (145.60) with another vehicle Jona Reinemann(6)</Incident>
+<Incident et="420.0">Jona Reinemann(6) reported contact (85.18) with another vehicle Kacper Sidor(2)</Incident>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="420.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Wawro Bart" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="423.5">No Further Action</TrackLimits>
+<Incident et="425.9">Adam Musial(13) reported contact (1664.40) with another vehicle Laszlo J(11)</Incident>
+<Incident et="425.9">Laszlo J(11) reported contact (1270.01) with another vehicle Adam Musial(13)</Incident>
+<Incident et="426.8">Freddi Madsen(4) reported contact (33.80) with another vehicle Stefan David(20)</Incident>
+<Incident et="426.8">Freddi Madsen(4) reported contact (72.96) with another vehicle Stefan David(20)</Incident>
+<Incident et="426.8">Freddi Madsen(4) reported contact (345.24) with another vehicle Stefan David(20)</Incident>
+<Incident et="426.8">Stefan David(20) reported contact (31.48) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="426.8">Stefan David(20) reported contact (179.96) with another vehicle Freddi Madsen(4)</Incident>
+<Score et="427.8">jiri vojtek(9) lap=2 point=0 t=159.995 et=427.620</Score>
+<Incident et="428.4">Adam Musial(13) reported contact (1171.74) with another vehicle Laszlo J(11)</Incident>
+<Incident et="428.4">Laszlo J(11) reported contact (1378.98) with another vehicle Adam Musial(13)</Incident>
+<Score et="428.9">Demetrius Augusto(16) lap=2 point=1 t=42.687 et=428.720</Score>
+<TrackLimits Driver="Edgars Gutmanis" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="429.6">No Further Action</TrackLimits>
+<Score et="430.2">Yoann Bertrand(3) lap=2 point=1 t=40.934 et=430.180</Score>
+<Score et="430.8">Stefan David(20) lap=2 point=1 t=41.023 et=430.740</Score>
+<Score et="430.9">Freddi Madsen(4) lap=2 point=1 t=41.284 et=430.840</Score>
+<Score et="431.7">Joe Lambourne(0) lap=2 point=1 t=42.718 et=431.680</Score>
+<Score et="432.1">Kacper Sidor(2) lap=2 point=1 t=41.395 et=432.135</Score>
+<Score et="433.0">Jona Reinemann(6) lap=2 point=1 t=42.045 et=432.540</Score>
+<Incident et="433.3">Freddi Madsen(4) reported contact (267.40) with another vehicle Stefan David(20)</Incident>
+<Incident et="433.3">Stefan David(20) reported contact (20.55) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="433.3">Stefan David(20) reported contact (91.00) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="433.7">Stefan David(20) reported contact (269.30) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="433.8">Stefan David(20) reported contact (323.74) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="433.8">Freddi Madsen(4) reported contact (554.87) with another vehicle Stefan David(20)</Incident>
+<Score et="435.4">Laszlo J(11) lap=2 point=1 t=42.271 et=435.380</Score>
+<TrackLimits Driver="Adam Musial" ID="13" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="435.5">No Further Action</TrackLimits>
+<Score et="440.2">Robert Meadows(10) lap=2 point=1 t=41.794 et=440.000</Score>
+<Score et="441.2">Adam Musial(13) lap=2 point=1 t=48.930 et=441.180</Score>
+<Score et="441.9">Wawro Bart(7) lap=2 point=1 t=41.049 et=441.800</Score>
+<Score et="443.9">Sergey Sokol(14) lap=2 point=1 t=41.251 et=443.800</Score>
+<Score et="445.0">yao Zhou(15) lap=2 point=1 t=40.950 et=444.740</Score>
+<Incident et="447.5">Freddi Madsen(4) reported contact (589.75) with another vehicle Joe Lambourne(0)</Incident>
+<Incident et="447.5">Joe Lambourne(0) reported contact (569.90) with another vehicle Freddi Madsen(4)</Incident>
+<Score et="448.2">Edgars Gutmanis(17) lap=2 point=1 t=41.694 et=448.100</Score>
+<Incident et="449.4">Jona Reinemann(6) reported contact (12.55) with Post</Incident>
+<Incident et="450.1">Kacper Sidor(2) reported contact (989.71) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="450.1">Freddi Madsen(4) reported contact (984.12) with another vehicle Kacper Sidor(2)</Incident>
+<TrackLimits Driver="Yoann Bertrand" ID="3" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="450.9">No Further Action</TrackLimits>
+<Sector et="463.3">Jona Reinemann(6) reports new suspension damage</Sector>
+<Incident et="463.3">Freddi Madsen(4) reported contact (1031.28) with another vehicle Jona Reinemann(6)</Incident>
+<Incident et="463.4">Jona Reinemann(6) reported contact (1019.10) with another vehicle Freddi Madsen(4)</Incident>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="467.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="2" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="470.2">No Further Action</TrackLimits>
+<Score et="475.0">jiri vojtek(9) lap=2 point=1 t=47.293 et=474.920</Score>
+<TrackLimits Driver="Wawro Bart" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="478.6">No Further Action</TrackLimits>
+<Incident et="479.9">Joe Lambourne(0) reported contact (1669.40) with another vehicle Yoann Bertrand(3)</Incident>
+<Incident et="479.9">Yoann Bertrand(3) reported contact (1632.76) with another vehicle Joe Lambourne(0)</Incident>
+<TrackLimits Driver="yao Zhou" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="480.0">No Further Action</TrackLimits>
+<Incident et="480.8">Kacper Sidor(2) reported contact (1951.74) with another vehicle Jona Reinemann(6)</Incident>
+<Incident et="480.9">Jona Reinemann(6) reported contact (2290.77) with another vehicle Kacper Sidor(2)</Incident>
+<Sector Driver="Stefano Capo" ID="12" Sector="2" Class="GT3" et="481.4">Stefano Capo(12) set new best for sector 2</Sector>
+<Score et="481.4">Stefano Capo(12) lap=2 point=2 t=101.522 et=481.320</Score>
+<TrackLimits Driver="Edgars Gutmanis" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="483.6">No Further Action</TrackLimits>
+<Incident et="484.0">Joe Lambourne(0) reported contact (2267.19) with another vehicle Jona Reinemann(6)</Incident>
+<Incident et="484.0">Jona Reinemann(6) reported contact (2331.79) with another vehicle Joe Lambourne(0)</Incident>
+<TrackLimits Driver="Yoann Bertrand" ID="3" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="486.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="488.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="490.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="491.6">No Further Action</TrackLimits>
+<Score et="492.0">Demetrius Augusto(16) lap=2 point=2 t=105.763 et=491.800</Score>
+<Score et="494.2">Stefan David(20) lap=2 point=2 t=104.424 et=494.140</Score>
+<Score et="497.7">Freddi Madsen(4) lap=2 point=2 t=108.066 et=497.620</Score>
+<Score et="498.2">Laszlo J(11) lap=2 point=2 t=104.913 et=498.020</Score>
+<Score et="498.6">Yoann Bertrand(3) lap=2 point=2 t=109.202 et=498.460</Score>
+<Score et="500.6">Jona Reinemann(6) lap=2 point=2 t=109.913 et=500.420</Score>
+<Score et="501.2">Joe Lambourne(0) lap=2 point=2 t=112.242 et=501.200</Score>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="501.7">No Further Action</TrackLimits>
+<Score et="502.8">Robert Meadows(10) lap=2 point=2 t=104.306 et=502.520</Score>
+<Score et="503.8">Kacper Sidor(2) lap=2 point=2 t=113.006 et=503.746</Score>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="504.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="506.5">No Further Action</TrackLimits>
+<Score et="506.6">Wawro Bart(7) lap=2 point=2 t=105.726 et=506.480</Score>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="2" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="506.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Laszlo J" ID="11" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="506.9">No Further Action</TrackLimits>
+<Score et="507.0">Adam Musial(13) lap=2 point=2 t=114.710 et=506.960</Score>
+<Score et="508.0">yao Zhou(15) lap=2 point=2 t=103.942 et=507.740</Score>
+<Score et="508.8">Sergey Sokol(14) lap=2 point=2 t=106.078 et=508.640</Score>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="509.1">No Further Action</TrackLimits>
+<Score et="515.2">Stefano Capo(12) lap=3 point=0 t=135.245 et=515.040</Score>
+<Score et="516.0">Edgars Gutmanis(17) lap=2 point=2 t=109.600 et=516.000</Score>
+<TrackLimits Driver="Edgars Gutmanis" ID="17" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="518.5">No Further Action</TrackLimits>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="520.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Demetrius Augusto" ID="16" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="521.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="527.1">No Further Action</TrackLimits>
+<Score et="528.0">Stefan David(20) lap=3 point=0 t=138.183 et=527.900</Score>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="528.3">No Further Action</TrackLimits>
+<Score et="530.2">Demetrius Augusto(16) lap=3 point=0 t=143.854 et=529.880</Score>
+<Score et="531.8">Laszlo J(11) lap=3 point=0 t=138.692 et=531.800</Score>
+<Score et="532.0">Freddi Madsen(4) lap=3 point=0 t=142.382 et=531.940</Score>
+<Score et="532.9">Yoann Bertrand(3) lap=3 point=0 t=143.588 et=532.840</Score>
+<Score et="536.0">Jona Reinemann(6) lap=3 point=0 t=145.135 et=535.640</Score>
+<Score et="536.4">Joe Lambourne(0) lap=3 point=0 t=147.447 et=536.400</Score>
+<Score et="536.8">Robert Meadows(10) lap=3 point=0 t=138.388 et=536.600</Score>
+<Score et="537.9">Kacper Sidor(2) lap=3 point=0 t=147.150 et=537.890</Score>
+<Score et="540.6">Wawro Bart(7) lap=3 point=0 t=139.790 et=540.540</Score>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="541.1">No Further Action</TrackLimits>
+<Score et="541.2">Adam Musial(13) lap=3 point=0 t=148.940 et=541.180</Score>
+<Score et="542.0">yao Zhou(15) lap=3 point=0 t=137.975 et=541.780</Score>
+<Score et="545.6">Sergey Sokol(14) lap=3 point=0 t=142.870 et=545.420</Score>
+<TrackLimits Driver="Laszlo J" ID="11" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="550.3">No Further Action</TrackLimits>
+<Score et="550.6">Edgars Gutmanis(17) lap=3 point=0 t=144.075 et=550.480</Score>
+<TrackLimits Driver="Laszlo J" ID="11" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="552.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Robert Meadows" ID="10" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="552.8">No Further Action</TrackLimits>
+<Penalty et="552.9">Demetrius Augusto served 1st Drive Thru penalty, result: penalties=0, 1st=Drive Thru,0s</Penalty>
+<TrackLimits Driver="Yoann Bertrand" ID="3" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="553.2">No Further Action</TrackLimits>
+<Score et="554.0">jiri vojtek(9) lap=2 point=2 t=126.291 et=553.920</Score>
+<Score et="555.7">Stefano Capo(12) lap=3 point=1 t=40.565 et=555.600</Score>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="556.0">No Further Action</TrackLimits>
+<Incident et="557.8">Stefano Capo(12) reported contact (3.32) with Post</Incident>
+<TrackLimits Driver="Stefano Capo" ID="12" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="561.2">No Further Action</TrackLimits>
+<Incident et="565.5">Yoann Bertrand(3) reported contact (378.20) with another vehicle Laszlo J(11)</Incident>
+<Incident et="565.5">Laszlo J(11) reported contact (232.90) with another vehicle Yoann Bertrand(3)</Incident>
+<Incident et="566.1">Freddi Madsen(4) reported contact (769.47) with another vehicle Laszlo J(11)</Incident>
+<Incident et="566.1">Laszlo J(11) reported contact (963.82) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="566.5">Laszlo J(11) reported contact (351.72) with another vehicle Yoann Bertrand(3)</Incident>
+<Incident et="566.8">Yoann Bertrand(3) reported contact (706.12) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="566.8">Freddi Madsen(4) reported contact (791.48) with another vehicle Yoann Bertrand(3)</Incident>
+<Score et="569.6">Stefan David(20) lap=3 point=1 t=41.679 et=569.580</Score>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="3" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="572.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Yoann Bertrand" ID="3" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="573.9">No Further Action</TrackLimits>
+<Score et="574.6">Laszlo J(11) lap=3 point=1 t=42.645 et=574.440</Score>
+<Score et="575.7">Yoann Bertrand(3) lap=3 point=1 t=42.773 et=575.620</Score>
+<Score et="576.6">Jona Reinemann(6) lap=3 point=1 t=40.902 et=576.540</Score>
+<Score et="576.9">Freddi Madsen(4) lap=3 point=1 t=44.913 et=576.840</Score>
+<Score et="577.5">Robert Meadows(10) lap=3 point=1 t=40.802 et=577.400</Score>
+<Score et="578.2">Joe Lambourne(0) lap=3 point=1 t=41.791 et=578.200</Score>
+<Score et="578.8">Kacper Sidor(2) lap=3 point=1 t=40.940 et=578.830</Score>
+<Score et="582.1">Adam Musial(13) lap=3 point=1 t=40.868 et=582.060</Score>
+<Score et="582.2">Wawro Bart(7) lap=3 point=1 t=41.528 et=582.060</Score>
+<Incident et="582.4">yao Zhou(15) reported contact (4274.58) with Immovable</Incident>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="584.4">No Further Action</TrackLimits>
+<Score et="588.1">Sergey Sokol(14) lap=3 point=1 t=42.573 et=588.000</Score>
+<Score et="591.5">Demetrius Augusto(16) lap=3 point=1 t=61.478 et=591.360</Score>
+<Incident et="593.3">Freddi Madsen(4) reported contact (77.10) with Post</Incident>
+<Incident et="594.1">Freddi Madsen(4) reported contact (105.83) with Post</Incident>
+<Score et="596.2">jiri vojtek(9) lap=3 point=0 t=168.468 et=596.100</Score>
+<TrackLimits Driver="yao Zhou" ID="15" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="599.0">No Further Action</TrackLimits>
+<Score et="600.0">yao Zhou(15) lap=3 point=1 t=57.977 et=599.740</Score>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="611.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="3" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="613.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="615.9">No Further Action</TrackLimits>
+<Score et="618.2">Stefano Capo(12) lap=3 point=2 t=103.014 et=618.060</Score>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="620.7">No Further Action</TrackLimits>
+<Incident et="628.1">Kacper Sidor(2) reported contact (286.55) with another vehicle Joe Lambourne(0)</Incident>
+<Incident et="628.1">Joe Lambourne(0) reported contact (324.66) with another vehicle Kacper Sidor(2)</Incident>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="630.5">No Further Action</TrackLimits>
+<Score et="634.1">Stefan David(20) lap=3 point=2 t=106.168 et=634.080</Score>
+<Score et="637.0">Laszlo J(11) lap=3 point=2 t=105.076 et=636.880</Score>
+<TrackLimits Driver="yao Zhou" ID="15" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="637.0">No Further Action</TrackLimits>
+<Score et="639.8">Yoann Bertrand(3) lap=3 point=2 t=106.800 et=639.640</Score>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="640.6">No Further Action</TrackLimits>
+<Score et="640.8">Jona Reinemann(6) lap=3 point=2 t=104.849 et=640.480</Score>
+<Score et="641.0">Freddi Madsen(4) lap=3 point=2 t=108.997 et=640.940</Score>
+<Score et="641.7">Robert Meadows(10) lap=3 point=2 t=104.991 et=641.580</Score>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="642.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="3" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="642.9">No Further Action</TrackLimits>
+<Score et="643.2">Kacper Sidor(2) lap=3 point=2 t=105.296 et=643.186</Score>
+<Score et="643.9">Joe Lambourne(0) lap=3 point=2 t=107.416 et=643.820</Score>
+<TrackLimits Driver="Stefan David" ID="20" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="644.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="646.0">No Further Action</TrackLimits>
+<Score et="646.2">Adam Musial(13) lap=3 point=2 t=104.966 et=646.160</Score>
+<Score et="646.4">jiri vojtek(9) lap=3 point=1 t=50.185 et=646.280</Score>
+<Score et="647.2">Wawro Bart(7) lap=3 point=2 t=106.531 et=647.060</Score>
+<TrackLimits Driver="Wawro Bart" ID="7" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="648.8">No Further Action</TrackLimits>
+<Score et="652.0">Stefano Capo(12) lap=4 point=0 t=136.898 et=651.940</Score>
+<Score et="652.4">Sergey Sokol(14) lap=3 point=2 t=106.921 et=652.340</Score>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="653.3">No Further Action</TrackLimits>
+<Score et="654.4">Demetrius Augusto(16) lap=3 point=2 t=124.422 et=654.300</Score>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="657.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Laszlo J" ID="11" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="663.9">No Further Action</TrackLimits>
+<Score et="664.8">yao Zhou(15) lap=3 point=2 t=122.772 et=664.540</Score>
+<Score et="668.4">Stefan David(20) lap=4 point=0 t=140.342 et=668.260</Score>
+<TrackLimits Driver="Stefano Capo" ID="12" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="668.6">No Further Action</TrackLimits>
+<Incident et="670.7">Robert Meadows(10) reported contact (48.89) with another vehicle Jona Reinemann(6)</Incident>
+<Incident et="670.8">Jona Reinemann(6) reported contact (57.68) with another vehicle Robert Meadows(10)</Incident>
+<TrackLimits Driver="yao Zhou" ID="15" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="671.0">No Further Action</TrackLimits>
+<Score et="671.3">Laszlo J(11) lap=4 point=0 t=139.422 et=671.220</Score>
+<Score et="674.3">Yoann Bertrand(3) lap=4 point=0 t=141.444 et=674.280</Score>
+<Score et="675.7">Freddi Madsen(4) lap=4 point=0 t=143.671 et=675.600</Score>
+<Score et="676.2">Robert Meadows(10) lap=4 point=0 t=139.351 et=675.940</Score>
+<Score et="676.2">Jona Reinemann(6) lap=4 point=0 t=140.449 et=676.080</Score>
+<Score et="677.2">Kacper Sidor(2) lap=4 point=0 t=139.300 et=677.190</Score>
+<Score et="678.6">Joe Lambourne(0) lap=4 point=0 t=142.183 et=678.580</Score>
+<Score et="680.2">Adam Musial(13) lap=4 point=0 t=138.928 et=680.120</Score>
+<Score et="681.6">Wawro Bart(7) lap=4 point=0 t=140.961 et=681.500</Score>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="683.4">No Further Action</TrackLimits>
+<Score et="687.0">Sergey Sokol(14) lap=4 point=0 t=141.498 et=686.920</Score>
+<Score et="688.7">Demetrius Augusto(16) lap=4 point=0 t=158.656 et=688.540</Score>
+<TrackLimits Driver="Yoann Bertrand" ID="3" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="691.1">No Further Action</TrackLimits>
+<Score et="692.3">Stefano Capo(12) lap=4 point=1 t=40.300 et=692.240</Score>
+<Sector et="693.3">Edgars Gutmanis(17) reports new suspension damage</Sector>
+<Sector et="693.3">Wawro Bart(7) reports new suspension damage</Sector>
+<Incident et="693.4">Edgars Gutmanis(17) reported contact (4656.23) with another vehicle Wawro Bart(7)</Incident>
+<Incident et="693.4">Wawro Bart(7) reported contact (4698.10) with another vehicle Edgars Gutmanis(17)</Incident>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="693.4">No Further Action</TrackLimits>
+<Incident et="694.0">Kacper Sidor(2) reported contact (781.10) with another vehicle Jona Reinemann(6)</Incident>
+<Incident et="694.2">Wawro Bart(7) reported contact (1284.53) with Immovable</Incident>
+<Incident et="694.6">Jona Reinemann(6) reported contact (563.71) with another vehicle Kacper Sidor(2)</Incident>
+<TrackLimits Driver="Adam Musial" ID="13" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="696.9">No Further Action</TrackLimits>
+<Score et="699.1">yao Zhou(15) lap=4 point=0 t=157.029 et=698.800</Score>
+<TrackLimits Driver="Wawro Bart" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="702.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Edgars Gutmanis" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="703.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Stefano Capo" ID="12" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="704.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Sergey Sokol" ID="14" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="705.4">No Further Action</TrackLimits>
+<Score et="709.6">Stefan David(20) lap=4 point=1 t=41.219 et=709.460</Score>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="710.1">No Further Action</TrackLimits>
+<Score et="712.3">Laszlo J(11) lap=4 point=1 t=40.990 et=712.220</Score>
+<Score et="716.2">Yoann Bertrand(3) lap=4 point=1 t=41.859 et=716.140</Score>
+<TrackLimits Driver="Robert Meadows" ID="10" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="716.5">No Further Action</TrackLimits>
+<Score et="716.8">Freddi Madsen(4) lap=4 point=1 t=41.090 et=716.700</Score>
+<Score et="719.2">Jona Reinemann(6) lap=4 point=1 t=42.821 et=718.900</Score>
+<Score et="719.4">Kacper Sidor(2) lap=4 point=1 t=42.185 et=719.375</Score>
+<Score et="720.6">Joe Lambourne(0) lap=4 point=1 t=42.002 et=720.580</Score>
+<Score et="721.8">Adam Musial(13) lap=4 point=1 t=41.506 et=721.620</Score>
+<Score et="723.9">jiri vojtek(9) lap=3 point=2 t=127.748 et=723.840</Score>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="724.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="726.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="4" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="726.4">No Further Action</TrackLimits>
+<Score et="727.5">Wawro Bart(7) lap=4 point=1 t=45.851 et=727.340</Score>
+<Score et="730.5">Demetrius Augusto(16) lap=4 point=1 t=41.766 et=730.300</Score>
+<Score et="730.9">Sergey Sokol(14) lap=4 point=1 t=43.908 et=730.820</Score>
+<TrackLimits Driver="Edgars Gutmanis" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="733.3">No Further Action</TrackLimits>
+<Score et="736.0">Robert Meadows(10) lap=4 point=1 t=59.836 et=735.780</Score>
+<Score et="740.0">yao Zhou(15) lap=4 point=1 t=40.904 et=739.700</Score>
+<TrackLimits Driver="Stefan David" ID="20" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="743.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Stefan David" ID="20" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="746.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Yoann Bertrand" ID="3" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="751.8">No Further Action</TrackLimits>
+<Score et="754.3">Stefano Capo(12) lap=4 point=2 t=102.252 et=754.200</Score>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="756.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="759.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Edgars Gutmanis" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="763.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Wawro Bart" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="765.6">No Further Action</TrackLimits>
+<Score et="765.8">jiri vojtek(9) lap=4 point=0 t=169.666 et=765.760</Score>
+<TrackLimits Driver="yao Zhou" ID="15" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="772.3">No Further Action</TrackLimits>
+<Score et="773.4">Stefan David(20) lap=4 point=2 t=105.087 et=773.340</Score>
+<Score et="774.9">Laszlo J(11) lap=4 point=2 t=103.670 et=774.900</Score>
+<Score et="780.0">Freddi Madsen(4) lap=4 point=2 t=104.322 et=779.920</Score>
+<Score et="780.8">Yoann Bertrand(3) lap=4 point=2 t=106.388 et=780.680</Score>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="4" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="781.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Yoann Bertrand" ID="3" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="782.0">No Further Action</TrackLimits>
+<Incident et="782.8">yao Zhou(15) reported contact (49.23) with Sign</Incident>
+<Score et="783.3">Jona Reinemann(6) lap=4 point=2 t=107.087 et=783.180</Score>
+<Score et="783.5">Kacper Sidor(2) lap=4 point=2 t=106.317 et=783.507</Score>
+<TrackLimits Driver="Wawro Bart" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="786.0">No Further Action</TrackLimits>
+<TrackLimits Driver="yao Zhou" ID="15" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="786.3">No Further Action</TrackLimits>
+<Score et="788.8">Stefano Capo(12) lap=5 point=0 t=136.750 et=788.680</Score>
+<Score et="789.1">Joe Lambourne(0) lap=4 point=2 t=110.426 et=789.020</Score>
+<Score et="789.5">Adam Musial(13) lap=4 point=2 t=109.326 et=789.440</Score>
+<TrackLimits Driver="Adam Musial" ID="13" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="790.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="792.1">No Further Action</TrackLimits>
+<Score et="793.8">Demetrius Augusto(16) lap=4 point=2 t=105.004 et=793.540</Score>
+<Score et="794.4">Sergey Sokol(14) lap=4 point=2 t=107.414 et=794.340</Score>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="795.4">No Further Action</TrackLimits>
+<Score et="795.8">Wawro Bart(7) lap=4 point=2 t=114.164 et=795.660</Score>
+<Score et="798.8">Robert Meadows(10) lap=4 point=2 t=122.672 et=798.620</Score>
+<TrackLimits Driver="Sergey Sokol" ID="14" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="801.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Wawro Bart" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="801.9">No Further Action</TrackLimits>
+<Score et="802.4">yao Zhou(15) lap=4 point=2 t=103.262 et=802.060</Score>
+<TrackLimits Driver="Stefano Capo" ID="12" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="805.1">No Further Action</TrackLimits>
+<Score et="807.1">Stefan David(20) lap=5 point=0 t=138.829 et=807.080</Score>
+<TrackLimits Driver="Yoann Bertrand" ID="3" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="807.4">No Further Action</TrackLimits>
+<Score et="808.5">Laszlo J(11) lap=5 point=0 t=137.212 et=808.440</Score>
+<Score et="813.8">Freddi Madsen(4) lap=5 point=0 t=138.085 et=813.700</Score>
+<Score et="815.6">Yoann Bertrand(3) lap=5 point=0 t=141.278 et=815.560</Score>
+<Score et="817.8">Jona Reinemann(6) lap=5 point=0 t=141.515 et=817.600</Score>
+<Score et="818.4">Kacper Sidor(2) lap=5 point=0 t=141.154 et=818.345</Score>
+<Score et="823.6">Joe Lambourne(0) lap=5 point=0 t=144.965 et=823.560</Score>
+<Score et="824.4">Adam Musial(13) lap=5 point=0 t=144.253 et=824.360</Score>
+<Score et="827.6">Demetrius Augusto(16) lap=5 point=0 t=138.694 et=827.240</Score>
+<Score et="828.7">Sergey Sokol(14) lap=5 point=0 t=141.600 et=828.520</Score>
+<Score et="830.0">Stefano Capo(12) lap=5 point=1 t=41.254 et=829.940</Score>
+<Score et="832.8">Robert Meadows(10) lap=5 point=0 t=156.673 et=832.620</Score>
+<Score et="835.4">Wawro Bart(7) lap=5 point=0 t=153.789 et=835.280</Score>
+<Score et="836.3">yao Zhou(15) lap=5 point=0 t=137.261 et=836.060</Score>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="836.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Stefano Capo" ID="12" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="842.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Sergey Sokol" ID="14" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="846.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="847.9">No Further Action</TrackLimits>
+<Score et="848.4">Stefan David(20) lap=5 point=1 t=41.304 et=848.380</Score>
+<TrackLimits Driver="Sergey Sokol" ID="14" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="849.3">No Further Action</TrackLimits>
+<Score et="849.8">Laszlo J(11) lap=5 point=1 t=41.279 et=849.720</Score>
+<Score et="855.4">Freddi Madsen(4) lap=5 point=1 t=41.637 et=855.320</Score>
+<Score et="857.9">Yoann Bertrand(3) lap=5 point=1 t=42.294 et=857.860</Score>
+<TrackLimits Driver="yao Zhou" ID="15" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="858.5">No Further Action</TrackLimits>
+<Score et="859.7">Kacper Sidor(2) lap=5 point=1 t=41.313 et=859.658</Score>
+<Score et="860.8">Jona Reinemann(6) lap=5 point=1 t=42.960 et=860.560</Score>
+<Score et="865.6">Adam Musial(13) lap=5 point=1 t=41.173 et=865.540</Score>
+<Score et="865.8">Joe Lambourne(0) lap=5 point=1 t=42.243 et=865.800</Score>
+<Score et="868.7">Demetrius Augusto(16) lap=5 point=1 t=41.195 et=868.420</Score>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="869.1">No Further Action</TrackLimits>
+<Incident et="870.3">Joe Lambourne(0) reported contact (98.70) with another vehicle Adam Musial(13)</Incident>
+<Incident et="870.3">Adam Musial(13) reported contact (90.30) with another vehicle Joe Lambourne(0)</Incident>
+<Incident et="870.5">Joe Lambourne(0) reported contact (94.94) with another vehicle Adam Musial(13)</Incident>
+<Score et="870.7">Sergey Sokol(14) lap=5 point=1 t=42.082 et=870.600</Score>
+<Score et="874.2">Robert Meadows(10) lap=5 point=1 t=41.326 et=873.940</Score>
+<Score et="877.7">yao Zhou(15) lap=5 point=1 t=41.378 et=877.440</Score>
+<TrackLimits Driver="Stefan David" ID="20" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="880.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Stefan David" ID="20" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="885.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="5" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="890.7">No Further Action</TrackLimits>
+<Score et="892.2">Stefano Capo(12) lap=5 point=2 t=103.470 et=892.160</Score>
+<TrackLimits Driver="Stefan David" ID="20" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="901.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="903.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Sergey Sokol" ID="14" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="903.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Robert Meadows" ID="10" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="906.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Sergey Sokol" ID="14" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="907.4">No Further Action</TrackLimits>
+<Score et="911.8">Laszlo J(11) lap=5 point=2 t=103.257 et=911.700</Score>
+<Score et="912.9">Stefan David(20) lap=5 point=2 t=105.773 et=912.860</Score>
+<Score et="918.8">Freddi Madsen(4) lap=5 point=2 t=105.045 et=918.740</Score>
+<Score et="921.8">Yoann Bertrand(3) lap=5 point=2 t=106.222 et=921.780</Score>
+<Score et="922.6">Kacper Sidor(2) lap=5 point=2 t=104.226 et=922.570</Score>
+<Score et="925.7">Stefano Capo(12) lap=6 point=0 t=136.912 et=925.600</Score>
+<Score et="925.8">Jona Reinemann(6) lap=5 point=2 t=108.103 et=925.700</Score>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="927.3">No Further Action</TrackLimits>
+<Score et="930.7">Adam Musial(13) lap=5 point=2 t=106.310 et=930.680</Score>
+<Score et="931.4">Joe Lambourne(0) lap=5 point=2 t=107.857 et=931.400</Score>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="932.0">No Further Action</TrackLimits>
+<Score et="932.0">Demetrius Augusto(16) lap=5 point=2 t=104.517 et=931.760</Score>
+<Score et="935.0">Sergey Sokol(14) lap=5 point=2 t=106.350 et=934.880</Score>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="935.2">No Further Action</TrackLimits>
+<Score et="937.5">Robert Meadows(10) lap=5 point=2 t=104.714 et=937.340</Score>
+<Score et="941.0">yao Zhou(15) lap=5 point=2 t=104.692 et=940.760</Score>
+<TrackLimits Driver="Sergey Sokol" ID="14" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="941.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Stefano Capo" ID="12" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="942.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Stefan David" ID="20" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="945.4">No Further Action</TrackLimits>
+<Score et="945.4">Laszlo J(11) lap=6 point=0 t=136.832 et=945.260</Score>
+<Score et="947.6">Stefan David(20) lap=6 point=0 t=140.418 et=947.500</Score>
+<Penalty Driver="jiri vojtek" ID="9" Penalty="Stop/Go" Time="10" Laps="0" Reason="Speeding In Pitlane" et="949.6">jiri vojtek received Stop/Go penalty, 10s, 0laps for Speeding In Pitlane. Result: penalties=1, 1st=Stop/Go,10s</Penalty>
+<Incident et="950.2">yao Zhou(15) reported contact (3993.70) with Immovable</Incident>
+<Score et="952.7">Freddi Madsen(4) lap=6 point=0 t=138.925 et=952.620</Score>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="954.6">No Further Action</TrackLimits>
+<TrackLimits Driver="yao Zhou" ID="15" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="956.0">No Further Action</TrackLimits>
+<Score et="956.4">Yoann Bertrand(3) lap=6 point=0 t=140.764 et=956.320</Score>
+<Score et="956.6">Kacper Sidor(2) lap=6 point=0 t=138.263 et=956.608</Score>
+<TrackLimits Driver="yao Zhou" ID="15" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="960.8">No Further Action</TrackLimits>
+<Score et="961.9">Jona Reinemann(6) lap=6 point=0 t=144.206 et=961.800</Score>
+<Score et="965.2">Adam Musial(13) lap=6 point=0 t=140.815 et=965.180</Score>
+<Score et="965.6">Joe Lambourne(0) lap=6 point=0 t=142.009 et=965.560</Score>
+<Score et="966.0">Demetrius Augusto(16) lap=6 point=0 t=138.592 et=965.820</Score>
+<Score et="967.0">Stefano Capo(12) lap=6 point=1 t=41.366 et=966.960</Score>
+<TrackLimits Driver="Robert Meadows" ID="10" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="967.2">No Further Action</TrackLimits>
+<TrackLimits Driver="yao Zhou" ID="15" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="968.6">No Further Action</TrackLimits>
+<Score et="969.1">Sergey Sokol(14) lap=6 point=0 t=140.472 et=969.000</Score>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="970.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Stefan David" ID="20" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="971.1">No Further Action</TrackLimits>
+<Score et="971.1">Robert Meadows(10) lap=6 point=0 t=138.378 et=971.000</Score>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="974.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="981.5">No Further Action</TrackLimits>
+<Incident et="982.8">Joe Lambourne(0) reported contact (876.35) with another vehicle Demetrius Augusto(16)</Incident>
+<Incident et="982.8">Demetrius Augusto(16) reported contact (699.69) with another vehicle Joe Lambourne(0)</Incident>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="983.5">No Further Action</TrackLimits>
+<Score et="985.9">Laszlo J(11) lap=6 point=1 t=40.559 et=985.820</Score>
+<TrackLimits Driver="Adam Musial" ID="13" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="987.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Sergey Sokol" ID="14" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="989.4">No Further Action</TrackLimits>
+<Score et="994.2">Freddi Madsen(4) lap=6 point=1 t=41.512 et=994.120</Score>
+<Score et="994.2">Stefan David(20) lap=6 point=1 t=46.634 et=994.140</Score>
+<Score et="996.2">jiri vojtek(9) lap=4 point=1 t=230.287 et=996.040</Score>
+<Score et="997.4">Yoann Bertrand(3) lap=6 point=1 t=41.010 et=997.340</Score>
+<Score et="997.6">Kacper Sidor(2) lap=6 point=1 t=40.943 et=997.551</Score>
+<Incident et="1000.4">Freddi Madsen(4) reported contact (26.05) with another vehicle Stefan David(20)</Incident>
+<Incident et="1000.4">Stefan David(20) reported contact (41.07) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="1000.5">Freddi Madsen(4) reported contact (186.53) with another vehicle Stefan David(20)</Incident>
+<Incident et="1000.5">Stefan David(20) reported contact (167.33) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="1000.5">Freddi Madsen(4) reported contact (195.85) with another vehicle Stefan David(20)</Incident>
+<Incident et="1002.5">Freddi Madsen(4) reported contact (141.80) with another vehicle Stefan David(20)</Incident>
+<Incident et="1002.5">Stefan David(20) reported contact (33.73) with another vehicle Freddi Madsen(4)</Incident>
+<Score et="1003.0">yao Zhou(15) lap=6 point=0 t=166.604 et=1002.660</Score>
+<Score et="1004.4">Jona Reinemann(6) lap=6 point=1 t=42.204 et=1004.020</Score>
+<Incident et="1004.5">Freddi Madsen(4) reported contact (16.82) with another vehicle Stefan David(20)</Incident>
+<Incident et="1004.5">Stefan David(20) reported contact (7.87) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="1004.5">Freddi Madsen(4) reported contact (41.37) with another vehicle Stefan David(20)</Incident>
+<Incident et="1004.5">Freddi Madsen(4) reported contact (193.55) with another vehicle Stefan David(20)</Incident>
+<Incident et="1004.5">Stefan David(20) reported contact (152.50) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="1007.1">Freddi Madsen(4) reported contact (9.84) with Sign</Incident>
+<Incident et="1007.1">Freddi Madsen(4) reported contact (15.24) with Sign</Incident>
+<Incident et="1007.1">Freddi Madsen(4) reported contact (11.86) with Sign</Incident>
+<Score et="1007.4">Joe Lambourne(0) lap=6 point=1 t=41.760 et=1007.320</Score>
+<Score et="1008.2">Adam Musial(13) lap=6 point=1 t=42.959 et=1008.140</Score>
+<Score et="1008.6">Demetrius Augusto(16) lap=6 point=1 t=42.611 et=1008.440</Score>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1010.1">No Further Action</TrackLimits>
+<Score et="1010.5">Sergey Sokol(14) lap=6 point=1 t=41.404 et=1010.400</Score>
+<Score et="1012.2">Robert Meadows(10) lap=6 point=1 t=41.032 et=1012.020</Score>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="6" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1012.3">No Further Action</TrackLimits>
+<Incident et="1013.5">Kacper Sidor(2) reported contact (227.75) with another vehicle jiri vojtek(9)</Incident>
+<Incident et="1013.6">jiri vojtek(9) reported contact (301.79) with another vehicle Kacper Sidor(2)</Incident>
+<Incident et="1015.1">Kacper Sidor(2) reported contact (309.88) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="1015.1">Freddi Madsen(4) reported contact (176.86) with another vehicle Kacper Sidor(2)</Incident>
+<Incident et="1015.9">Kacper Sidor(2) reported contact (67.90) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="1016.0">Freddi Madsen(4) reported contact (102.86) with another vehicle Kacper Sidor(2)</Incident>
+<Incident et="1016.8">Kacper Sidor(2) reported contact (91.00) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="1016.9">Freddi Madsen(4) reported contact (56.57) with another vehicle Kacper Sidor(2)</Incident>
+<Incident et="1017.6">Freddi Madsen(4) reported contact (265.96) with another vehicle Kacper Sidor(2)</Incident>
+<Incident et="1017.6">Kacper Sidor(2) reported contact (272.29) with another vehicle Freddi Madsen(4)</Incident>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1017.9">No Further Action</TrackLimits>
+<Sector et="1019.1">Freddi Madsen(4) reports new suspension damage</Sector>
+<Incident et="1019.1">Freddi Madsen(4) reported contact (4387.30) with Immovable</Incident>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="6" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1020.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="6" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1023.5">No Further Action</TrackLimits>
+<Score et="1026.9">Wawro Bart(7) lap=5 point=1 t=191.511 et=1026.800</Score>
+<Sector Driver="Stefano Capo" ID="12" Sector="2" Class="GT3" et="1028.4">Stefano Capo(12) set new best for sector 2</Sector>
+<Score et="1028.4">Stefano Capo(12) lap=6 point=2 t=102.741 et=1028.340</Score>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="6" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1029.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Stefan David" ID="20" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1031.8">No Further Action</TrackLimits>
+<Incident et="1043.5">Freddi Madsen(4) reported contact (469.86) with another vehicle Demetrius Augusto(16)</Incident>
+<Incident et="1043.6">Demetrius Augusto(16) reported contact (492.14) with another vehicle Freddi Madsen(4)</Incident>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1043.7">No Further Action</TrackLimits>
+<Incident et="1044.3">Freddi Madsen(4) reported contact (248.51) with another vehicle Demetrius Augusto(16)</Incident>
+<TrackLimits Driver="Demetrius Augusto" ID="16" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1044.3">No Further Action</TrackLimits>
+<Incident et="1044.4">Demetrius Augusto(16) reported contact (448.47) with another vehicle Freddi Madsen(4)</Incident>
+<Score et="1044.7">yao Zhou(15) lap=6 point=1 t=41.736 et=1044.400</Score>
+<Incident et="1048.5">Freddi Madsen(4) reported contact (72.06) with another vehicle Demetrius Augusto(16)</Incident>
+<Score et="1048.6">Laszlo J(11) lap=6 point=2 t=103.310 et=1048.580</Score>
+<Incident et="1048.6">Demetrius Augusto(16) reported contact (106.39) with another vehicle Freddi Madsen(4)</Incident>
+<Score et="1059.2">Stefan David(20) lap=6 point=2 t=111.576 et=1059.080</Score>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1059.6">No Further Action</TrackLimits>
+<Score et="1061.5">Kacper Sidor(2) lap=6 point=2 t=104.866 et=1061.474</Score>
+<Score et="1061.6">Yoann Bertrand(3) lap=6 point=2 t=105.237 et=1061.560</Score>
+<Score et="1061.9">Stefano Capo(12) lap=7 point=0 t=136.219 et=1061.820</Score>
+<Incident et="1063.7">Freddi Madsen(4) reported contact (121.58) with another vehicle Joe Lambourne(0)</Incident>
+<Incident et="1063.7">Joe Lambourne(0) reported contact (280.20) with another vehicle Freddi Madsen(4)</Incident>
+<TrackLimits Driver="Demetrius Augusto" ID="16" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1065.6">No Further Action</TrackLimits>
+<Score et="1068.3">Jona Reinemann(6) lap=6 point=2 t=106.387 et=1068.200</Score>
+<Incident et="1071.2">Freddi Madsen(4) reported contact (1754.97) with another vehicle jiri vojtek(9)</Incident>
+<Incident et="1071.2">jiri vojtek(9) reported contact (709.63) with another vehicle Freddi Madsen(4)</Incident>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1072.2">No Further Action</TrackLimits>
+<Incident et="1073.1">jiri vojtek(9) reported contact (1828.53) with another vehicle Demetrius Augusto(16)</Incident>
+<Incident et="1073.2">Demetrius Augusto(16) reported contact (1892.52) with another vehicle jiri vojtek(9)</Incident>
+<Incident et="1073.3">Freddi Madsen(4) reported contact (2516.84) with another vehicle jiri vojtek(9)</Incident>
+<Incident et="1073.3">jiri vojtek(9) reported contact (2522.43) with another vehicle Freddi Madsen(4)</Incident>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="6" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1073.5">No Further Action</TrackLimits>
+<Score et="1073.7">Freddi Madsen(4) lap=6 point=2 t=120.981 et=1073.600</Score>
+<Score et="1073.7">jiri vojtek(9) lap=4 point=2 t=307.913 et=1073.680</Score>
+<Score et="1073.8">Joe Lambourne(0) lap=6 point=2 t=108.217 et=1073.780</Score>
+<Score et="1074.0">Demetrius Augusto(16) lap=6 point=2 t=108.022 et=1073.840</Score>
+<Score et="1074.3">Adam Musial(13) lap=6 point=2 t=109.056 et=1074.240</Score>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1075.1">No Further Action</TrackLimits>
+<Score et="1075.4">Sergey Sokol(14) lap=6 point=2 t=106.219 et=1075.220</Score>
+<Score et="1075.9">Robert Meadows(10) lap=6 point=2 t=104.748 et=1075.740</Score>
+<Incident et="1076.2">jiri vojtek(9) reported contact (160.63) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="1076.5">Freddi Madsen(4) reported contact (157.69) with another vehicle jiri vojtek(9)</Incident>
+<Incident et="1076.8">Freddi Madsen(4) reported contact (484.92) with another vehicle jiri vojtek(9)</Incident>
+<Incident et="1076.8">jiri vojtek(9) reported contact (413.23) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="1076.8">Freddi Madsen(4) reported contact (1101.22) with Immovable</Incident>
+<Incident et="1076.9">jiri vojtek(9) reported contact (1432.84) with Immovable</Incident>
+<Incident et="1077.2">jiri vojtek(9) reported contact (16.65) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="1077.6">jiri vojtek(9) reported contact (167.33) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="1077.6">jiri vojtek(9) reported contact (167.61) with another vehicle Freddi Madsen(4)</Incident>
+<Incident et="1079.5">jiri vojtek(9) reported contact (873.81) with Immovable</Incident>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="6" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1080.4">No Further Action</TrackLimits>
+<Incident et="1081.2">jiri vojtek(9) reported contact (28.33) with Immovable</Incident>
+<Score et="1082.6">Laszlo J(11) lap=7 point=0 t=137.233 et=1082.500</Score>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1083.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="6" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1086.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Stefan David" ID="20" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1087.7">No Further Action</TrackLimits>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1087.8">No Further Action</TrackLimits>
+<Score et="1091.4">Wawro Bart(7) lap=5 point=2 t=255.931 et=1091.220</Score>
+<Score et="1093.5">Stefan David(20) lap=7 point=0 t=145.921 et=1093.420</Score>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1093.7">No Further Action</TrackLimits>
+<Score et="1095.6">Kacper Sidor(2) lap=7 point=0 t=139.017 et=1095.625</Score>
+<Score et="1096.3">Yoann Bertrand(3) lap=7 point=0 t=139.909 et=1096.240</Score>
+<TrackLimits Driver="Sergey Sokol" ID="14" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1100.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Demetrius Augusto" ID="16" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1101.5">No Further Action</TrackLimits>
+<Score et="1102.4">Stefano Capo(12) lap=7 point=1 t=40.545 et=1102.360</Score>
+<Score et="1102.6">Jona Reinemann(6) lap=7 point=0 t=140.669 et=1102.480</Score>
+<Score et="1109.0">Joe Lambourne(0) lap=7 point=0 t=143.393 et=1108.960</Score>
+<Score et="1109.2">yao Zhou(15) lap=6 point=2 t=106.171 et=1108.840</Score>
+<Score et="1109.4">Demetrius Augusto(16) lap=7 point=0 t=143.362 et=1109.180</Score>
+<Score et="1109.5">Adam Musial(13) lap=7 point=0 t=144.228 et=1109.420</Score>
+<Score et="1109.9">Sergey Sokol(14) lap=7 point=0 t=140.757 et=1109.740</Score>
+<Score et="1110.5">Robert Meadows(10) lap=7 point=0 t=139.331 et=1110.320</Score>
+<TrackLimits Driver="yao Zhou" ID="15" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1114.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Wawro Bart" ID="7" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1117.9">No Further Action</TrackLimits>
+<Score et="1118.2">Freddi Madsen(4) lap=7 point=0 t=165.573 et=1118.200</Score>
+<Score et="1122.8">Laszlo J(11) lap=7 point=1 t=40.237 et=1122.740</Score>
+<Incident et="1123.9">Adam Musial(13) reported contact (875.10) with another vehicle Sergey Sokol(14)</Incident>
+<Incident et="1123.9">Sergey Sokol(14) reported contact (934.82) with another vehicle Adam Musial(13)</Incident>
+<Score et="1125.6">Wawro Bart(7) lap=6 point=0 t=290.234 et=1125.520</Score>
+<Score et="1125.9">jiri vojtek(9) lap=5 point=0 t=360.046 et=1125.800</Score>
+<TrackLimits Driver="Demetrius Augusto" ID="16" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1126.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="7" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="1126.7">Warning</TrackLimits>
+<TrackLimits Driver="Sergey Sokol" ID="14" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1127.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Laszlo J" ID="11" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1134.9">No Further Action</TrackLimits>
+<Score et="1135.1">Stefan David(20) lap=7 point=1 t=41.586 et=1135.000</Score>
+<Score et="1136.3">Kacper Sidor(2) lap=7 point=1 t=40.656 et=1136.281</Score>
+<TrackLimits Driver="yao Zhou" ID="15" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1136.5">No Further Action</TrackLimits>
+<Score et="1137.3">Yoann Bertrand(3) lap=7 point=1 t=41.014 et=1137.260</Score>
+<Score et="1144.0">Jona Reinemann(6) lap=7 point=1 t=41.515 et=1144.000</Score>
+<Score et="1145.2">yao Zhou(15) lap=7 point=0 t=142.245 et=1144.920</Score>
+<Score et="1150.4">Joe Lambourne(0) lap=7 point=1 t=-1.000 et=1150.340</Score>
+<Score et="1151.2">Demetrius Augusto(16) lap=7 point=1 t=41.701 et=1150.880</Score>
+<Score et="1151.6">Adam Musial(13) lap=7 point=1 t=42.095 et=1151.500</Score>
+<Score et="1152.4">Sergey Sokol(14) lap=7 point=1 t=42.512 et=1152.260</Score>
+<Score et="1153.0">Robert Meadows(10) lap=7 point=1 t=42.505 et=1152.840</Score>
+<TrackLimits Driver="Laszlo J" ID="11" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1157.6">No Further Action</TrackLimits>
+<Score et="1160.0">Freddi Madsen(4) lap=7 point=1 t=41.804 et=1160.000</Score>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="7" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1160.5">No Further Action</TrackLimits>
+<TrackLimits Driver="yao Zhou" ID="15" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1161.9">No Further Action</TrackLimits>
+<Incident et="1162.5">Demetrius Augusto(16) reported contact (62.76) with another vehicle Joe Lambourne(0)</Incident>
+<Score et="1164.0">Stefano Capo(12) lap=7 point=2 t=-1.000 et=1164.000</Score>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1165.7">No Further Action</TrackLimits>
+<Score et="1166.7">Wawro Bart(7) lap=6 point=1 t=41.128 et=1166.640</Score>
+<TrackLimits Driver="Stefano Capo" ID="12" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1168.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="7" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1170.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Yoann Bertrand" ID="3" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1171.1">No Further Action</TrackLimits>
+<Score et="1184.7">Laszlo J(11) lap=7 point=2 t=102.151 et=1184.660</Score>
+<TrackLimits Driver="Sergey Sokol" ID="14" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1186.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Robert Meadows" ID="10" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1187.1">No Further Action</TrackLimits>
+<Score et="1187.4">yao Zhou(15) lap=7 point=1 t=42.230 et=1187.140</Score>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="7" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1195.9">No Further Action</TrackLimits>
+<Penalty Driver="jiri vojtek" ID="9" Penalty="Stop/Go" Time="10" Laps="0" Reason="Speeding In Pitlane" et="1197.3">jiri vojtek received Stop/Go penalty, 10s, 0laps for Speeding In Pitlane. Result: penalties=2, 1st=Stop/Go,10s</Penalty>
+<Sector Driver="Stefano Capo" ID="12" Sector="3" Class="GT3" et="1197.3">Stefano Capo(12) set new best for sector 3</Sector>
+<Score et="1197.4">Stefano Capo(12) lap=8 point=0 t=135.471 et=1197.300</Score>
+<Score et="1198.5">Stefan David(20) lap=7 point=2 t=105.032 et=1198.460</Score>
+<Score et="1198.9">Kacper Sidor(2) lap=7 point=2 t=103.292 et=1198.917</Score>
+<Score et="1201.1">Yoann Bertrand(3) lap=7 point=2 t=104.785 et=1201.020</Score>
+<TrackLimits Driver="Wawro Bart" ID="7" Lap="6" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1201.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1202.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Edgars Gutmanis" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1202.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Yoann Bertrand" ID="3" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1202.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Stefan David" ID="20" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1204.1">No Further Action</TrackLimits>
+<Score et="1211.4">Jona Reinemann(6) lap=7 point=2 t=108.843 et=1211.320</Score>
+<Score et="1213.4">Demetrius Augusto(16) lap=7 point=2 t=104.023 et=1213.220</Score>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1214.6">No Further Action</TrackLimits>
+<Score et="1215.2">Adam Musial(13) lap=7 point=2 t=105.639 et=1215.040</Score>
+<Score et="1216.4">Joe Lambourne(0) lap=7 point=2 t=-1.000 et=1216.340</Score>
+<Score et="1216.6">Sergey Sokol(14) lap=7 point=2 t=106.715 et=1216.460</Score>
+<Score et="1216.8">Robert Meadows(10) lap=7 point=2 t=106.424 et=1216.760</Score>
+<Score et="1218.0">Laszlo J(11) lap=8 point=0 t=135.460 et=1217.960</Score>
+<TrackLimits Driver="Adam Musial" ID="13" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1221.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Stefano Capo" ID="12" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1222.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Sergey Sokol" ID="14" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1222.6">No Further Action</TrackLimits>
+<Score et="1223.4">Freddi Madsen(4) lap=7 point=2 t=105.124 et=1223.320</Score>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="7" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1225.6">No Further Action</TrackLimits>
+<Incident et="1227.9">Joe Lambourne(0) reported contact (266.17) with another vehicle Robert Meadows(10)</Incident>
+<Incident et="1227.9">Robert Meadows(10) reported contact (272.22) with another vehicle Joe Lambourne(0)</Incident>
+<Incident et="1228.4">Joe Lambourne(0) reported contact (124.25) with another vehicle Robert Meadows(10)</Incident>
+<Incident et="1228.6">Robert Meadows(10) reported contact (171.71) with another vehicle Joe Lambourne(0)</Incident>
+<Incident et="1228.7">Joe Lambourne(0) reported contact (482.59) with another vehicle Robert Meadows(10)</Incident>
+<Incident et="1229.0">Robert Meadows(10) reported contact (317.85) with another vehicle Joe Lambourne(0)</Incident>
+<Sector et="1229.9">Robert Meadows(10) reports new suspension damage</Sector>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="7" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1230.0">No Further Action</TrackLimits>
+<Incident et="1230.0">Robert Meadows(10) reported contact (4105.13) with Immovable</Incident>
+<Sector et="1230.1">Robert Meadows(10) reports new suspension damage</Sector>
+<Score et="1230.3">Wawro Bart(7) lap=6 point=2 t=104.708 et=1230.220</Score>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="7" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1232.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Robert Meadows" ID="10" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1232.1">No Further Action</TrackLimits>
+<Score et="1232.6">Stefan David(20) lap=8 point=0 t=139.140 et=1232.560</Score>
+<Score et="1232.7">Kacper Sidor(2) lap=8 point=0 t=137.086 et=1232.711</Score>
+<Score et="1235.6">Yoann Bertrand(3) lap=8 point=0 t=139.296 et=1235.540</Score>
+<Score et="1237.8">Stefano Capo(12) lap=8 point=1 t=40.491 et=1237.780</Score>
+<Score et="1238.2">Edgars Gutmanis(17) lap=3 point=1 t=687.617 et=1238.100</Score>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1240.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Demetrius Augusto" ID="16" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1241.8">No Further Action</TrackLimits>
+<Incident et="1245.7">Robert Meadows(10) reported contact (314.83) with Immovable</Incident>
+<Score et="1246.6">Jona Reinemann(6) lap=8 point=0 t=144.127 et=1246.600</Score>
+<TrackLimits Driver="Robert Meadows" ID="10" Lap="7" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1248.1">No Further Action</TrackLimits>
+<Score et="1248.5">Demetrius Augusto(16) lap=8 point=0 t=139.100 et=1248.280</Score>
+<TrackLimits Driver="Stefan David" ID="20" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1248.6">No Further Action</TrackLimits>
+<Score et="1248.9">Adam Musial(13) lap=8 point=0 t=139.343 et=1248.760</Score>
+<Score et="1250.6">Sergey Sokol(14) lap=8 point=0 t=140.684 et=1250.440</Score>
+<Score et="1251.5">Joe Lambourne(0) lap=8 point=0 t=-1.000 et=1251.420</Score>
+<Score et="1251.6">jiri vojtek(9) lap=5 point=1 t=125.658 et=1251.460</Score>
+<Score et="1251.8">yao Zhou(15) lap=7 point=2 t=106.509 et=1251.420</Score>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1253.7">No Further Action</TrackLimits>
+<Score et="1257.4">Freddi Madsen(4) lap=8 point=0 t=139.180 et=1257.380</Score>
+<Score et="1258.3">Laszlo J(11) lap=8 point=1 t=40.264 et=1258.220</Score>
+<Score et="1264.5">Wawro Bart(7) lap=7 point=0 t=138.924 et=1264.440</Score>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1265.0">No Further Action</TrackLimits>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1266.0">No Further Action</TrackLimits>
+<Incident et="1267.8">Joe Lambourne(0) reported contact (785.56) with another vehicle Sergey Sokol(14)</Incident>
+<Incident et="1267.8">Sergey Sokol(14) reported contact (818.55) with another vehicle Joe Lambourne(0)</Incident>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="8" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1269.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Sergey Sokol" ID="14" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1270.4">No Further Action</TrackLimits>
+<Score et="1272.9">Stefan David(20) lap=8 point=1 t=40.189 et=1272.740</Score>
+<Score et="1273.7">Kacper Sidor(2) lap=8 point=1 t=40.958 et=1273.670</Score>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="8" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1276.5">No Further Action</TrackLimits>
+<Score et="1276.9">Yoann Bertrand(3) lap=8 point=1 t=41.279 et=1276.820</Score>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="8" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1277.8">No Further Action</TrackLimits>
+<Score et="1282.4">Robert Meadows(10) lap=8 point=0 t=171.885 et=1282.220</Score>
+<Score et="1285.6">yao Zhou(15) lap=8 point=0 t=140.474 et=1285.380</Score>
+<Score et="1289.7">Jona Reinemann(6) lap=8 point=1 t=42.994 et=1289.600</Score>
+<Score et="1290.1">Demetrius Augusto(16) lap=8 point=1 t=41.642 et=1289.940</Score>
+<Score et="1290.4">Adam Musial(13) lap=8 point=1 t=41.645 et=1290.400</Score>
+<Score et="1294.0">Joe Lambourne(0) lap=8 point=1 t=42.526 et=1293.940</Score>
+<TrackLimits Driver="Edgars Gutmanis" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1295.0">No Further Action</TrackLimits>
+<Score et="1295.5">Sergey Sokol(14) lap=8 point=1 t=44.905 et=1295.340</Score>
+<Score et="1298.6">Freddi Madsen(4) lap=8 point=1 t=41.182 et=1298.560</Score>
+<Score et="1299.3">Stefano Capo(12) lap=8 point=2 t=101.927 et=1299.220</Score>
+<Incident et="1300.3">Jona Reinemann(6) reported contact (767.12) with another vehicle Demetrius Augusto(16)</Incident>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="8" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1301.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="8" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1304.6">No Further Action</TrackLimits>
+<Score et="1305.9">Wawro Bart(7) lap=7 point=1 t=41.398 et=1305.840</Score>
+<TrackLimits Driver="Stefano Capo" ID="12" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1306.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1306.5">No Further Action</TrackLimits>
+<Incident et="1307.4">Demetrius Augusto(16) reported contact (15.79) with another vehicle Jona Reinemann(6)</Incident>
+<Incident et="1307.5">Demetrius Augusto(16) reported contact (340.17) with another vehicle Jona Reinemann(6)</Incident>
+<TrackLimits Driver="Edgars Gutmanis" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1307.7">No Further Action</TrackLimits>
+<Incident et="1307.9">Jona Reinemann(6) reported contact (673.43) with another vehicle Demetrius Augusto(16)</Incident>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="8" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1308.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Yoann Bertrand" ID="3" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1310.6">No Further Action</TrackLimits>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1311.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Demetrius Augusto" ID="16" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1312.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Edgars Gutmanis" ID="17" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1313.1">No Further Action</TrackLimits>
+<Score et="1315.1">Edgars Gutmanis(17) lap=3 point=2 t=764.613 et=1315.080</Score>
+<Score et="1321.4">Laszlo J(11) lap=8 point=2 t=103.338 et=1321.300</Score>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1322.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Adam Musial" ID="13" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1324.6">No Further Action</TrackLimits>
+<Score et="1324.8">jiri vojtek(9) lap=5 point=2 t=198.855 et=1324.660</Score>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1325.7">No Further Action</TrackLimits>
+<Score et="1327.2">yao Zhou(15) lap=8 point=1 t=41.624 et=1327.000</Score>
+<TrackLimits Driver="jiri vojtek" ID="9" Lap="5" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1331.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Joe Lambourne" ID="0" Lap="8" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1332.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="8" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1332.5">No Further Action</TrackLimits>
+<Score et="1332.7">Checkered for Stefano Capo, laps=9/2147483647, endET=1332.580078/1301.142456, crossedAfterTime=0</Score>
+<Score et="1332.7">Stefano Capo(12) lap=9 point=0 t=135.284 et=1332.580</Score>
+<Score et="1335.9">Stefan David(20) lap=8 point=2 t=103.257 et=1335.820</Score>
+<Score et="1335.9">Kacper Sidor(2) lap=8 point=2 t=103.223 et=1335.934</Score>
+<Incident et="1339.1">Adam Musial(13) reported contact (123.63) with another vehicle Jona Reinemann(6)</Incident>
+<Score et="1340.8">Yoann Bertrand(3) lap=8 point=2 t=105.186 et=1340.720</Score>
+<TrackLimits Driver="Yoann Bertrand" ID="3" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1342.5">No Further Action</TrackLimits>
+<Incident et="1346.7">yao Zhou(15) reported contact (2850.70) with Immovable</Incident>
+<TrackLimits Driver="yao Zhou" ID="15" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1349.2">No Further Action</TrackLimits>
+<Score et="1354.3">Demetrius Augusto(16) lap=8 point=2 t=105.763 et=1354.060</Score>
+<Score et="1354.4">Adam Musial(13) lap=8 point=2 t=105.607 et=1354.360</Score>
+<Score et="1355.2">Laszlo J(11) lap=9 point=0 t=137.058 et=1355.020</Score>
+<Score et="1355.3">Jona Reinemann(6) lap=8 point=2 t=108.568 et=1355.180</Score>
+<Score et="1357.0">Edgars Gutmanis(17) lap=4 point=0 t=806.374 et=1356.840</Score>
+<Incident et="1359.7">Kacper Sidor(2) reported contact (224.13) with another vehicle Stefan David(20)</Incident>
+<Incident et="1359.8">Stefan David(20) reported contact (204.26) with another vehicle Kacper Sidor(2)</Incident>
+<Score et="1360.2">Joe Lambourne(0) lap=8 point=2 t=108.772 et=1360.200</Score>
+<Score et="1360.4">Sergey Sokol(14) lap=8 point=2 t=109.815 et=1360.240</Score>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1361.5">No Further Action</TrackLimits>
+<Score et="1362.4">Freddi Madsen(4) lap=8 point=2 t=104.914 et=1362.280</Score>
+<Penalty et="1363.8">jiri vojtek finished before serving penalty, added 35 seconds to totalET</Penalty>
+<Penalty et="1363.8">jiri vojtek finished before serving penalty, added 35 seconds to totalET</Penalty>
+<Score et="1363.8">jiri vojtek(9) lap=6 point=0 t=237.954 et=1363.760</Score>
+<Penalty et="1363.8">jiri vojtek served 1st Stop/Go penalty, result: penalties=1, 1st=Stop/Go,10s</Penalty>
+<Penalty et="1363.8">jiri vojtek served 1st Stop/Go penalty, result: penalties=0, 1st=Stop/Go,10s</Penalty>
+<TrackLimits Driver="Sergey Sokol" ID="14" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1366.8">No Further Action</TrackLimits>
+<Score et="1370.0">Stefan David(20) lap=9 point=0 t=137.380 et=1369.940</Score>
+<Score et="1370.1">Kacper Sidor(2) lap=9 point=0 t=137.336 et=1370.047</Score>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="8" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1371.4">No Further Action</TrackLimits>
+<Incident et="1373.5">Freddi Madsen(4) reported contact (294.97) with Immovable</Incident>
+<TrackLimits Driver="Yoann Bertrand" ID="3" Lap="8" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="1373.9">Warning</TrackLimits>
+<TrackLimits Driver="Freddi Madsen" ID="4" Lap="8" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1375.4">No Further Action</TrackLimits>
+<Score et="1375.5">Yoann Bertrand(3) lap=9 point=0 t=-1.000 et=1375.340</Score>
+<Score et="1377.5">Wawro Bart(7) lap=7 point=2 t=112.923 et=1377.360</Score>
+<ChatMessage et="1380.8">K Sidor: good race ferrari </ChatMessage>
+<TrackLimits Driver="Jona Reinemann" ID="6" Lap="8" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1381.9">No Further Action</TrackLimits>
+</Stream>
+<FormationAndStart>1</FormationAndStart>
+<MostLapsCompleted>9</MostLapsCompleted>
+<Driver>
+<Name>Stefano Capo</Name>
+<Connected>1</Connected>
+<VehFile>78_25_AKKOF71490E4.VEH</VehFile>
+<UpgradeCode>4a290700 00000000 00000000 00000000</UpgradeCode>
+<VehName>Akkodis ASP Team 2025 #78:LM</VehName>
+<Category>WEC 2025, GT3, Lexus RCF LMGT3</Category>
+<CarType>Lexus RCF LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>13</CarNumber>
+<TeamName>Akkodis ASP Team 2025 #78</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>4</GridPos>
+<Position>1</Position>
+<ClassGridPos>4</ClassGridPos>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="3" et="101.1425" s1="47.9125" s2="62.5428" s3="33.7164" topspeed="229.72" fuel="0.369" fuelUsed="0.131" ve="0.451" veUsed="0.039" twfl="0.988" twfr="0.992" twrl="0.984" twrr="0.984" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">144.1717</Lap>
+<Lap num="2" p="1" et="245.3201" s1="39.7151" s2="61.5805" s3="33.1769" topspeed="250.44" fuel="0.337" fuelUsed="0.031" ve="0.412" veUsed="0.039" twfl="0.969" twfr="0.976" twrl="0.973" twrr="0.973" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">134.4725</Lap>
+<Lap num="3" p="1" et="379.8000" s1="40.1316" s2="61.3908" s3="33.7223" topspeed="250.90" fuel="0.306" fuelUsed="0.031" ve="0.376" veUsed="0.035" twfl="0.949" twfr="0.961" twrl="0.961" twrr="0.965" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">135.2447</Lap>
+<Lap num="4" p="1" et="515.0400" s1="40.5647" s2="62.4492" s3="33.8844" topspeed="249.54" fuel="0.275" fuelUsed="0.031" ve="0.337" veUsed="0.039" twfl="0.929" twfr="0.945" twrl="0.949" twrr="0.953" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">136.8983</Lap>
+<Lap num="5" p="1" et="651.9399" s1="40.3003" s2="61.9521" s3="34.4974" topspeed="249.99" fuel="0.247" fuelUsed="0.027" ve="0.302" veUsed="0.035" twfl="0.914" twfr="0.933" twrl="0.937" twrr="0.945" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">136.7498</Lap>
+<Lap num="6" p="1" et="788.6799" s1="41.2543" s2="62.2158" s3="33.4415" topspeed="249.09" fuel="0.216" fuelUsed="0.031" ve="0.263" veUsed="0.039" twfl="0.898" twfr="0.922" twrl="0.929" twrr="0.933" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">136.9116</Lap>
+<Lap num="7" p="1" et="925.6001" s1="41.3655" s2="61.3750" s3="33.4781" topspeed="250.44" fuel="0.184" fuelUsed="0.031" ve="0.224" veUsed="0.039" twfl="0.882" twfr="0.910" twrl="0.922" twrr="0.925" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">136.2187</Lap>
+<Lap num="8" p="1" et="1061.8201" s1="40.5446" topspeed="250.90" fuel="0.157" fuelUsed="0.027" ve="0.188" veUsed="0.035" twfl="0.863" twfr="0.898" twrl="0.910" twrr="0.914" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">135.4708</Lap>
+<Lap num="9" p="1" et="1197.3000" s1="40.4907" s2="61.4364" s3="33.3569" topspeed="250.44" fuel="0.125" fuelUsed="0.031" ve="0.149" veUsed="0.039" twfl="0.847" twfr="0.886" twrl="0.902" twrr="0.906" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">135.2841</Lap>
+<BestLapTime>134.4725</BestLapTime>
+<FinishTime>1231.4376</FinishTime>
+<Laps>9</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="9">PlayerControl,ABS=2,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Laszlo J</Name>
+<Connected>1</Connected>
+<VehFile>46_25_WRT_874F6E78.VEH</VehFile>
+<UpgradeCode>4a290700 00000000 00000000 00000000</UpgradeCode>
+<VehName>Team WRT 2025 #46:LM</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>12</CarNumber>
+<TeamName>Team WRT 2025 #46</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>1</GridPos>
+<Position>2</Position>
+<ClassGridPos>1</ClassGridPos>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="12" et="101.1425" s1="55.5461" s2="63.7755" s3="33.9207" topspeed="230.17" fuel="0.243" fuelUsed="0.257" ve="0.333" veUsed="0.667" twfl="0.988" twfr="0.992" twrl="0.984" twrr="0.984" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">153.2422</Lap>
+<Lap num="2" p="10" et="254.3999" s1="41.7999" s2="62.9437" s3="33.9712" topspeed="252.70" fuel="0.220" fuelUsed="0.024" ve="0.294" veUsed="0.039" twfl="0.976" twfr="0.980" twrl="0.980" twrr="0.980" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.7149</Lap>
+<Lap num="3" p="4" et="393.1001" s1="42.2707" s2="62.6423" s3="33.7787" topspeed="250.44" fuel="0.192" fuelUsed="0.027" ve="0.259" veUsed="0.035" twfl="0.965" twfr="0.969" twrl="0.973" twrr="0.973" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.6917</Lap>
+<Lap num="4" p="3" et="531.8000" s1="42.6448" s2="62.4308" s3="34.3463" topspeed="250.44" fuel="0.165" fuelUsed="0.027" ve="0.220" veUsed="0.039" twfl="0.945" twfr="0.957" twrl="0.965" twrr="0.965" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.4220</Lap>
+<Lap num="5" p="3" et="671.2200" s1="40.9904" s2="62.6795" s3="33.5418" topspeed="249.54" fuel="0.137" fuelUsed="0.027" ve="0.184" veUsed="0.035" twfl="0.929" twfr="0.941" twrl="0.961" twrr="0.961" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">137.2117</Lap>
+<Lap num="6" p="2" et="808.4399" s1="41.2792" s2="61.9777" s3="33.5756" topspeed="248.64" fuel="0.114" fuelUsed="0.024" ve="0.145" veUsed="0.039" twfl="0.918" twfr="0.933" twrl="0.953" twrr="0.953" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">136.8325</Lap>
+<Lap num="7" p="2" et="945.2600" s1="40.5591" s2="62.7506" s3="33.9237" topspeed="250.44" fuel="0.086" fuelUsed="0.027" ve="0.110" veUsed="0.035" twfl="0.898" twfr="0.918" twrl="0.949" twrr="0.949" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">137.2335</Lap>
+<Lap num="8" p="2" et="1082.5000" s1="40.2367" s2="61.9141" s3="33.3096" topspeed="249.54" fuel="0.059" fuelUsed="0.027" ve="0.071" veUsed="0.039" twfl="0.882" twfr="0.906" twrl="0.941" twrr="0.941" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">135.4603</Lap>
+<Lap num="9" p="2" et="1217.9600" s1="40.2642" s2="63.0736" s3="33.7207" topspeed="250.44" fuel="0.031" fuelUsed="0.027" ve="0.035" veUsed="0.035" twfl="0.867" twfr="0.890" twrl="0.933" twrr="0.937" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">137.0585</Lap>
+<BestLapTime>135.4603</BestLapTime>
+<FinishTime>1253.8775</FinishTime>
+<Laps>9</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="9">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>yao Zhou</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRON3680959B.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>16</CarNumber>
+<TeamName>Iron Lynx 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>3</GridPos>
+<Position>12</Position>
+<ClassGridPos>3</ClassGridPos>
+<ClassPosition>12</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="15" et="101.1425" s1="54.5455" s2="77.0213" s3="34.4130" topspeed="226.57" fuel="0.325" fuelUsed="0.175" ve="0.957" veUsed="0.043" twfl="0.973" twfr="0.988" twrl="0.949" twrr="0.965" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">165.9798</Lap>
+<Lap num="2" p="14" et="267.1399" s1="40.7752" s2="62.2234" s3="33.6668" topspeed="245.94" fuel="0.294" fuelUsed="0.031" ve="0.918" veUsed="0.039" twfl="0.957" twfr="0.976" twrl="0.941" twrr="0.957" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">136.6654</Lap>
+<Lap num="3" p="13" et="403.8000" s1="40.9501" s2="62.9916" s3="34.0329" topspeed="247.74" fuel="0.267" fuelUsed="0.027" ve="0.878" veUsed="0.039" twfl="0.945" twfr="0.965" twrl="0.933" twrr="0.949" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">137.9746</Lap>
+<Lap num="4" p="14" et="541.7800" s1="57.9775" s2="64.7950" s3="34.2570" topspeed="248.19" fuel="0.235" fuelUsed="0.031" ve="0.839" veUsed="0.039" twfl="0.925" twfr="0.949" twrl="0.910" twrr="0.929" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">157.0295</Lap>
+<Lap num="5" p="14" et="698.8000" s1="40.9044" s2="62.3574" s3="33.9990" topspeed="245.04" fuel="0.208" fuelUsed="0.027" ve="0.800" veUsed="0.039" twfl="0.914" twfr="0.937" twrl="0.902" twrr="0.922" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">137.2607</Lap>
+<Lap num="6" p="13" et="836.0601" s1="41.3780" s2="63.3140" s3="61.9122" topspeed="245.04" fuel="0.176" fuelUsed="0.031" ve="0.761" veUsed="0.039" twfl="0.890" twfr="0.922" twrl="0.812" twrr="0.831" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">166.6042</Lap>
+<Lap num="7" p="13" et="1002.6599" s1="41.7361" s2="64.4348" s3="36.0739" topspeed="238.73" fuel="0.149" fuelUsed="0.027" ve="0.722" veUsed="0.039" twfl="0.871" twfr="0.910" twrl="0.808" twrr="0.827" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">142.2448</Lap>
+<Lap num="8" p="13" et="1144.9199" s1="42.2299" s2="64.2789" s3="33.9650" topspeed="239.18" fuel="0.118" fuelUsed="0.031" ve="0.686" veUsed="0.035" twfl="0.855" twfr="0.894" twrl="0.796" twrr="0.816" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.4738</Lap>
+<BestLapTime>136.6654</BestLapTime>
+<Laps>8</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="8">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>31_25_WRT_FB7E8382.VEH</VehFile>
+<UpgradeCode>4a290700 00000000 00000000 00000000</UpgradeCode>
+<VehName>The Bend Team WRT 2025 #31:BRZ</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>3</CarNumber>
+<TeamName>The Bend Team WRT 2025 #31</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>5</GridPos>
+<Position>4</Position>
+<ClassGridPos>5</ClassGridPos>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="9" et="101.1425" s1="52.5690" s2="64.7396" s3="33.6484" topspeed="230.38" fuel="0.263" fuelUsed="0.031" ve="0.361" veUsed="0.039" twfl="0.988" twfr="0.992" twrl="0.988" twrr="0.988" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">150.9570</Lap>
+<Lap num="2" p="8" et="252.0995" s1="41.1573" s2="63.3346" s3="34.1485" topspeed="249.09" fuel="0.239" fuelUsed="0.024" ve="0.322" veUsed="0.039" twfl="0.980" twfr="0.984" twrl="0.980" twrr="0.980" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.6404</Lap>
+<Lap num="3" p="10" et="390.7399" s1="41.3951" s2="71.6112" s3="34.1437" topspeed="250.65" fuel="0.212" fuelUsed="0.027" ve="0.286" veUsed="0.035" twfl="0.961" twfr="0.925" twrl="0.953" twrr="0.906" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">147.1500</Lap>
+<Lap num="4" p="8" et="537.8898" s1="40.9404" s2="64.3559" s3="34.0040" topspeed="247.81" fuel="0.188" fuelUsed="0.024" ve="0.251" veUsed="0.035" twfl="0.957" twfr="0.922" twrl="0.949" twrr="0.898" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.3002</Lap>
+<Lap num="5" p="7" et="677.1901" s1="42.1847" s2="64.1322" s3="34.8376" topspeed="248.72" fuel="0.161" fuelUsed="0.027" ve="0.216" veUsed="0.035" twfl="0.949" twfr="0.918" twrl="0.941" twrr="0.890" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">141.1545</Lap>
+<Lap num="6" p="6" et="818.3445" s1="41.3130" s2="62.9128" s3="34.0374" topspeed="248.19" fuel="0.137" fuelUsed="0.024" ve="0.180" veUsed="0.035" twfl="0.941" twfr="0.910" twrl="0.933" twrr="0.886" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.2632</Lap>
+<Lap num="7" p="4" et="956.6078" s1="40.9435" s2="63.9225" s3="34.1515" topspeed="248.86" fuel="0.114" fuelUsed="0.024" ve="0.141" veUsed="0.039" twfl="0.937" twfr="0.906" twrl="0.925" twrr="0.878" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.0175</Lap>
+<Lap num="8" p="4" et="1095.6252" s1="40.6562" s2="62.6354" s3="33.7943" topspeed="248.19" fuel="0.086" fuelUsed="0.027" ve="0.106" veUsed="0.035" twfl="0.929" twfr="0.902" twrl="0.918" twrr="0.871" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">137.0859</Lap>
+<Lap num="9" p="4" et="1232.7112" s1="40.9584" s2="62.2643" s3="34.1136" topspeed="250.06" fuel="0.063" fuelUsed="0.024" ve="0.071" veUsed="0.035" twfl="0.922" twfr="0.894" twrl="0.910" twrr="0.859" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">137.3363</Lap>
+<BestLapTime>137.0859</BestLapTime>
+<FinishTime>1268.9050</FinishTime>
+<Laps>9</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="9">PlayerControl,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Stefan David</Name>
+<Connected>1</Connected>
+<VehFile>54_24_AFCO6DAA6EF0.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Vista AF Corse 2024 #54:LM</VehName>
+<Category>WEC 2024, GT3, Ferrari 296 LMGT3</Category>
+<CarType>Ferrari 296 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>21</CarNumber>
+<TeamName>Vista AF Corse 2024 #54</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>8</GridPos>
+<Position>3</Position>
+<ClassGridPos>8</ClassGridPos>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="1" et="101.1425" s1="46.7387" s2="63.0444" s3="33.6444" topspeed="230.63" fuel="0.369" fuelUsed="0.131" ve="0.494" veUsed="0.047" twfl="0.984" twfr="0.984" twrl="0.984" twrr="0.984" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">143.4275</Lap>
+<Lap num="2" p="6" et="244.5801" s1="46.7207" s2="63.7891" s3="34.6351" topspeed="250.90" fuel="0.341" fuelUsed="0.027" ve="0.455" veUsed="0.039" twfl="0.961" twfr="0.969" twrl="0.953" twrr="0.961" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">145.1450</Lap>
+<Lap num="3" p="2" et="389.7200" s1="41.0233" s2="63.4007" s3="33.7594" topspeed="250.44" fuel="0.314" fuelUsed="0.027" ve="0.416" veUsed="0.039" twfl="0.945" twfr="0.957" twrl="0.937" twrr="0.949" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.1833</Lap>
+<Lap num="4" p="2" et="527.8999" s1="41.6786" s2="64.4890" s3="34.1744" topspeed="248.64" fuel="0.286" fuelUsed="0.027" ve="0.376" veUsed="0.039" twfl="0.929" twfr="0.945" twrl="0.929" twrr="0.937" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.3420</Lap>
+<Lap num="5" p="2" et="668.2600" s1="41.2188" s2="63.8677" s3="33.7428" topspeed="249.09" fuel="0.259" fuelUsed="0.027" ve="0.337" veUsed="0.039" twfl="0.914" twfr="0.929" twrl="0.918" twrr="0.929" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.8293</Lap>
+<Lap num="6" p="3" et="807.0801" s1="41.3043" s2="64.4690" s3="34.6451" topspeed="249.54" fuel="0.231" fuelUsed="0.027" ve="0.298" veUsed="0.039" twfl="0.894" twfr="0.914" twrl="0.910" twrr="0.918" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.4185</Lap>
+<Lap num="7" p="3" et="947.5000" s1="46.6340" s2="64.9424" s3="34.3450" topspeed="248.19" fuel="0.204" fuelUsed="0.027" ve="0.263" veUsed="0.035" twfl="0.875" twfr="0.894" twrl="0.855" twrr="0.863" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">145.9214</Lap>
+<Lap num="8" p="3" et="1093.4199" s1="41.5856" s2="63.4463" s3="34.1083" topspeed="248.64" fuel="0.180" fuelUsed="0.024" ve="0.224" veUsed="0.039" twfl="0.859" twfr="0.882" twrl="0.847" twrr="0.855" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.1401</Lap>
+<Lap num="9" p="3" et="1232.5601" s1="40.1886" s2="63.0682" s3="34.1235" topspeed="248.64" fuel="0.153" fuelUsed="0.027" ve="0.188" veUsed="0.035" twfl="0.843" twfr="0.871" twrl="0.839" twrr="0.847" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">137.3804</Lap>
+<BestLapTime>137.3804</BestLapTime>
+<FinishTime>1268.7974</FinishTime>
+<Laps>9</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="9">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Freddi Madsen</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>5</CarNumber>
+<TeamName>United Autosports 2025 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>6</GridPos>
+<Position>11</Position>
+<ClassGridPos>6</ClassGridPos>
+<ClassPosition>11</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="2" et="101.1425" s1="47.5321" s2="62.6794" topspeed="230.17" fuel="0.290" fuelUsed="0.210" ve="0.408" veUsed="0.043" twfl="0.988" twfr="0.988" twrl="0.992" twrr="0.992" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">--.----</Lap>
+<Lap num="2" p="5" et="245.3000" s1="43.1844" s2="67.0953" s3="33.9664" topspeed="252.70" fuel="0.267" fuelUsed="0.024" ve="0.369" veUsed="0.039" twfl="0.957" twfr="0.976" twrl="0.949" twrr="0.973" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">144.2461</Lap>
+<Lap num="3" p="5" et="389.5601" s1="41.2840" s2="66.7820" s3="34.3162" topspeed="251.80" fuel="0.239" fuelUsed="0.027" ve="0.329" veUsed="0.039" twfl="0.945" twfr="0.965" twrl="0.941" twrr="0.965" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">142.3821</Lap>
+<Lap num="4" p="5" et="531.9399" s1="44.9125" s2="64.0842" s3="34.6739" topspeed="245.49" fuel="0.216" fuelUsed="0.024" ve="0.294" veUsed="0.035" twfl="0.933" twfr="0.953" twrl="0.937" twrr="0.961" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">143.6706</Lap>
+<Lap num="5" p="4" et="675.6001" s1="41.0900" s2="63.2316" s3="33.7637" topspeed="247.29" fuel="0.188" fuelUsed="0.027" ve="0.259" veUsed="0.035" twfl="0.918" twfr="0.941" twrl="0.929" twrr="0.953" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.0852</Lap>
+<Lap num="6" p="4" et="813.7000" s1="41.6374" s2="63.4072" s3="33.8804" topspeed="249.09" fuel="0.161" fuelUsed="0.027" ve="0.220" veUsed="0.039" twfl="0.902" twfr="0.929" twrl="0.922" twrr="0.945" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.9250</Lap>
+<Lap num="7" p="12" et="952.6201" s1="41.5123" s2="79.4686" s3="44.5920" topspeed="249.09" fuel="0.137" fuelUsed="0.024" ve="0.180" veUsed="0.039" twfl="0.843" twfr="0.898" twrl="0.839" twrr="0.898" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">165.5730</Lap>
+<Lap num="8" p="11" et="1118.2000" s1="41.8044" s2="63.3193" s3="34.0565" topspeed="243.24" fuel="0.110" fuelUsed="0.027" ve="0.145" veUsed="0.035" twfl="0.827" twfr="0.882" twrl="0.831" twrr="0.890" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.1803</Lap>
+<BestLapTime>138.0852</BestLapTime>
+<Laps>8</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="8">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Robert Meadows</Name>
+<Connected>1</Connected>
+<VehFile>77_24_PROTF290ED44.VEH</VehFile>
+<UpgradeCode>4a290700 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Racing 2024 #77:LM</VehName>
+<Category>WEC 2024, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>11</CarNumber>
+<TeamName>Proton Racing 2024 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>9</GridPos>
+<Position>16</Position>
+<ClassGridPos>9</ClassGridPos>
+<ClassPosition>16</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="13" et="101.1425" s1="58.4379" s2="65.6307" s3="34.6986" topspeed="225.67" fuel="0.745" fuelUsed="-0.245" ve="0.965" veUsed="0.035" twfl="0.992" twfr="0.996" twrl="0.988" twrr="0.988" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">158.7672</Lap>
+<Lap num="2" p="11" et="259.9199" s1="41.1952" s2="63.2046" s3="33.8862" topspeed="245.94" fuel="0.722" fuelUsed="0.024" ve="0.929" veUsed="0.035" twfl="0.980" twfr="0.988" twrl="0.984" twrr="0.984" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.2860</Lap>
+<Lap num="3" p="9" et="398.2000" s1="41.7940" s2="62.5123" s3="34.0817" topspeed="245.94" fuel="0.694" fuelUsed="0.027" ve="0.890" veUsed="0.039" twfl="0.969" twfr="0.980" twrl="0.976" twrr="0.976" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.3880</Lap>
+<Lap num="4" p="6" et="536.6001" s1="40.8017" s2="64.1889" s3="34.3605" topspeed="248.19" fuel="0.667" fuelUsed="0.027" ve="0.855" veUsed="0.035" twfl="0.961" twfr="0.973" twrl="0.969" twrr="0.969" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.3511</Lap>
+<Lap num="5" p="12" et="675.9399" s1="59.8359" s2="62.8362" s3="34.0011" topspeed="247.29" fuel="0.639" fuelUsed="0.027" ve="0.816" veUsed="0.039" twfl="0.945" twfr="0.957" twrl="0.949" twrr="0.945" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">156.6732</Lap>
+<Lap num="6" p="12" et="832.6201" s1="41.3256" s2="63.3882" s3="33.6646" topspeed="247.74" fuel="0.616" fuelUsed="0.024" ve="0.780" veUsed="0.035" twfl="0.933" twfr="0.949" twrl="0.941" twrr="0.937" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.3785</Lap>
+<Lap num="7" p="11" et="971.0000" s1="41.0317" s2="63.7167" s3="34.5823" topspeed="246.84" fuel="0.588" fuelUsed="0.027" ve="0.741" veUsed="0.039" twfl="0.922" twfr="0.941" twrl="0.933" twrr="0.929" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.3307</Lap>
+<Lap num="8" p="12" et="1110.3201" s1="42.5055" s2="63.9188" s3="65.4602" topspeed="243.24" fuel="0.561" fuelUsed="0.027" ve="0.706" veUsed="0.035" twfl="0.890" twfr="0.910" twrl="0.831" twrr="0.875" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet" pit="1">171.8845</Lap>
+<BestLapTime>138.2860</BestLapTime>
+<Laps>8</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+<ControlAndAids startLap="1" endLap="8">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Demetrius Augusto</Name>
+<Connected>1</Connected>
+<VehFile>63_25_IRON95DE5ECE.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #63:LM</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>17</CarNumber>
+<TeamName>Iron Lynx 2025 #63</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>11</GridPos>
+<Position>6</Position>
+<ClassGridPos>11</ClassGridPos>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="4" et="101.1425" topspeed="231.08" fuel="0.749" fuelUsed="-0.249" ve="0.957" veUsed="0.043" twfl="0.984" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">--.----</Lap>
+<Lap num="2" p="2" et="247.0400" s1="41.1765" s2="63.5950" s3="34.2115" topspeed="249.99" fuel="0.722" fuelUsed="0.027" ve="0.918" veUsed="0.039" twfl="0.957" twfr="0.965" twrl="0.976" twrr="0.976" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.9830</Lap>
+<Lap num="3" p="3" et="386.0400" s1="42.6873" s2="63.0753" s3="38.0912" topspeed="249.99" fuel="0.694" fuelUsed="0.027" ve="0.882" veUsed="0.035" twfl="0.929" twfr="0.949" twrl="0.965" twrr="0.969" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet" pit="1">143.8539</Lap>
+<Lap num="4" p="13" et="529.8799" s1="61.4778" s2="62.9446" s3="34.2341" topspeed="231.08" fuel="0.667" fuelUsed="0.027" ve="0.843" veUsed="0.039" twfl="0.910" twfr="0.937" twrl="0.957" twrr="0.961" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">158.6565</Lap>
+<Lap num="5" p="10" et="688.5400" s1="41.7660" s2="63.2384" s3="33.6895" topspeed="249.99" fuel="0.635" fuelUsed="0.031" ve="0.808" veUsed="0.035" twfl="0.890" twfr="0.922" twrl="0.949" twrr="0.953" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.6938</Lap>
+<Lap num="6" p="10" et="827.2400" s1="41.1948" s2="63.3223" s3="34.0749" topspeed="251.35" fuel="0.608" fuelUsed="0.027" ve="0.769" veUsed="0.039" twfl="0.871" twfr="0.910" twrl="0.941" twrr="0.941" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.5919</Lap>
+<Lap num="7" p="8" et="965.8201" s1="42.6115" s2="65.4105" s3="35.3403" topspeed="252.70" fuel="0.580" fuelUsed="0.027" ve="0.729" veUsed="0.039" twfl="0.855" twfr="0.894" twrl="0.933" twrr="0.933" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">143.3623</Lap>
+<Lap num="8" p="7" et="1109.1799" s1="41.7012" s2="62.3218" s3="35.0770" topspeed="249.99" fuel="0.553" fuelUsed="0.027" ve="0.690" veUsed="0.039" twfl="0.835" twfr="0.882" twrl="0.922" twrr="0.922" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.1000</Lap>
+<BestLapTime>138.5919</BestLapTime>
+<Laps>8</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="8">PlayerControl,ABS=2,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Wawro Bart</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>8</CarNumber>
+<TeamName>United Autosports 2025 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>12</GridPos>
+<Position>13</Position>
+<ClassGridPos>12</ClassGridPos>
+<ClassPosition>13</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="14" et="101.1425" s1="56.9773" s2="68.3678" s3="33.9259" topspeed="230.17" fuel="0.624" fuelUsed="-0.124" ve="0.965" veUsed="0.035" twfl="0.988" twfr="0.988" twrl="0.992" twrr="0.992" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">159.2710</Lap>
+<Lap num="2" p="12" et="260.4199" s1="41.6200" s2="64.4248" s3="34.2791" topspeed="252.25" fuel="0.596" fuelUsed="0.027" ve="0.929" veUsed="0.035" twfl="0.973" twfr="0.976" twrl="0.984" twrr="0.984" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.3238</Lap>
+<Lap num="3" p="11" et="400.7400" s1="41.0486" s2="64.6770" s3="34.0644" topspeed="251.35" fuel="0.573" fuelUsed="0.024" ve="0.890" veUsed="0.039" twfl="0.953" twfr="0.961" twrl="0.976" twrr="0.976" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.7899</Lap>
+<Lap num="4" p="11" et="540.5400" s1="41.5281" s2="65.0027" s3="34.4299" topspeed="251.35" fuel="0.545" fuelUsed="0.027" ve="0.855" veUsed="0.035" twfl="0.937" twfr="0.945" twrl="0.969" twrr="0.969" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.9607</Lap>
+<Lap num="5" p="13" et="681.5000" s1="45.8510" s2="68.3135" s3="39.6243" topspeed="252.25" fuel="0.522" fuelUsed="0.024" ve="0.820" veUsed="0.035" twfl="0.886" twfr="0.902" twrl="0.965" twrr="0.965" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet" pit="1">153.7887</Lap>
+<Lap num="6" p="14" et="835.2800" s1="191.5114" s2="64.4199" s3="34.3025" topspeed="230.17" fuel="0.624" fuelUsed="-0.102" ve="0.965" veUsed="-0.145" twfl="0.875" twfr="0.988" twrl="0.953" twrr="0.953" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">290.2338</Lap>
+<Lap num="7" p="14" et="1125.5200" s1="41.1278" s2="63.5802" s3="34.2164" topspeed="250.90" fuel="0.600" fuelUsed="0.024" ve="0.929" veUsed="0.035" twfl="0.855" twfr="0.976" twrl="0.945" twrr="0.945" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.9244</Lap>
+<BestLapTime>138.9244</BestLapTime>
+<Laps>7</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="7">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Adam Musial</Name>
+<Connected>1</Connected>
+<VehFile>77_25_PROT192000D7.VEH</VehFile>
+<UpgradeCode>4a290700 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #77:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>14</CarNumber>
+<TeamName>Proton Competition 2025 #77</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>19</GridPos>
+<Position>7</Position>
+<ClassGridPos>19</ClassGridPos>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="10" et="101.1425" s1="53.7559" s2="64.3849" s3="33.8751" topspeed="229.27" fuel="0.357" fuelUsed="0.143" ve="0.459" veUsed="0.043" twfl="0.992" twfr="0.996" twrl="0.988" twrr="0.988" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">152.0159</Lap>
+<Lap num="2" p="9" et="253.1599" s1="42.2166" s2="62.8461" s3="34.0154" topspeed="246.39" fuel="0.333" fuelUsed="0.024" ve="0.424" veUsed="0.035" twfl="0.984" twfr="0.988" twrl="0.980" twrr="0.984" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.0781</Lap>
+<Lap num="3" p="12" et="392.2400" s1="48.9296" s2="65.7805" s3="34.2301" topspeed="247.29" fuel="0.310" fuelUsed="0.024" ve="0.388" veUsed="0.035" twfl="0.973" twfr="0.984" twrl="0.957" twrr="0.969" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">148.9402</Lap>
+<Lap num="4" p="10" et="541.1799" s1="40.8677" s2="64.0985" s3="33.9619" topspeed="249.09" fuel="0.282" fuelUsed="0.027" ve="0.353" veUsed="0.035" twfl="0.965" twfr="0.980" twrl="0.949" twrr="0.961" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">138.9280</Lap>
+<Lap num="5" p="9" et="680.1201" s1="41.5062" s2="67.8197" s3="34.9271" topspeed="248.64" fuel="0.259" fuelUsed="0.024" ve="0.318" veUsed="0.035" twfl="0.961" twfr="0.976" twrl="0.945" twrr="0.957" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">144.2530</Lap>
+<Lap num="6" p="8" et="824.3601" s1="41.1733" s2="65.1368" s3="34.5045" topspeed="248.64" fuel="0.235" fuelUsed="0.024" ve="0.282" veUsed="0.035" twfl="0.957" twfr="0.973" twrl="0.937" twrr="0.953" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.8145</Lap>
+<Lap num="7" p="9" et="965.1799" s1="42.9595" s2="66.0965" s3="35.1724" topspeed="249.54" fuel="0.208" fuelUsed="0.027" ve="0.247" veUsed="0.035" twfl="0.953" twfr="0.969" twrl="0.929" twrr="0.945" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">144.2283</Lap>
+<Lap num="8" p="8" et="1109.4199" s1="42.0952" s2="63.5436" s3="33.7045" topspeed="241.44" fuel="0.184" fuelUsed="0.024" ve="0.212" veUsed="0.035" twfl="0.949" twfr="0.965" twrl="0.922" twrr="0.937" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.3433</Lap>
+<BestLapTime>138.9280</BestLapTime>
+<Laps>8</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="8">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Yoann Bertrand</Name>
+<Connected>1</Connected>
+<VehFile>23_25_UNIT907820FF.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #23:ELMS</VehName>
+<Category>ELMS 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>4</CarNumber>
+<TeamName>United Autosports 2025 #23</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>13</GridPos>
+<Position>5</Position>
+<ClassGridPos>13</ClassGridPos>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="7" et="101.1425" s1="50.0506" s2="63.7997" s3="34.6113" topspeed="225.67" fuel="0.686" fuelUsed="-0.186" ve="0.961" veUsed="0.039" twfl="0.984" twfr="0.988" twrl="0.992" twrr="0.992" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">148.4616</Lap>
+<Lap num="2" p="4" et="249.6201" s1="41.4259" s2="63.3183" s3="34.8950" topspeed="248.19" fuel="0.663" fuelUsed="0.024" ve="0.925" veUsed="0.035" twfl="0.969" twfr="0.976" twrl="0.984" twrr="0.984" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.6392</Lap>
+<Lap num="3" p="6" et="389.2600" s1="40.9336" s2="68.2680" s3="34.3864" topspeed="247.74" fuel="0.639" fuelUsed="0.024" ve="0.886" veUsed="0.039" twfl="0.949" twfr="0.957" twrl="0.969" twrr="0.957" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">143.5880</Lap>
+<Lap num="4" p="4" et="532.8401" s1="42.7725" s2="64.0278" s3="34.6433" topspeed="249.09" fuel="0.612" fuelUsed="0.027" ve="0.851" veUsed="0.035" twfl="0.929" twfr="0.941" twrl="0.961" twrr="0.949" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">141.4437</Lap>
+<Lap num="5" p="5" et="674.2800" s1="41.8586" s2="64.5289" s3="34.8909" topspeed="247.74" fuel="0.588" fuelUsed="0.024" ve="0.816" veUsed="0.035" twfl="0.910" twfr="0.925" twrl="0.953" twrr="0.941" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">141.2784</Lap>
+<Lap num="6" p="5" et="815.5601" s1="42.2940" s2="63.9278" s3="34.5426" topspeed="246.39" fuel="0.565" fuelUsed="0.024" ve="0.780" veUsed="0.035" twfl="0.886" twfr="0.906" twrl="0.945" twrr="0.933" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.7644</Lap>
+<Lap num="7" p="5" et="956.3201" s1="41.0097" s2="64.2271" s3="34.6719" topspeed="249.99" fuel="0.537" fuelUsed="0.027" ve="0.745" veUsed="0.035" twfl="0.863" twfr="0.886" twrl="0.937" twrr="0.925" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.9087</Lap>
+<Lap num="8" p="5" et="1096.2400" s1="41.0143" s2="63.7708" s3="34.5111" topspeed="249.99" fuel="0.514" fuelUsed="0.024" ve="0.710" veUsed="0.035" twfl="0.839" twfr="0.871" twrl="0.933" twrr="0.918" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">139.2961</Lap>
+<Lap num="9" p="5" et="1235.5400" s1="41.2789" s2="63.9067" topspeed="248.64" fuel="0.490" fuelUsed="0.024" ve="0.671" veUsed="0.039" twfl="0.812" twfr="0.847" twrl="0.925" twrr="0.914" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">--.----</Lap>
+<BestLapTime>139.2961</BestLapTime>
+<FinishTime>1274.1976</FinishTime>
+<Laps>9</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="9">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Jona Reinemann</Name>
+<Connected>1</Connected>
+<VehFile>95_24_UNITE72F634D.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2024 #95:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>7</CarNumber>
+<TeamName>United Autosports 2024 #95</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>7</GridPos>
+<Position>8</Position>
+<ClassGridPos>7</ClassGridPos>
+<ClassPosition>8</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="6" et="101.1425" topspeed="227.92" fuel="0.298" fuelUsed="0.202" ve="0.416" veUsed="0.043" twfl="0.984" twfr="0.988" twrl="0.973" twrr="0.976" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">--.----</Lap>
+<Lap num="2" p="7" et="248.8000" s1="42.6955" s2="64.7954" s3="34.2185" topspeed="251.35" fuel="0.271" fuelUsed="0.027" ve="0.376" veUsed="0.039" twfl="0.969" twfr="0.973" twrl="0.965" twrr="0.969" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">141.7094</Lap>
+<Lap num="3" p="7" et="390.5000" s1="42.0449" s2="67.8686" s3="35.2211" topspeed="249.99" fuel="0.243" fuelUsed="0.027" ve="0.337" veUsed="0.039" twfl="0.949" twfr="0.953" twrl="0.949" twrr="0.953" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">145.1346</Lap>
+<Lap num="4" p="7" et="535.6399" s1="40.9017" s2="63.9472" s3="35.5999" topspeed="246.84" fuel="0.220" fuelUsed="0.024" ve="0.302" veUsed="0.035" twfl="0.933" twfr="0.941" twrl="0.941" twrr="0.945" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.4488</Lap>
+<Lap num="5" p="6" et="676.0801" s1="42.8214" s2="64.2656" s3="34.4283" topspeed="249.09" fuel="0.192" fuelUsed="0.027" ve="0.263" veUsed="0.039" twfl="0.914" twfr="0.925" twrl="0.929" twrr="0.933" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">141.5153</Lap>
+<Lap num="6" p="7" et="817.6001" s1="42.9604" s2="65.1427" s3="36.1028" topspeed="248.64" fuel="0.169" fuelUsed="0.024" ve="0.227" veUsed="0.035" twfl="0.890" twfr="0.906" twrl="0.918" twrr="0.918" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">144.2059</Lap>
+<Lap num="7" p="6" et="961.8000" s1="42.2043" s2="64.1831" s3="34.2819" topspeed="247.29" fuel="0.141" fuelUsed="0.027" ve="0.188" veUsed="0.039" twfl="0.867" twfr="0.890" twrl="0.906" twrr="0.906" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.6693</Lap>
+<Lap num="8" p="6" et="1102.4800" s1="41.5150" s2="67.3282" s3="35.2841" topspeed="248.64" fuel="0.118" fuelUsed="0.024" ve="0.149" veUsed="0.039" twfl="0.839" twfr="0.863" twrl="0.894" twrr="0.894" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">144.1273</Lap>
+<BestLapTime>140.4488</BestLapTime>
+<Laps>8</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="8">PlayerControl,ABS=2,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Sergey Sokol</Name>
+<Connected>1</Connected>
+<VehFile>31_24_WRT_6CBE4475.VEH</VehFile>
+<UpgradeCode>4a290700 00000000 00000000 00000000</UpgradeCode>
+<VehName>Team WRT 2024 #31:WEC</VehName>
+<Category>WEC 2024, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>15</CarNumber>
+<TeamName>Team WRT 2024 #31</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>16</GridPos>
+<Position>10</Position>
+<ClassGridPos>16</ClassGridPos>
+<ClassPosition>10</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="11" et="101.1425" s1="54.4736" s2="64.4787" s3="33.8876" topspeed="229.72" fuel="0.329" fuelUsed="0.171" ve="0.451" veUsed="0.039" twfl="0.988" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">152.8400</Lap>
+<Lap num="2" p="13" et="254.0000" s1="49.4500" s2="65.1269" s3="33.9829" topspeed="250.90" fuel="0.302" fuelUsed="0.027" ve="0.412" veUsed="0.039" twfl="0.965" twfr="0.973" twrl="0.941" twrr="0.965" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">148.5598</Lap>
+<Lap num="3" p="14" et="402.5601" s1="41.2513" s2="64.8271" s3="36.7915" topspeed="251.80" fuel="0.278" fuelUsed="0.024" ve="0.376" veUsed="0.035" twfl="0.941" twfr="0.961" twrl="0.933" twrr="0.957" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">142.8699</Lap>
+<Lap num="4" p="12" et="545.4199" s1="42.5734" s2="64.3475" s3="34.5773" topspeed="249.09" fuel="0.251" fuelUsed="0.027" ve="0.337" veUsed="0.039" twfl="0.922" twfr="0.945" twrl="0.925" twrr="0.949" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">141.4982</Lap>
+<Lap num="5" p="11" et="686.9199" s1="43.9082" s2="63.5056" s3="34.1863" topspeed="252.25" fuel="0.227" fuelUsed="0.024" ve="0.302" veUsed="0.035" twfl="0.906" twfr="0.933" twrl="0.918" twrr="0.945" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">141.6002</Lap>
+<Lap num="6" p="11" et="828.5200" s1="42.0820" s2="64.2684" s3="34.1221" topspeed="251.80" fuel="0.200" fuelUsed="0.027" ve="0.267" veUsed="0.035" twfl="0.882" twfr="0.918" twrl="0.914" twrr="0.937" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.4725</Lap>
+<Lap num="7" p="10" et="969.0000" s1="41.4042" s2="64.8143" s3="34.5383" topspeed="250.90" fuel="0.173" fuelUsed="0.027" ve="0.231" veUsed="0.035" twfl="0.859" twfr="0.902" twrl="0.906" twrr="0.933" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.7568</Lap>
+<Lap num="8" p="9" et="1109.7400" s1="42.5117" s2="64.2035" s3="33.9690" topspeed="245.49" fuel="0.149" fuelUsed="0.024" ve="0.196" veUsed="0.035" twfl="0.847" twfr="0.894" twrl="0.902" twrr="0.925" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">140.6842</Lap>
+<BestLapTime>140.4725</BestLapTime>
+<Laps>8</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="8">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Joe Lambourne</Name>
+<Connected>1</Connected>
+<VehFile>63_25_IRON3E8BB8AD.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #63:ELMS</VehName>
+<Category>ELMS 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>1</CarNumber>
+<TeamName>Iron Lynx 2025 #63</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>10</GridPos>
+<Position>9</Position>
+<ClassGridPos>10</ClassGridPos>
+<ClassPosition>9</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="5" et="101.1425" s1="48.4078" s2="63.4519" s3="34.6509" topspeed="229.72" fuel="0.443" fuelUsed="0.057" ve="0.565" veUsed="0.047" twfl="0.976" twfr="0.984" twrl="0.976" twrr="0.976" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">146.5106</Lap>
+<Lap num="2" p="3" et="247.6599" s1="42.1371" s2="63.7396" s3="35.4159" topspeed="250.44" fuel="0.412" fuelUsed="0.031" ve="0.525" veUsed="0.039" twfl="0.949" twfr="0.965" twrl="0.961" twrr="0.965" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">141.2926</Lap>
+<Lap num="3" p="8" et="388.9600" s1="42.7181" s2="69.5239" s3="35.2046" topspeed="250.44" fuel="0.380" fuelUsed="0.031" ve="0.486" veUsed="0.039" twfl="0.925" twfr="0.933" twrl="0.918" twrr="0.929" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">147.4465</Lap>
+<Lap num="4" p="9" et="536.3999" s1="41.7907" s2="65.6257" s3="34.7667" topspeed="244.59" fuel="0.353" fuelUsed="0.027" ve="0.447" veUsed="0.039" twfl="0.902" twfr="0.910" twrl="0.906" twrr="0.918" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">142.1831</Lap>
+<Lap num="5" p="8" et="678.5801" s1="42.0016" s2="68.4247" s3="34.5386" topspeed="245.04" fuel="0.322" fuelUsed="0.031" ve="0.408" veUsed="0.039" twfl="0.878" twfr="0.894" twrl="0.894" twrr="0.906" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">144.9650</Lap>
+<Lap num="6" p="9" et="823.5601" s1="42.2435" s2="65.6139" s3="34.1521" topspeed="246.39" fuel="0.294" fuelUsed="0.027" ve="0.373" veUsed="0.035" twfl="0.859" twfr="0.878" twrl="0.882" twrr="0.898" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">142.0095</Lap>
+<Lap num="7" p="7" et="965.5601" s1="41.7604" s2="66.4563" s3="35.1765" topspeed="249.54" fuel="0.263" fuelUsed="0.031" ve="0.333" veUsed="0.039" twfl="0.835" twfr="0.863" twrl="0.867" twrr="0.882" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">143.3932</Lap>
+<Lap num="8" p="10" et="1108.9600" topspeed="246.39" fuel="0.235" fuelUsed="0.027" ve="0.294" veUsed="0.039" twfl="0.808" twfr="0.847" twrl="0.855" twrr="0.871" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">--.----</Lap>
+<BestLapTime>141.2926</BestLapTime>
+<Laps>8</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="8">PlayerControl,ABS=1,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Edgars Gutmanis</Name>
+<Connected>1</Connected>
+<VehFile>31_25_WRT_D751317E.VEH</VehFile>
+<UpgradeCode>4a290700 00000000 00000000 00000000</UpgradeCode>
+<VehName>The Bend Team WRT 2025 #31:WEC</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>18</CarNumber>
+<TeamName>The Bend Team WRT 2025 #31</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>15</GridPos>
+<Position>15</Position>
+<ClassGridPos>15</ClassGridPos>
+<ClassPosition>15</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="8" et="101.1425" s1="52.7681" s2="64.0379" s3="34.0382" topspeed="230.17" fuel="0.263" fuelUsed="0.237" ve="0.361" veUsed="0.039" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">150.8443</Lap>
+<Lap num="2" p="15" et="252.0000" s1="42.4454" s2="64.3750" s3="47.5817" topspeed="249.09" fuel="0.239" fuelUsed="0.024" ve="0.322" veUsed="0.039" twfl="0.957" twfr="0.976" twrl="0.941" twrr="0.957" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">154.4021</Lap>
+<Lap num="3" p="15" et="406.3999" s1="41.6937" s2="67.9062" s3="34.4755" topspeed="248.19" fuel="0.212" fuelUsed="0.027" ve="0.286" veUsed="0.035" twfl="0.933" twfr="0.941" twrl="0.882" twrr="0.871" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">144.0754</Lap>
+<Lap num="4" p="16" et="550.4800" s1="687.6170" s2="76.9956" s3="41.7611" topspeed="248.19" fuel="0.192" fuelUsed="0.020" ve="0.267" veUsed="0.020" twfl="0.929" twfr="0.937" twrl="0.863" twrr="0.847" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet">806.3737</Lap>
+<BestLapTime>144.0754</BestLapTime>
+<FinishTime>1255.6976</FinishTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>jiri vojtek</Name>
+<Connected>1</Connected>
+<VehFile>60_25_IRON37F74D7D.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>Iron Lynx 2025 #60:WEC3</VehName>
+<Category>WEC 2025, GT3, Mercedes-AMG LMGT3</Category>
+<CarType>Mercedes-AMG LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>10</CarNumber>
+<TeamName>Iron Lynx 2025 #60</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>18</GridPos>
+<Position>14</Position>
+<ClassGridPos>18</ClassGridPos>
+<ClassPosition>14</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="16" et="101.1425" s1="55.8139" s2="73.2005" s3="37.4648" topspeed="225.22" fuel="0.753" fuelUsed="-0.253" ve="0.961" veUsed="0.039" twfl="0.906" twfr="0.918" twrl="0.906" twrr="0.902" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">166.4792</Lap>
+<Lap num="2" p="16" et="267.6399" s1="46.5682" s2="72.8813" s3="40.5459" topspeed="243.69" fuel="0.725" fuelUsed="0.027" ve="0.925" veUsed="0.035" twfl="0.882" twfr="0.890" twrl="0.878" twrr="0.878" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">159.9955</Lap>
+<Lap num="3" p="16" et="427.6201" s1="47.2926" s2="78.9980" s3="42.1776" topspeed="240.08" fuel="0.698" fuelUsed="0.027" ve="0.890" veUsed="0.035" twfl="0.855" twfr="0.867" twrl="0.847" twrr="0.847" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">168.4683</Lap>
+<Lap num="4" p="15" et="596.1001" s1="50.1848" s2="77.5633" s3="41.9180" topspeed="241.44" fuel="0.675" fuelUsed="0.024" ve="0.855" veUsed="0.035" twfl="0.831" twfr="0.843" twrl="0.824" twrr="0.824" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">169.6660</Lap>
+<Lap num="5" p="15" et="765.7600" s1="230.2870" s2="77.6259" s3="52.1334" topspeed="213.96" fuel="0.757" fuelUsed="-0.082" ve="0.969" veUsed="-0.114" twfl="0.804" twfr="0.824" twrl="0.788" twrr="0.792" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">360.0463</Lap>
+<Lap num="6" p="14" et="1125.8000" s1="125.6581" s2="73.1974" s3="39.0981" topspeed="216.66" fuel="0.757" fuelUsed="0.000" ve="0.969" veUsed="0.000" twfl="0.780" twfr="0.800" twrl="0.757" twrr="0.761" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">237.9536</Lap>
+<BestLapTime>159.9955</BestLapTime>
+<FinishTime>1332.6175</FinishTime>
+<Laps>6</Laps>
+<Pitstops>2</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="6">PlayerControl,ABS=2,Stability=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Valentin Dugal</Name>
+<Connected>1</Connected>
+<VehFile>87_25_AKKOA15D50DC.VEH</VehFile>
+<UpgradeCode>4a290700 00000000 00000000 00000000</UpgradeCode>
+<VehName>Akkodis ASP Team 2025 #87:LM</VehName>
+<Category>WEC 2025, GT3, Lexus RCF LMGT3</Category>
+<CarType>Lexus RCF LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>6</CarNumber>
+<TeamName>Akkodis ASP Team 2025 #87</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>2</GridPos>
+<Position>17</Position>
+<ClassGridPos>2</ClassGridPos>
+<ClassPosition>17</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Lap num="1" p="17" et="101.1425" s1="46.4786" s2="77.2617" s3="52.2408" topspeed="225.22" fuel="0.380" fuelUsed="0.120" ve="0.467" veUsed="0.035" twfl="0.957" twfr="0.969" twrl="0.875" twrr="0.882" fcompound="1,Wet" rcompound="1,Wet" FL="1,Wet" FR="1,Wet" RL="1,Wet" RR="1,Wet" pit="1">175.9811</Lap>
+<BestLapTime>175.9811</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>1</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,AutoShift=2,Clutch,Opposite,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Rea Rezza</Name>
+<Connected>1</Connected>
+<VehFile>91_24_MANT4FC2B6C0.VEH</VehFile>
+<UpgradeCode>4a290700 00000000 00000000 00000000</UpgradeCode>
+<VehName>Manthey Ema 2024 #91:LM</VehName>
+<Category>WEC 2024, GT3, Porsche 911 GT3 R LMGT3</Category>
+<CarType>Porsche 911 GT3 R LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>20</CarNumber>
+<TeamName>Manthey Ema 2024 #91</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>21</GridPos>
+<Position>18</Position>
+<ClassGridPos>21</ClassGridPos>
+<ClassPosition>18</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+</Driver>
+<Driver>
+<Name>stephane ranger</Name>
+<Connected>1</Connected>
+<VehFile>88_25_PROTEFF5EDCF.VEH</VehFile>
+<UpgradeCode>4a290700 00000000 00000000 00000000</UpgradeCode>
+<VehName>Proton Competition 2025 #88:LM</VehName>
+<Category>WEC 2025, GT3, Ford Mustang LMGT3</Category>
+<CarType>Ford Mustang LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>19</CarNumber>
+<TeamName>Proton Competition 2025 #88</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>20</GridPos>
+<Position>19</Position>
+<ClassGridPos>20</ClassGridPos>
+<ClassPosition>19</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+</Driver>
+<Driver>
+<Name>Charli-Lou Delaunay</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITDF975F11.VEH</VehFile>
+<UpgradeCode>94520e00 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:WEC</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>9</CarNumber>
+<TeamName>United Autosports 2025 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>17</GridPos>
+<Position>20</Position>
+<ClassGridPos>17</ClassGridPos>
+<ClassPosition>20</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+</Driver>
+<Driver>
+<Name>Ayrton Leclerc</Name>
+<Connected>1</Connected>
+<VehFile>46_25_WRT_874F6E78.VEH</VehFile>
+<UpgradeCode>4a290700 00000000 00000000 00000000</UpgradeCode>
+<VehName>Team WRT 2025 #46:LM</VehName>
+<Category>WEC 2025, GT3, BMW M4 LMGT3</Category>
+<CarType>BMW M4 LMGT3</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>2</CarNumber>
+<TeamName>Team WRT 2025 #46</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>14</GridPos>
+<Position>21</Position>
+<ClassGridPos>14</ClassGridPos>
+<ClassPosition>21</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DQ</FinishStatus>
+</Driver>
+</Race>
+</RaceResults>
+</rFactorXML>

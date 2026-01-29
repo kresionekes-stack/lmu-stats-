@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Multiplayer</Setting>
+<ServerName></ServerName>
+<ClientFuelVisible>3</ClientFuelVisible>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1768227050</DateTime>
+<TimeString>2026/01/12 15:10:50</TimeString>
+<TrackVenue>Circuit de la Sarthe</TrackVenue>
+<TrackCourse>Circuit de la Sarthe</TrackCourse>
+<TrackEvent>24 Heures du Mans</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\LeMans_2023\1.21\layoutLeMans.mas</TrackData>
+<TrackLength>13624.0</TrackLength>
+<GameVersion>1.2000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>60</RaceTime>
+<MechFailRate>0</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>McLaren_720S_LMGT3_Evo,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>63</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Practice1>
+<DateTime>1768227053</DateTime>
+<TimeString>2026/01/12 15:10:53</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>11</Minutes>
+<Stream>
+<TrackLimits Driver="anyi zhou" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="132.9">No Further Action</TrackLimits>
+<TrackLimits Driver="ethan weng" ID="0" Lap="0" WarningPoints="2.75" CurrentPoints="2.75" Resolution="5" et="145.2">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="ethan weng" ID="0" Lap="0" WarningPoints="0" CurrentPoints="2.75" Resolution="7" et="150.4">No Further Action</TrackLimits>
+<Score et="166.4">anyi zhou(1) lap=0 point=1 t=-1.000 et=166.320</Score>
+<Incident et="166.4">Kacper Sidor(2) reported contact (200.56) with Post</Incident>
+<Score et="172.2">ethan weng(0) lap=0 point=1 t=-1.000 et=172.100</Score>
+<Score et="178.7">Kacper Sidor(2) lap=0 point=1 t=-1.000 et=178.672</Score>
+<Incident et="210.9">Kacper Sidor(2) reported contact (48.07) with Post</Incident>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="212.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="216.6">No Further Action</TrackLimits>
+<Score et="224.9">wayne allen(3) lap=0 point=1 t=-1.000 et=224.840</Score>
+<Score et="268.6">anyi zhou(1) lap=0 point=2 t=-1.000 et=268.500</Score>
+<Score et="270.2">ethan weng(0) lap=0 point=2 t=-1.000 et=270.080</Score>
+<Score et="277.2">Kacper Sidor(2) lap=0 point=2 t=-1.000 et=277.239</Score>
+<TrackLimits Driver="wayne allen" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="298.3">No Further Action</TrackLimits>
+<Sector et="312.2">Kacper Sidor(2) reports new suspension damage</Sector>
+<Incident et="312.2">Kacper Sidor(2) reported contact (13861.10) with Immovable</Incident>
+<Incident et="312.3">Luca Fantoni(5) reported contact (51.30) with Post</Incident>
+<Sector et="313.3">Kacper Sidor(2) reports new suspension damage</Sector>
+<Score et="316.3">Kacper Sidor(2) lap=1 point=0 t=-1.000 et=316.362</Score>
+<Score et="318.6">Luca Fantoni(5) lap=0 point=1 t=-1.000 et=318.600</Score>
+<Score et="324.5">wayne allen(3) lap=0 point=2 t=-1.000 et=324.340</Score>
+<Incident et="343.1">Nik Diet(4) reported contact (37.48) with Cone</Incident>
+<Incident et="343.2">Nik Diet(4) reported contact (37.43) with Cone</Incident>
+<TrackLimits Driver="ethan weng" ID="0" Lap="0" WarningPoints="0" CurrentPoints="2.75" Resolution="7" et="347.6">No Further Action</TrackLimits>
+<TrackLimits Driver="ethan weng" ID="0" Lap="0" WarningPoints="0" CurrentPoints="2.75" Resolution="7" et="353.5">No Further Action</TrackLimits>
+<Incident et="372.9">Nik Diet(4) reported contact (371.25) with Post</Incident>
+<Incident et="372.9">Nik Diet(4) reported contact (356.58) with Post</Incident>
+<Incident et="373.2">Nik Diet(4) reported contact (327.41) with Post</Incident>
+<Incident et="374.2">Nik Diet(4) reported contact (754.80) with Post</Incident>
+<Sector et="374.7">Nik Diet(4) reports new suspension damage</Sector>
+<Sector et="374.8">Nik Diet(4) reports new suspension damage</Sector>
+<Incident et="374.8">Nik Diet(4) reported contact (1869.49) with Immovable</Incident>
+<TrackLimits Driver="Nik Diet" ID="4" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="376.6">No Further Action</TrackLimits>
+<Incident et="384.3">Kacper Sidor(2) reported contact (146.63) with Post</Incident>
+<Score et="385.4">Nik Diet(4) lap=0 point=1 t=-1.000 et=385.282</Score>
+<Score et="385.4">Nik Diet(4) lap=0 point=2 t=-1.000 et=385.282</Score>
+<Score et="385.4">Nik Diet(4) lap=1 point=0 t=-1.000 et=385.282</Score>
+<TrackLimits Driver="anyi zhou" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="388.2">No Further Action</TrackLimits>
+<Score et="389.3">anyi zhou(1) lap=1 point=0 t=-1.000 et=389.100</Score>
+<TrackLimits Driver="Luca Fantoni" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="390.1">No Further Action</TrackLimits>
+<Score et="395.7">ethan weng(0) lap=1 point=0 t=-1.000 et=395.520</Score>
+<Score et="396.4">Kacper Sidor(2) lap=1 point=1 t=-1.000 et=396.345</Score>
+<Incident et="402.2">anyi zhou(1) reported contact (256.71) with Post</Incident>
+<Incident et="402.4">anyi zhou(1) reported contact (256.21) with Post</Incident>
+<Sector et="402.9">anyi zhou(1) reports new suspension damage</Sector>
+<Incident et="403.0">anyi zhou(1) reported contact (4882.27) with Immovable</Incident>
+<Sector et="403.0">anyi zhou(1) reports new suspension damage</Sector>
+<TrackLimits Driver="anyi zhou" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="407.7">No Further Action</TrackLimits>
+<Score et="411.6">Nur Naiman(6) lap=0 point=1 t=-1.000 et=411.320</Score>
+<Incident et="411.6">anyi zhou(1) reported contact (34.06) with Post</Incident>
+<Incident et="411.6">anyi zhou(1) reported contact (4.58) with Post</Incident>
+<TrackLimits Driver="wayne allen" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="411.7">No Further Action</TrackLimits>
+<Incident et="412.0">anyi zhou(1) reported contact (7.52) with Post</Incident>
+<Incident et="412.3">anyi zhou(1) reported contact (20.31) with Post</Incident>
+<Incident et="412.9">anyi zhou(1) reported contact (7.99) with Post</Incident>
+<TrackLimits Driver="anyi zhou" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="413.0">No Further Action</TrackLimits>
+<Score et="414.4">Luca Fantoni(5) lap=0 point=2 t=-1.000 et=414.280</Score>
+<TrackLimits Driver="anyi zhou" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="415.8">No Further Action</TrackLimits>
+<TrackLimits Driver="ethan weng" ID="0" Lap="1" WarningPoints="1" CurrentPoints="3.75" Resolution="5" et="417.5">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="wayne allen" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="420.5">No Further Action</TrackLimits>
+<TrackLimits Driver="ethan weng" ID="0" Lap="1" WarningPoints="0" CurrentPoints="3.75" Resolution="7" et="433.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="1" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="434.1">Invalid Lap Cut Track</TrackLimits>
+<Score et="435.9">ethan weng(0) lap=1 point=1 t=-1.000 et=435.780</Score>
+<Sector et="436.4">anyi zhou(1) reports new suspension damage</Sector>
+<Incident et="436.5">anyi zhou(1) reported contact (607.03) with Immovable</Incident>
+<Incident et="437.8">anyi zhou(1) reported contact (1065.74) with Immovable</Incident>
+<Sector Driver="anyi zhou" ID="1" Sector="1" Class="GT3" et="439.9">anyi zhou(1) set new best for sector 1</Sector>
+<Score et="439.9">anyi zhou(1) lap=1 point=1 t=50.596 et=439.700</Score>
+<TrackLimits Driver="anyi zhou" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="440.3">No Further Action</TrackLimits>
+<Score et="443.7">wayne allen(3) lap=1 point=0 t=-1.000 et=443.620</Score>
+<TrackLimits Driver="Nur Naiman" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="447.6">No Further Action</TrackLimits>
+<Score et="448.5">anyi zhou(1) lap=1 point=2 t=-1.000 et=448.332</Score>
+<Score et="448.5">anyi zhou(1) lap=2 point=0 t=-1.000 et=448.332</Score>
+<TrackLimits Driver="Nik Diet" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="467.6">No Further Action</TrackLimits>
+<Score et="468.9">wayne allen(3) lap=1 point=1 t=-1.000 et=468.296</Score>
+<Score et="468.9">wayne allen(3) lap=1 point=2 t=-1.000 et=468.296</Score>
+<Score et="468.9">wayne allen(3) lap=2 point=0 t=-1.000 et=468.296</Score>
+<Incident et="477.8">Nik Diet(4) reported contact (382.08) with Immovable</Incident>
+<TrackLimits Driver="Nik Diet" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="480.3">No Further Action</TrackLimits>
+<Incident et="481.7">Nik Diet(4) reported contact (1416.45) with Immovable</Incident>
+<TrackLimits Driver="Nur Naiman" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="482.8">No Further Action</TrackLimits>
+<Score et="483.5">Alejandro A. Rasch(7) lap=0 point=1 t=-1.000 et=483.420</Score>
+<Incident et="484.1">Nik Diet(4) reported contact (19.51) with Post</Incident>
+<Incident et="484.1">Nik Diet(4) reported contact (21.35) with Post</Incident>
+<Incident et="485.4">Nik Diet(4) reported contact (6.52) with Post</Incident>
+<Incident et="485.4">Nik Diet(4) reported contact (43.40) with Post</Incident>
+<Score et="487.2">Nik Diet(4) lap=1 point=1 t=-1.000 et=487.140</Score>
+<TrackLimits Driver="Nik Diet" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="490.2">No Further Action</TrackLimits>
+<Score et="492.3">Kacper Sidor(2) lap=1 point=2 t=-1.000 et=492.266</Score>
+<Incident et="504.0">Luca Fantoni(5) reported contact (219.50) with Post</Incident>
+<Incident et="504.0">Luca Fantoni(5) reported contact (223.53) with Post</Incident>
+<TrackLimits Driver="Luca Fantoni" ID="5" Lap="0" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="507.8">Invalid Lap Cut Track</TrackLimits>
+<Score et="510.5">Nur Naiman(6) lap=0 point=2 t=-1.000 et=510.340</Score>
+<TrackLimits Driver="Nur Naiman" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="514.6">No Further Action</TrackLimits>
+<Incident et="516.1">Luca Fantoni(5) reported contact (34.77) with Post</Incident>
+<Incident et="516.2">Luca Fantoni(5) reported contact (35.63) with Post</Incident>
+<TrackLimits Driver="Alejandro A. Rasch" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="522.3">No Further Action</TrackLimits>
+<Score et="524.2">anyi zhou(1) lap=2 point=1 t=-1.000 et=523.980</Score>
+<Incident et="525.2">Nik Diet(4) reported contact (155.27) with Post</Incident>
+<Incident et="525.3">Nik Diet(4) reported contact (156.77) with Post</Incident>
+<TrackLimits Driver="Nik Diet" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="526.7">No Further Action</TrackLimits>
+<Score et="526.7">Luca Fantoni(5) lap=1 point=0 t=-1.000 et=526.620</Score>
+<TrackLimits Driver="Kacper Sidor" ID="2" Lap="1" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="529.9">No Further Action</TrackLimits>
+<Incident et="533.6">Nik Diet(4) reported contact (1102.49) with Immovable</Incident>
+<Score et="534.4">ethan weng(0) lap=1 point=2 t=-1.000 et=534.160</Score>
+<TrackLimits Driver="Nik Diet" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="534.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Luca Fantoni" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="546.0">No Further Action</TrackLimits>
+<Sector et="547.3">Nur Naiman(6) reports new suspension damage</Sector>
+<Incident et="547.4">Nur Naiman(6) reported contact (1940.50) with Immovable</Incident>
+<Incident et="547.6">Nur Naiman(6) reported contact (27.82) with Wheel</Incident>
+<Incident et="547.7">Nur Naiman(6) reported contact (27.82) with Wheel</Incident>
+<Incident et="551.8">Nur Naiman(6) reported contact (4.10) with Wheel</Incident>
+<Incident et="553.2">Nur Naiman(6) reported contact (1.79) with Wheel</Incident>
+<Incident et="553.7">Nur Naiman(6) reported contact (8.84) with Wheel</Incident>
+<Incident et="553.7">Nur Naiman(6) reported contact (33.19) with Immovable</Incident>
+<Score et="554.2">Kacper Sidor(2) lap=2 point=0 t=-1.000 et=554.289</Score>
+<Incident et="554.6">Nur Naiman(6) reported contact (30.97) with Immovable</Incident>
+<Incident et="554.7">Nur Naiman(6) reported contact (62.59) with Wheel</Incident>
+<Incident et="554.7">Nur Naiman(6) reported contact (174.48) with Wheel</Incident>
+<Score et="555.3">Nur Naiman(6) lap=1 point=0 t=-1.000 et=554.970</Score>
+</Stream>
+<MostLapsCompleted>2</MostLapsCompleted>
+<Driver>
+<Name>anyi zhou</Name>
+<Connected>1</Connected>
+<VehFile>95_25_UNIT382AB771.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #95:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>95</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>1</Position>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>10</LapRankIncludingDiscos>
+<Lap num="1" p="3" et="--.---" topspeed="283.33" fuel="0.655" fuelUsed="0.062" ve="0.910" veUsed="0.090" twfl="0.996" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="3" et="389.1001" s1="50.5960" topspeed="233.78" fuel="0.718" fuelUsed="-0.063" ve="1.000" veUsed="-0.090" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>59</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>2</Position>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>10</LapRankIncludingDiscos>
+<Lap num="1" p="3" et="--.---" topspeed="284.79" fuel="0.718" fuelUsed="-0.001" ve="1.000" veUsed="0.000" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="2" et="316.3620" topspeed="285.13" fuel="0.718" fuelUsed="-0.001" ve="1.000" veUsed="0.000" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+<Swap startLap="1" endLap="1">James Cottingham</Swap>
+<Swap startLap="2" endLap="2">Kacper Sidor</Swap>
+</Driver>
+<Driver>
+<Name>ethan weng</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>70</CarNumber>
+<TeamName>Inception Racing</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>3</Position>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>10</LapRankIncludingDiscos>
+<Lap num="1" p="4" et="--.---" topspeed="284.23" fuel="0.196" fuelUsed="0.521" ve="0.271" veUsed="0.729" twfl="0.965" twfr="0.984" twrl="0.957" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Nik Diet</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>59</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>4</Position>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>10</LapRankIncludingDiscos>
+<Lap num="1" p="6" et="--.---" topspeed="216.21" fuel="0.718" fuelUsed="-0.001" ve="1.000" veUsed="0.000" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Luca Fantoni</Name>
+<Connected>1</Connected>
+<VehFile>397_25_MCLAREN.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>McLaren Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>83</CarNumber>
+<TeamName>Poison Racing Team | PRT </TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>5</Position>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>10</LapRankIncludingDiscos>
+<Lap num="1" p="6" et="--.---" topspeed="285.13" fuel="0.659" fuelUsed="0.058" ve="0.910" veUsed="0.090" twfl="0.988" twfr="0.988" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Nur Naiman</Name>
+<Connected>1</Connected>
+<VehFile>95_25_UNIT382AB771.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #95:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>95</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>6</Position>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>10</LapRankIncludingDiscos>
+<Lap num="1" p="6" et="--.---" topspeed="280.62" fuel="0.718" fuelUsed="-0.001" ve="1.000" veUsed="0.000" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Alejandro A. Rasch</Name>
+<Connected>1</Connected>
+<VehFile>397_25_MCLAREN.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>McLaren Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>67</CarNumber>
+<TeamName>AAR Racing</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>7</Position>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>10</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Anthony Grn</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>59</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>8</Position>
+<ClassPosition>8</ClassPosition>
+<LapRankIncludingDiscos>10</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Jon West</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>59</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>9</Position>
+<ClassPosition>9</ClassPosition>
+<LapRankIncludingDiscos>10</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+</Practice1>
+</RaceResults>
+</rFactorXML>

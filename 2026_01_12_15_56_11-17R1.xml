@@ -1,0 +1,1257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Multiplayer</Setting>
+<ServerName></ServerName>
+<ClientFuelVisible>3</ClientFuelVisible>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1768227630</DateTime>
+<TimeString>2026/01/12 15:20:30</TimeString>
+<TrackVenue>Circuit de la Sarthe</TrackVenue>
+<TrackCourse>Circuit de la Sarthe</TrackCourse>
+<TrackEvent>24 Heures du Mans</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\LeMans_2023\1.21\layoutLeMans.mas</TrackData>
+<TrackLength>13624.0</TrackLength>
+<GameVersion>1.2000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>20</RaceTime>
+<MechFailRate>0</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>McLaren_720S_LMGT3_Evo,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>63</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Race>
+<DateTime>1768228341</DateTime>
+<TimeString>2026/01/12 15:32:21</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>20</Minutes>
+<Stream>
+<Incident et="42.9">Ehaan Khawaja(1) reported contact (380.73) with Immovable</Incident>
+<Incident et="60.5">Nicolas BOUVARD(3) reported contact (652.85) with another vehicle ARDA KAYA#2525(8)</Incident>
+<Incident et="60.5">ARDA KAYA#2525(8) reported contact (874.36) with another vehicle Nicolas BOUVARD(3)</Incident>
+<Incident et="70.1">Ro Money(7) reported contact (1206.87) with another vehicle Kjell Sjoholm(19)</Incident>
+<Incident et="70.2">Kjell Sjoholm(19) reported contact (1205.47) with another vehicle Ro Money(7)</Incident>
+<Penalty Driver="Kjell Sjoholm" ID="19" Penalty="Disqualify" et="85.4">Disqualify</Penalty>
+<Penalty Driver="Kjell Sjoholm" ID="19" Penalty="Drive Thru" Time="0" Laps="0" Reason="Speeding" et="158.5">Kjell Sjoholm received Drive Thru penalty, 0s, 0laps for Speeding. Result: penalties=1, 1st=Drive Thru,0s</Penalty>
+<Penalty et="158.5">Kjell Sjoholm finished before serving penalty, added 25 seconds to totalET</Penalty>
+<Incident et="169.1">Rune Rath(18) reported contact (753.79) with another vehicle Yerikho Anendra(14)</Incident>
+<Incident et="169.1">Yerikho Anendra(14) reported contact (63.02) with another vehicle Rune Rath(18)</Incident>
+<Sector et="169.5">Yerikho Anendra(14) reports new suspension damage</Sector>
+<Incident et="169.5">Elia Morello(0) reported contact (1272.13) with another vehicle Yerikho Anendra(14)</Incident>
+<Incident et="169.5">Yerikho Anendra(14) reported contact (93.89) with another vehicle Elia Morello(0)</Incident>
+<Incident et="169.6">Yerikho Anendra(14) reported contact (414.86) with another vehicle Elia Morello(0)</Incident>
+<Incident et="169.7">Yerikho Anendra(14) reported contact (530.82) with another vehicle Elia Morello(0)</Incident>
+<TrackLimits Driver="Elia Morello" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="172.1">No Further Action</TrackLimits>
+<Sector et="174.0">Yerikho Anendra(14) reports new suspension damage</Sector>
+<Incident et="174.1">Yerikho Anendra(14) reported contact (1295.32) with Immovable</Incident>
+<Incident et="176.1">Elia Morello(0) reported contact (397.77) with Immovable</Incident>
+<Incident et="176.9">Alejandro A. Rasch(5) reported contact (149.10) with another vehicle Nik Diet(16)</Incident>
+<Incident et="176.9">Nik Diet(16) reported contact (145.72) with another vehicle Alejandro A. Rasch(5)</Incident>
+<Incident et="177.8">Elia Morello(0) reported contact (189.23) with Immovable</Incident>
+<Incident et="178.2">Elia Morello(0) reported contact (245.93) with Immovable</Incident>
+<Incident et="179.2">Elia Morello(0) reported contact (29.41) with Immovable</Incident>
+<Incident et="179.7">Alejandro A. Rasch(5) reported contact (1274.00) with another vehicle Tselmeg Galsandorj(13)</Incident>
+<Incident et="179.7">Tselmeg Galsandorj(13) reported contact (1288.76) with another vehicle Alejandro A. Rasch(5)</Incident>
+<Sector et="180.3">Nik Diet(16) reports new suspension damage</Sector>
+<Incident et="180.3">Tselmeg Galsandorj(13) reported contact (27.34) with Post</Incident>
+<Incident et="180.4">Alejandro A. Rasch(5) reported contact (2303.63) with another vehicle Nik Diet(16)</Incident>
+<Incident et="180.4">Nik Diet(16) reported contact (460.28) with another vehicle Alejandro A. Rasch(5)</Incident>
+<Incident et="181.2">Rune Rath(18) reported contact (13.46) with Post</Incident>
+<TrackLimits Driver="Alejandro A. Rasch" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="185.8">No Further Action</TrackLimits>
+<TrackLimits Driver="christo berb" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="185.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Mj Lee" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="187.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Elia Morello" ID="0" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="187.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="190.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Yerikho Anendra" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="190.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Ehaan Khawaja" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="191.8">No Further Action</TrackLimits>
+<Incident et="193.2">Nik Diet(16) reported contact (2501.61) with Immovable</Incident>
+<Incident et="193.7">christo berb(17) reported contact (143.09) with Post</Incident>
+<Incident et="193.7">christo berb(17) reported contact (145.83) with Post</Incident>
+<Incident et="198.9">Ehaan Khawaja(1) reported contact (22.53) with Post</Incident>
+<Incident et="199.0">Ehaan Khawaja(1) reported contact (22.85) with Post</Incident>
+<Incident et="199.0">Ehaan Khawaja(1) reported contact (76.18) with Post</Incident>
+<Incident et="199.1">Ehaan Khawaja(1) reported contact (127.96) with Post</Incident>
+<Incident et="199.1">Ehaan Khawaja(1) reported contact (75.87) with Post</Incident>
+<Incident et="199.3">Ehaan Khawaja(1) reported contact (209.06) with Post</Incident>
+<Sector Driver="Adam Siwarski" ID="6" Sector="1" Class="GT3" et="201.3">Adam Siwarski(6) set new best for sector 1</Sector>
+<Score et="201.3">Adam Siwarski(6) lap=0 point=1 t=42.784 et=201.260</Score>
+<TrackLimits Driver="Nik Diet" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="201.5">No Further Action</TrackLimits>
+<Score et="202.0">Eden Guo(4) lap=0 point=1 t=43.321 et=201.800</Score>
+<Score et="202.2">Tselmeg Galsandorj(13) lap=0 point=1 t=43.627 et=202.100</Score>
+<Score et="203.0">Rune Rath(18) lap=0 point=1 t=44.432 et=202.900</Score>
+<Score et="203.3">C dllv(2) lap=0 point=1 t=44.809 et=203.280</Score>
+<Score et="203.5">Ro Money(7) lap=0 point=1 t=44.987 et=203.460</Score>
+<Score et="204.6">ARDA KAYA#2525(8) lap=0 point=1 t=45.982 et=204.460</Score>
+<Score et="204.6">Nicolas BOUVARD(3) lap=0 point=1 t=46.091 et=204.560</Score>
+<Incident et="205.9">Tselmeg Galsandorj(13) reported contact (154.82) with Post</Incident>
+<Incident et="205.9">Tselmeg Galsandorj(13) reported contact (161.47) with Post</Incident>
+<Score et="206.4">Bruno Azevedo#3828(12) lap=0 point=1 t=47.771 et=206.240</Score>
+<Score et="206.6">christo berb(17) lap=0 point=1 t=48.090 et=206.560</Score>
+<TrackLimits Driver="Tselmeg Galsandorj" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="207.9">No Further Action</TrackLimits>
+<Score et="208.8">Alejandro A. Rasch(5) lap=0 point=1 t=50.219 et=208.700</Score>
+<Score et="210.2">Kacper Sidor(11) lap=0 point=1 t=51.689 et=210.151</Score>
+<Incident et="210.5">Alejandro A. Rasch(5) reported contact (38.31) with Post</Incident>
+<Incident et="210.7">Alejandro A. Rasch(5) reported contact (32.61) with Post</Incident>
+<Incident et="210.7">Alejandro A. Rasch(5) reported contact (181.70) with Post</Incident>
+<Incident et="210.8">Alejandro A. Rasch(5) reported contact (32.61) with Post</Incident>
+<Score et="211.1">Ehaan Khawaja(1) lap=0 point=1 t=52.477 et=210.940</Score>
+<TrackLimits Driver="Alejandro A. Rasch" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="212.6">No Further Action</TrackLimits>
+<Sector et="214.5">Elia Morello(0) reports new suspension damage</Sector>
+<Incident et="214.6">Elia Morello(0) reported contact (12488.50) with Immovable</Incident>
+<Incident et="215.5">Elia Morello(0) reported contact (651.34) with Immovable</Incident>
+<Score et="215.6">Danny Caffi(15) lap=0 point=1 t=56.969 et=215.440</Score>
+<Score et="215.8">Marcell Homovics(9) lap=0 point=1 t=57.307 et=215.780</Score>
+<Score et="220.0">Mj Lee(10) lap=0 point=1 t=61.435 et=219.900</Score>
+<Score et="221.8">Nik Diet(16) lap=0 point=1 t=63.296 et=221.760</Score>
+<Score et="222.9">Yerikho Anendra(14) lap=0 point=1 t=64.113 et=222.580</Score>
+<TrackLimits Driver="Yerikho Anendra" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="227.4">No Further Action</TrackLimits>
+<Incident et="237.6">Ro Money(7) reported contact (180.45) with Post</Incident>
+<Incident et="237.7">Ro Money(7) reported contact (182.07) with Post</Incident>
+<TrackLimits Driver="Ro Money" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="239.3">No Further Action</TrackLimits>
+<TrackLimits Driver="ARDA KAYA#2525" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="240.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Nik Diet" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="260.7">No Further Action</TrackLimits>
+<Incident et="267.2">C dllv(2) reported contact (124.96) with another vehicle Tselmeg Galsandorj(13)</Incident>
+<Incident et="267.2">Tselmeg Galsandorj(13) reported contact (139.21) with another vehicle C dllv(2)</Incident>
+<Incident et="268.7">C dllv(2) reported contact (158.85) with another vehicle Tselmeg Galsandorj(13)</Incident>
+<Incident et="268.7">Tselmeg Galsandorj(13) reported contact (134.32) with another vehicle C dllv(2)</Incident>
+<TrackLimits Driver="ARDA KAYA#2525" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="275.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="278.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Nik Diet" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="294.9">No Further Action</TrackLimits>
+<Sector Driver="Adam Siwarski" ID="6" Sector="2" Class="GT3" et="296.9">Adam Siwarski(6) set new best for sector 2</Sector>
+<Score et="296.9">Adam Siwarski(6) lap=0 point=2 t=138.384 et=296.860</Score>
+<Score et="298.2">Eden Guo(4) lap=0 point=2 t=139.508 et=297.980</Score>
+<Score et="299.7">Rune Rath(18) lap=0 point=2 t=141.163 et=299.640</Score>
+<Score et="300.2">Tselmeg Galsandorj(13) lap=0 point=2 t=141.621 et=300.100</Score>
+<Score et="300.2">C dllv(2) lap=0 point=2 t=-1.000 et=300.100</Score>
+<Incident et="300.4">Rune Rath(18) reported contact (74.41) with Post</Incident>
+<Incident et="300.4">Rune Rath(18) reported contact (77.43) with Post</Incident>
+<Incident et="300.4">Rune Rath(18) reported contact (76.12) with Post</Incident>
+<Score et="301.0">Ro Money(7) lap=0 point=2 t=142.444 et=300.920</Score>
+<Score et="302.2">Nicolas BOUVARD(3) lap=0 point=2 t=143.687 et=302.160</Score>
+<Score et="302.6">ARDA KAYA#2525(8) lap=0 point=2 t=144.036 et=302.500</Score>
+<TrackLimits Driver="C dllv" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="302.8">No Further Action</TrackLimits>
+<Score et="305.3">Bruno Azevedo#3828(12) lap=0 point=2 t=146.663 et=305.140</Score>
+<Score et="306.0">Alejandro A. Rasch(5) lap=0 point=2 t=147.418 et=305.900</Score>
+<Score et="306.4">Kacper Sidor(11) lap=0 point=2 t=147.977 et=306.440</Score>
+<Incident et="307.3">C dllv(2) reported contact (30.74) with Post</Incident>
+<Incident et="307.6">C dllv(2) reported contact (100.63) with Post</Incident>
+<Score et="307.7">Ehaan Khawaja(1) lap=0 point=2 t=148.938 et=307.420</Score>
+<Incident et="307.8">Ehaan Khawaja(1) reported contact (6.66) with Post</Incident>
+<Incident et="307.9">C dllv(2) reported contact (148.05) with Post</Incident>
+<Incident et="308.0">Ehaan Khawaja(1) reported contact (17.60) with Post</Incident>
+<Incident et="308.6">C dllv(2) reported contact (218.19) with Post</Incident>
+<Incident et="309.4">C dllv(2) reported contact (482.58) with Post</Incident>
+<Score et="309.8">christo berb(17) lap=0 point=2 t=151.179 et=309.660</Score>
+<Incident et="310.6">C dllv(2) reported contact (285.05) with Post</Incident>
+<Score et="312.0">Marcell Homovics(9) lap=0 point=2 t=153.416 et=311.880</Score>
+<TrackLimits Driver="C dllv" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="312.3">No Further Action</TrackLimits>
+<Score et="313.7">Danny Caffi(15) lap=0 point=2 t=155.007 et=313.480</Score>
+<Score et="316.3">Mj Lee(10) lap=0 point=2 t=157.754 et=316.220</Score>
+<Incident et="319.5">Yerikho Anendra(14) reported contact (115.21) with Post</Incident>
+<Score et="319.6">Yerikho Anendra(14) lap=0 point=2 t=160.837 et=319.300</Score>
+<Incident et="319.6">Yerikho Anendra(14) reported contact (88.83) with Post</Incident>
+<Score et="319.8">Nik Diet(16) lap=0 point=2 t=161.271 et=319.740</Score>
+<Incident et="320.7">Yerikho Anendra(14) reported contact (13.83) with Post</Incident>
+<TrackLimits Driver="Yerikho Anendra" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="321.6">No Further Action</TrackLimits>
+<Incident et="321.7">Nik Diet(16) reported contact (218.52) with Post</Incident>
+<Incident et="322.1">Nik Diet(16) reported contact (133.61) with Post</Incident>
+<Incident et="336.8">ARDA KAYA#2525(8) reported contact (467.13) with Immovable</Incident>
+<Incident et="339.3">Rune Rath(18) reported contact (291.35) with another vehicle Tselmeg Galsandorj(13)</Incident>
+<Incident et="339.3">Tselmeg Galsandorj(13) reported contact (252.69) with another vehicle Rune Rath(18)</Incident>
+<TrackLimits Driver="ARDA KAYA#2525" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="343.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Ehaan Khawaja" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="345.7">No Further Action</TrackLimits>
+<Incident et="347.1">Kacper Sidor(11) reported contact (59.70) with another vehicle Bruno Azevedo#3828(12)</Incident>
+<TrackLimits Driver="Tselmeg Galsandorj" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="347.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Mj Lee" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="350.5">No Further Action</TrackLimits>
+<Incident et="352.6">Ehaan Khawaja(1) reported contact (110.79) with another vehicle Bruno Azevedo#3828(12)</Incident>
+<Incident et="352.8">Ehaan Khawaja(1) reported contact (329.14) with another vehicle Bruno Azevedo#3828(12)</Incident>
+<TrackLimits Driver="Mj Lee" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="356.2">No Further Action</TrackLimits>
+<Incident et="358.0">C dllv(2) reported contact (962.24) with another vehicle christo berb(17)</Incident>
+<Incident et="358.0">christo berb(17) reported contact (967.66) with another vehicle C dllv(2)</Incident>
+<TrackLimits Driver="ARDA KAYA#2525" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="380.4">No Further Action</TrackLimits>
+<Incident et="383.9">Adam Siwarski(6) reported contact (94.27) with Post</Incident>
+<Incident et="383.9">Adam Siwarski(6) reported contact (65.11) with Post</Incident>
+<TrackLimits Driver="Adam Siwarski" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="385.8">No Further Action</TrackLimits>
+<Incident et="387.3">Nik Diet(16) reported contact (2428.49) with another vehicle Yerikho Anendra(14)</Incident>
+<Incident et="387.4">Yerikho Anendra(14) reported contact (2175.06) with another vehicle Nik Diet(16)</Incident>
+<TrackLimits Driver="Yerikho Anendra" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="393.0">No Further Action</TrackLimits>
+<Incident et="394.4">Nik Diet(16) reported contact (57.09) with Post</Incident>
+<Incident et="394.5">Nik Diet(16) reported contact (58.48) with Post</Incident>
+<TrackLimits Driver="ARDA KAYA#2525" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="396.4">No Further Action</TrackLimits>
+<Incident et="396.9">Bruno Azevedo#3828(12) reported contact (84.29) with Post</Incident>
+<Incident et="397.1">Bruno Azevedo#3828(12) reported contact (92.00) with Post</Incident>
+<Incident et="397.3">Nik Diet(16) reported contact (7.50) with Post</Incident>
+<Incident et="397.4">Nik Diet(16) reported contact (6.96) with Post</Incident>
+<TrackLimits Driver="Nik Diet" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="398.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Alejandro A. Rasch" ID="5" Lap="0" WarningPoints="0.5" CurrentPoints="0.5" Resolution="4" et="399.4">Warning</TrackLimits>
+<TrackLimits Driver="Bruno Azevedo#3828" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="401.0">No Further Action</TrackLimits>
+<TrackLimits Driver="C dllv" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="402.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Adam Siwarski" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="403.3">No Further Action</TrackLimits>
+<Incident et="405.0">Tselmeg Galsandorj(13) reported contact (827.67) with another vehicle Rune Rath(18)</Incident>
+<Incident et="405.0">Rune Rath(18) reported contact (855.92) with another vehicle Tselmeg Galsandorj(13)</Incident>
+<TrackLimits Driver="Mj Lee" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="405.3">No Further Action</TrackLimits>
+<Sector Driver="Adam Siwarski" ID="6" Sector="3" Class="GT3" et="407.2">Adam Siwarski(6) set new best for sector 3</Sector>
+<Score et="407.2">Adam Siwarski(6) lap=1 point=0 t=248.638 et=407.120</Score>
+<Incident et="408.7">Nicolas BOUVARD(3) reported contact (274.47) with another vehicle Ro Money(7)</Incident>
+<Incident et="408.7">Ro Money(7) reported contact (266.90) with another vehicle Nicolas BOUVARD(3)</Incident>
+<Score et="409.8">Eden Guo(4) lap=1 point=0 t=251.219 et=409.700</Score>
+<TrackLimits Driver="Tselmeg Galsandorj" ID="13" Lap="0" WarningPoints="0.5" CurrentPoints="0.5" Resolution="4" et="410.9">Warning</TrackLimits>
+<Incident et="412.4">Bruno Azevedo#3828(12) reported contact (58.58) with Post</Incident>
+<Score et="412.4">Tselmeg Galsandorj(13) lap=1 point=0 t=-1.000 et=412.220</Score>
+<Incident et="412.5">Bruno Azevedo#3828(12) reported contact (28.48) with Post</Incident>
+<TrackLimits Driver="Bruno Azevedo#3828" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="413.0">No Further Action</TrackLimits>
+<Incident et="413.6">Bruno Azevedo#3828(12) reported contact (44.54) with Post</Incident>
+<Score et="413.6">Ro Money(7) lap=1 point=0 t=255.020 et=413.500</Score>
+<Incident et="413.9">Bruno Azevedo#3828(12) reported contact (86.26) with Post</Incident>
+<Score et="414.0">Nicolas BOUVARD(3) lap=1 point=0 t=255.449 et=413.920</Score>
+<TrackLimits Driver="Kacper Sidor" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="414.9">No Further Action</TrackLimits>
+<TrackLimits Driver="ARDA KAYA#2525" ID="8" Lap="0" WarningPoints="0.75" CurrentPoints="0.75" Resolution="4" et="417.2">Warning</TrackLimits>
+<Score et="418.2">ARDA KAYA#2525(8) lap=1 point=0 t=-1.000 et=418.020</Score>
+<TrackLimits Driver="Rune Rath" ID="18" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="418.5">No Further Action</TrackLimits>
+<Score et="418.7">Alejandro A. Rasch(5) lap=1 point=0 t=-1.000 et=418.660</Score>
+<Score et="419.2">Kacper Sidor(11) lap=1 point=0 t=260.688 et=419.150</Score>
+<Incident et="419.5">Danny Caffi(15) reported contact (45.31) with Post</Incident>
+<TrackLimits Driver="C dllv" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="420.0">No Further Action</TrackLimits>
+<Score et="420.2">Ehaan Khawaja(1) lap=1 point=0 t=261.604 et=420.080</Score>
+<TrackLimits Driver="Marcell Homovics" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="420.5">No Further Action</TrackLimits>
+<Score et="423.4">Rune Rath(18) lap=1 point=0 t=264.680 et=423.160</Score>
+<Score et="424.2">C dllv(2) lap=1 point=0 t=265.715 et=424.180</Score>
+<Score et="424.9">Marcell Homovics(9) lap=1 point=0 t=266.353 et=424.820</Score>
+<Score et="428.6">Danny Caffi(15) lap=1 point=0 t=269.844 et=428.320</Score>
+<TrackLimits Driver="Eden Guo" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="429.1">No Further Action</TrackLimits>
+<Score et="429.4">Mj Lee(10) lap=1 point=0 t=270.872 et=429.340</Score>
+<TrackLimits Driver="christo berb" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="430.3">No Further Action</TrackLimits>
+<Score et="430.4">christo berb(17) lap=1 point=0 t=271.877 et=430.340</Score>
+<TrackLimits Driver="Bruno Azevedo#3828" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="430.5">No Further Action</TrackLimits>
+<TrackLimits Driver="ARDA KAYA#2525" ID="8" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="435.1">No Further Action</TrackLimits>
+<Score et="435.2">Bruno Azevedo#3828(12) lap=1 point=0 t=276.506 et=434.980</Score>
+<TrackLimits Driver="Tselmeg Galsandorj" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="435.3">No Further Action</TrackLimits>
+<Sector et="435.6">ARDA KAYA#2525(8) reports new suspension damage</Sector>
+<Incident et="435.6">Kacper Sidor(11) reported contact (534.45) with another vehicle ARDA KAYA#2525(8)</Incident>
+<Incident et="435.7">ARDA KAYA#2525(8) reported contact (1219.14) with another vehicle Kacper Sidor(11)</Incident>
+<Score et="436.8">Yerikho Anendra(14) lap=1 point=0 t=278.103 et=436.580</Score>
+<TrackLimits Driver="Alejandro A. Rasch" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="439.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Ehaan Khawaja" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="439.6">No Further Action</TrackLimits>
+<Incident et="439.6">C dllv(2) reported contact (34.57) with Post</Incident>
+<Incident et="439.6">C dllv(2) reported contact (34.22) with Post</Incident>
+<TrackLimits Driver="C dllv" ID="2" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="442.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Rune Rath" ID="18" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="442.8">No Further Action</TrackLimits>
+<Sector Driver="Adam Siwarski" ID="6" Sector="1" Class="GT3" et="445.9">Adam Siwarski(6) set new best for sector 1</Sector>
+<Score et="445.9">Adam Siwarski(6) lap=1 point=1 t=38.684 et=445.800</Score>
+<Sector Driver="Eden Guo" ID="4" Sector="1" Class="GT3" et="448.5">Eden Guo(4) set new best for sector 1</Sector>
+<Score et="448.5">Eden Guo(4) lap=1 point=1 t=38.625 et=448.320</Score>
+<TrackLimits Driver="Mj Lee" ID="10" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="448.7">No Further Action</TrackLimits>
+<Score et="451.9">Tselmeg Galsandorj(13) lap=1 point=1 t=39.636 et=451.860</Score>
+<Sector Driver="Ro Money" ID="7" Sector="1" Class="GT3" et="452.1">Ro Money(7) set new best for sector 1</Sector>
+<Score et="452.2">Ro Money(7) lap=1 point=1 t=38.601 et=452.100</Score>
+<Score et="452.9">Nicolas BOUVARD(3) lap=1 point=1 t=38.896 et=452.820</Score>
+<Incident et="453.1">Bruno Azevedo#3828(12) reported contact (19.89) with Post</Incident>
+<Incident et="453.1">Bruno Azevedo#3828(12) reported contact (50.60) with Post</Incident>
+<TrackLimits Driver="Bruno Azevedo#3828" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="454.5">No Further Action</TrackLimits>
+<Score et="458.5">Alejandro A. Rasch(5) lap=1 point=1 t=39.772 et=458.440</Score>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="459.1">No Further Action</TrackLimits>
+<Score et="459.4">Ehaan Khawaja(1) lap=1 point=1 t=39.147 et=459.220</Score>
+<Score et="459.6">Kacper Sidor(11) lap=1 point=1 t=40.424 et=459.574</Score>
+<Score et="460.8">ARDA KAYA#2525(8) lap=1 point=1 t=42.603 et=460.620</Score>
+<Score et="463.0">Rune Rath(18) lap=1 point=1 t=39.737 et=462.880</Score>
+<Score et="463.4">C dllv(2) lap=1 point=1 t=39.169 et=463.360</Score>
+<Score et="464.0">Marcell Homovics(9) lap=1 point=1 t=39.118 et=463.940</Score>
+<TrackLimits Driver="ARDA KAYA#2525" ID="8" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="464.6">No Further Action</TrackLimits>
+<Score et="468.3">Danny Caffi(15) lap=1 point=1 t=39.737 et=468.060</Score>
+<Score et="468.9">Mj Lee(10) lap=1 point=1 t=39.437 et=468.780</Score>
+<Score et="469.4">christo berb(17) lap=1 point=1 t=39.006 et=469.360</Score>
+<Incident et="469.7">Yerikho Anendra(14) reported contact (274.02) with Post</Incident>
+<Incident et="469.8">Yerikho Anendra(14) reported contact (205.17) with Post</Incident>
+<TrackLimits Driver="Bruno Azevedo#3828" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="474.2">No Further Action</TrackLimits>
+<Score et="477.0">Yerikho Anendra(14) lap=1 point=1 t=40.106 et=476.680</Score>
+<TrackLimits Driver="Yerikho Anendra" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="480.9">No Further Action</TrackLimits>
+<Score et="494.4">Bruno Azevedo#3828(12) lap=1 point=1 t=59.225 et=494.200</Score>
+<TrackLimits Driver="Bruno Azevedo#3828" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="498.5">No Further Action</TrackLimits>
+<TrackLimits Driver="C dllv" ID="2" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="499.4">No Further Action</TrackLimits>
+<Sector et="499.4">christo berb(17) reports new suspension damage</Sector>
+<Sector et="499.5">Mj Lee(10) reports new suspension damage</Sector>
+<Incident et="499.5">christo berb(17) reported contact (3040.20) with another vehicle Mj Lee(10)</Incident>
+<Incident et="499.5">Mj Lee(10) reported contact (3601.02) with another vehicle christo berb(17)</Incident>
+<Incident et="499.7">christo berb(17) reported contact (168.05) with Immovable</Incident>
+<Incident et="499.8">christo berb(17) reported contact (391.88) with Immovable</Incident>
+<Incident et="500.0">christo berb(17) reported contact (1443.82) with Immovable</Incident>
+<Incident et="501.2">christo berb(17) reported contact (1776.41) with Immovable</Incident>
+<Sector et="501.2">christo berb(17) reports new suspension damage</Sector>
+<Incident et="502.5">christo berb(17) reported contact (5710.27) with Immovable</Incident>
+<Incident et="502.5">christo berb(17) reported contact (108.92) with Wheel</Incident>
+<Incident et="502.6">christo berb(17) reported contact (605.88) with Wheel</Incident>
+<Incident et="503.6">christo berb(17) reported contact (75.28) with Wheel</Incident>
+<Incident et="505.0">Mj Lee(10) reported contact (2088.22) with another vehicle Danny Caffi(15)</Incident>
+<Incident et="505.1">Danny Caffi(15) reported contact (1602.36) with another vehicle Mj Lee(10)</Incident>
+<Incident et="505.3">christo berb(17) reported contact (66.34) with Wheel</Incident>
+<TrackLimits Driver="Danny Caffi" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="506.8">No Further Action</TrackLimits>
+<Incident et="507.3">christo berb(17) reported contact (5.79) with Wheel</Incident>
+<Incident et="508.0">christo berb(17) reported contact (14.93) with Wheel</Incident>
+<Incident et="508.3">Danny Caffi(15) reported contact (1375.67) with Immovable</Incident>
+<Incident et="508.4">christo berb(17) reported contact (6.12) with Wheel</Incident>
+<Incident et="508.5">christo berb(17) reported contact (16.50) with Wheel</Incident>
+<Incident et="509.2">Danny Caffi(15) reported contact (364.84) with Immovable</Incident>
+<Incident et="509.7">christo berb(17) reported contact (16.45) with Wheel</Incident>
+<Incident et="509.8">christo berb(17) reported contact (4.60) with Wheel</Incident>
+<Incident et="510.8">christo berb(17) reported contact (7.71) with Wheel</Incident>
+<Incident et="510.8">christo berb(17) reported contact (7.82) with Wheel</Incident>
+<Incident et="511.2">christo berb(17) reported contact (17.03) with Wheel</Incident>
+<Incident et="511.3">christo berb(17) reported contact (25.67) with Wheel</Incident>
+<Incident et="511.4">christo berb(17) reported contact (21.32) with Wheel</Incident>
+<Incident et="512.2">christo berb(17) reported contact (25.78) with Wheel</Incident>
+<Incident et="512.9">christo berb(17) reported contact (13.00) with Wheel</Incident>
+<TrackLimits Driver="Danny Caffi" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="513.1">No Further Action</TrackLimits>
+<Incident et="513.3">christo berb(17) reported contact (50.41) with Immovable</Incident>
+<Incident et="513.6">christo berb(17) reported contact (23.19) with Wheel</Incident>
+<Incident et="514.0">christo berb(17) reported contact (10.25) with Wheel</Incident>
+<Incident et="515.2">christo berb(17) reported contact (16.12) with Wheel</Incident>
+<Incident et="515.8">christo berb(17) reported contact (16.46) with Wheel</Incident>
+<Incident et="516.7">christo berb(17) reported contact (34.23) with Immovable</Incident>
+<Incident et="516.7">christo berb(17) reported contact (11.97) with Wheel</Incident>
+<Incident et="516.7">christo berb(17) reported contact (34.23) with Immovable</Incident>
+<Incident et="516.8">christo berb(17) reported contact (19.23) with Wheel</Incident>
+<Incident et="516.8">christo berb(17) reported contact (30.87) with Wheel</Incident>
+<Incident et="516.8">christo berb(17) reported contact (132.87) with Wheel</Incident>
+<Incident et="516.8">christo berb(17) reported contact (73.47) with Wheel</Incident>
+<Incident et="516.9">christo berb(17) reported contact (83.36) with Wheel</Incident>
+<Incident et="516.9">christo berb(17) reported contact (119.89) with Wheel</Incident>
+<TrackLimits Driver="Danny Caffi" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="517.1">No Further Action</TrackLimits>
+<Incident et="519.1">christo berb(17) reported contact (12.13) with Immovable</Incident>
+<Incident et="519.2">christo berb(17) reported contact (36.14) with Wheel</Incident>
+<Incident et="519.3">christo berb(17) reported contact (84.22) with Wheel</Incident>
+<Incident et="520.3">christo berb(17) reported contact (137.85) with Wheel</Incident>
+<Incident et="522.4">christo berb(17) reported contact (112.69) with Immovable</Incident>
+<Incident et="522.9">christo berb(17) reported contact (95.35) with Immovable</Incident>
+<Incident et="523.0">christo berb(17) reported contact (95.34) with Immovable</Incident>
+<Incident et="524.0">christo berb(17) reported contact (161.06) with Immovable</Incident>
+<Incident et="525.5">C dllv(2) reported contact (83.28) with another vehicle Rune Rath(18)</Incident>
+<Incident et="525.5">Rune Rath(18) reported contact (87.94) with another vehicle C dllv(2)</Incident>
+<Incident et="526.3">C dllv(2) reported contact (64.89) with another vehicle Rune Rath(18)</Incident>
+<Incident et="526.3">Rune Rath(18) reported contact (60.77) with another vehicle C dllv(2)</Incident>
+<Incident et="526.9">Ehaan Khawaja(1) reported contact (123.94) with Post</Incident>
+<TrackLimits Driver="Alejandro A. Rasch" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="526.9">No Further Action</TrackLimits>
+<Incident et="527.0">Ehaan Khawaja(1) reported contact (155.31) with Post</Incident>
+<Incident et="527.0">christo berb(17) reported contact (20.47) with Immovable</Incident>
+<Incident et="527.3">C dllv(2) reported contact (223.55) with another vehicle Rune Rath(18)</Incident>
+<Incident et="527.3">Rune Rath(18) reported contact (56.28) with another vehicle C dllv(2)</Incident>
+<Incident et="527.3">Rune Rath(18) reported contact (93.21) with another vehicle C dllv(2)</Incident>
+<TrackLimits Driver="Kacper Sidor" ID="11" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="527.6">No Further Action</TrackLimits>
+<Incident et="528.0">christo berb(17) reported contact (20.88) with Immovable</Incident>
+<TrackLimits Driver="Ehaan Khawaja" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="528.9">No Further Action</TrackLimits>
+<Incident et="529.1">christo berb(17) reported contact (17.64) with Immovable</Incident>
+<Incident et="530.6">christo berb(17) reported contact (17.28) with Immovable</Incident>
+<Incident et="531.5">christo berb(17) reported contact (17.11) with Immovable</Incident>
+<Incident et="532.5">christo berb(17) reported contact (16.99) with Immovable</Incident>
+<Incident et="533.0">christo berb(17) reported contact (24.77) with Immovable</Incident>
+<Incident et="534.0">christo berb(17) reported contact (24.48) with Immovable</Incident>
+<Incident et="535.0">christo berb(17) reported contact (24.44) with Immovable</Incident>
+<Sector Driver="Adam Siwarski" ID="6" Sector="2" Class="GT3" et="540.9">Adam Siwarski(6) set new best for sector 2</Sector>
+<Score et="540.9">Adam Siwarski(6) lap=1 point=2 t=133.772 et=540.880</Score>
+<Score et="544.6">Eden Guo(4) lap=1 point=2 t=134.686 et=544.380</Score>
+<TrackLimits Driver="Eden Guo" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="546.7">No Further Action</TrackLimits>
+<Score et="547.2">Tselmeg Galsandorj(13) lap=1 point=2 t=134.875 et=547.100</Score>
+<Score et="547.9">Ro Money(7) lap=1 point=2 t=134.378 et=547.860</Score>
+<Score et="548.6">Nicolas BOUVARD(3) lap=1 point=2 t=134.632 et=548.560</Score>
+<Score et="554.8">Ehaan Khawaja(1) lap=1 point=2 t=134.577 et=554.660</Score>
+<Score et="555.3">Kacper Sidor(11) lap=1 point=2 t=136.178 et=555.328</Score>
+<Score et="555.6">Alejandro A. Rasch(5) lap=1 point=2 t=136.902 et=555.560</Score>
+<Score et="558.3">ARDA KAYA#2525(8) lap=1 point=2 t=140.187 et=558.200</Score>
+<Score et="559.4">Rune Rath(18) lap=1 point=2 t=136.179 et=559.340</Score>
+<Score et="560.3">C dllv(2) lap=1 point=2 t=136.018 et=560.200</Score>
+<Score et="560.7">Marcell Homovics(9) lap=1 point=2 t=135.788 et=560.620</Score>
+<Score et="574.6">Yerikho Anendra(14) lap=1 point=2 t=137.767 et=574.340</Score>
+<Score et="581.0">Danny Caffi(15) lap=1 point=2 t=152.380 et=580.700</Score>
+<TrackLimits Driver="Ehaan Khawaja" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="590.3">No Further Action</TrackLimits>
+<Score et="591.4">Bruno Azevedo#3828(12) lap=1 point=2 t=156.191 et=591.160</Score>
+<Incident et="622.0">Tselmeg Galsandorj(13) reported contact (348.08) with Immovable</Incident>
+<TrackLimits Driver="Tselmeg Galsandorj" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="624.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Tselmeg Galsandorj" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="636.3">No Further Action</TrackLimits>
+<Incident et="638.2">Nicolas BOUVARD(3) reported contact (3312.34) with Immovable</Incident>
+<Incident et="639.2">Nicolas BOUVARD(3) reported contact (1010.39) with Immovable</Incident>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="646.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Yerikho Anendra" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="648.6">No Further Action</TrackLimits>
+<TrackLimits Driver="C dllv" ID="2" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="650.4">No Further Action</TrackLimits>
+<Sector Driver="Adam Siwarski" ID="6" Sector="3" Class="GT3" et="650.4">Adam Siwarski(6) set new best for sector 3</Sector>
+<Score et="650.4">Adam Siwarski(6) lap=2 point=0 t=243.275 et=650.380</Score>
+<TrackLimits Driver="Marcell Homovics" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="651.2">No Further Action</TrackLimits>
+<Score et="655.9">Eden Guo(4) lap=2 point=0 t=246.053 et=655.740</Score>
+<Score et="657.4">Tselmeg Galsandorj(13) lap=2 point=0 t=245.139 et=657.360</Score>
+<Score et="658.7">Ro Money(7) lap=2 point=0 t=245.105 et=658.600</Score>
+<Incident et="661.5">ARDA KAYA#2525(8) reported contact (12.90) with Post</Incident>
+<Incident et="661.5">ARDA KAYA#2525(8) reported contact (111.17) with Post</Incident>
+<TrackLimits Driver="ARDA KAYA#2525" ID="8" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="663.3">No Further Action</TrackLimits>
+<Score et="665.6">Ehaan Khawaja(1) lap=2 point=0 t=245.377 et=665.460</Score>
+<Incident et="666.3">C dllv(2) reported contact (842.76) with another vehicle ARDA KAYA#2525(8)</Incident>
+<Incident et="666.3">ARDA KAYA#2525(8) reported contact (1117.46) with another vehicle C dllv(2)</Incident>
+<Score et="666.5">Kacper Sidor(11) lap=2 point=0 t=247.332 et=666.482</Score>
+<Score et="668.2">Alejandro A. Rasch(5) lap=2 point=0 t=249.366 et=668.040</Score>
+<TrackLimits Driver="ARDA KAYA#2525" ID="8" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="668.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Yerikho Anendra" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="668.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="668.5">No Further Action</TrackLimits>
+<Score et="672.5">Rune Rath(18) lap=2 point=0 t=249.011 et=672.160</Score>
+<Score et="673.4">C dllv(2) lap=2 point=0 t=249.122 et=673.300</Score>
+<TrackLimits Driver="Eden Guo" ID="4" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="674.7">No Further Action</TrackLimits>
+<Score et="675.3">Nicolas BOUVARD(3) lap=2 point=0 t=261.312 et=675.240</Score>
+<TrackLimits Driver="Marcell Homovics" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="677.6">No Further Action</TrackLimits>
+<TrackLimits Driver="ARDA KAYA#2525" ID="8" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="678.9">No Further Action</TrackLimits>
+<Score et="680.9">ARDA KAYA#2525(8) lap=2 point=0 t=262.784 et=680.800</Score>
+<TrackLimits Driver="Alejandro A. Rasch" ID="5" Lap="2" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="681.4">No Further Action</TrackLimits>
+<Score et="681.6">Marcell Homovics(9) lap=2 point=0 t=256.661 et=681.480</Score>
+<TrackLimits Driver="Yerikho Anendra" ID="14" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="686.1">No Further Action</TrackLimits>
+<Sector Driver="Adam Siwarski" ID="6" Sector="1" Class="GT3" et="688.9">Adam Siwarski(6) set new best for sector 1</Sector>
+<Score et="689.0">Adam Siwarski(6) lap=2 point=1 t=38.521 et=688.900</Score>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="689.4">No Further Action</TrackLimits>
+<Score et="690.4">Yerikho Anendra(14) lap=2 point=0 t=253.734 et=690.300</Score>
+<TrackLimits Driver="C dllv" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="691.1">No Further Action</TrackLimits>
+<Incident et="692.7">C dllv(2) reported contact (32.08) with Post</Incident>
+<Incident et="692.7">C dllv(2) reported contact (35.68) with Post</Incident>
+<Sector Driver="Eden Guo" ID="4" Sector="1" Class="GT3" et="694.1">Eden Guo(4) set new best for sector 1</Sector>
+<Score et="694.2">Eden Guo(4) lap=2 point=1 t=38.221 et=693.960</Score>
+<TrackLimits Driver="C dllv" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="694.8">No Further Action</TrackLimits>
+<Score et="695.8">Tselmeg Galsandorj(13) lap=2 point=1 t=38.435 et=695.800</Score>
+<Score et="696.8">Danny Caffi(15) lap=2 point=0 t=268.329 et=696.640</Score>
+<Score et="697.2">Ro Money(7) lap=2 point=1 t=38.434 et=697.040</Score>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="699.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Eden Guo" ID="4" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="700.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Marcell Homovics" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="701.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Ro Money" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="701.1">No Further Action</TrackLimits>
+<Score et="704.0">Ehaan Khawaja(1) lap=2 point=1 t=38.373 et=703.820</Score>
+<Score et="704.7">Bruno Azevedo#3828(12) lap=2 point=0 t=269.478 et=704.460</Score>
+<Score et="704.9">Kacper Sidor(11) lap=2 point=1 t=38.359 et=704.841</Score>
+<Score et="706.8">Alejandro A. Rasch(5) lap=2 point=1 t=38.688 et=706.720</Score>
+<TrackLimits Driver="Kacper Sidor" ID="11" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="708.7">No Further Action</TrackLimits>
+<Score et="711.0">Rune Rath(18) lap=2 point=1 t=38.794 et=710.960</Score>
+<Score et="711.8">C dllv(2) lap=2 point=1 t=38.428 et=711.740</Score>
+<TrackLimits Driver="Rune Rath" ID="18" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="713.4">No Further Action</TrackLimits>
+<Score et="714.3">Nicolas BOUVARD(3) lap=2 point=1 t=38.978 et=714.220</Score>
+<Score et="720.6">ARDA KAYA#2525(8) lap=2 point=1 t=39.727 et=720.520</Score>
+<Score et="721.4">Marcell Homovics(9) lap=2 point=1 t=39.904 et=721.400</Score>
+<TrackLimits Driver="Eden Guo" ID="4" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="729.2">No Further Action</TrackLimits>
+<Score et="730.2">Yerikho Anendra(14) lap=2 point=1 t=39.758 et=730.060</Score>
+<Score et="736.7">Danny Caffi(15) lap=2 point=1 t=39.848 et=736.500</Score>
+<TrackLimits Driver="Kacper Sidor" ID="11" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="739.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Alejandro A. Rasch" ID="5" Lap="2" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="743.0">No Further Action</TrackLimits>
+<Score et="743.6">Bruno Azevedo#3828(12) lap=2 point=1 t=38.908 et=743.360</Score>
+<TrackLimits Driver="C dllv" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="747.4">No Further Action</TrackLimits>
+<Incident et="760.7">C dllv(2) reported contact (63.23) with another vehicle Rune Rath(18)</Incident>
+<Incident et="760.7">Rune Rath(18) reported contact (75.22) with another vehicle C dllv(2)</Incident>
+<TrackLimits Driver="Ehaan Khawaja" ID="1" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="773.2">No Further Action</TrackLimits>
+<Score et="784.3">Adam Siwarski(6) lap=2 point=2 t=133.820 et=784.200</Score>
+<Incident et="785.8">C dllv(2) reported contact (332.58) with another vehicle Rune Rath(18)</Incident>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="785.9">No Further Action</TrackLimits>
+<Score et="790.1">Eden Guo(4) lap=2 point=2 t=134.148 et=789.900</Score>
+<Score et="791.0">Tselmeg Galsandorj(13) lap=2 point=2 t=133.541 et=790.900</Score>
+<TrackLimits Driver="Eden Guo" ID="4" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="792.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Tselmeg Galsandorj" ID="13" Lap="2" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="793.1">No Further Action</TrackLimits>
+<Score et="793.3">Ro Money(7) lap=2 point=2 t=134.680 et=793.280</Score>
+<Incident et="794.3">Rune Rath(18) reported contact (147.49) with another vehicle C dllv(2)</Incident>
+<Incident et="796.4">C dllv(2) reported contact (160.68) with another vehicle Rune Rath(18)</Incident>
+<Incident et="796.4">Rune Rath(18) reported contact (159.15) with another vehicle C dllv(2)</Incident>
+<Incident et="799.1">C dllv(2) reported contact (176.37) with another vehicle Rune Rath(18)</Incident>
+<Incident et="799.1">Rune Rath(18) reported contact (194.40) with another vehicle C dllv(2)</Incident>
+<Score et="799.6">Ehaan Khawaja(1) lap=2 point=2 t=134.002 et=799.460</Score>
+<Incident et="800.2">Rune Rath(18) reported contact (1622.64) with another vehicle C dllv(2)</Incident>
+<Sector et="800.2">Rune Rath(18) reports new suspension damage</Sector>
+<Score et="800.6">Kacper Sidor(11) lap=2 point=2 t=134.068 et=800.549</Score>
+<Incident et="801.5">Rune Rath(18) reported contact (3842.27) with Immovable</Incident>
+<Sector et="801.5">Rune Rath(18) reports new suspension damage</Sector>
+<TrackLimits Driver="Ehaan Khawaja" ID="1" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="801.8">No Further Action</TrackLimits>
+<Score et="802.8">Alejandro A. Rasch(5) lap=2 point=2 t=134.763 et=802.800</Score>
+<Incident et="803.5">Rune Rath(18) reported contact (2148.27) with Immovable</Incident>
+<TrackLimits Driver="Rune Rath" ID="18" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="803.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Rune Rath" ID="18" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="804.9">No Further Action</TrackLimits>
+<Incident et="807.0">Rune Rath(18) reported contact (1447.12) with Immovable</Incident>
+<Score et="808.0">C dllv(2) lap=2 point=2 t=134.549 et=807.860</Score>
+<Incident et="808.7">Rune Rath(18) reported contact (1337.68) with Immovable</Incident>
+<Score et="809.8">Nicolas BOUVARD(3) lap=2 point=2 t=134.526 et=809.760</Score>
+<Incident et="810.0">Rune Rath(18) reported contact (11.95) with Post</Incident>
+<Incident et="810.1">Rune Rath(18) reported contact (11.48) with Post</Incident>
+<Score et="819.0">ARDA KAYA#2525(8) lap=2 point=2 t=138.099 et=818.900</Score>
+<Score et="819.1">Marcell Homovics(9) lap=2 point=2 t=137.519 et=819.000</Score>
+<Score et="830.6">Yerikho Anendra(14) lap=2 point=2 t=140.000 et=830.300</Score>
+<Score et="833.6">Danny Caffi(15) lap=2 point=2 t=136.815 et=833.460</Score>
+<Score et="840.3">Bruno Azevedo#3828(12) lap=2 point=2 t=135.704 et=840.160</Score>
+<TrackLimits Driver="Eden Guo" ID="4" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="881.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Tselmeg Galsandorj" ID="13" Lap="2" WarningPoints="0.25" CurrentPoints="0.75" Resolution="4" et="882.0">Warning</TrackLimits>
+<Score et="894.2">Adam Siwarski(6) lap=3 point=0 t=243.643 et=894.020</Score>
+<TrackLimits Driver="Tselmeg Galsandorj" ID="13" Lap="2" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="895.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Eden Guo" ID="4" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="897.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="897.2">No Further Action</TrackLimits>
+<Score et="901.2">Eden Guo(4) lap=3 point=0 t=245.249 et=901.000</Score>
+<Score et="901.6">Tselmeg Galsandorj(13) lap=3 point=0 t=-1.000 et=901.460</Score>
+<Score et="904.0">Ro Money(7) lap=3 point=0 t=245.372 et=903.960</Score>
+<TrackLimits Driver="Kacper Sidor" ID="11" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="907.3">No Further Action</TrackLimits>
+<Score et="909.8">Ehaan Khawaja(1) lap=3 point=0 t=244.099 et=909.560</Score>
+<Score et="911.4">Kacper Sidor(11) lap=3 point=0 t=244.929 et=911.411</Score>
+<TrackLimits Driver="C dllv" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="911.8">No Further Action</TrackLimits>
+<Score et="914.6">Alejandro A. Rasch(5) lap=3 point=0 t=246.549 et=914.580</Score>
+<TrackLimits Driver="C dllv" ID="2" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="915.1">No Further Action</TrackLimits>
+<Incident et="916.5">Nicolas BOUVARD(3) reported contact (36.06) with Post</Incident>
+<Incident et="916.5">Nicolas BOUVARD(3) reported contact (47.45) with Post</Incident>
+<Score et="919.2">C dllv(2) lap=3 point=0 t=245.852 et=919.160</Score>
+<TrackLimits Driver="Danny Caffi" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="919.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="919.5">No Further Action</TrackLimits>
+<Score et="920.2">Nicolas BOUVARD(3) lap=3 point=0 t=244.947 et=920.180</Score>
+<TrackLimits Driver="Yerikho Anendra" ID="14" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="921.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Danny Caffi" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="925.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Ehaan Khawaja" ID="1" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="927.3">No Further Action</TrackLimits>
+<Score et="931.6">Marcell Homovics(9) lap=3 point=0 t=250.084 et=931.560</Score>
+<Sector Driver="Adam Siwarski" ID="6" Sector="1" Class="GT3" et="932.2">Adam Siwarski(6) set new best for sector 1</Sector>
+<Score et="932.2">Adam Siwarski(6) lap=3 point=1 t=38.147 et=932.180</Score>
+<Score et="933.1">ARDA KAYA#2525(8) lap=3 point=0 t=252.199 et=933.000</Score>
+<TrackLimits Driver="Alejandro A. Rasch" ID="5" Lap="3" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="933.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="938.0">No Further Action</TrackLimits>
+<Sector Driver="Eden Guo" ID="4" Sector="1" Class="GT3" et="939.2">Eden Guo(4) set new best for sector 1</Sector>
+<Score et="939.2">Eden Guo(4) lap=3 point=1 t=38.096 et=939.080</Score>
+<Score et="939.7">Tselmeg Galsandorj(13) lap=3 point=1 t=38.148 et=939.600</Score>
+<TrackLimits Driver="Eden Guo" ID="4" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="941.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="941.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Tselmeg Galsandorj" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="941.9">No Further Action</TrackLimits>
+<Score et="942.2">Ro Money(7) lap=3 point=1 t=38.196 et=942.160</Score>
+<Score et="944.0">Yerikho Anendra(14) lap=3 point=0 t=253.533 et=943.840</Score>
+<Score et="948.2">Ehaan Khawaja(1) lap=3 point=1 t=38.428 et=947.980</Score>
+<Score et="949.8">Danny Caffi(15) lap=3 point=0 t=252.930 et=949.580</Score>
+<Score et="950.2">Kacper Sidor(11) lap=3 point=1 t=38.810 et=950.221</Score>
+<TrackLimits Driver="Ehaan Khawaja" ID="1" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="950.3">No Further Action</TrackLimits>
+<Score et="953.0">Alejandro A. Rasch(5) lap=3 point=1 t=38.361 et=952.940</Score>
+<Score et="953.1">Bruno Azevedo#3828(12) lap=3 point=0 t=248.432 et=952.880</Score>
+<TrackLimits Driver="Kacper Sidor" ID="11" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="954.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Alejandro A. Rasch" ID="5" Lap="3" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="955.2">No Further Action</TrackLimits>
+<Score et="957.8">C dllv(2) lap=3 point=1 t=38.483 et=957.640</Score>
+<Sector Driver="Nicolas BOUVARD" ID="3" Sector="1" Class="GT3" et="958.2">Nicolas BOUVARD(3) set new best for sector 1</Sector>
+<Score et="958.2">Nicolas BOUVARD(3) lap=3 point=1 t=38.002 et=958.180</Score>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="960.4">No Further Action</TrackLimits>
+<Score et="971.2">Marcell Homovics(9) lap=3 point=1 t=39.505 et=971.080</Score>
+<Score et="972.3">ARDA KAYA#2525(8) lap=3 point=1 t=39.227 et=972.220</Score>
+<TrackLimits Driver="ARDA KAYA#2525" ID="8" Lap="3" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="976.2">No Further Action</TrackLimits>
+<Score et="983.5">Yerikho Anendra(14) lap=3 point=1 t=39.426 et=983.260</Score>
+<TrackLimits Driver="Yerikho Anendra" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="987.3">No Further Action</TrackLimits>
+<Score et="989.4">Danny Caffi(15) lap=3 point=1 t=39.587 et=989.160</Score>
+<Score et="992.5">Bruno Azevedo#3828(12) lap=3 point=1 t=39.428 et=992.320</Score>
+<TrackLimits Driver="Danny Caffi" ID="15" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1025.4">No Further Action</TrackLimits>
+<Sector Driver="Adam Siwarski" ID="6" Sector="2" Class="GT3" et="1026.9">Adam Siwarski(6) set new best for sector 2</Sector>
+<Score et="1026.9">Adam Siwarski(6) lap=3 point=2 t=132.816 et=1026.840</Score>
+<TrackLimits Driver="Adam Siwarski" ID="6" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1032.2">No Further Action</TrackLimits>
+<Score et="1034.7">Eden Guo(4) lap=3 point=2 t=133.569 et=1034.560</Score>
+<Score et="1035.2">Tselmeg Galsandorj(13) lap=3 point=2 t=133.703 et=1035.160</Score>
+<TrackLimits Driver="Eden Guo" ID="4" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1036.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Tselmeg Galsandorj" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1037.4">No Further Action</TrackLimits>
+<Score et="1038.2">Ro Money(7) lap=3 point=2 t=134.214 et=1038.180</Score>
+<Score et="1044.0">Ehaan Khawaja(1) lap=3 point=2 t=134.199 et=1043.760</Score>
+<Score et="1045.9">Kacper Sidor(11) lap=3 point=2 t=134.445 et=1045.856</Score>
+<Score et="1048.6">Alejandro A. Rasch(5) lap=3 point=2 t=133.957 et=1048.540</Score>
+<Score et="1054.0">Nicolas BOUVARD(3) lap=3 point=2 t=133.733 et=1053.920</Score>
+<Score et="1054.4">C dllv(2) lap=3 point=2 t=135.056 et=1054.220</Score>
+<TrackLimits Driver="Yerikho Anendra" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1056.0">No Further Action</TrackLimits>
+<Score et="1067.3">Marcell Homovics(9) lap=3 point=2 t=135.664 et=1067.240</Score>
+<Score et="1069.3">ARDA KAYA#2525(8) lap=3 point=2 t=136.203 et=1069.200</Score>
+<Score et="1080.4">Yerikho Anendra(14) lap=3 point=2 t=-1.000 et=1080.220</Score>
+<TrackLimits Driver="Yerikho Anendra" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1081.5">No Further Action</TrackLimits>
+<Score et="1087.2">Danny Caffi(15) lap=3 point=2 t=137.318 et=1086.900</Score>
+<Score et="1089.0">Bruno Azevedo#3828(12) lap=3 point=2 t=135.993 et=1088.880</Score>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1102.9">No Further Action</TrackLimits>
+<Incident et="1113.2">Ro Money(7) reported contact (375.26) with Immovable</Incident>
+<TrackLimits Driver="Ro Money" ID="7" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1116.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Adam Siwarski" ID="6" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1117.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Yerikho Anendra" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1118.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Eden Guo" ID="4" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1123.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Tselmeg Galsandorj" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1125.2">No Further Action</TrackLimits>
+<Incident et="1130.6">Nicolas BOUVARD(3) reported contact (250.08) with Immovable</Incident>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1133.0">No Further Action</TrackLimits>
+<Score et="1138.3">Adam Siwarski(6) lap=4 point=0 t=244.226 et=1138.260</Score>
+<TrackLimits Driver="Tselmeg Galsandorj" ID="13" Lap="3" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1140.0">No Further Action</TrackLimits>
+<TrackLimits Driver="C dllv" ID="2" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1142.0">No Further Action</TrackLimits>
+<Sector et="1144.8">ARDA KAYA#2525(8) reports new suspension damage</Sector>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1144.9">No Further Action</TrackLimits>
+<Incident et="1144.9">ARDA KAYA#2525(8) reported contact (254.48) with Immovable</Incident>
+<Score et="1145.4">Eden Guo(4) lap=4 point=0 t=244.248 et=1145.240</Score>
+<Score et="1146.2">Tselmeg Galsandorj(13) lap=4 point=0 t=244.713 et=1146.180</Score>
+<TrackLimits Driver="ARDA KAYA#2525" ID="8" Lap="3" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1148.1">No Further Action</TrackLimits>
+<Score et="1149.2">Ro Money(7) lap=4 point=0 t=245.080 et=1149.040</Score>
+<Score et="1154.3">Ehaan Khawaja(1) lap=4 point=0 t=244.635 et=1154.180</Score>
+<Score et="1156.5">Kacper Sidor(11) lap=4 point=0 t=245.075 et=1156.485</Score>
+<Score et="1160.9">Alejandro A. Rasch(5) lap=4 point=0 t=246.259 et=1160.840</Score>
+<TrackLimits Driver="Tselmeg Galsandorj" ID="13" Lap="4" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1164.8">No Further Action</TrackLimits>
+<Score et="1165.8">C dllv(2) lap=4 point=0 t=246.455 et=1165.620</Score>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1166.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Eden Guo" ID="4" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1166.7">No Further Action</TrackLimits>
+<Score et="1166.8">Nicolas BOUVARD(3) lap=4 point=0 t=246.601 et=1166.780</Score>
+<TrackLimits Driver="Yerikho Anendra" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1173.0">No Further Action</TrackLimits>
+<Score et="1176.3">Adam Siwarski(6) lap=4 point=1 t=38.015 et=1176.260</Score>
+<Score et="1181.0">Marcell Homovics(9) lap=4 point=0 t=249.265 et=1180.840</Score>
+<TrackLimits Driver="ARDA KAYA#2525" ID="8" Lap="3" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1181.7">No Further Action</TrackLimits>
+<Incident et="1182.0">Tselmeg Galsandorj(13) reported contact (1458.39) with Immovable</Incident>
+<Score et="1182.6">ARDA KAYA#2525(8) lap=4 point=0 t=249.511 et=1182.520</Score>
+<Score et="1184.0">Eden Guo(4) lap=4 point=1 t=38.569 et=1183.820</Score>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1187.4">No Further Action</TrackLimits>
+<Score et="1187.6">Ro Money(7) lap=4 point=1 t=38.496 et=1187.540</Score>
+<TrackLimits Driver="Tselmeg Galsandorj" ID="13" Lap="4" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1188.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Yerikho Anendra" ID="14" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1191.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Danny Caffi" ID="15" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1192.2">No Further Action</TrackLimits>
+<Sector et="1192.3">Kacper Sidor(11) reports new suspension damage</Sector>
+<Sector et="1192.3">Kacper Sidor(11) reports new suspension damage</Sector>
+<Sector et="1192.3">Tselmeg Galsandorj(13) reports new suspension damage</Sector>
+<Incident et="1192.4">Kacper Sidor(11) reported contact (6613.60) with another vehicle Tselmeg Galsandorj(13)</Incident>
+<Incident et="1192.4">Tselmeg Galsandorj(13) reported contact (5468.07) with another vehicle Kacper Sidor(11)</Incident>
+<Score et="1192.6">Ehaan Khawaja(1) lap=4 point=1 t=38.156 et=1192.340</Score>
+<Incident et="1192.9">Tselmeg Galsandorj(13) reported contact (3194.68) with Immovable</Incident>
+<Incident et="1193.2">Tselmeg Galsandorj(13) reported contact (18.70) with Post</Incident>
+<Sector et="1193.2">Tselmeg Galsandorj(13) reports new suspension damage</Sector>
+<Incident et="1193.2">Tselmeg Galsandorj(13) reported contact (18.91) with Post</Incident>
+<Incident et="1193.9">Kacper Sidor(11) reported contact (1334.71) with another vehicle Tselmeg Galsandorj(13)</Incident>
+<Incident et="1193.9">Tselmeg Galsandorj(13) reported contact (1379.96) with another vehicle Kacper Sidor(11)</Incident>
+<Score et="1195.2">Yerikho Anendra(14) lap=4 point=0 t=251.212 et=1195.060</Score>
+<Incident et="1195.4">Tselmeg Galsandorj(13) reported contact (7.40) with Post</Incident>
+<Incident et="1195.8">Tselmeg Galsandorj(13) reported contact (646.50) with Immovable</Incident>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1195.9">No Further Action</TrackLimits>
+<ChatMessage et="1195.9">K Sidor: ty</ChatMessage>
+<Score et="1197.2">Kacper Sidor(11) lap=4 point=1 t=40.673 et=1197.159</Score>
+<Score et="1199.3">Alejandro A. Rasch(5) lap=4 point=1 t=38.441 et=1199.280</Score>
+<Incident et="1200.2">Tselmeg Galsandorj(13) reported contact (54.18) with Immovable</Incident>
+<Incident et="1200.3">Tselmeg Galsandorj(13) reported contact (82.17) with Immovable</Incident>
+<Score et="1201.4">Danny Caffi(15) lap=4 point=0 t=251.682 et=1201.260</Score>
+<Score et="1201.5">Bruno Azevedo#3828(12) lap=4 point=0 t=248.451 et=1201.340</Score>
+<TrackLimits Driver="Tselmeg Galsandorj" ID="13" Lap="4" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1202.8">No Further Action</TrackLimits>
+<Score et="1204.4">C dllv(2) lap=4 point=1 t=38.693 et=1204.300</Score>
+<TrackLimits Driver="C dllv" ID="2" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1208.4">No Further Action</TrackLimits>
+<Score et="1208.4">Tselmeg Galsandorj(13) lap=4 point=1 t=62.096 et=1208.280</Score>
+<TrackLimits Driver="Adam Siwarski" ID="6" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1212.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Tselmeg Galsandorj" ID="13" Lap="4" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1216.0">No Further Action</TrackLimits>
+<Incident et="1216.4">Tselmeg Galsandorj(13) reported contact (3049.97) with Immovable</Incident>
+<Score et="1216.8">Nicolas BOUVARD(3) lap=4 point=1 t=50.017 et=1216.800</Score>
+<TrackLimits Driver="Tselmeg Galsandorj" ID="13" Lap="4" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1217.1">No Further Action</TrackLimits>
+<Score et="1220.3">Marcell Homovics(9) lap=4 point=1 t=39.363 et=1220.200</Score>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1220.9">No Further Action</TrackLimits>
+<TrackLimits Driver="ARDA KAYA#2525" ID="8" Lap="4" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1225.3">No Further Action</TrackLimits>
+<Incident et="1229.5">ARDA KAYA#2525(8) reported contact (294.93) with Wing</Incident>
+<Score et="1232.2">ARDA KAYA#2525(8) lap=4 point=1 t=49.616 et=1232.120</Score>
+<TrackLimits Driver="Kacper Sidor" ID="11" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1233.8">No Further Action</TrackLimits>
+<Incident et="1234.2">Yerikho Anendra(14) reported contact (38.97) with Wing</Incident>
+<Score et="1234.6">Yerikho Anendra(14) lap=4 point=1 t=39.461 et=1234.520</Score>
+<TrackLimits Driver="Yerikho Anendra" ID="14" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1238.8">No Further Action</TrackLimits>
+<Score et="1240.6">Bruno Azevedo#3828(12) lap=4 point=1 t=39.017 et=1240.360</Score>
+<Score et="1242.3">Danny Caffi(15) lap=4 point=1 t=40.879 et=1242.140</Score>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1252.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="11" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1269.2">No Further Action</TrackLimits>
+<Score et="1271.0">Adam Siwarski(6) lap=4 point=2 t=132.749 et=1271.000</Score>
+<Score et="1279.6">Eden Guo(4) lap=4 point=2 t=134.198 et=1279.440</Score>
+<Score et="1283.6">Ro Money(7) lap=4 point=2 t=134.451 et=1283.500</Score>
+<Score et="1287.9">Ehaan Khawaja(1) lap=4 point=2 t=133.582 et=1287.760</Score>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1289.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Marcell Homovics" ID="9" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1291.5">No Further Action</TrackLimits>
+<Score et="1295.5">Kacper Sidor(11) lap=4 point=2 t=138.970 et=1295.456</Score>
+<Score et="1296.2">Alejandro A. Rasch(5) lap=4 point=2 t=135.205 et=1296.040</Score>
+<Score et="1299.9">C dllv(2) lap=4 point=2 t=134.211 et=1299.820</Score>
+<Score et="1313.9">Nicolas BOUVARD(3) lap=4 point=2 t=147.050 et=1313.840</Score>
+<Score et="1317.4">Marcell Homovics(9) lap=4 point=2 t=136.470 et=1317.300</Score>
+<Score et="1329.9">ARDA KAYA#2525(8) lap=4 point=2 t=147.283 et=1329.800</Score>
+<Score et="1331.6">Yerikho Anendra(14) lap=4 point=2 t=-1.000 et=1331.460</Score>
+<TrackLimits Driver="Yerikho Anendra" ID="14" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1333.6">No Further Action</TrackLimits>
+<Score et="1336.7">Bruno Azevedo#3828(12) lap=4 point=2 t=135.170 et=1336.500</Score>
+<Score et="1339.3">Danny Caffi(15) lap=4 point=2 t=137.832 et=1339.080</Score>
+<TrackLimits Driver="Adam Siwarski" ID="6" Lap="4" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="1362.7">Warning</TrackLimits>
+<TrackLimits Driver="Marcell Homovics" ID="9" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1364.9">No Further Action</TrackLimits>
+<Penalty Driver="Nicolas BOUVARD" ID="3" Penalty="Stop/Go" Time="100" Laps="0" Reason="Limite d'énergie autorisée dépassée." et="1366.6">Nicolas BOUVARD received Stop/Go penalty, 100s, 0laps for Limite d&apos;énergie autorisée dépassée.. Result: penalties=1, 1st=Stop/Go,100s</Penalty>
+<TrackLimits Driver="Eden Guo" ID="4" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1369.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Ro Money" ID="7" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1373.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Adam Siwarski" ID="6" Lap="4" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="1378.4">No Further Action</TrackLimits>
+<Incident et="1379.5">Yerikho Anendra(14) reported contact (451.93) with Immovable</Incident>
+<TrackLimits Driver="Yerikho Anendra" ID="14" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1380.6">No Further Action</TrackLimits>
+<Score et="1382.2">Checkered for Adam Siwarski, laps=5/2147483647, endET=1382.040039/1358.462524, crossedAfterTime=0</Score>
+<Score et="1382.2">Adam Siwarski(6) lap=5 point=0 t=-1.000 et=1382.040</Score>
+<Score et="1391.8">Eden Guo(4) lap=5 point=0 t=246.373 et=1391.620</Score>
+<Score et="1394.8">Ro Money(7) lap=5 point=0 t=245.671 et=1394.720</Score>
+<Score et="1398.6">Ehaan Khawaja(1) lap=5 point=0 t=244.183 et=1398.380</Score>
+<ChatMessage et="1399.6">R Money: gg</ChatMessage>
+<TrackLimits Driver="Kacper Sidor" ID="11" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1400.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1401.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="11" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1403.7">No Further Action</TrackLimits>
+<ChatMessage et="1404.0">R Money: Sorry</ChatMessage>
+<ChatMessage et="1405.6">R Money: Be careful at the first corner</ChatMessage>
+<ChatMessage et="1406.4">R Money: Good job</ChatMessage>
+<TrackLimits Driver="Nicolas BOUVARD" ID="3" Lap="4" WarningPoints="0" CurrentPoints="0" Resolution="7" et="1406.8">No Further Action</TrackLimits>
+<Score et="1407.4">Alejandro A. Rasch(5) lap=5 point=0 t=246.508 et=1407.340</Score>
+<Score et="1407.9">Kacper Sidor(11) lap=5 point=0 t=251.385 et=1407.871</Score>
+<Incident et="1410.3">Ehaan Khawaja(1) reported contact (43.12) with Cone</Incident>
+<Incident et="1410.4">Ehaan Khawaja(1) reported contact (86.42) with Cone</Incident>
+<Incident et="1410.5">Ehaan Khawaja(1) reported contact (41.56) with Cone</Incident>
+<Incident et="1410.6">Ehaan Khawaja(1) reported contact (56.20) with Cone</Incident>
+<Incident et="1410.7">Ehaan Khawaja(1) reported contact (145.73) with Cone</Incident>
+<Score et="1411.3">C dllv(2) lap=5 point=0 t=245.544 et=1411.160</Score>
+<ChatMessage et="1417.3">R Money: thats the button :)</ChatMessage>
+<TrackLimits Driver="ARDA KAYA#2525" ID="8" Lap="4" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="1420.7">No Further Action</TrackLimits>
+<Penalty et="1427.0">Nicolas BOUVARD finished before serving penalty, added 125 seconds to totalET</Penalty>
+<Score et="1427.0">Nicolas BOUVARD(3) lap=5 point=0 t=260.127 et=1426.900</Score>
+<Penalty et="1427.0">Nicolas BOUVARD served 1st Stop/Go penalty, result: penalties=0, 1st=Stop/Go,100s</Penalty>
+</Stream>
+<FormationAndStart>1</FormationAndStart>
+<MostLapsCompleted>5</MostLapsCompleted>
+<Driver>
+<Name>Adam Siwarski</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>7</CarNumber>
+<TeamName>Inception Racing 2024 #70</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>1</GridPos>
+<Position>1</Position>
+<ClassGridPos>1</ClassGridPos>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="1" et="158.4625" s1="42.7836" s2="95.6004" s3="110.2545" topspeed="285.13" fuel="0.294" fuelUsed="0.206" ve="0.408" veUsed="0.094" twfl="0.988" twfr="0.984" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">248.6385</Lap>
+<Lap num="2" p="1" et="407.1201" s1="38.6839" s2="95.0883" s3="109.5027" topspeed="285.58" fuel="0.235" fuelUsed="0.059" ve="0.314" veUsed="0.094" twfl="0.976" twfr="0.976" twrl="0.984" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">243.2749</Lap>
+<Lap num="3" p="1" et="650.3799" s1="38.5210" s2="95.2990" s3="109.8228" topspeed="285.13" fuel="0.173" fuelUsed="0.063" ve="0.224" veUsed="0.090" twfl="0.965" twfr="0.961" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">243.6427</Lap>
+<Lap num="4" p="1" et="894.0200" s1="38.1473" s2="94.6685" s3="111.4105" topspeed="285.13" fuel="0.114" fuelUsed="0.059" ve="0.129" veUsed="0.094" twfl="0.953" twfr="0.949" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">244.2263</Lap>
+<Lap num="5" p="1" et="1138.2600" s1="38.0151" s2="94.7343" topspeed="285.13" fuel="0.055" fuelUsed="0.059" ve="0.039" veUsed="0.090" twfl="0.941" twfr="0.941" twrl="0.957" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<BestLapTime>243.2749</BestLapTime>
+<FinishTime>1223.5775</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Ehaan Khawaja</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>2</CarNumber>
+<TeamName>Inception Racing 2024 #70</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>3</GridPos>
+<Position>4</Position>
+<ClassGridPos>3</ClassGridPos>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="9" et="158.4625" s1="52.4767" s2="96.4610" s3="112.6668" topspeed="284.68" fuel="0.396" fuelUsed="0.104" ve="0.549" veUsed="0.451" twfl="0.984" twfr="0.988" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">261.6044</Lap>
+<Lap num="2" p="5" et="420.0801" s1="39.1473" s2="95.4294" s3="110.8005" topspeed="287.38" fuel="0.337" fuelUsed="0.059" ve="0.459" veUsed="0.090" twfl="0.973" twfr="0.973" twrl="0.973" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">245.3772</Lap>
+<Lap num="3" p="5" et="665.4600" s1="38.3733" s2="95.6288" s3="110.0966" topspeed="285.13" fuel="0.275" fuelUsed="0.063" ve="0.365" veUsed="0.094" twfl="0.957" twfr="0.961" twrl="0.965" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">244.0987</Lap>
+<Lap num="4" p="5" et="909.5601" s1="38.4276" s2="95.7712" s3="110.4359" topspeed="285.13" fuel="0.216" fuelUsed="0.059" ve="0.275" veUsed="0.090" twfl="0.945" twfr="0.949" twrl="0.957" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">244.6346</Lap>
+<Lap num="5" p="4" et="1154.1799" s1="38.1561" s2="95.4257" s3="110.6014" topspeed="285.13" fuel="0.153" fuelUsed="0.063" ve="0.180" veUsed="0.094" twfl="0.933" twfr="0.933" twrl="0.949" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">244.1832</Lap>
+<BestLapTime>244.0987</BestLapTime>
+<FinishTime>1239.9174</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Eden Guo</Name>
+<Connected>1</Connected>
+<VehFile>95_25_UNIT9DF0EEED.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #95:WEC</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>5</CarNumber>
+<TeamName>United Autosports 2025 #95</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>2</GridPos>
+<Position>2</Position>
+<ClassGridPos>2</ClassGridPos>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="2" et="158.4625" s1="43.3207" s2="96.1871" s3="111.7110" topspeed="285.58" fuel="0.337" fuelUsed="0.163" ve="0.463" veUsed="0.098" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">251.2188</Lap>
+<Lap num="2" p="2" et="409.7000" s1="38.6255" s2="96.0608" s3="111.3670" topspeed="285.58" fuel="0.275" fuelUsed="0.063" ve="0.369" veUsed="0.094" twfl="0.980" twfr="0.980" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">246.0533</Lap>
+<Lap num="3" p="2" et="655.7400" s1="38.2211" s2="95.9273" s3="111.1006" topspeed="285.58" fuel="0.212" fuelUsed="0.063" ve="0.278" veUsed="0.090" twfl="0.969" twfr="0.969" twrl="0.980" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">245.2490</Lap>
+<Lap num="4" p="2" et="901.0000" s1="38.0958" s2="95.4733" s3="110.6793" topspeed="285.58" fuel="0.153" fuelUsed="0.059" ve="0.184" veUsed="0.094" twfl="0.961" twfr="0.961" twrl="0.973" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">244.2484</Lap>
+<Lap num="5" p="2" et="1145.2400" s1="38.5687" s2="95.6292" s3="112.1754" topspeed="285.58" fuel="0.090" fuelUsed="0.063" ve="0.090" veUsed="0.094" twfl="0.949" twfr="0.949" twrl="0.965" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">246.3733</Lap>
+<BestLapTime>244.2484</BestLapTime>
+<FinishTime>1233.1576</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Tselmeg Galsandorj</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>14</CarNumber>
+<TeamName>Inception Racing 2024 #70</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>6</GridPos>
+<Position>14</Position>
+<ClassGridPos>6</ClassGridPos>
+<ClassPosition>14</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="3" et="158.4625" s1="43.6268" s2="97.9937" topspeed="284.68" fuel="0.412" fuelUsed="0.088" ve="0.569" veUsed="0.102" twfl="0.984" twfr="0.984" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="3" et="412.2200" s1="39.6364" s2="95.2386" s3="110.2642" topspeed="284.68" fuel="0.353" fuelUsed="0.059" ve="0.478" veUsed="0.090" twfl="0.973" twfr="0.973" twrl="0.969" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">245.1392</Lap>
+<Lap num="3" p="3" et="657.3601" s1="38.4349" s2="95.1063" topspeed="284.68" fuel="0.290" fuelUsed="0.063" ve="0.384" veUsed="0.094" twfl="0.957" twfr="0.957" twrl="0.957" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="4" p="3" et="901.4600" s1="38.1483" s2="95.5543" s3="111.0101" topspeed="284.68" fuel="0.227" fuelUsed="0.063" ve="0.290" veUsed="0.094" twfl="0.941" twfr="0.945" twrl="0.945" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">244.7126</Lap>
+<BestLapTime>244.7126</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Accident</DNFReason>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>12</CarNumber>
+<TeamName>United Autosports 2025 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>16</GridPos>
+<Position>6</Position>
+<ClassGridPos>16</ClassGridPos>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="8" et="158.4625" s1="51.6886" s2="96.2885" s3="112.7105" topspeed="285.13" fuel="0.357" fuelUsed="0.360" ve="0.490" veUsed="0.090" twfl="0.992" twfr="0.992" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">260.6876</Lap>
+<Lap num="2" p="6" et="419.1501" s1="40.4242" s2="95.7537" s3="111.1538" topspeed="288.28" fuel="0.294" fuelUsed="0.063" ve="0.400" veUsed="0.090" twfl="0.980" twfr="0.980" twrl="0.980" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">247.3316</Lap>
+<Lap num="3" p="6" et="666.4817" s1="38.3593" s2="95.7084" s3="110.8615" topspeed="283.44" fuel="0.235" fuelUsed="0.059" ve="0.310" veUsed="0.090" twfl="0.969" twfr="0.969" twrl="0.973" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">244.9291</Lap>
+<Lap num="4" p="6" et="911.4108" s1="38.8098" s2="95.6353" s3="110.6295" topspeed="283.81" fuel="0.176" fuelUsed="0.059" ve="0.220" veUsed="0.090" twfl="0.957" twfr="0.957" twrl="0.965" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">245.0746</Lap>
+<Lap num="5" p="6" et="1156.4855" s1="40.6732" s2="98.2969" s3="112.4154" topspeed="273.42" fuel="0.114" fuelUsed="0.063" ve="0.129" veUsed="0.090" twfl="0.945" twfr="0.945" twrl="0.953" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">251.3855</Lap>
+<BestLapTime>244.9291</BestLapTime>
+<FinishTime>1249.4085</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Nicolas BOUVARD</Name>
+<Connected>1</Connected>
+<VehFile>59_24_UNIT78FD2ADC.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2024 #59:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>4</CarNumber>
+<TeamName>United Autosports 2024 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>11</GridPos>
+<Position>8</Position>
+<ClassGridPos>11</ClassGridPos>
+<ClassPosition>8</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="5" et="158.4625" s1="46.0912" s2="97.5955" s3="111.7619" topspeed="281.98" fuel="0.251" fuelUsed="0.249" ve="0.345" veUsed="0.106" twfl="0.953" twfr="0.976" twrl="0.906" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">255.4487</Lap>
+<Lap num="2" p="10" et="413.9199" s1="38.8962" s2="95.7360" s3="126.6799" topspeed="282.88" fuel="0.192" fuelUsed="0.059" ve="0.255" veUsed="0.090" twfl="0.929" twfr="0.929" twrl="0.871" twrr="0.882" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">261.3121</Lap>
+<Lap num="3" p="9" et="675.2400" s1="38.9783" s2="95.5480" s3="110.4206" topspeed="280.62" fuel="0.133" fuelUsed="0.059" ve="0.165" veUsed="0.090" twfl="0.918" twfr="0.922" twrl="0.863" twrr="0.871" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">244.9469</Lap>
+<Lap num="4" p="9" et="920.1799" s1="38.0021" s2="95.7312" s3="112.8679" topspeed="281.52" fuel="0.071" fuelUsed="0.063" ve="0.071" veUsed="0.094" twfl="0.906" twfr="0.910" twrl="0.851" twrr="0.859" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">246.6013</Lap>
+<Lap num="5" p="8" et="1166.7800" s1="50.0170" s2="97.0334" s3="113.0769" topspeed="280.62" fuel="0.012" fuelUsed="0.059" ve="0.000" veUsed="0.071" twfl="0.894" twfr="0.898" twrl="0.827" twrr="0.847" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">260.1273</Lap>
+<BestLapTime>244.9469</BestLapTime>
+<FinishTime>1393.4374</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Ro Money</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>8</CarNumber>
+<TeamName>Inception Racing 2024 #70</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>12</GridPos>
+<Position>3</Position>
+<ClassGridPos>12</ClassGridPos>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="4" et="158.4625" s1="44.9873" s2="97.4562" s3="112.5760" topspeed="286.48" fuel="0.353" fuelUsed="0.147" ve="0.490" veUsed="0.098" twfl="0.957" twfr="0.949" twrl="0.859" twrr="0.925" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">255.0196</Lap>
+<Lap num="2" p="4" et="413.5000" s1="38.6011" s2="95.7764" s3="110.7277" topspeed="285.58" fuel="0.294" fuelUsed="0.059" ve="0.396" veUsed="0.094" twfl="0.945" twfr="0.937" twrl="0.847" twrr="0.918" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">245.1052</Lap>
+<Lap num="3" p="4" et="658.6001" s1="38.4342" s2="96.2455" s3="110.6924" topspeed="284.23" fuel="0.231" fuelUsed="0.063" ve="0.306" veUsed="0.090" twfl="0.929" twfr="0.925" twrl="0.839" twrr="0.910" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">245.3721</Lap>
+<Lap num="4" p="4" et="903.9600" s1="38.1959" s2="96.0183" s3="110.8661" topspeed="284.23" fuel="0.173" fuelUsed="0.059" ve="0.216" veUsed="0.090" twfl="0.918" twfr="0.914" twrl="0.831" twrr="0.898" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">245.0803</Lap>
+<Lap num="5" p="3" et="1149.0400" s1="38.4956" s2="95.9550" s3="111.2203" topspeed="284.23" fuel="0.114" fuelUsed="0.059" ve="0.125" veUsed="0.090" twfl="0.902" twfr="0.902" twrl="0.824" twrr="0.890" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">245.6709</Lap>
+<BestLapTime>245.0803</BestLapTime>
+<FinishTime>1236.2575</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,ABS=2</ControlAndAids>
+</Driver>
+<Driver>
+<Name>C dllv</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>3</CarNumber>
+<TeamName>United Autosports 2025 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>10</GridPos>
+<Position>7</Position>
+<ClassGridPos>10</ClassGridPos>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="11" et="158.4625" s1="44.8094" topspeed="285.13" fuel="0.357" fuelUsed="0.143" ve="0.490" veUsed="0.098" twfl="0.969" twfr="0.973" twrl="0.973" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">265.7153</Lap>
+<Lap num="2" p="9" et="424.1799" s1="39.1689" s2="96.8489" s3="113.1042" topspeed="283.78" fuel="0.294" fuelUsed="0.063" ve="0.400" veUsed="0.090" twfl="0.957" twfr="0.961" twrl="0.965" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">249.1220</Lap>
+<Lap num="3" p="8" et="673.3000" s1="38.4282" s2="96.1208" s3="111.3029" topspeed="285.58" fuel="0.235" fuelUsed="0.059" ve="0.310" veUsed="0.090" twfl="0.941" twfr="0.945" twrl="0.957" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">245.8518</Lap>
+<Lap num="4" p="8" et="919.1599" s1="38.4832" s2="96.5731" s3="111.3988" topspeed="283.33" fuel="0.173" fuelUsed="0.063" ve="0.216" veUsed="0.094" twfl="0.929" twfr="0.933" twrl="0.949" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">246.4550</Lap>
+<Lap num="5" p="7" et="1165.6201" s1="38.6929" s2="95.5184" s3="111.3326" topspeed="283.33" fuel="0.114" fuelUsed="0.059" ve="0.129" veUsed="0.086" twfl="0.914" twfr="0.918" twrl="0.941" twrr="0.945" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">245.5439</Lap>
+<BestLapTime>245.5439</BestLapTime>
+<FinishTime>1252.6974</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Alejandro A. Rasch</Name>
+<Connected>1</Connected>
+<VehFile>397_25_MCLAREN.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>McLaren Custom Team 2025 #397</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>6</CarNumber>
+<TeamName>AAR Racing</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>4</GridPos>
+<Position>5</Position>
+<ClassGridPos>4</ClassGridPos>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="7" et="158.4625" s1="50.2186" s2="97.1989" topspeed="280.62" fuel="0.325" fuelUsed="0.175" ve="0.451" veUsed="0.098" twfl="0.984" twfr="0.988" twrl="0.984" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="7" et="418.6599" s1="39.7724" s2="97.1292" s3="112.4642" topspeed="281.52" fuel="0.267" fuelUsed="0.059" ve="0.361" veUsed="0.090" twfl="0.976" twfr="0.980" twrl="0.976" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">249.3658</Lap>
+<Lap num="3" p="7" et="668.0400" s1="38.6879" s2="96.0754" s3="111.7856" topspeed="281.52" fuel="0.208" fuelUsed="0.059" ve="0.271" veUsed="0.090" twfl="0.965" twfr="0.969" twrl="0.969" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">246.5490</Lap>
+<Lap num="4" p="7" et="914.5801" s1="38.3614" s2="95.5954" s3="112.3026" topspeed="281.98" fuel="0.145" fuelUsed="0.063" ve="0.176" veUsed="0.094" twfl="0.953" twfr="0.957" twrl="0.961" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">246.2594</Lap>
+<Lap num="5" p="5" et="1160.8401" s1="38.4409" s2="96.7643" s3="111.3031" topspeed="281.52" fuel="0.086" fuelUsed="0.059" ve="0.086" veUsed="0.090" twfl="0.941" twfr="0.945" twrl="0.953" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">246.5083</Lap>
+<BestLapTime>246.2594</BestLapTime>
+<FinishTime>1248.8776</FinishTime>
+<Laps>5</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>Finished Normally</FinishStatus>
+<ControlAndAids startLap="1" endLap="5">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Bruno Azevedo#3828</Name>
+<Connected>1</Connected>
+<VehFile>23_25_UNIT907820FF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #23:ELMS</VehName>
+<Category>ELMS 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>13</CarNumber>
+<TeamName>United Autosports 2025 #23</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>17</GridPos>
+<Position>12</Position>
+<ClassGridPos>17</ClassGridPos>
+<ClassPosition>12</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="16" et="158.4625" s1="47.7711" s2="98.8920" s3="129.8430" topspeed="284.23" fuel="0.651" fuelUsed="-0.151" ve="0.902" veUsed="0.098" twfl="0.992" twfr="0.992" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">276.5061</Lap>
+<Lap num="2" p="15" et="434.9800" s1="59.2255" s2="96.9654" s3="113.2867" topspeed="283.33" fuel="0.592" fuelUsed="0.059" ve="0.816" veUsed="0.086" twfl="0.984" twfr="0.984" twrl="0.984" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">269.4775</Lap>
+<Lap num="3" p="14" et="704.4600" s1="38.9079" s2="96.7962" s3="112.7274" topspeed="284.68" fuel="0.533" fuelUsed="0.059" ve="0.725" veUsed="0.090" twfl="0.976" twfr="0.976" twrl="0.980" twrr="0.976" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">248.4315</Lap>
+<Lap num="4" p="14" et="952.8799" s1="39.4285" s2="96.5643" s3="112.4581" topspeed="284.68" fuel="0.471" fuelUsed="0.063" ve="0.635" veUsed="0.090" twfl="0.969" twfr="0.969" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">248.4509</Lap>
+<BestLapTime>248.4315</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Rune Rath</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>19</CarNumber>
+<TeamName>United Autosports 2025 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>8</GridPos>
+<Position>15</Position>
+<ClassGridPos>8</ClassGridPos>
+<ClassPosition>15</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="10" et="158.4625" s1="44.4321" s2="96.7314" s3="123.5168" topspeed="284.68" fuel="0.408" fuelUsed="0.092" ve="0.565" veUsed="0.106" twfl="0.980" twfr="0.988" twrl="0.937" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">264.6802</Lap>
+<Lap num="2" p="8" et="423.1599" s1="39.7369" s2="96.4420" s3="112.8323" topspeed="281.98" fuel="0.345" fuelUsed="0.063" ve="0.471" veUsed="0.094" twfl="0.969" twfr="0.973" twrl="0.929" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">249.0113</Lap>
+<BestLapTime>249.0113</BestLapTime>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Marcell Homovics</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>10</CarNumber>
+<TeamName>United Autosports 2025 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>14</GridPos>
+<Position>9</Position>
+<ClassGridPos>14</ClassGridPos>
+<ClassPosition>9</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="12" et="158.4625" s1="57.3065" s2="96.1096" s3="112.9367" topspeed="286.03" fuel="0.376" fuelUsed="0.124" ve="0.518" veUsed="0.482" twfl="0.988" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">266.3528</Lap>
+<Lap num="2" p="12" et="424.8201" s1="39.1184" s2="96.6694" s3="120.8733" topspeed="285.58" fuel="0.314" fuelUsed="0.063" ve="0.427" veUsed="0.090" twfl="0.969" twfr="0.973" twrl="0.941" twrr="0.957" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">256.6611</Lap>
+<Lap num="3" p="10" et="681.4800" s1="39.9041" s2="97.6149" s3="112.5646" topspeed="284.68" fuel="0.255" fuelUsed="0.059" ve="0.337" veUsed="0.090" twfl="0.953" twfr="0.957" twrl="0.933" twrr="0.949" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">250.0836</Lap>
+<Lap num="4" p="10" et="931.5601" s1="39.5053" s2="96.1582" s3="113.6016" topspeed="283.78" fuel="0.192" fuelUsed="0.063" ve="0.243" veUsed="0.094" twfl="0.945" twfr="0.949" twrl="0.925" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">249.2651</Lap>
+<BestLapTime>249.2651</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=1,AutoShift=3,Clutch,AutoLift,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>ARDA KAYA#2525</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>9</CarNumber>
+<TeamName>United Autosports 2025 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>13</GridPos>
+<Position>10</Position>
+<ClassGridPos>13</ClassGridPos>
+<ClassPosition>10</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="6" et="158.4625" s1="45.9820" s2="98.0538" topspeed="282.88" fuel="0.384" fuelUsed="0.116" ve="0.533" veUsed="0.098" twfl="0.984" twfr="0.984" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="11" et="418.0200" s1="42.6031" s2="97.5839" s3="122.5967" topspeed="281.98" fuel="0.325" fuelUsed="0.059" ve="0.443" veUsed="0.090" twfl="0.973" twfr="0.965" twrl="0.976" twrr="0.969" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">262.7837</Lap>
+<Lap num="3" p="11" et="680.8000" s1="39.7275" s2="98.3718" s3="114.0997" topspeed="281.52" fuel="0.267" fuelUsed="0.059" ve="0.353" veUsed="0.090" twfl="0.965" twfr="0.957" twrl="0.969" twrr="0.961" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">252.1990</Lap>
+<Lap num="4" p="11" et="933.0000" s1="39.2267" s2="96.9766" s3="113.3075" topspeed="281.52" fuel="0.208" fuelUsed="0.059" ve="0.267" veUsed="0.086" twfl="0.957" twfr="0.949" twrl="0.961" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">249.5108</Lap>
+<BestLapTime>249.5108</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=2,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Yerikho Anendra</Name>
+<Connected>1</Connected>
+<VehFile>95_25_UNIT382AB771.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #95:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>15</CarNumber>
+<TeamName>United Autosports 2025 #95</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>7</GridPos>
+<Position>11</Position>
+<ClassGridPos>7</ClassGridPos>
+<ClassPosition>11</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="17" et="158.4625" s1="64.1129" s2="96.7240" s3="117.2658" topspeed="281.07" fuel="0.647" fuelUsed="-0.147" ve="0.894" veUsed="0.106" twfl="0.980" twfr="0.980" twrl="0.973" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">278.1026</Lap>
+<Lap num="2" p="13" et="436.5801" s1="40.1058" s2="97.6612" s3="115.9666" topspeed="280.62" fuel="0.584" fuelUsed="0.063" ve="0.800" veUsed="0.094" twfl="0.969" twfr="0.969" twrl="0.961" twrr="0.941" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">253.7336</Lap>
+<Lap num="3" p="12" et="690.3000" s1="39.7579" s2="100.2419" s3="113.5336" topspeed="281.07" fuel="0.522" fuelUsed="0.063" ve="0.710" veUsed="0.090" twfl="0.957" twfr="0.957" twrl="0.949" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">253.5333</Lap>
+<Lap num="4" p="12" et="943.8401" s1="39.4260" topspeed="280.62" fuel="0.459" fuelUsed="0.063" ve="0.616" veUsed="0.094" twfl="0.933" twfr="0.937" twrl="0.937" twrr="0.918" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">251.2123</Lap>
+<BestLapTime>251.2123</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Danny Caffi</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>16</CarNumber>
+<TeamName>United Autosports 2025 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>18</GridPos>
+<Position>13</Position>
+<ClassGridPos>18</ClassGridPos>
+<ClassPosition>13</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="13" et="158.4625" s1="56.9691" s2="98.0376" s3="114.8369" topspeed="280.17" fuel="0.333" fuelUsed="0.167" ve="0.463" veUsed="0.537" twfl="0.992" twfr="0.992" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">269.8436</Lap>
+<Lap num="2" p="14" et="428.3201" s1="39.7370" s2="112.6432" s3="115.9487" topspeed="284.68" fuel="0.267" fuelUsed="0.067" ve="0.365" veUsed="0.098" twfl="0.980" twfr="0.965" twrl="0.937" twrr="0.929" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">268.3289</Lap>
+<Lap num="3" p="13" et="696.6399" s1="39.8475" s2="96.9673" s3="116.1151" topspeed="282.88" fuel="0.204" fuelUsed="0.063" ve="0.271" veUsed="0.094" twfl="0.973" twfr="0.957" twrl="0.933" twrr="0.922" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">252.9299</Lap>
+<Lap num="4" p="13" et="949.5801" s1="39.5874" s2="97.7311" s3="114.3639" topspeed="281.98" fuel="0.141" fuelUsed="0.063" ve="0.176" veUsed="0.094" twfl="0.961" twfr="0.945" twrl="0.925" twrr="0.914" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">251.6824</Lap>
+<BestLapTime>251.6824</BestLapTime>
+<Laps>4</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="4">PlayerControl,ABS=2,Braking=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Mj Lee</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>11</CarNumber>
+<TeamName>Inception Racing 2024 #70</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>15</GridPos>
+<Position>16</Position>
+<ClassGridPos>15</ClassGridPos>
+<ClassPosition>16</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="14" et="158.4625" s1="61.4349" s2="96.3189" s3="113.1184" topspeed="283.33" fuel="0.659" fuelUsed="-0.159" ve="0.914" veUsed="0.086" twfl="0.988" twfr="0.988" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">270.8722</Lap>
+<BestLapTime>270.8722</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Accident</DNFReason>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>christo berb</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>18</CarNumber>
+<TeamName>Inception Racing 2024 #70</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>19</GridPos>
+<Position>17</Position>
+<ClassGridPos>19</ClassGridPos>
+<ClassPosition>17</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Lap num="1" p="15" et="158.4625" s1="48.0900" s2="103.0891" s3="120.6976" topspeed="280.62" fuel="0.647" fuelUsed="-0.147" ve="0.894" veUsed="0.106" twfl="0.980" twfr="0.980" twrl="0.973" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">271.8767</Lap>
+<BestLapTime>271.8767</BestLapTime>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Accident</DNFReason>
+<ControlAndAids startLap="1" endLap="1">PlayerControl</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Nik Diet</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>17</CarNumber>
+<TeamName>United Autosports 2025 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>5</GridPos>
+<Position>18</Position>
+<ClassGridPos>5</ClassGridPos>
+<ClassPosition>18</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>DNF</DNFReason>
+</Driver>
+<Driver>
+<Name>Elia Morello</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>1</CarNumber>
+<TeamName>Inception Racing 2024 #70</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>9</GridPos>
+<Position>19</Position>
+<ClassGridPos>9</ClassGridPos>
+<ClassPosition>19</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+</Driver>
+<Driver>
+<Name>Kjell Sjoholm</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>20</CarNumber>
+<TeamName>Inception Racing 2024 #70</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>20</GridPos>
+<Position>20</Position>
+<ClassGridPos>20</ClassGridPos>
+<ClassPosition>20</ClassPosition>
+<LapRankIncludingDiscos>21</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DQ</FinishStatus>
+</Driver>
+</Race>
+</RaceResults>
+</rFactorXML>

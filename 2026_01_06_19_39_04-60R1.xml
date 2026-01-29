@@ -1,0 +1,759 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Multiplayer</Setting>
+<ServerName></ServerName>
+<ClientFuelVisible>3</ClientFuelVisible>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1767723664</DateTime>
+<TimeString>2026/01/06 19:21:04</TimeString>
+<TrackVenue>Circuit de la Sarthe</TrackVenue>
+<TrackCourse>Circuit de la Sarthe</TrackCourse>
+<TrackEvent>24 Heures du Mans</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\LeMans_2023\1.21\layoutLeMans.mas</TrackData>
+<TrackLength>13624.0</TrackLength>
+<GameVersion>1.2000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>20</RaceTime>
+<MechFailRate>0</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>McLaren_720S_LMGT3_Evo,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>63</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Race>
+<DateTime>1767724348</DateTime>
+<TimeString>2026/01/06 19:32:28</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>20</Minutes>
+<Stream>
+<Penalty Driver="steve eylen" ID="9" Penalty="Drive Thru" Time="0" Laps="0" Reason="Speeding" et="161.8">steve eylen received Drive Thru penalty, 0s, 0laps for Speeding. Result: penalties=1, 1st=Drive Thru,0s</Penalty>
+<Incident et="177.5">Kacper Sidor(7) reported contact (263.17) with another vehicle Nika Gamgebeli(5)</Incident>
+<Incident et="177.5">Nika Gamgebeli(5) reported contact (489.80) with another vehicle Kacper Sidor(7)</Incident>
+<Incident et="179.6">Kajetan Kobierski(3) reported contact (1175.14) with another vehicle Nika Gamgebeli(5)</Incident>
+<Incident et="179.6">Nika Gamgebeli(5) reported contact (1259.84) with another vehicle Kajetan Kobierski(3)</Incident>
+<Incident et="180.8">Kacper Sidor(7) reported contact (172.43) with Post</Incident>
+<Sector et="181.4">Kacper Sidor(7) reports new suspension damage</Sector>
+<Incident et="181.4">Kajetan Kobierski(3) reported contact (1122.55) with another vehicle Xavier Flambard(10)</Incident>
+<Incident et="181.4">Xavier Flambard(10) reported contact (1089.89) with another vehicle Kajetan Kobierski(3)</Incident>
+<Incident et="181.5">Kacper Sidor(7) reported contact (3403.47) with Immovable</Incident>
+<Incident et="181.7">Maxence Bouillon(1) reported contact (915.97) with another vehicle Francisco Malaquias(11)</Incident>
+<Incident et="181.8">Francisco Malaquias(11) reported contact (883.47) with another vehicle Maxence Bouillon(1)</Incident>
+<Incident et="181.9">Jay Jay#2983(13) reported contact (457.97) with another vehicle Xavier Flambard(10)</Incident>
+<Incident et="181.9">Xavier Flambard(10) reported contact (423.77) with another vehicle Jay Jay#2983(13)</Incident>
+<Incident et="182.1">Kajetan Kobierski(3) reported contact (680.87) with another vehicle Xavier Flambard(10)</Incident>
+<Incident et="183.2">Ch B(17) reported contact (87.27) with Post</Incident>
+<Incident et="183.2">Ch B(17) reported contact (86.59) with Post</Incident>
+<Sector et="183.4">alfredo escudero(6) reports new suspension damage</Sector>
+<Incident et="183.4">Ch B(17) reported contact (330.70) with another vehicle alfredo escudero(6)</Incident>
+<Incident et="183.4">alfredo escudero(6) reported contact (124.63) with another vehicle Ch B(17)</Incident>
+<Incident et="183.4">alfredo escudero(6) reported contact (278.53) with another vehicle Ch B(17)</Incident>
+<Incident et="183.6">alfredo escudero(6) reported contact (9.73) with Post</Incident>
+<Incident et="183.7">alfredo escudero(6) reported contact (8.64) with Post</Incident>
+<Incident et="184.0">Ch B(17) reported contact (40.09) with Post</Incident>
+<Incident et="184.1">Ch B(17) reported contact (435.34) with another vehicle alfredo escudero(6)</Incident>
+<Incident et="184.1">alfredo escudero(6) reported contact (250.82) with another vehicle Ch B(17)</Incident>
+<Incident et="184.2">Maxence Bouillon(1) reported contact (576.37) with another vehicle Francisco Malaquias(11)</Incident>
+<Incident et="184.2">Francisco Malaquias(11) reported contact (534.62) with another vehicle Maxence Bouillon(1)</Incident>
+<Incident et="184.3">alfredo escudero(6) reported contact (16.74) with Post</Incident>
+<TrackLimits Driver="Ch B" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="184.7">No Further Action</TrackLimits>
+<Incident et="185.2">Xavier Flambard(10) reported contact (406.64) with another vehicle Jay Jay#2983(13)</Incident>
+<Incident et="185.3">Jay Jay#2983(13) reported contact (640.14) with another vehicle Xavier Flambard(10)</Incident>
+<Incident et="185.5">alfredo escudero(6) reported contact (4.84) with Post</Incident>
+<TrackLimits Driver="Kacper Sidor" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="185.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Francisco Malaquias" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="186.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Kajetan Kobierski" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="188.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Flori Axhanela" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="188.6">No Further Action</TrackLimits>
+<Sector et="188.7">Xavier Flambard(10) reports new suspension damage</Sector>
+<Incident et="188.8">Flori Axhanela(14) reported contact (1871.81) with another vehicle Xavier Flambard(10)</Incident>
+<Incident et="188.8">Xavier Flambard(10) reported contact (1975.70) with another vehicle Flori Axhanela(14)</Incident>
+<TrackLimits Driver="Gabriele Furia" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="190.6">No Further Action</TrackLimits>
+<Incident et="191.5">steve eylen(9) reported contact (146.75) with another vehicle Kajetan Kobierski(3)</Incident>
+<Incident et="191.5">steve eylen(9) reported contact (196.50) with another vehicle Kajetan Kobierski(3)</Incident>
+<Incident et="191.5">Kajetan Kobierski(3) reported contact (114.81) with another vehicle steve eylen(9)</Incident>
+<Sector et="192.0">alfredo escudero(6) reports new suspension damage</Sector>
+<Incident et="192.1">alfredo escudero(6) reported contact (759.44) with Immovable</Incident>
+<Incident et="192.4">Janos Farkas(18) reported contact (25.50) with Post</Incident>
+<Incident et="192.4">Janos Farkas(18) reported contact (24.89) with Post</Incident>
+<TrackLimits Driver="Xavier Flambard" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="192.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Jay Jay#2983" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="193.2">No Further Action</TrackLimits>
+<Incident et="193.3">steve eylen(9) reported contact (349.83) with another vehicle Kajetan Kobierski(3)</Incident>
+<Incident et="193.3">Kajetan Kobierski(3) reported contact (19.83) with another vehicle steve eylen(9)</Incident>
+<Incident et="193.3">Kajetan Kobierski(3) reported contact (25.34) with another vehicle steve eylen(9)</Incident>
+<Incident et="193.4">Kajetan Kobierski(3) reported contact (82.56) with another vehicle steve eylen(9)</Incident>
+<TrackLimits Driver="Janos Farkas" ID="18" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="194.9">No Further Action</TrackLimits>
+<TrackLimits Driver="alfredo escudero" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="196.8">No Further Action</TrackLimits>
+<Incident et="198.4">Jay Jay#2983(13) reported contact (804.79) with another vehicle Kajetan Kobierski(3)</Incident>
+<Incident et="198.4">Kajetan Kobierski(3) reported contact (125.08) with another vehicle Jay Jay#2983(13)</Incident>
+<Incident et="199.4">Kajetan Kobierski(3) reported contact (70.96) with another vehicle Jay Jay#2983(13)</Incident>
+<Incident et="199.4">Kajetan Kobierski(3) reported contact (146.29) with another vehicle Jay Jay#2983(13)</Incident>
+<Incident et="199.5">Kajetan Kobierski(3) reported contact (226.63) with another vehicle Jay Jay#2983(13)</Incident>
+<Incident et="199.7">Jay Jay#2983(13) reported contact (334.26) with another vehicle Kajetan Kobierski(3)</Incident>
+<Incident et="199.7">Gabriele Furia(12) reported contact (1335.33) with Immovable</Incident>
+<Incident et="199.8">Kajetan Kobierski(3) reported contact (451.22) with another vehicle Jay Jay#2983(13)</Incident>
+<Incident et="200.0">Jay Jay#2983(13) reported contact (466.16) with another vehicle Kajetan Kobierski(3)</Incident>
+<Incident et="200.3">Gabriele Furia(12) reported contact (12.05) with Wing</Incident>
+<Incident et="200.3">Gabriele Furia(12) reported contact (12.05) with Wing</Incident>
+<Incident et="200.4">Gabriele Furia(12) reported contact (33.38) with Wing</Incident>
+<Incident et="200.7">Kajetan Kobierski(3) reported contact (325.13) with another vehicle Jay Jay#2983(13)</Incident>
+<Incident et="201.1">Nika Gamgebeli(5) reported contact (2378.72) with another vehicle Kotrics Daniel(19)</Incident>
+<Incident et="201.1">Kotrics Daniel(19) reported contact (2023.87) with another vehicle Nika Gamgebeli(5)</Incident>
+<Incident et="201.1">Jay Jay#2983(13) reported contact (442.12) with another vehicle Kajetan Kobierski(3)</Incident>
+<Incident et="201.5">Kajetan Kobierski(3) reported contact (422.92) with another vehicle Jay Jay#2983(13)</Incident>
+<Incident et="201.8">Kajetan Kobierski(3) reported contact (30.54) with Post</Incident>
+<Incident et="201.9">Kajetan Kobierski(3) reported contact (17.94) with Post</Incident>
+<Incident et="201.9">Nika Gamgebeli(5) reported contact (103.70) with Post</Incident>
+<Incident et="202.0">Nika Gamgebeli(5) reported contact (105.60) with Post</Incident>
+<Incident et="202.0">Kajetan Kobierski(3) reported contact (66.82) with Post</Incident>
+<Incident et="202.0">Kajetan Kobierski(3) reported contact (174.92) with Post</Incident>
+<Incident et="202.2">Jay Jay#2983(13) reported contact (498.56) with another vehicle Kajetan Kobierski(3)</Incident>
+<Sector et="202.5">Kajetan Kobierski(3) reports new suspension damage</Sector>
+<Incident et="202.6">Nika Gamgebeli(5) reported contact (171.37) with Post</Incident>
+<Incident et="202.6">Nika Gamgebeli(5) reported contact (78.64) with Post</Incident>
+<Incident et="202.8">Kajetan Kobierski(3) reported contact (381.11) with another vehicle Jay Jay#2983(13)</Incident>
+<Incident et="203.6">Jay Jay#2983(13) reported contact (604.04) with another vehicle Kajetan Kobierski(3)</Incident>
+<Incident et="204.2">Nika Gamgebeli(5) reported contact (23.31) with Post</Incident>
+<TrackLimits Driver="Nika Gamgebeli" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="204.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Gabriele Furia" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="204.5">No Further Action</TrackLimits>
+<Sector Driver="Ch B" ID="17" Sector="1" Class="GT3" et="205.7">Ch B(17) set new best for sector 1</Sector>
+<Score et="205.7">Ch B(17) lap=0 point=1 t=43.820 et=205.640</Score>
+<Score et="206.5">Peter Helmet(2) lap=0 point=1 t=44.598 et=206.420</Score>
+<Score et="206.7">Maxence Bouillon(1) lap=0 point=1 t=44.751 et=206.560</Score>
+<Score et="207.1">Francisco Malaquias(11) lap=0 point=1 t=45.183 et=207.000</Score>
+<Score et="208.1">steve eylen(9) lap=0 point=1 t=-1.000 et=208.060</Score>
+<Incident et="208.8">Thomas Braakman(15) reported contact (106.98) with Post</Incident>
+<Incident et="209.6">Thomas Braakman(15) reported contact (194.64) with Post</Incident>
+<Score et="210.6">Nika Gamgebeli(5) lap=0 point=1 t=48.627 et=210.440</Score>
+<Score et="211.0">Kajetan Kobierski(3) lap=0 point=1 t=49.081 et=210.900</Score>
+<Score et="211.1">Mikolaj Turek#5077(8) lap=0 point=1 t=49.180 et=211.000</Score>
+<Score et="211.2">Jay Jay#2983(13) lap=0 point=1 t=49.372 et=211.180</Score>
+<Sector et="211.4">Mikolaj Turek#5077(8) reports new suspension damage</Sector>
+<Score et="211.5">Kotrics Daniel(19) lap=0 point=1 t=49.632 et=211.440</Score>
+<Incident et="211.5">Jay Jay#2983(13) reported contact (1945.21) with another vehicle Mikolaj Turek#5077(8)</Incident>
+<Incident et="211.5">Mikolaj Turek#5077(8) reported contact (2289.52) with another vehicle Jay Jay#2983(13)</Incident>
+<Score et="211.6">alfredo escudero(6) lap=0 point=1 t=49.664 et=211.480</Score>
+<Incident et="211.6">Kotrics Daniel(19) reported contact (140.08) with another vehicle alfredo escudero(6)</Incident>
+<Score et="211.7">Flori Axhanela(14) lap=0 point=1 t=49.809 et=211.620</Score>
+<Incident et="211.8">Thomas Braakman(15) reported contact (2589.79) with Immovable</Incident>
+<Score et="212.2">Chris Clitz(20) lap=0 point=1 t=50.104 et=211.920</Score>
+<Incident et="212.9">Kajetan Kobierski(3) reported contact (64.66) with Post</Incident>
+<Incident et="212.9">Kajetan Kobierski(3) reported contact (63.58) with Post</Incident>
+<Incident et="213.1">Kajetan Kobierski(3) reported contact (154.22) with Post</Incident>
+<Incident et="213.1">Kajetan Kobierski(3) reported contact (168.03) with Post</Incident>
+<Incident et="213.4">Kajetan Kobierski(3) reported contact (619.17) with Post</Incident>
+<TrackLimits Driver="Flori Axhanela" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="213.9">No Further Action</TrackLimits>
+<TrackLimits Driver="alfredo escudero" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="213.9">No Further Action</TrackLimits>
+<Sector et="213.9">Mikolaj Turek#5077(8) reports new suspension damage</Sector>
+<Incident et="214.0">Mikolaj Turek#5077(8) reported contact (9123.50) with Immovable</Incident>
+<Incident et="214.1">Flori Axhanela(14) reported contact (6.91) with Post</Incident>
+<Incident et="214.1">Mikolaj Turek#5077(8) reported contact (74.17) with Wheel</Incident>
+<Incident et="214.1">Thomas Braakman(15) reported contact (21.16) with Post</Incident>
+<Incident et="214.2">Thomas Braakman(15) reported contact (21.25) with Post</Incident>
+<Incident et="214.4">Mikolaj Turek#5077(8) reported contact (236.41) with Wheel</Incident>
+<Score et="214.6">Kacper Sidor(7) lap=0 point=1 t=52.781 et=214.583</Score>
+<Incident et="214.7">Mikolaj Turek#5077(8) reported contact (15.13) with Wheel</Incident>
+<Incident et="214.9">Mikolaj Turek#5077(8) reported contact (28.81) with Wheel</Incident>
+<TrackLimits Driver="Kajetan Kobierski" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="215.2">No Further Action</TrackLimits>
+<Incident et="215.3">Mikolaj Turek#5077(8) reported contact (15.58) with Wheel</Incident>
+<TrackLimits Driver="Thomas Braakman" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="215.3">No Further Action</TrackLimits>
+<Score et="215.7">Xavier Flambard(10) lap=0 point=1 t=53.798 et=215.620</Score>
+<TrackLimits Driver="Kotrics Daniel" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="216.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Jay Jay#2983" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="216.6">No Further Action</TrackLimits>
+<Score et="217.2">Janos Farkas(18) lap=0 point=1 t=55.222 et=217.040</Score>
+<TrackLimits Driver="Kacper Sidor" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="217.2">No Further Action</TrackLimits>
+<Score et="219.2">Thomas Braakman(15) lap=0 point=1 t=57.292 et=219.100</Score>
+<Score et="220.6">Gabriele Furia(12) lap=0 point=1 t=58.738 et=220.560</Score>
+<Score et="220.9">Paul Kennelly(0) lap=0 point=1 t=58.998 et=220.820</Score>
+<Incident et="242.9">alfredo escudero(6) reported contact (30.05) with another vehicle Kotrics Daniel(19)</Incident>
+<Incident et="243.7">alfredo escudero(6) reported contact (7.45) with another vehicle Kotrics Daniel(19)</Incident>
+<Incident et="243.7">Kotrics Daniel(19) reported contact (53.17) with another vehicle alfredo escudero(6)</Incident>
+<Incident et="243.8">alfredo escudero(6) reported contact (39.57) with another vehicle Kotrics Daniel(19)</Incident>
+<Incident et="243.8">Kotrics Daniel(19) reported contact (64.55) with another vehicle alfredo escudero(6)</Incident>
+<Incident et="243.9">Kotrics Daniel(19) reported contact (144.99) with another vehicle alfredo escudero(6)</Incident>
+<Incident et="244.0">alfredo escudero(6) reported contact (99.40) with another vehicle Kotrics Daniel(19)</Incident>
+<Incident et="245.5">Nika Gamgebeli(5) reported contact (10.94) with Post</Incident>
+<Incident et="245.6">Nika Gamgebeli(5) reported contact (60.70) with Post</Incident>
+<TrackLimits Driver="steve eylen" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="246.6">No Further Action</TrackLimits>
+<Incident et="247.0">alfredo escudero(6) reported contact (116.25) with another vehicle Kotrics Daniel(19)</Incident>
+<Incident et="247.1">Kotrics Daniel(19) reported contact (35.14) with another vehicle alfredo escudero(6)</Incident>
+<TrackLimits Driver="Nika Gamgebeli" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="249.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Kajetan Kobierski" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="249.3">No Further Action</TrackLimits>
+<Incident et="249.6">Xavier Flambard(10) reported contact (38.49) with Post</Incident>
+<Incident et="249.6">Xavier Flambard(10) reported contact (80.87) with Post</Incident>
+<Incident et="249.7">Xavier Flambard(10) reported contact (99.00) with Post</Incident>
+<TrackLimits Driver="Kacper Sidor" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="250.6">No Further Action</TrackLimits>
+<Incident et="250.6">Kacper Sidor(7) reported contact (136.48) with Post</Incident>
+<TrackLimits Driver="Xavier Flambard" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="251.2">No Further Action</TrackLimits>
+<Incident et="251.6">Flori Axhanela(14) reported contact (369.57) with another vehicle Kotrics Daniel(19)</Incident>
+<Incident et="251.6">Kotrics Daniel(19) reported contact (216.39) with another vehicle Flori Axhanela(14)</Incident>
+<TrackLimits Driver="Kotrics Daniel" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="251.9">No Further Action</TrackLimits>
+<Incident et="252.2">Kotrics Daniel(19) reported contact (102.41) with another vehicle Flori Axhanela(14)</Incident>
+<TrackLimits Driver="Jay Jay#2983" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="255.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Peter Helmet" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="275.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Francisco Malaquias" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="275.3">No Further Action</TrackLimits>
+<Incident et="275.8">alfredo escudero(6) reported contact (125.56) with another vehicle Kotrics Daniel(19)</Incident>
+<Incident et="275.8">Kotrics Daniel(19) reported contact (110.26) with another vehicle alfredo escudero(6)</Incident>
+<TrackLimits Driver="steve eylen" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="278.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Kotrics Daniel" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="285.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Jay Jay#2983" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="291.8">No Further Action</TrackLimits>
+<Incident et="293.5">steve eylen(9) reported contact (206.24) with another vehicle alfredo escudero(6)</Incident>
+<Incident et="293.5">alfredo escudero(6) reported contact (211.87) with another vehicle steve eylen(9)</Incident>
+<Sector et="298.7">steve eylen(9) reports new suspension damage</Sector>
+<Incident et="298.8">Flori Axhanela(14) reported contact (726.30) with another vehicle steve eylen(9)</Incident>
+<Incident et="298.8">steve eylen(9) reported contact (455.59) with another vehicle Flori Axhanela(14)</Incident>
+<Sector et="299.5">steve eylen(9) reports new suspension damage</Sector>
+<Sector et="299.5">Kotrics Daniel(19) reports new suspension damage</Sector>
+<Incident et="299.6">steve eylen(9) reported contact (2744.66) with another vehicle Kotrics Daniel(19)</Incident>
+<Incident et="299.6">Kotrics Daniel(19) reported contact (2026.78) with another vehicle steve eylen(9)</Incident>
+<Sector et="300.1">Kotrics Daniel(19) reports new suspension damage</Sector>
+<Incident et="300.1">Kotrics Daniel(19) reported contact (1229.21) with Immovable</Incident>
+<Sector et="300.2">Kotrics Daniel(19) reports new suspension damage</Sector>
+<Incident et="300.2">Kotrics Daniel(19) reported contact (529.96) with Post</Incident>
+<Incident et="300.3">Kotrics Daniel(19) reported contact (176.10) with Post</Incident>
+<Incident et="300.9">Kotrics Daniel(19) reported contact (262.55) with Post</Incident>
+<Sector Driver="Ch B" ID="17" Sector="2" Class="GT3" et="301.2">Ch B(17) set new best for sector 2</Sector>
+<Score et="301.2">Ch B(17) lap=0 point=2 t=139.366 et=301.180</Score>
+<TrackLimits Driver="Kotrics Daniel" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="302.1">No Further Action</TrackLimits>
+<Score et="302.4">Peter Helmet(2) lap=0 point=2 t=140.507 et=302.320</Score>
+<Incident et="302.4">steve eylen(9) reported contact (3653.48) with Immovable</Incident>
+<Score et="303.2">Francisco Malaquias(11) lap=0 point=2 t=141.203 et=303.020</Score>
+<Sector et="303.3">Chris Clitz(20) reports new suspension damage</Sector>
+<Incident et="303.4">Chris Clitz(20) reported contact (3890.31) with Immovable</Incident>
+<Score et="303.6">Maxence Bouillon(1) lap=0 point=2 t=141.675 et=303.480</Score>
+<Incident et="305.1">Kotrics Daniel(19) reported contact (1348.99) with another vehicle Chris Clitz(20)</Incident>
+<Incident et="305.1">Chris Clitz(20) reported contact (1372.45) with another vehicle Kotrics Daniel(19)</Incident>
+<Sector et="305.3">Nika Gamgebeli(5) reports new suspension damage</Sector>
+<Incident et="305.3">Kotrics Daniel(19) reported contact (1829.80) with another vehicle Nika Gamgebeli(5)</Incident>
+<Incident et="305.4">Nika Gamgebeli(5) reported contact (1601.10) with another vehicle Kotrics Daniel(19)</Incident>
+<Incident et="305.5">steve eylen(9) reported contact (2125.33) with Immovable</Incident>
+<Sector et="305.7">Nika Gamgebeli(5) reports new suspension damage</Sector>
+<Incident et="305.7">Nika Gamgebeli(5) reported contact (581.33) with Immovable</Incident>
+<Incident et="307.3">Kotrics Daniel(19) reported contact (3299.92) with Immovable</Incident>
+<Incident et="307.4">Kotrics Daniel(19) reported contact (123.94) with Post</Incident>
+<Incident et="307.4">Kotrics Daniel(19) reported contact (47.96) with Post</Incident>
+<TrackLimits Driver="Nika Gamgebeli" ID="5" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="307.8">No Further Action</TrackLimits>
+<Incident et="308.1">Chris Clitz(20) reported contact (745.54) with Immovable</Incident>
+<Score et="308.1">Kajetan Kobierski(3) lap=0 point=2 t=146.188 et=308.000</Score>
+<TrackLimits Driver="Kotrics Daniel" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="308.9">No Further Action</TrackLimits>
+<Incident et="309.1">Chris Clitz(20) reported contact (223.69) with Post</Incident>
+<Incident et="309.2">Chris Clitz(20) reported contact (191.13) with Post</Incident>
+<Score et="309.6">alfredo escudero(6) lap=0 point=2 t=147.683 et=309.500</Score>
+<Incident et="309.7">Janos Farkas(18) reported contact (57.66) with Post</Incident>
+<Score et="310.0">Flori Axhanela(14) lap=0 point=2 t=148.094 et=309.900</Score>
+<TrackLimits Driver="steve eylen" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="310.5">No Further Action</TrackLimits>
+<Incident et="311.1">Kotrics Daniel(19) reported contact (610.77) with another vehicle Nika Gamgebeli(5)</Incident>
+<Incident et="311.1">Nika Gamgebeli(5) reported contact (511.75) with another vehicle Kotrics Daniel(19)</Incident>
+<Score et="313.0">Xavier Flambard(10) lap=0 point=2 t=151.070 et=312.880</Score>
+<Score et="313.4">Kacper Sidor(7) lap=0 point=2 t=151.580 et=313.383</Score>
+<Score et="313.7">Nika Gamgebeli(5) lap=0 point=2 t=151.741 et=313.560</Score>
+<Score et="314.4">Janos Farkas(18) lap=0 point=2 t=152.406 et=314.220</Score>
+<Incident et="314.8">steve eylen(9) reported contact (1073.52) with Immovable</Incident>
+<Score et="315.1">Kotrics Daniel(19) lap=0 point=2 t=153.171 et=314.980</Score>
+<TrackLimits Driver="Janos Farkas" ID="18" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="315.3">No Further Action</TrackLimits>
+<Score et="315.9">Jay Jay#2983(13) lap=0 point=2 t=154.014 et=315.820</Score>
+<Score et="318.9">Thomas Braakman(15) lap=0 point=2 t=157.012 et=318.820</Score>
+<TrackLimits Driver="Chris Clitz" ID="20" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="319.2">No Further Action</TrackLimits>
+<Score et="322.4">Paul Kennelly(0) lap=0 point=2 t=160.430 et=322.240</Score>
+<Score et="323.0">Gabriele Furia(12) lap=0 point=2 t=161.148 et=322.960</Score>
+<ChatMessage et="327.3">s eylen: sry</ChatMessage>
+<Score et="328.4">Chris Clitz(20) lap=0 point=2 t=166.420 et=328.240</Score>
+<Score et="333.4">steve eylen(9) lap=0 point=2 t=-1.000 et=333.320</Score>
+<TrackLimits Driver="Francisco Malaquias" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="341.1">No Further Action</TrackLimits>
+<Incident et="349.1">Kacper Sidor(7) reported contact (71.75) with Post</Incident>
+<Incident et="349.9">Kacper Sidor(7) reported contact (22.85) with Post</Incident>
+<TrackLimits Driver="Kacper Sidor" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="351.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Thomas Braakman" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="361.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Kotrics Daniel" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="375.2">No Further Action</TrackLimits>
+<Incident et="378.9">Francisco Malaquias(11) reported contact (82.20) with Post</Incident>
+<Incident et="378.9">Francisco Malaquias(11) reported contact (82.88) with Post</Incident>
+<Incident et="385.1">Jay Jay#2983(13) reported contact (8.57) with Post</Incident>
+<Incident et="385.1">Flori Axhanela(14) reported contact (148.41) with another vehicle alfredo escudero(6)</Incident>
+<Incident et="385.1">Jay Jay#2983(13) reported contact (8.23) with Post</Incident>
+<Incident et="385.1">alfredo escudero(6) reported contact (123.56) with another vehicle Flori Axhanela(14)</Incident>
+<Incident et="388.2">Janos Farkas(18) reported contact (3240.98) with Immovable</Incident>
+<Incident et="388.5">alfredo escudero(6) reported contact (9.87) with another vehicle Flori Axhanela(14)</Incident>
+<Sector et="389.0">Kacper Sidor(7) reports new suspension damage</Sector>
+<Incident et="389.1">Kacper Sidor(7) reported contact (1671.04) with Immovable</Incident>
+<Incident et="390.2">Peter Helmet(2) reported contact (237.58) with Post</Incident>
+<Incident et="390.3">Peter Helmet(2) reported contact (227.66) with Post</Incident>
+<TrackLimits Driver="Peter Helmet" ID="2" Lap="0" WarningPoints="0.5" CurrentPoints="0.5" Resolution="4" et="394.5">Warning</TrackLimits>
+<TrackLimits Driver="Maxence Bouillon" ID="1" Lap="0" WarningPoints="0.25" CurrentPoints="0.25" Resolution="4" et="394.6">Warning</TrackLimits>
+</Stream>
+<FormationAndStart>1</FormationAndStart>
+<MostLapsCompleted>0</MostLapsCompleted>
+<Driver>
+<Name>Ch B</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>18</CarNumber>
+<TeamName>United Autosports 2025 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>1</GridPos>
+<Position>1</Position>
+<ClassGridPos>1</ClassGridPos>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Peter Helmet</Name>
+<Connected>1</Connected>
+<VehFile>95_24_UNITE72F634D.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2024 #95:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>3</CarNumber>
+<TeamName>United Autosports 2024 #95</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>3</GridPos>
+<Position>2</Position>
+<ClassGridPos>3</ClassGridPos>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Maxence Bouillon</Name>
+<Connected>1</Connected>
+<VehFile>23_25_UNIT907820FF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #23:ELMS</VehName>
+<Category>ELMS 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>2</CarNumber>
+<TeamName>United Autosports 2025 #23</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>10</GridPos>
+<Position>3</Position>
+<ClassGridPos>10</ClassGridPos>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Francisco Malaquias</Name>
+<Connected>1</Connected>
+<VehFile>23_25_UNIT907820FF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #23:ELMS</VehName>
+<Category>ELMS 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>12</CarNumber>
+<TeamName>United Autosports 2025 #23</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>7</GridPos>
+<Position>4</Position>
+<ClassGridPos>7</ClassGridPos>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Kajetan Kobierski</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>4</CarNumber>
+<TeamName>Inception Racing 2024 #70</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>9</GridPos>
+<Position>5</Position>
+<ClassGridPos>9</ClassGridPos>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Flori Axhanela</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>15</CarNumber>
+<TeamName>Inception Racing 2024 #70</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>6</GridPos>
+<Position>6</Position>
+<ClassGridPos>6</ClassGridPos>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>alfredo escudero</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>7</CarNumber>
+<TeamName>Inception Racing 2024 #70</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>2</GridPos>
+<Position>7</Position>
+<ClassGridPos>2</ClassGridPos>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Xavier Flambard</Name>
+<Connected>1</Connected>
+<VehFile>23_25_UNIT907820FF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #23:ELMS</VehName>
+<Category>ELMS 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>11</CarNumber>
+<TeamName>United Autosports 2025 #23</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>14</GridPos>
+<Position>8</Position>
+<ClassGridPos>14</ClassGridPos>
+<ClassPosition>8</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Nika Gamgebeli</Name>
+<Connected>1</Connected>
+<VehFile>95_24_UNITE72F634D.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2024 #95:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>6</CarNumber>
+<TeamName>United Autosports 2024 #95</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>4</GridPos>
+<Position>9</Position>
+<ClassGridPos>4</ClassGridPos>
+<ClassPosition>9</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Thomas Braakman</Name>
+<Connected>1</Connected>
+<VehFile>95_24_UNITE72F634D.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2024 #95:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>16</CarNumber>
+<TeamName>United Autosports 2024 #95</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>17</GridPos>
+<Position>10</Position>
+<ClassGridPos>17</ClassGridPos>
+<ClassPosition>10</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Janos Farkas</Name>
+<Connected>1</Connected>
+<VehFile>23_25_UNIT907820FF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #23:ELMS</VehName>
+<Category>ELMS 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>19</CarNumber>
+<TeamName>United Autosports 2025 #23</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>19</GridPos>
+<Position>11</Position>
+<ClassGridPos>19</ClassGridPos>
+<ClassPosition>11</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Paul Kennelly</Name>
+<Connected>1</Connected>
+<VehFile>23_25_UNIT907820FF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #23:ELMS</VehName>
+<Category>ELMS 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>1</CarNumber>
+<TeamName>United Autosports 2025 #23</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>5</GridPos>
+<Position>12</Position>
+<ClassGridPos>5</ClassGridPos>
+<ClassPosition>12</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Jay Jay#2983</Name>
+<Connected>1</Connected>
+<VehFile>95_25_UNIT382AB771.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #95:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>14</CarNumber>
+<TeamName>United Autosports 2025 #95</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>16</GridPos>
+<Position>13</Position>
+<ClassGridPos>16</ClassGridPos>
+<ClassPosition>13</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>8</CarNumber>
+<TeamName>Inception Racing 2024 #70</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>8</GridPos>
+<Position>20</Position>
+<ClassGridPos>8</ClassGridPos>
+<ClassPosition>20</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Suspension</DNFReason>
+</Driver>
+<Driver>
+<Name>Gabriele Furia</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>13</CarNumber>
+<TeamName>Inception Racing 2024 #70</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>15</GridPos>
+<Position>14</Position>
+<ClassGridPos>15</ClassGridPos>
+<ClassPosition>14</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Kotrics Daniel</Name>
+<Connected>1</Connected>
+<VehFile>23_25_UNIT907820FF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #23:ELMS</VehName>
+<Category>ELMS 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>20</CarNumber>
+<TeamName>United Autosports 2025 #23</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>20</GridPos>
+<Position>15</Position>
+<ClassGridPos>20</ClassGridPos>
+<ClassPosition>15</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Chris Clitz</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>21</CarNumber>
+<TeamName>United Autosports 2025 #59</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>21</GridPos>
+<Position>16</Position>
+<ClassGridPos>21</ClassGridPos>
+<ClassPosition>16</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>steve eylen</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>10</CarNumber>
+<TeamName>Inception Racing 2024 #70</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>13</GridPos>
+<Position>17</Position>
+<ClassGridPos>13</ClassGridPos>
+<ClassPosition>17</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Mikolaj Turek#5077</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>9</CarNumber>
+<TeamName>Inception Racing 2024 #70</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>12</GridPos>
+<Position>21</Position>
+<ClassGridPos>12</ClassGridPos>
+<ClassPosition>21</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>DNF</FinishStatus>
+<DNFReason>Accident</DNFReason>
+</Driver>
+<Driver>
+<Name>Nelson Schenk</Name>
+<Connected>1</Connected>
+<VehFile>23_25_UNIT907820FF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #23:ELMS</VehName>
+<Category>ELMS 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>17</CarNumber>
+<TeamName>United Autosports 2025 #23</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>18</GridPos>
+<Position>18</Position>
+<ClassGridPos>18</ClassGridPos>
+<ClassPosition>18</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>c couallier</Name>
+<Connected>1</Connected>
+<VehFile>23_25_UNIT907820FF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #23:ELMS</VehName>
+<Category>ELMS 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>5</CarNumber>
+<TeamName>United Autosports 2025 #23</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<GridPos>11</GridPos>
+<Position>19</Position>
+<ClassGridPos>11</ClassGridPos>
+<ClassPosition>19</ClassPosition>
+<LapRankIncludingDiscos>22</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+</Race>
+</RaceResults>
+</rFactorXML>

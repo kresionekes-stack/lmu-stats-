@@ -1,0 +1,1023 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE rF [
+<!ENTITY rFEnt "rFactor Entity">
+]>
+<rFactorXML version="1.0">
+<RaceResults>
+<Setting>Multiplayer</Setting>
+<ServerName></ServerName>
+<ClientFuelVisible>3</ClientFuelVisible>
+<PlayerFile>Settings</PlayerFile>
+<DateTime>1767797266</DateTime>
+<TimeString>2026/01/07 15:47:46</TimeString>
+<TrackVenue>Circuit de la Sarthe</TrackVenue>
+<TrackCourse>Circuit de la Sarthe</TrackCourse>
+<TrackEvent>24 Heures du Mans</TrackEvent>
+<TrackData>F:\SteamLibrary\steamapps\common\Le Mans Ultimate\Installed\Locations\LeMans_2023\1.21\layoutLeMans.mas</TrackData>
+<TrackLength>13624.0</TrackLength>
+<GameVersion>1.2000</GameVersion>
+<Dedicated>0</Dedicated>
+<ConnectionType upload="1000" download="8000">ADSL2+ 16M</ConnectionType>
+<RaceLaps>0</RaceLaps>
+<RaceTime>60</RaceTime>
+<MechFailRate>0</MechFailRate>
+<DamageMult>100</DamageMult>
+<FuelMult>1</FuelMult>
+<TireMult>1</TireMult>
+<VehiclesAllowed>McLaren_720S_LMGT3_Evo,</VehiclesAllowed>
+<ParcFerme>3</ParcFerme>
+<FixedSetups>0</FixedSetups>
+<FreeSettings>0</FreeSettings>
+<FixedUpgrades>0</FixedUpgrades>
+<TireWarmers>1</TireWarmers>
+<Practice1>
+<DateTime>1767797269</DateTime>
+<TimeString>2026/01/07 15:47:49</TimeString>
+<Laps>2147483647</Laps>
+<Minutes>16</Minutes>
+<Stream>
+<TrackLimits Driver="Luke Whitehead" ID="4" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="248.9">No Further Action</TrackLimits>
+<Score et="249.6">Lennon Welsch(8) lap=0 point=1 t=-1.000 et=249.520</Score>
+<TrackLimits Driver="Kevin Sam" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="250.6">No Further Action</TrackLimits>
+<Incident et="251.4">Lennon Welsch(8) reported contact (40.60) with Post</Incident>
+<Incident et="251.5">Lennon Welsch(8) reported contact (9.56) with Post</Incident>
+<Incident et="251.5">Lennon Welsch(8) reported contact (130.24) with Post</Incident>
+<Incident et="251.6">Lennon Welsch(8) reported contact (67.70) with Post</Incident>
+<TrackLimits Driver="Lennon Welsch" ID="8" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="253.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Adam Pesek" ID="1" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="254.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Vladimir Poroshin" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="258.9">No Further Action</TrackLimits>
+<Score et="261.6">connor stallard(11) lap=0 point=1 t=-1.000 et=261.520</Score>
+<TrackLimits Driver="connor stallard" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="266.3">No Further Action</TrackLimits>
+<Sector et="269.2">Kevin Sam(6) reports new suspension damage</Sector>
+<Incident et="269.3">Kevin Sam(6) reported contact (3910.74) with Immovable</Incident>
+<Score et="269.6">Leandro Fernandes(9) lap=0 point=1 t=-1.000 et=269.360</Score>
+<Score et="270.1">David Vermeiren(0) lap=0 point=2 t=-1.000 et=270.000</Score>
+<Sector et="271.8">Kevin Sam(6) reports new suspension damage</Sector>
+<Sector et="271.9">Kevin Sam(6) reports new suspension damage</Sector>
+<Incident et="271.9">Kevin Sam(6) reported contact (1310.66) with Immovable</Incident>
+<Score et="272.4">Ethan Ang(5) lap=0 point=2 t=-1.000 et=272.240</Score>
+<Score et="274.0">Luke Whitehead(4) lap=0 point=2 t=-1.000 et=273.940</Score>
+<TrackLimits Driver="Kevin Sam" ID="6" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="274.5">No Further Action</TrackLimits>
+<Score et="280.6">Vladimir Poroshin(10) lap=0 point=1 t=-1.000 et=280.460</Score>
+<Score et="281.2">Kevin Sam(6) lap=0 point=2 t=-1.000 et=280.476</Score>
+<Score et="281.2">Kevin Sam(6) lap=1 point=0 t=-1.000 et=280.476</Score>
+<Sector et="286.3">Alexandr Rumyantsev(2) reports new suspension damage</Sector>
+<Incident et="286.3">Alexandr Rumyantsev(2) reported contact (3956.24) with Immovable</Incident>
+<Sector et="286.5">Alexandr Rumyantsev(2) reports new suspension damage</Sector>
+<TrackLimits Driver="Alexandr Rumyantsev" ID="2" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="288.2">No Further Action</TrackLimits>
+<Incident et="293.7">Alexandr Rumyantsev(2) reported contact (129.25) with Immovable</Incident>
+<TrackLimits Driver="Tiago Morais" ID="14" Lap="0" WarningPoints="0.5" CurrentPoints="0.5" Resolution="5" et="297.7">Invalid Lap Cut Track</TrackLimits>
+<Score et="299.2">Alexandr Rumyantsev(2) lap=1 point=0 t=-1.000 et=299.175</Score>
+<TrackLimits Driver="Kacper Sidor" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="300.5">No Further Action</TrackLimits>
+<Incident et="302.7">Tiago Morais(14) reported contact (23.94) with Post</Incident>
+<Incident et="302.7">Tiago Morais(14) reported contact (23.94) with Post</Incident>
+<TrackLimits Driver="Kacper Sidor" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="305.5">No Further Action</TrackLimits>
+<Incident et="312.7">Kevin Sam(6) reported contact (568.37) with Immovable</Incident>
+<Incident et="313.3">Rodrigo Silva#3594(20) reported contact (1183.36) with Immovable</Incident>
+<Incident et="316.5">Vladimir Poroshin(10) reported contact (89.54) with Post</Incident>
+<Incident et="316.7">Vladimir Poroshin(10) reported contact (90.17) with Post</Incident>
+<Incident et="316.9">Rodrigo Silva#3594(20) reported contact (20.29) with Immovable</Incident>
+<TrackLimits Driver="Vladimir Poroshin" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="317.4">No Further Action</TrackLimits>
+<Incident et="317.9">Vladimir Poroshin(10) reported contact (39.24) with Post</Incident>
+<Incident et="318.9">Rodrigo Silva#3594(20) reported contact (3.41) with Immovable</Incident>
+<Score et="319.4">Philip Moller(7) lap=0 point=2 t=-1.000 et=319.380</Score>
+<Incident et="319.9">Rodrigo Silva#3594(20) reported contact (3.22) with Immovable</Incident>
+<Incident et="320.3">Rodrigo Silva#3594(20) reported contact (6.09) with Immovable</Incident>
+<Incident et="320.4">Rodrigo Silva#3594(20) reported contact (8.68) with Immovable</Incident>
+<Incident et="320.6">Rodrigo Silva#3594(20) reported contact (17.38) with Immovable</Incident>
+<Incident et="321.4">Rodrigo Silva#3594(20) reported contact (17.44) with Immovable</Incident>
+<Incident et="321.5">Rodrigo Silva#3594(20) reported contact (77.94) with Immovable</Incident>
+<Incident et="321.6">Rodrigo Silva#3594(20) reported contact (173.18) with Immovable</Incident>
+<Incident et="321.6">Rodrigo Silva#3594(20) reported contact (279.23) with Immovable</Incident>
+<Incident et="321.7">Rodrigo Silva#3594(20) reported contact (388.38) with Immovable</Incident>
+<Incident et="323.4">Rodrigo Silva#3594(20) reported contact (223.84) with Immovable</Incident>
+<Score et="324.8">Tiago Morais(14) lap=0 point=1 t=-1.000 et=324.780</Score>
+<Score et="325.7">Kacper Sidor(13) lap=0 point=1 t=-1.000 et=325.735</Score>
+<Incident et="325.8">Rodrigo Silva#3594(20) reported contact (97.76) with Immovable</Incident>
+<TrackLimits Driver="Kacper Sidor" ID="13" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="328.1">No Further Action</TrackLimits>
+<Incident et="328.3">Pedro Navarro(24) reported contact (314.99) with Immovable</Incident>
+<TrackLimits Driver="Pedro Navarro" ID="24" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="336.3">No Further Action</TrackLimits>
+<TrackLimits Driver="connor stallard" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="336.7">No Further Action</TrackLimits>
+<Incident et="337.0">Bread FromtheSea(21) reported contact (38.09) with Post</Incident>
+<Incident et="337.1">Bread FromtheSea(21) reported contact (29.85) with Post</Incident>
+<Score et="340.2">cristian tonalini(18) lap=0 point=1 t=-1.000 et=340.100</Score>
+<TrackLimits Driver="Bread FromtheSea" ID="21" Lap="0" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="340.7">Invalid Lap Cut Track</TrackLimits>
+<Incident et="344.1">David Vermeiren(0) reported contact (105.41) with Post</Incident>
+<Incident et="344.1">David Vermeiren(0) reported contact (9.15) with Post</Incident>
+<Incident et="344.2">David Vermeiren(0) reported contact (25.27) with Post</Incident>
+<Score et="345.7">Adam Pesek(1) lap=1 point=0 t=-1.000 et=346.457</Score>
+<Score et="347.1">Lennon Welsch(8) lap=0 point=2 t=-1.000 et=347.000</Score>
+<Sector et="347.1">Ethan Ang(5) reports new suspension damage</Sector>
+<Incident et="347.2">Ethan Ang(5) reported contact (2312.45) with Immovable</Incident>
+<Incident et="347.4">Ethan Ang(5) reported contact (20.70) with Wheel</Incident>
+<Incident et="347.6">Luke Whitehead(4) reported contact (19.21) with Post</Incident>
+<Incident et="347.7">Luke Whitehead(4) reported contact (157.12) with Immovable</Incident>
+<Incident et="348.0">Bread FromtheSea(21) reported contact (145.78) with Post</Incident>
+<Incident et="348.0">Bread FromtheSea(21) reported contact (162.30) with Post</Incident>
+<TrackLimits Driver="Luke Whitehead" ID="4" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="349.7">No Further Action</TrackLimits>
+<Score et="350.5">Ethan Ang(5) lap=1 point=0 t=-1.000 et=350.322</Score>
+<TrackLimits Driver="Matei Tecu" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="352.3">No Further Action</TrackLimits>
+<Incident et="357.0">Kevin Sam(6) reported contact (202.39) with Post</Incident>
+<TrackLimits Driver="Matei Tecu" ID="3" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="357.3">No Further Action</TrackLimits>
+<Score et="361.6">Bread FromtheSea(21) lap=0 point=1 t=-1.000 et=361.460</Score>
+<Score et="361.7">connor stallard(11) lap=0 point=2 t=-1.000 et=361.640</Score>
+<TrackLimits Driver="kristian merlotti" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="362.3">No Further Action</TrackLimits>
+<Score et="364.9">Matei Tecu(3) lap=1 point=0 t=-1.000 et=364.760</Score>
+<Score et="365.3">Leandro Fernandes(9) lap=0 point=2 t=-1.000 et=365.120</Score>
+<TrackLimits Driver="Matei Tecu" ID="3" Lap="1" WarningPoints="1" CurrentPoints="1" Resolution="5" et="365.4">Invalid Lap Cut Track</TrackLimits>
+<Score et="368.4">Wouter Bakker(15) lap=0 point=1 t=-1.000 et=368.280</Score>
+<Score et="369.5">Kevin Sam(6) lap=1 point=1 t=-1.000 et=369.380</Score>
+<TrackLimits Driver="Leandro Fernandes" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="370.6">No Further Action</TrackLimits>
+<Incident et="370.8">Raphael Guereschi(22) reported contact (386.00) with Immovable</Incident>
+<TrackLimits Driver="cristian tonalini" ID="18" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="373.2">No Further Action</TrackLimits>
+<TrackLimits Driver="connor stallard" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="373.4">No Further Action</TrackLimits>
+<Incident et="375.5">Pedro Navarro(24) reported contact (32.25) with Post</Incident>
+<TrackLimits Driver="Wojciech Nieweglowski" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="376.3">No Further Action</TrackLimits>
+<Score et="379.5">Mark Nad(12) lap=0 point=1 t=-1.000 et=379.400</Score>
+<Score et="382.0">David Vermeiren(0) lap=1 point=0 t=-1.000 et=381.900</Score>
+<TrackLimits Driver="cristian tonalini" ID="18" Lap="0" WarningPoints="1.25" CurrentPoints="1.25" Resolution="5" et="382.7">Invalid Lap Cut Track</TrackLimits>
+<Score et="383.2">Vladimir Poroshin(10) lap=0 point=2 t=-1.000 et=383.040</Score>
+<Score et="384.0">G Zitoune(23) lap=0 point=1 t=-1.000 et=383.960</Score>
+<Incident et="384.2">Rodrigo Silva#3594(20) reported contact (332.06) with Immovable</Incident>
+<Score et="384.7">kristian merlotti(16) lap=0 point=1 t=-1.000 et=384.540</Score>
+<Incident et="387.2">Raphael Guereschi(22) reported contact (121.11) with Immovable</Incident>
+<Score et="389.4">Luke Whitehead(4) lap=1 point=0 t=-1.000 et=389.320</Score>
+<Score et="389.8">Raphael Guereschi(22) lap=0 point=1 t=-1.000 et=389.638</Score>
+<Score et="389.8">Raphael Guereschi(22) lap=0 point=2 t=-1.000 et=389.638</Score>
+<Score et="389.8">Raphael Guereschi(22) lap=1 point=0 t=-1.000 et=389.638</Score>
+<Score et="391.8">Pedro Navarro(24) lap=0 point=1 t=-1.000 et=391.640</Score>
+<Incident et="391.9">Rodrigo Silva#3594(20) reported contact (126.33) with Immovable</Incident>
+<TrackLimits Driver="Philip Moller" ID="7" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="393.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Garfyx Bohmann" ID="25" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="396.3">No Further Action</TrackLimits>
+<Score et="396.6">Wojciech Nieweglowski(17) lap=0 point=1 t=-1.000 et=396.500</Score>
+<Incident et="400.5">Garfyx Bohmann(25) reported contact (244.50) with Post</Incident>
+<TrackLimits Driver="David Vermeiren" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="401.1">No Further Action</TrackLimits>
+<Incident et="404.4">Garfyx Bohmann(25) reported contact (974.41) with Immovable</Incident>
+<Incident et="405.4">Garfyx Bohmann(25) reported contact (1012.17) with Immovable</Incident>
+<TrackLimits Driver="Leandro Fernandes" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="406.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Garfyx Bohmann" ID="25" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="406.9">No Further Action</TrackLimits>
+<Score et="407.6">Matei Tecu(3) lap=1 point=1 t=-1.000 et=407.500</Score>
+<Incident et="408.1">Luke Whitehead(4) reported contact (5.10) with Post</Incident>
+<TrackLimits Driver="Kevin Sam" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="408.3">No Further Action</TrackLimits>
+<Incident et="408.7">Luke Whitehead(4) reported contact (7.57) with Post</Incident>
+<Incident et="409.3">Luke Whitehead(4) reported contact (5.77) with Post</Incident>
+<Incident et="409.8">Luke Whitehead(4) reported contact (14.49) with Post</Incident>
+<Incident et="410.4">Kevin Sam(6) reported contact (2257.10) with Immovable</Incident>
+<Incident et="411.4">Kevin Sam(6) reported contact (364.08) with Immovable</Incident>
+<Score et="411.5">Garfyx Bohmann(25) lap=0 point=1 t=-1.000 et=411.440</Score>
+<TrackLimits Driver="Kevin Sam" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="412.4">No Further Action</TrackLimits>
+<Incident et="413.6">Mark Nad(12) reported contact (11980.76) with Immovable</Incident>
+<Incident et="413.6">Mark Nad(12) reported contact (144.69) with Wheel</Incident>
+<TrackLimits Driver="Mark Nad" ID="12" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="417.6">No Further Action</TrackLimits>
+<Incident et="418.3">Lennon Welsch(8) reported contact (294.29) with Immovable</Incident>
+<Score et="419.2">Mark Nad(12) lap=0 point=2 t=-1.000 et=419.105</Score>
+<Score et="419.2">Mark Nad(12) lap=1 point=0 t=-1.000 et=419.105</Score>
+<Sector et="419.3">Lennon Welsch(8) reports new suspension damage</Sector>
+<Incident et="419.4">Lennon Welsch(8) reported contact (7838.49) with Immovable</Incident>
+<TrackLimits Driver="kristian merlotti" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="419.9">No Further Action</TrackLimits>
+<Sector Driver="David Vermeiren" ID="0" Sector="1" Class="GT3" et="420.6">David Vermeiren(0) set new best for sector 1</Sector>
+<Score et="420.6">David Vermeiren(0) lap=1 point=1 t=38.623 et=420.520</Score>
+<Score et="420.8">Tiago Morais(14) lap=0 point=2 t=-1.000 et=420.680</Score>
+<Incident et="421.1">Tiago Morais(14) reported contact (108.88) with Post</Incident>
+<Score et="421.8">Kacper Sidor(13) lap=0 point=2 t=-1.000 et=421.772</Score>
+<TrackLimits Driver="David Vermeiren" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="422.9">No Further Action</TrackLimits>
+<Sector Driver="Luke Whitehead" ID="4" Sector="1" Class="GT3" et="426.7">Luke Whitehead(4) set new best for sector 1</Sector>
+<Score et="426.8">Luke Whitehead(4) lap=1 point=1 t=37.299 et=426.620</Score>
+<Score et="429.2">Adam Pesek(1) lap=1 point=1 t=-1.000 et=429.480</Score>
+<TrackLimits Driver="Wojciech Nieweglowski" ID="17" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="430.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Luke Whitehead" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="430.6">No Further Action</TrackLimits>
+<Score et="430.8">Philip Moller(7) lap=1 point=0 t=-1.000 et=430.780</Score>
+<Incident et="438.9">Leandro Fernandes(9) reported contact (125.97) with Post</Incident>
+<Incident et="439.0">Leandro Fernandes(9) reported contact (121.26) with Post</Incident>
+<Score et="439.7">cristian tonalini(18) lap=0 point=2 t=-1.000 et=439.640</Score>
+<TrackLimits Driver="Leandro Fernandes" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="441.4">No Further Action</TrackLimits>
+<Score et="442.6">Ethan Ang(5) lap=1 point=1 t=-1.000 et=442.420</Score>
+<Incident et="443.7">Kevin Sam(6) reported contact (47.66) with Post</Incident>
+<TrackLimits Driver="Kevin Sam" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="445.8">No Further Action</TrackLimits>
+<Incident et="446.5">Mark Nad(12) reported contact (389.18) with Immovable</Incident>
+<Incident et="446.6">Rodrigo Silva#3594(20) reported contact (1287.16) with Immovable</Incident>
+<Incident et="447.5">Rodrigo Silva#3594(20) reported contact (7.33) with Wing</Incident>
+<Incident et="447.6">Rodrigo Silva#3594(20) reported contact (66.21) with Wing</Incident>
+<Incident et="448.3">Gabin ITIER(27) reported contact (698.40) with Immovable</Incident>
+<Incident et="450.0">Rodrigo Silva#3594(20) reported contact (3.14) with Wing</Incident>
+<Incident et="450.8">Rodrigo Silva#3594(20) reported contact (2.84) with Wing</Incident>
+<TrackLimits Driver="Philip Moller" ID="7" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="451.0">No Further Action</TrackLimits>
+<Incident et="451.8">Rodrigo Silva#3594(20) reported contact (2.85) with Wing</Incident>
+<Incident et="451.9">Rodrigo Silva#3594(20) reported contact (11.64) with Wing</Incident>
+<Incident et="452.0">Rodrigo Silva#3594(20) reported contact (29.40) with Immovable</Incident>
+<Incident et="453.0">le sva(26) reported contact (165.59) with Post</Incident>
+<TrackLimits Driver="Leandro Fernandes" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="453.0">No Further Action</TrackLimits>
+<Incident et="453.0">le sva(26) reported contact (14.50) with Post</Incident>
+<Incident et="453.0">Rodrigo Silva#3594(20) reported contact (6.91) with Wing</Incident>
+<Incident et="453.1">Rodrigo Silva#3594(20) reported contact (29.20) with Immovable</Incident>
+<Incident et="454.1">Rodrigo Silva#3594(20) reported contact (27.42) with Immovable</Incident>
+<Incident et="455.1">Rodrigo Silva#3594(20) reported contact (27.55) with Immovable</Incident>
+<Incident et="456.0">Rodrigo Silva#3594(20) reported contact (29.50) with Immovable</Incident>
+<Incident et="456.1">Rodrigo Silva#3594(20) reported contact (1.99) with Wing</Incident>
+<Incident et="457.1">Rodrigo Silva#3594(20) reported contact (27.99) with Immovable</Incident>
+<Score et="457.5">Bread FromtheSea(21) lap=0 point=2 t=-1.000 et=457.440</Score>
+<Incident et="458.0">Vladimir Poroshin(10) reported contact (10358.52) with Immovable</Incident>
+<Incident et="458.1">Vladimir Poroshin(10) reported contact (41.68) with Wheel</Incident>
+<Incident et="458.1">Rodrigo Silva#3594(20) reported contact (27.95) with Immovable</Incident>
+<TrackLimits Driver="Vladimir Poroshin" ID="10" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="458.3">No Further Action</TrackLimits>
+<Incident et="458.4">Kacper Sidor(13) reported contact (1647.19) with Immovable</Incident>
+<Incident et="458.9">Vladimir Poroshin(10) reported contact (4.86) with Post</Incident>
+<Incident et="459.1">Rodrigo Silva#3594(20) reported contact (30.48) with Immovable</Incident>
+<Incident et="459.7">Rodrigo Silva#3594(20) reported contact (7.37) with Wing</Incident>
+<TrackLimits Driver="le sva" ID="26" Lap="0" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="459.8">Invalid Lap Cut Track</TrackLimits>
+<Incident et="460.1">Rodrigo Silva#3594(20) reported contact (28.62) with Immovable</Incident>
+<Incident et="461.1">Rodrigo Silva#3594(20) reported contact (27.91) with Immovable</Incident>
+<Incident et="462.2">Rodrigo Silva#3594(20) reported contact (27.90) with Immovable</Incident>
+<Score et="462.6">Philip Moller(7) lap=1 point=1 t=-1.000 et=462.500</Score>
+<Score et="462.6">Philip Moller(7) lap=1 point=2 t=-1.000 et=462.500</Score>
+<Score et="462.6">Philip Moller(7) lap=2 point=0 t=-1.000 et=462.500</Score>
+<Score et="462.6">Kacper Sidor(13) lap=1 point=0 t=-1.000 et=462.685</Score>
+<Incident et="462.7">Rodrigo Silva#3594(20) reported contact (6.49) with Wing</Incident>
+<Incident et="463.2">Rodrigo Silva#3594(20) reported contact (28.49) with Immovable</Incident>
+<TrackLimits Driver="Luke Whitehead" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="464.1">No Further Action</TrackLimits>
+<Incident et="464.2">Rodrigo Silva#3594(20) reported contact (27.91) with Immovable</Incident>
+<Score et="464.4">Vladimir Poroshin(10) lap=1 point=0 t=-1.000 et=464.219</Score>
+<Score et="464.5">Wouter Bakker(15) lap=0 point=2 t=-1.000 et=464.440</Score>
+<Incident et="464.7">Wouter Bakker(15) reported contact (108.99) with Post</Incident>
+<Incident et="465.2">Rodrigo Silva#3594(20) reported contact (27.93) with Immovable</Incident>
+<Incident et="466.2">Rodrigo Silva#3594(20) reported contact (27.13) with Immovable</Incident>
+<TrackLimits Driver="Wouter Bakker" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="466.7">No Further Action</TrackLimits>
+<Incident et="467.2">Rodrigo Silva#3594(20) reported contact (27.53) with Immovable</Incident>
+<Incident et="468.2">Rodrigo Silva#3594(20) reported contact (27.48) with Immovable</Incident>
+<Incident et="469.2">Rodrigo Silva#3594(20) reported contact (29.13) with Immovable</Incident>
+<Incident et="470.3">Rodrigo Silva#3594(20) reported contact (27.40) with Immovable</Incident>
+<Incident et="471.3">Rodrigo Silva#3594(20) reported contact (27.40) with Immovable</Incident>
+<TrackLimits Driver="connor stallard" ID="11" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="471.7">No Further Action</TrackLimits>
+<Incident et="472.3">Rodrigo Silva#3594(20) reported contact (27.66) with Immovable</Incident>
+<Score et="472.4">Kevin Sam(6) lap=1 point=2 t=-1.000 et=472.220</Score>
+<Incident et="473.0">Kevin Sam(6) reported contact (126.66) with Post</Incident>
+<Incident et="473.3">Rodrigo Silva#3594(20) reported contact (27.47) with Immovable</Incident>
+<Incident et="473.6">Kevin Sam(6) reported contact (210.28) with Post</Incident>
+<Sector et="473.8">connor stallard(11) reports new suspension damage</Sector>
+<Incident et="473.9">connor stallard(11) reported contact (2887.84) with Immovable</Incident>
+<Sector et="474.1">connor stallard(11) reports new suspension damage</Sector>
+<Incident et="474.3">Rodrigo Silva#3594(20) reported contact (27.69) with Immovable</Incident>
+<TrackLimits Driver="Kevin Sam" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="474.5">No Further Action</TrackLimits>
+<Incident et="475.3">Rodrigo Silva#3594(20) reported contact (27.69) with Immovable</Incident>
+<Incident et="476.3">Rodrigo Silva#3594(20) reported contact (27.67) with Immovable</Incident>
+<TrackLimits Driver="le sva" ID="26" Lap="0" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="482.8">No Further Action</TrackLimits>
+<Score et="482.8">connor stallard(11) lap=1 point=0 t=-1.000 et=477.867</Score>
+<Score et="482.8">kristian merlotti(16) lap=0 point=2 t=-1.000 et=480.260</Score>
+<Score et="482.8">le sva(26) lap=0 point=1 t=-1.000 et=480.400</Score>
+<Incident et="483.3">Rodrigo Silva#3594(20) reported contact (28.12) with Immovable</Incident>
+<Incident et="484.3">Rodrigo Silva#3594(20) reported contact (28.13) with Immovable</Incident>
+<Incident et="485.3">Rodrigo Silva#3594(20) reported contact (28.12) with Immovable</Incident>
+<Incident et="486.4">Rodrigo Silva#3594(20) reported contact (28.12) with Immovable</Incident>
+<TrackLimits Driver="Garfyx Bohmann" ID="25" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="486.8">No Further Action</TrackLimits>
+<Incident et="487.4">Rodrigo Silva#3594(20) reported contact (28.19) with Immovable</Incident>
+<TrackLimits Driver="Leandro Fernandes" ID="9" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="487.4">No Further Action</TrackLimits>
+<Incident et="488.4">Rodrigo Silva#3594(20) reported contact (28.10) with Immovable</Incident>
+<Score et="489.0">Pedro Navarro(24) lap=0 point=2 t=-1.000 et=488.740</Score>
+<Incident et="489.3">Raphael Guereschi(22) reported contact (394.62) with Immovable</Incident>
+<Incident et="489.4">Rodrigo Silva#3594(20) reported contact (29.78) with Immovable</Incident>
+<Incident et="490.4">Rodrigo Silva#3594(20) reported contact (30.03) with Immovable</Incident>
+<Score et="490.8">Wojciech Nieweglowski(17) lap=0 point=2 t=-1.000 et=490.740</Score>
+<Incident et="491.4">Rodrigo Silva#3594(20) reported contact (30.08) with Immovable</Incident>
+<Score et="491.8">Leandro Fernandes(9) lap=1 point=0 t=-1.000 et=491.540</Score>
+<Incident et="492.6">Rodrigo Silva#3594(20) reported contact (27.81) with Immovable</Incident>
+<Incident et="493.5">Rodrigo Silva#3594(20) reported contact (27.37) with Immovable</Incident>
+<Sector et="493.7">Bread FromtheSea(21) reports new suspension damage</Sector>
+<Incident et="493.8">Bread FromtheSea(21) reported contact (5565.84) with Immovable</Incident>
+<Incident et="494.5">Rodrigo Silva#3594(20) reported contact (27.50) with Immovable</Incident>
+<Incident et="495.5">Rodrigo Silva#3594(20) reported contact (27.63) with Immovable</Incident>
+<Score et="496.4">Lennon Welsch(8) lap=1 point=0 t=-1.000 et=496.336</Score>
+<Incident et="496.5">Rodrigo Silva#3594(20) reported contact (27.66) with Immovable</Incident>
+<Incident et="497.5">Rodrigo Silva#3594(20) reported contact (28.90) with Immovable</Incident>
+<Incident et="498.5">Rodrigo Silva#3594(20) reported contact (29.46) with Immovable</Incident>
+<Incident et="499.5">Rodrigo Silva#3594(20) reported contact (27.36) with Immovable</Incident>
+<Incident et="499.6">Rodrigo Silva#3594(20) reported contact (10.25) with Wing</Incident>
+<TrackLimits Driver="Adam Pesek" ID="1" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="500.1">No Further Action</TrackLimits>
+<Incident et="500.5">Rodrigo Silva#3594(20) reported contact (27.60) with Immovable</Incident>
+<Score et="501.2">Mark Nad(12) lap=1 point=1 t=-1.000 et=501.180</Score>
+<Incident et="501.5">Rodrigo Silva#3594(20) reported contact (29.70) with Immovable</Incident>
+<Incident et="502.5">Rodrigo Silva#3594(20) reported contact (29.58) with Immovable</Incident>
+<Incident et="503.5">Rodrigo Silva#3594(20) reported contact (29.65) with Immovable</Incident>
+<Incident et="504.6">Rodrigo Silva#3594(20) reported contact (27.80) with Immovable</Incident>
+<Incident et="505.6">Rodrigo Silva#3594(20) reported contact (27.68) with Immovable</Incident>
+<Sector et="505.9">Kevin Sam(6) reports new suspension damage</Sector>
+<Incident et="505.9">Kevin Sam(6) reported contact (4711.09) with Immovable</Incident>
+<Score et="506.2">Matei Tecu(3) lap=1 point=2 t=-1.000 et=506.160</Score>
+<Incident et="506.6">Rodrigo Silva#3594(20) reported contact (27.68) with Immovable</Incident>
+<Incident et="507.6">Rodrigo Silva#3594(20) reported contact (30.08) with Immovable</Incident>
+<Incident et="508.6">Rodrigo Silva#3594(20) reported contact (28.04) with Immovable</Incident>
+<Incident et="508.8">Tiago Morais(14) reported contact (1500.45) with Immovable</Incident>
+<Incident et="509.6">Rodrigo Silva#3594(20) reported contact (27.71) with Immovable</Incident>
+<Score et="510.5">Garfyx Bohmann(25) lap=0 point=2 t=-1.000 et=510.420</Score>
+<Incident et="510.6">Rodrigo Silva#3594(20) reported contact (29.65) with Immovable</Incident>
+<TrackLimits Driver="Kevin Sam" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="511.2">No Further Action</TrackLimits>
+<Score et="511.3">Bread FromtheSea(21) lap=1 point=0 t=-1.000 et=511.236</Score>
+<Incident et="511.6">Rodrigo Silva#3594(20) reported contact (29.85) with Immovable</Incident>
+<Score et="511.7">Adam Pesek(1) lap=1 point=2 t=-1.000 et=511.970</Score>
+<Score et="511.7">Adam Pesek(1) lap=2 point=0 t=-1.000 et=511.970</Score>
+<Incident et="512.7">Rodrigo Silva#3594(20) reported contact (29.66) with Immovable</Incident>
+<Incident et="513.7">Rodrigo Silva#3594(20) reported contact (29.87) with Immovable</Incident>
+<Incident et="514.7">Rodrigo Silva#3594(20) reported contact (30.25) with Immovable</Incident>
+<Incident et="515.7">Rodrigo Silva#3594(20) reported contact (30.42) with Immovable</Incident>
+<Sector Driver="David Vermeiren" ID="0" Sector="2" Class="GT3" et="515.9">David Vermeiren(0) set new best for sector 2</Sector>
+<Score et="515.9">David Vermeiren(0) lap=1 point=2 t=134.011 et=515.900</Score>
+<Incident et="516.7">Rodrigo Silva#3594(20) reported contact (30.20) with Immovable</Incident>
+<TrackLimits Driver="kristian merlotti" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="517.4">No Further Action</TrackLimits>
+<Incident et="517.7">Rodrigo Silva#3594(20) reported contact (30.17) with Immovable</Incident>
+<TrackLimits Driver="Kevin Sam" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="518.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Raphael Guereschi" ID="22" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="518.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Ethan Ang" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="518.6">No Further Action</TrackLimits>
+<Incident et="518.7">Rodrigo Silva#3594(20) reported contact (30.18) with Immovable</Incident>
+<Incident et="519.7">Rodrigo Silva#3594(20) reported contact (30.27) with Immovable</Incident>
+<Sector Driver="Luke Whitehead" ID="4" Sector="2" Class="GT3" et="520.2">Luke Whitehead(4) set new best for sector 2</Sector>
+<TrackLimits Driver="le sva" ID="26" Lap="0" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="520.2">No Further Action</TrackLimits>
+<Score et="520.2">Luke Whitehead(4) lap=1 point=2 t=130.817 et=520.140</Score>
+<Incident et="520.4">Luke Whitehead(4) reported contact (27.88) with Post</Incident>
+<Incident et="520.7">Rodrigo Silva#3594(20) reported contact (30.28) with Immovable</Incident>
+<TrackLimits Driver="Tiago Morais" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="520.8">No Further Action</TrackLimits>
+<Incident et="521.8">Rodrigo Silva#3594(20) reported contact (29.69) with Immovable</Incident>
+<Incident et="522.8">Rodrigo Silva#3594(20) reported contact (29.76) with Immovable</Incident>
+<Sector et="523.0">Kevin Sam(6) reports new suspension damage</Sector>
+<Incident et="523.1">Kevin Sam(6) reported contact (6310.10) with Immovable</Incident>
+<Incident et="523.8">Rodrigo Silva#3594(20) reported contact (29.69) with Immovable</Incident>
+<Sector et="523.9">Wojciech Nieweglowski(17) reports new suspension damage</Sector>
+<Sector et="523.9">Wojciech Nieweglowski(17) reports new suspension damage</Sector>
+<Incident et="523.9">Wojciech Nieweglowski(17) reported contact (1571.80) with Immovable</Incident>
+<TrackLimits Driver="Luke Whitehead" ID="4" Lap="1" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="524.1">Invalid Lap Cut Track</TrackLimits>
+<Incident et="524.7">Wojciech Nieweglowski(17) reported contact (81.54) with Post</Incident>
+<Incident et="524.8">Wojciech Nieweglowski(17) reported contact (85.25) with Post</Incident>
+<Incident et="524.8">Rodrigo Silva#3594(20) reported contact (29.82) with Immovable</Incident>
+<TrackLimits Driver="Kevin Sam" ID="6" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="525.1">No Further Action</TrackLimits>
+<Incident et="525.8">Rodrigo Silva#3594(20) reported contact (29.85) with Immovable</Incident>
+<Incident et="526.2">Wojciech Nieweglowski(17) reported contact (12249.52) with Immovable</Incident>
+<Incident et="526.8">Rodrigo Silva#3594(20) reported contact (29.87) with Immovable</Incident>
+<Incident et="527.8">Rodrigo Silva#3594(20) reported contact (29.89) with Immovable</Incident>
+<Incident et="528.8">Rodrigo Silva#3594(20) reported contact (29.89) with Immovable</Incident>
+<Score et="529.3">Wojciech Nieweglowski(17) lap=1 point=0 t=-1.000 et=529.191</Score>
+<Incident et="529.8">Rodrigo Silva#3594(20) reported contact (28.74) with Immovable</Incident>
+<TrackLimits Driver="cristian tonalini" ID="18" Lap="0" WarningPoints="0" CurrentPoints="1.25" Resolution="7" et="530.6">No Further Action</TrackLimits>
+<Incident et="530.9">Rodrigo Silva#3594(20) reported contact (28.41) with Immovable</Incident>
+<Incident et="531.4">Tiago Morais(14) reported contact (99.25) with Post</Incident>
+<Incident et="531.4">Tiago Morais(14) reported contact (102.54) with Post</Incident>
+<Score et="531.4">Leandro Fernandes(9) lap=1 point=1 t=39.661 et=531.200</Score>
+<Incident et="532.0">Rodrigo Silva#3594(20) reported contact (27.62) with Immovable</Incident>
+<Score et="532.6">Kevin Sam(6) lap=2 point=0 t=-1.000 et=532.414</Score>
+<Incident et="533.0">Rodrigo Silva#3594(20) reported contact (27.15) with Immovable</Incident>
+<Incident et="534.0">Rodrigo Silva#3594(20) reported contact (27.23) with Immovable</Incident>
+<Incident et="535.2">Rodrigo Silva#3594(20) reported contact (25.27) with Immovable</Incident>
+<TrackLimits Driver="Leandro Fernandes" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="535.5">No Further Action</TrackLimits>
+<Incident et="536.2">Rodrigo Silva#3594(20) reported contact (25.84) with Immovable</Incident>
+<Incident et="537.0">Rodrigo Silva#3594(20) reported contact (27.12) with Immovable</Incident>
+<Incident et="538.0">Rodrigo Silva#3594(20) reported contact (27.66) with Immovable</Incident>
+<Incident et="539.0">Rodrigo Silva#3594(20) reported contact (27.67) with Immovable</Incident>
+<TrackLimits Driver="Tiago Morais" ID="14" Lap="0" WarningPoints="0" CurrentPoints="0.5" Resolution="7" et="539.2">No Further Action</TrackLimits>
+<Score et="539.5">Raphael Guereschi(22) lap=1 point=1 t=-1.000 et=539.240</Score>
+<Incident et="540.0">Rodrigo Silva#3594(20) reported contact (27.72) with Immovable</Incident>
+<Incident et="541.0">Rodrigo Silva#3594(20) reported contact (27.75) with Immovable</Incident>
+<Score et="542.2">Tiago Morais(14) lap=1 point=0 t=-1.000 et=542.040</Score>
+<Incident et="542.3">Rodrigo Silva#3594(20) reported contact (27.35) with Immovable</Incident>
+<Incident et="542.9">Rodrigo Silva#3594(20) reported contact (30.31) with Immovable</Incident>
+<Incident et="543.7">Raphael Guereschi(22) reported contact (66.42) with Post</Incident>
+<Incident et="543.8">Raphael Guereschi(22) reported contact (67.52) with Post</Incident>
+<Incident et="544.0">Rodrigo Silva#3594(20) reported contact (30.27) with Immovable</Incident>
+<Score et="544.0">Kacper Sidor(13) lap=1 point=1 t=-1.000 et=543.949</Score>
+<Incident et="544.5">Raphael Guereschi(22) reported contact (18.25) with Post</Incident>
+<Incident et="544.9">Rodrigo Silva#3594(20) reported contact (30.20) with Immovable</Incident>
+<Incident et="545.9">Rodrigo Silva#3594(20) reported contact (30.20) with Immovable</Incident>
+<Incident et="547.0">Rodrigo Silva#3594(20) reported contact (29.24) with Immovable</Incident>
+<Score et="547.3">Vladimir Poroshin(10) lap=1 point=1 t=-1.000 et=547.160</Score>
+<Incident et="548.0">Rodrigo Silva#3594(20) reported contact (29.30) with Immovable</Incident>
+<Sector et="548.1">Garfyx Bohmann(25) reports new suspension damage</Sector>
+<TrackLimits Driver="cristian tonalini" ID="18" Lap="0" WarningPoints="0.25" CurrentPoints="1.5" Resolution="5" et="548.1">Invalid Lap Cut Track</TrackLimits>
+<Incident et="548.2">Garfyx Bohmann(25) reported contact (4883.93) with Immovable</Incident>
+<TrackLimits Driver="Kacper Sidor" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="548.2">No Further Action</TrackLimits>
+<Score et="548.6">Raphael Guereschi(22) lap=1 point=2 t=-1.000 et=548.358</Score>
+<Score et="548.6">Raphael Guereschi(22) lap=2 point=0 t=-1.000 et=548.358</Score>
+<Incident et="549.0">Rodrigo Silva#3594(20) reported contact (29.27) with Immovable</Incident>
+<Score et="549.0">Ethan Ang(5) lap=1 point=2 t=-1.000 et=548.820</Score>
+<Incident et="550.0">Rodrigo Silva#3594(20) reported contact (29.17) with Immovable</Incident>
+<Incident et="551.1">Rodrigo Silva#3594(20) reported contact (29.15) with Immovable</Incident>
+<Incident et="552.1">Rodrigo Silva#3594(20) reported contact (29.19) with Immovable</Incident>
+<Incident et="552.2">Bread FromtheSea(21) reported contact (27.09) with Post</Incident>
+<TrackLimits Driver="Garfyx Bohmann" ID="25" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="552.8">No Further Action</TrackLimits>
+<Incident et="553.1">Rodrigo Silva#3594(20) reported contact (29.19) with Immovable</Incident>
+<Sector et="553.1">David Vermeiren(0) reports new suspension damage</Sector>
+<Incident et="553.1">Garfyx Bohmann(25) reported contact (191.38) with another vehicle David Vermeiren(0)</Incident>
+<Score et="553.5">connor stallard(11) lap=1 point=1 t=-1.000 et=553.440</Score>
+<TrackLimits Driver="Wouter Bakker" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="553.7">No Further Action</TrackLimits>
+<Incident et="554.1">Rodrigo Silva#3594(20) reported contact (29.10) with Immovable</Incident>
+<Score et="554.2">cristian tonalini(18) lap=1 point=0 t=-1.000 et=554.060</Score>
+<Incident et="555.1">Tiago Morais(14) reported contact (500.23) with Post</Incident>
+<Incident et="555.2">Rodrigo Silva#3594(20) reported contact (27.92) with Immovable</Incident>
+<Incident et="555.2">Tiago Morais(14) reported contact (514.87) with Post</Incident>
+<Incident et="555.4">David Vermeiren(0) reported contact (757.97) with Immovable</Incident>
+<TrackLimits Driver="Bread FromtheSea" ID="21" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="555.7">No Further Action</TrackLimits>
+<TrackLimits Driver="le sva" ID="26" Lap="0" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="555.8">No Further Action</TrackLimits>
+<Incident et="555.9">Tiago Morais(14) reported contact (433.74) with Post</Incident>
+<Incident et="555.9">Tiago Morais(14) reported contact (440.65) with Post</Incident>
+<Score et="556.0">G Zitoune(23) lap=0 point=2 t=-1.000 et=555.606</Score>
+<Score et="556.0">G Zitoune(23) lap=1 point=0 t=-1.000 et=555.606</Score>
+<Incident et="556.2">Rodrigo Silva#3594(20) reported contact (27.92) with Immovable</Incident>
+<Incident et="557.1">Rodrigo Silva#3594(20) reported contact (30.10) with Immovable</Incident>
+<Incident et="557.4">Raphael Guereschi(22) reported contact (498.62) with Immovable</Incident>
+<Incident et="558.2">Rodrigo Silva#3594(20) reported contact (30.12) with Immovable</Incident>
+<Incident et="559.2">David Vermeiren(0) reported contact (260.35) with Immovable</Incident>
+<Incident et="559.2">Rodrigo Silva#3594(20) reported contact (30.12) with Immovable</Incident>
+<Incident et="560.2">Rodrigo Silva#3594(20) reported contact (30.11) with Immovable</Incident>
+<TrackLimits Driver="Pedro Navarro" ID="24" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="560.3">No Further Action</TrackLimits>
+<Incident et="561.2">Rodrigo Silva#3594(20) reported contact (30.12) with Immovable</Incident>
+<Incident et="561.6">Garfyx Bohmann(25) reported contact (883.41) with Immovable</Incident>
+<Score et="562.1">Philip Moller(7) lap=2 point=1 t=-1.000 et=562.020</Score>
+<Incident et="562.2">Rodrigo Silva#3594(20) reported contact (30.12) with Immovable</Incident>
+<Score et="562.7">Tiago Morais(14) lap=1 point=1 t=-1.000 et=562.523</Score>
+<Score et="562.7">Tiago Morais(14) lap=1 point=2 t=-1.000 et=562.523</Score>
+<Score et="562.7">Tiago Morais(14) lap=2 point=0 t=-1.000 et=562.523</Score>
+<Incident et="563.2">Rodrigo Silva#3594(20) reported contact (29.52) with Immovable</Incident>
+<TrackLimits Driver="Bread FromtheSea" ID="21" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="563.8">No Further Action</TrackLimits>
+<Incident et="564.3">Rodrigo Silva#3594(20) reported contact (27.42) with Immovable</Incident>
+<TrackLimits Driver="Garfyx Bohmann" ID="25" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="564.5">No Further Action</TrackLimits>
+<Incident et="565.2">Rodrigo Silva#3594(20) reported contact (29.76) with Immovable</Incident>
+<TrackLimits Driver="David Vermeiren" ID="0" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="565.5">No Further Action</TrackLimits>
+<Incident et="566.2">Rodrigo Silva#3594(20) reported contact (29.81) with Immovable</Incident>
+<Incident et="567.2">Rodrigo Silva#3594(20) reported contact (29.96) with Immovable</Incident>
+<TrackLimits Driver="Leandro Fernandes" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="567.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Luke Whitehead" ID="4" Lap="1" WarningPoints="0" CurrentPoints="0.25" Resolution="7" et="567.9">No Further Action</TrackLimits>
+<Incident et="568.2">Rodrigo Silva#3594(20) reported contact (30.24) with Immovable</Incident>
+<TrackLimits Driver="Wouter Bakker" ID="15" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="569.0">No Further Action</TrackLimits>
+<Incident et="569.2">Rodrigo Silva#3594(20) reported contact (30.27) with Immovable</Incident>
+<Incident et="570.2">Rodrigo Silva#3594(20) reported contact (30.30) with Immovable</Incident>
+<TrackLimits Driver="Pedro Navarro" ID="24" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="570.4">No Further Action</TrackLimits>
+<Incident et="571.2">Rodrigo Silva#3594(20) reported contact (30.47) with Immovable</Incident>
+<TrackLimits Driver="cristian tonalini" ID="18" Lap="1" WarningPoints="0" CurrentPoints="1.5" Resolution="7" et="572.2">No Further Action</TrackLimits>
+<Incident et="572.3">Rodrigo Silva#3594(20) reported contact (27.99) with Immovable</Incident>
+<Incident et="573.3">Rodrigo Silva#3594(20) reported contact (27.91) with Immovable</Incident>
+<Incident et="574.3">Rodrigo Silva#3594(20) reported contact (27.73) with Immovable</Incident>
+<Score et="574.9">Wouter Bakker(15) lap=1 point=0 t=-1.000 et=574.820</Score>
+<Incident et="575.4">Rodrigo Silva#3594(20) reported contact (27.73) with Immovable</Incident>
+<TrackLimits Driver="Mark Nad" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="576.4">No Further Action</TrackLimits>
+<Incident et="576.4">Rodrigo Silva#3594(20) reported contact (27.73) with Immovable</Incident>
+<Incident et="577.4">Rodrigo Silva#3594(20) reported contact (27.66) with Immovable</Incident>
+<Score et="578.1">le sva(26) lap=0 point=2 t=-1.000 et=578.020</Score>
+<Incident et="578.4">Rodrigo Silva#3594(20) reported contact (27.66) with Immovable</Incident>
+<TrackLimits Driver="Kevin Sam" ID="6" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="578.9">No Further Action</TrackLimits>
+<Incident et="579.4">Rodrigo Silva#3594(20) reported contact (28.35) with Immovable</Incident>
+<TrackLimits Driver="Kacper Sidor" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="580.3">No Further Action</TrackLimits>
+<Incident et="580.4">Rodrigo Silva#3594(20) reported contact (28.35) with Immovable</Incident>
+<Incident et="581.4">Rodrigo Silva#3594(20) reported contact (28.41) with Immovable</Incident>
+<Incident et="582.4">Rodrigo Silva#3594(20) reported contact (28.45) with Immovable</Incident>
+<TrackLimits Driver="kristian merlotti" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="582.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Vladimir Poroshin" ID="10" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="583.1">No Further Action</TrackLimits>
+<Incident et="583.4">Rodrigo Silva#3594(20) reported contact (28.49) with Immovable</Incident>
+<Incident et="584.4">Rodrigo Silva#3594(20) reported contact (28.52) with Immovable</Incident>
+<TrackLimits Driver="Kevin Sam" ID="6" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="585.4">No Further Action</TrackLimits>
+<Incident et="585.4">Rodrigo Silva#3594(20) reported contact (28.54) with Immovable</Incident>
+<Incident et="586.4">Rodrigo Silva#3594(20) reported contact (28.62) with Immovable</Incident>
+<TrackLimits Driver="Raphael Guereschi" ID="22" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="586.9">No Further Action</TrackLimits>
+<TrackLimits Driver="kristian merlotti" ID="16" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="587.0">No Further Action</TrackLimits>
+<Score et="587.0">Bread FromtheSea(21) lap=1 point=1 t=-1.000 et=586.980</Score>
+<Incident et="587.4">Rodrigo Silva#3594(20) reported contact (27.98) with Immovable</Incident>
+<Incident et="588.5">Rodrigo Silva#3594(20) reported contact (27.92) with Immovable</Incident>
+<Incident et="589.5">Rodrigo Silva#3594(20) reported contact (27.82) with Immovable</Incident>
+<Incident et="590.5">Rodrigo Silva#3594(20) reported contact (27.83) with Immovable</Incident>
+<Score et="591.1">kristian merlotti(16) lap=1 point=0 t=-1.000 et=590.960</Score>
+<TrackLimits Driver="Bread FromtheSea" ID="21" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="591.2">No Further Action</TrackLimits>
+<Incident et="591.5">Rodrigo Silva#3594(20) reported contact (28.77) with Immovable</Incident>
+<Incident et="592.5">Rodrigo Silva#3594(20) reported contact (29.26) with Immovable</Incident>
+<Incident et="593.5">Rodrigo Silva#3594(20) reported contact (29.40) with Immovable</Incident>
+<Score et="593.8">cristian tonalini(18) lap=1 point=1 t=-1.000 et=593.800</Score>
+<Incident et="594.5">Rodrigo Silva#3594(20) reported contact (29.65) with Immovable</Incident>
+<Score et="594.8">Gabin ITIER(27) lap=0 point=1 t=-1.000 et=594.740</Score>
+<Incident et="595.7">Rodrigo Silva#3594(20) reported contact (24.79) with Immovable</Incident>
+<TrackLimits Driver="cristian tonalini" ID="18" Lap="1" WarningPoints="0" CurrentPoints="1.5" Resolution="7" et="596.2">No Further Action</TrackLimits>
+<Incident et="596.6">Rodrigo Silva#3594(20) reported contact (28.39) with Immovable</Incident>
+<TrackLimits Driver="Gabin ITIER" ID="27" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="597.1">No Further Action</TrackLimits>
+<Incident et="597.6">Rodrigo Silva#3594(20) reported contact (29.60) with Immovable</Incident>
+<TrackLimits Driver="Pedro Navarro" ID="24" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="600.0">No Further Action</TrackLimits>
+<Score et="600.7">Kevin Sam(6) lap=2 point=1 t=-1.000 et=600.260</Score>
+<Score et="601.4">Mark Nad(12) lap=1 point=2 t=-1.000 et=601.280</Score>
+<Score et="606.6">David Vermeiren(0) lap=2 point=0 t=-1.000 et=606.531</Score>
+<Score et="606.8">Rodrigo Silva#3594(20) lap=0 point=1 t=-1.000 et=606.682</Score>
+<Score et="606.8">Rodrigo Silva#3594(20) lap=0 point=2 t=-1.000 et=606.682</Score>
+<Score et="606.8">Rodrigo Silva#3594(20) lap=1 point=0 t=-1.000 et=606.682</Score>
+<Score et="607.6">Raphael Guereschi(22) lap=2 point=1 t=-1.000 et=607.400</Score>
+<TrackLimits Driver="Garfyx Bohmann" ID="25" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="610.3">No Further Action</TrackLimits>
+<Score et="612.8">Wouter Bakker(15) lap=1 point=1 t=37.973 et=612.780</Score>
+<TrackLimits Driver="Kacper Sidor" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="615.2">No Further Action</TrackLimits>
+<TrackLimits Driver="Vladimir Poroshin" ID="10" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="616.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="618.6">No Further Action</TrackLimits>
+<TrackLimits Driver="Wouter Bakker" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="618.8">No Further Action</TrackLimits>
+<TrackLimits Driver="Pedro Navarro" ID="24" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="619.1">No Further Action</TrackLimits>
+<Score et="621.6">Matei Tecu(3) lap=2 point=0 t=-1.000 et=621.500</Score>
+<TrackLimits Driver="Luke Whitehead" ID="4" Lap="1" WarningPoints="0.5" CurrentPoints="0.75" Resolution="5" et="623.7">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Garfyx Bohmann" ID="25" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="623.7">No Further Action</TrackLimits>
+<Score et="626.4">Pedro Navarro(24) lap=1 point=0 t=-1.000 et=626.100</Score>
+<TrackLimits Driver="connor stallard" ID="11" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="627.1">No Further Action</TrackLimits>
+<Score et="627.7">Luke Whitehead(4) lap=2 point=0 t=-1.000 et=627.620</Score>
+<Score et="629.2">Leandro Fernandes(9) lap=1 point=2 t=137.380 et=628.920</Score>
+<Score et="629.2">kristian merlotti(16) lap=1 point=1 t=38.197 et=629.160</Score>
+<TrackLimits Driver="kristian merlotti" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="631.6">No Further Action</TrackLimits>
+<Incident et="634.3">Kevin Sam(6) reported contact (178.86) with Post</Incident>
+<Incident et="634.4">Kevin Sam(6) reported contact (177.28) with Post</Incident>
+<Incident et="634.9">Kevin Sam(6) reported contact (151.65) with Post</Incident>
+<Score et="635.8">Luke Whitehead(4) lap=2 point=1 t=-1.000 et=635.361</Score>
+<Score et="635.8">Luke Whitehead(4) lap=2 point=2 t=-1.000 et=635.361</Score>
+<Score et="635.8">Luke Whitehead(4) lap=3 point=0 t=-1.000 et=635.361</Score>
+<TrackLimits Driver="Kevin Sam" ID="6" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="637.7">No Further Action</TrackLimits>
+<Score et="645.9">Kacper Sidor(13) lap=1 point=2 t=-1.000 et=645.845</Score>
+<Score et="647.2">Vladimir Poroshin(10) lap=1 point=2 t=-1.000 et=647.020</Score>
+<TrackLimits Driver="Matei Tecu" ID="3" Lap="2" WarningPoints="0" CurrentPoints="1" Resolution="7" et="648.4">No Further Action</TrackLimits>
+<Penalty Driver="Gaetan Issert" ID="28" Penalty="Stop/Go" Time="10" Laps="0" Reason="Speeding In Pitlane" et="651.2">Gaetan Issert received Stop/Go penalty, 10s, 0laps for Speeding In Pitlane. Result: penalties=1, 1st=Stop/Go,10s</Penalty>
+<Score et="653.0">connor stallard(11) lap=1 point=2 t=-1.000 et=652.940</Score>
+<Score et="657.2">Philip Moller(7) lap=2 point=2 t=-1.000 et=657.100</Score>
+<Score et="658.2">Kevin Sam(6) lap=2 point=2 t=-1.000 et=658.043</Score>
+<Score et="658.2">Kevin Sam(6) lap=3 point=0 t=-1.000 et=658.043</Score>
+<TrackLimits Driver="Ethan Ang" ID="5" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="660.3">No Further Action</TrackLimits>
+<Score et="661.3">Ethan Ang(5) lap=2 point=0 t=-1.000 et=661.060</Score>
+<Score et="663.6">Garfyx Bohmann(25) lap=1 point=0 t=-1.000 et=663.580</Score>
+<TrackLimits Driver="kristian merlotti" ID="16" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="663.8">No Further Action</TrackLimits>
+<Score et="665.2">Pedro Navarro(24) lap=1 point=1 t=38.963 et=665.060</Score>
+<Incident et="668.0">Matei Tecu(3) reported contact (2455.75) with Immovable</Incident>
+<TrackLimits Driver="le sva" ID="26" Lap="0" WarningPoints="0.5" CurrentPoints="0.75" Resolution="5" et="669.4">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Gaetan Issert" ID="28" Lap="0" WarningPoints="0.75" CurrentPoints="0.75" Resolution="5" et="669.4">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Matei Tecu" ID="3" Lap="2" WarningPoints="0" CurrentPoints="1" Resolution="7" et="669.5">No Further Action</TrackLimits>
+<Score et="674.0">Matei Tecu(3) lap=2 point=1 t=-1.000 et=673.859</Score>
+<Score et="674.0">Matei Tecu(3) lap=2 point=2 t=-1.000 et=673.859</Score>
+<Score et="674.0">Matei Tecu(3) lap=3 point=0 t=-1.000 et=673.859</Score>
+<Sector Driver="David Vermeiren" ID="0" Sector="1" Class="GT3" et="677.6">David Vermeiren(0) set new best for sector 1</Sector>
+<Sector Driver="David Vermeiren" ID="0" Sector="2" Class="GT3" et="677.6">David Vermeiren(0) set new best for sector 2</Sector>
+<Sector Driver="Wouter Bakker" ID="15" Sector="1" Class="GT3" et="677.6">Wouter Bakker(15) set new best for sector 1</Sector>
+<Incident et="678.2">Ethan Ang(5) reported contact (122.02) with Post</Incident>
+<TrackLimits Driver="Ethan Ang" ID="5" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="680.0">No Further Action</TrackLimits>
+<Score et="683.6">Bread FromtheSea(21) lap=1 point=2 t=-1.000 et=683.440</Score>
+<Score et="686.2">Gaetan Issert(28) lap=0 point=1 t=-1.000 et=686.380</Score>
+<Score et="687.8">le sva(26) lap=1 point=0 t=-1.000 et=687.740</Score>
+<Incident et="688.0">Gaetan Issert(28) reported contact (38.10) with Post</Incident>
+<Incident et="688.1">Gaetan Issert(28) reported contact (160.47) with Post</Incident>
+<TrackLimits Driver="Kacper Sidor" ID="13" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="688.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Gaetan Issert" ID="28" Lap="0" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="690.2">No Further Action</TrackLimits>
+<Score et="690.4">cristian tonalini(18) lap=1 point=2 t=-1.000 et=690.300</Score>
+<Score et="692.2">David Vermeiren(0) lap=2 point=1 t=-1.000 et=692.060</Score>
+<TrackLimits Driver="cristian tonalini" ID="18" Lap="1" WarningPoints="0" CurrentPoints="1.5" Resolution="7" et="692.5">No Further Action</TrackLimits>
+<Score et="692.9">Gabin ITIER(27) lap=0 point=2 t=-1.000 et=692.820</Score>
+<Score et="694.0">Tiago Morais(14) lap=2 point=1 t=-1.000 et=693.900</Score>
+<TrackLimits Driver="Tiago Morais" ID="14" Lap="2" WarningPoints="0.5" CurrentPoints="0.5" Resolution="5" et="700.2">Invalid Lap Cut Track</TrackLimits>
+<Score et="700.2">Ethan Ang(5) lap=2 point=1 t=39.009 et=700.060</Score>
+<Score et="702.6">Raphael Guereschi(22) lap=2 point=2 t=-1.000 et=702.420</Score>
+<TrackLimits Driver="le sva" ID="26" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="703.0">No Further Action</TrackLimits>
+<Score et="708.4">Wouter Bakker(15) lap=1 point=2 t=133.482 et=708.300</Score>
+<TrackLimits Driver="le sva" ID="26" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="709.4">No Further Action</TrackLimits>
+<Score et="712.8">Kacper Sidor(13) lap=2 point=0 t=-1.000 et=712.866</Score>
+<Incident et="715.2">Mark Nad(12) reported contact (9.61) with Post</Incident>
+<TrackLimits Driver="Mark Nad" ID="12" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="716.6">No Further Action</TrackLimits>
+<Score et="719.4">Mark Nad(12) lap=2 point=0 t=-1.000 et=719.320</Score>
+<Sector Driver="kristian merlotti" ID="16" Sector="2" Class="GT3" et="724.3">kristian merlotti(16) set new best for sector 2</Sector>
+<Score et="724.3">kristian merlotti(16) lap=1 point=2 t=133.114 et=724.080</Score>
+<Score et="726.5">le sva(26) lap=1 point=1 t=38.664 et=726.420</Score>
+<TrackLimits Driver="le sva" ID="26" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="730.4">No Further Action</TrackLimits>
+<Incident et="732.3">Philip Moller(7) reported contact (206.32) with Immovable</Incident>
+<TrackLimits Driver="Tiago Morais" ID="14" Lap="2" WarningPoints="0.25" CurrentPoints="0.75" Resolution="5" et="733.8">Invalid Lap Cut Track</TrackLimits>
+<TrackLimits Driver="Vladimir Poroshin" ID="10" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="734.1">No Further Action</TrackLimits>
+<TrackLimits Driver="Philip Moller" ID="7" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="734.2">No Further Action</TrackLimits>
+<Score et="734.3">damien gt(30) lap=0 point=1 t=-1.000 et=734.476</Score>
+<Score et="734.3">damien gt(30) lap=0 point=2 t=-1.000 et=734.476</Score>
+<Score et="734.3">damien gt(30) lap=1 point=0 t=-1.000 et=734.476</Score>
+<TrackLimits Driver="Leandro Fernandes" ID="9" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="735.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Mark Nad" ID="12" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="738.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Ethan Ang" ID="5" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="738.6">No Further Action</TrackLimits>
+<TrackLimits Driver="connor stallard" ID="11" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="745.6">No Further Action</TrackLimits>
+<Sector Driver="Leandro Fernandes" ID="9" Sector="3" Class="GT3" et="746.0">Leandro Fernandes(9) set new best for sector 3</Sector>
+<Score et="746.0">Leandro Fernandes(9) lap=2 point=0 t=254.270 et=745.820</Score>
+<Score et="759.7">Mark Nad(12) lap=2 point=1 t=40.308 et=759.620</Score>
+<TrackLimits Driver="Vladimir Poroshin" ID="10" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="759.8">No Further Action</TrackLimits>
+<Score et="761.8">Pedro Navarro(24) lap=1 point=2 t=135.536 et=761.640</Score>
+<TrackLimits Driver="Pedro Navarro" ID="24" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="764.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Leandro Fernandes" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="764.2">No Further Action</TrackLimits>
+<TrackLimits Driver="le sva" ID="26" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="765.5">No Further Action</TrackLimits>
+<TrackLimits Driver="Leandro Fernandes" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="767.8">No Further Action</TrackLimits>
+<Score et="767.9">Philip Moller(7) lap=3 point=0 t=-1.000 et=767.780</Score>
+<Score et="768.9">Vladimir Poroshin(10) lap=2 point=0 t=-1.000 et=768.720</Score>
+<Score et="769.3">connor stallard(11) lap=2 point=0 t=-1.000 et=769.280</Score>
+<TrackLimits Driver="Bread FromtheSea" ID="21" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="774.9">No Further Action</TrackLimits>
+<Score et="782.5">Gaetan Issert(28) lap=0 point=2 t=-1.000 et=782.420</Score>
+<Incident et="783.4">connor stallard(11) reported contact (1632.45) with another vehicle Vladimir Poroshin(10)</Incident>
+<Incident et="783.5">Vladimir Poroshin(10) reported contact (1422.86) with another vehicle connor stallard(11)</Incident>
+<TrackLimits Driver="Wouter Bakker" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="785.0">No Further Action</TrackLimits>
+<Score et="787.6">David Vermeiren(0) lap=2 point=2 t=-1.000 et=787.540</Score>
+<Score et="788.2">Leandro Fernandes(9) lap=2 point=1 t=42.219 et=788.040</Score>
+<TrackLimits Driver="Vladimir Poroshin" ID="10" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="788.5">No Further Action</TrackLimits>
+<Score et="788.6">Kacper Sidor(13) lap=2 point=1 t=-1.000 et=788.602</Score>
+<Score et="788.8">Tiago Morais(14) lap=2 point=2 t=-1.000 et=788.620</Score>
+<TrackLimits Driver="Raphael Guereschi" ID="22" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="791.9">No Further Action</TrackLimits>
+<TrackLimits Driver="Kacper Sidor" ID="13" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="792.5">No Further Action</TrackLimits>
+<TrackLimits Driver="le sva" ID="26" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="794.5">No Further Action</TrackLimits>
+<Incident et="796.3">Bread FromtheSea(21) reported contact (2274.62) with Immovable</Incident>
+<Score et="796.3">Ethan Ang(5) lap=2 point=2 t=135.071 et=796.120</Score>
+<TrackLimits Driver="Wouter Bakker" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="797.2">No Further Action</TrackLimits>
+<TrackLimits Driver="le sva" ID="26" Lap="1" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="799.1">No Further Action</TrackLimits>
+<Score et="800.0">cristian tonalini(18) lap=2 point=0 t=-1.000 et=800.000</Score>
+<Score et="802.5">Gabin ITIER(27) lap=1 point=0 t=-1.000 et=802.420</Score>
+<TrackLimits Driver="Bread FromtheSea" ID="21" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="804.8">No Further Action</TrackLimits>
+<Score et="805.5">Bread FromtheSea(21) lap=2 point=0 t=-1.000 et=805.420</Score>
+<Score et="806.2">Philip Moller(7) lap=3 point=1 t=38.303 et=806.100</Score>
+<Score et="810.1">Vladimir Poroshin(10) lap=2 point=1 t=41.137 et=809.860</Score>
+<Score et="810.6">connor stallard(11) lap=2 point=1 t=41.156 et=810.440</Score>
+<Score et="812.8">Raphael Guereschi(22) lap=3 point=0 t=-1.000 et=812.580</Score>
+<TrackLimits Driver="Wouter Bakker" ID="15" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="816.0">No Further Action</TrackLimits>
+<Sector Driver="Wouter Bakker" ID="15" Sector="3" Class="GT3" et="817.8">Wouter Bakker(15) set new best for sector 3</Sector>
+<Score et="817.8">Wouter Bakker(15) lap=2 point=0 t=242.903 et=817.720</Score>
+<Score et="823.0">le sva(26) lap=1 point=2 t=135.260 et=823.000</Score>
+<Incident et="824.1">Bread FromtheSea(21) reported contact (6.28) with Post</Incident>
+<TrackLimits Driver="Bread FromtheSea" ID="21" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="826.0">No Further Action</TrackLimits>
+<TrackLimits Driver="Garfyx Bohmann" ID="25" Lap="1" WarningPoints="1" CurrentPoints="1" Resolution="5" et="830.2">Invalid Lap Cut Track</TrackLimits>
+<Sector et="830.8">Ethan Ang(5) reports new suspension damage</Sector>
+<Sector et="830.9">Ethan Ang(5) reports new suspension damage</Sector>
+<Incident et="830.9">Ethan Ang(5) reported contact (2148.56) with Immovable</Incident>
+<Score et="831.8">Jerome Houdeville(29) lap=0 point=1 t=-1.000 et=831.740</Score>
+<TrackLimits Driver="kristian merlotti" ID="16" Lap="1" WarningPoints="0.25" CurrentPoints="0.25" Resolution="5" et="832.1">Invalid Lap Cut Track</TrackLimits>
+<Incident et="832.8">Ethan Ang(5) reported contact (9053.95) with Immovable</Incident>
+<Incident et="832.9">Ethan Ang(5) reported contact (12.61) with Wheel</Incident>
+<Incident et="834.2">Ethan Ang(5) reported contact (8.04) with Wheel</Incident>
+<Score et="834.6">kristian merlotti(16) lap=2 point=0 t=-1.000 et=834.560</Score>
+<Score et="838.5">cristian tonalini(18) lap=2 point=1 t=38.418 et=838.420</Score>
+<Sector Driver="Gabin ITIER" ID="27" Sector="1" Class="GT3" et="840.2">Gabin ITIER(27) set new best for sector 1</Sector>
+<Score et="840.2">Gabin ITIER(27) lap=1 point=1 t=37.758 et=840.180</Score>
+<TrackLimits Driver="cristian tonalini" ID="18" Lap="2" WarningPoints="0" CurrentPoints="1.5" Resolution="7" et="840.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Wouter Bakker" ID="15" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="841.2">No Further Action</TrackLimits>
+<Score et="842.9">Ethan Ang(5) lap=3 point=0 t=-1.000 et=842.750</Score>
+<TrackLimits Driver="kent lv" ID="19" Lap="0" WarningPoints="0" CurrentPoints="0" Resolution="7" et="845.3">No Further Action</TrackLimits>
+<TrackLimits Driver="Gabin ITIER" ID="27" Lap="1" WarningPoints="0" CurrentPoints="0" Resolution="7" et="845.8">No Further Action</TrackLimits>
+<Sector et="845.8">Garfyx Bohmann(25) reports new suspension damage</Sector>
+<Incident et="845.9">Garfyx Bohmann(25) reported contact (504.50) with another vehicle Bread FromtheSea(21)</Incident>
+<Incident et="845.9">Bread FromtheSea(21) reported contact (456.49) with another vehicle Garfyx Bohmann(25)</Incident>
+<Incident et="846.1">Garfyx Bohmann(25) reported contact (477.02) with another vehicle Bread FromtheSea(21)</Incident>
+<TrackLimits Driver="Raphael Guereschi" ID="22" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="850.7">No Further Action</TrackLimits>
+<Score et="850.8">kristian merlotti(16) lap=2 point=1 t=-1.000 et=850.635</Score>
+<Score et="850.8">kristian merlotti(16) lap=2 point=2 t=-1.000 et=850.635</Score>
+<Score et="850.8">kristian merlotti(16) lap=3 point=0 t=-1.000 et=850.635</Score>
+<Score et="851.8">Raphael Guereschi(22) lap=3 point=1 t=38.985 et=851.560</Score>
+<Incident et="852.0">Bread FromtheSea(21) reported contact (721.94) with Immovable</Incident>
+<Incident et="852.7">Garfyx Bohmann(25) reported contact (666.19) with Immovable</Incident>
+<TrackLimits Driver="Bread FromtheSea" ID="21" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="854.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Garfyx Bohmann" ID="25" Lap="1" WarningPoints="0" CurrentPoints="1" Resolution="7" et="855.8">No Further Action</TrackLimits>
+<Sector et="856.5">Garfyx Bohmann(25) reports new suspension damage</Sector>
+<Sector et="856.5">Wouter Bakker(15) reports new suspension damage</Sector>
+<Sector et="856.5">Garfyx Bohmann(25) reports new suspension damage</Sector>
+<Incident et="856.5">Garfyx Bohmann(25) reported contact (3893.81) with another vehicle Wouter Bakker(15)</Incident>
+<Incident et="856.5">Wouter Bakker(15) reported contact (3888.22) with another vehicle Garfyx Bohmann(25)</Incident>
+<Incident et="856.6">Wouter Bakker(15) reported contact (964.55) with Immovable</Incident>
+<Score et="856.8">Mark Nad(12) lap=2 point=2 t=137.466 et=856.780</Score>
+<ChatMessage et="857.2">G ITIER: Slowing to pit</ChatMessage>
+<Score et="857.2">cristian tonalini(18) lap=2 point=2 t=-1.000 et=857.067</Score>
+<Score et="857.2">cristian tonalini(18) lap=3 point=0 t=-1.000 et=857.067</Score>
+<TrackLimits Driver="Kacper Sidor" ID="13" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="857.4">No Further Action</TrackLimits>
+<Incident et="857.4">Garfyx Bohmann(25) reported contact (85.95) with Immovable</Incident>
+<Incident et="857.6">Wouter Bakker(15) reported contact (492.07) with Immovable</Incident>
+<Incident et="857.8">Wouter Bakker(15) reported contact (7.51) with Post</Incident>
+<Incident et="857.8">Wouter Bakker(15) reported contact (3.91) with Post</Incident>
+<Incident et="857.9">Wouter Bakker(15) reported contact (19.92) with Post</Incident>
+<Incident et="857.9">Wouter Bakker(15) reported contact (19.62) with Post</Incident>
+<Incident et="858.1">Wouter Bakker(15) reported contact (1219.97) with Immovable</Incident>
+<Incident et="858.6">Gaetan Issert(28) reported contact (289.99) with Immovable</Incident>
+<Incident et="859.2">Wouter Bakker(15) reported contact (11.67) with Post</Incident>
+<Incident et="859.2">Wouter Bakker(15) reported contact (18.19) with Post</Incident>
+<Incident et="859.5">Wouter Bakker(15) reported contact (766.95) with Immovable</Incident>
+<Incident et="860.0">Garfyx Bohmann(25) reported contact (1112.97) with Immovable</Incident>
+<TrackLimits Driver="Gaetan Issert" ID="28" Lap="0" WarningPoints="0" CurrentPoints="0.75" Resolution="7" et="860.5">No Further Action</TrackLimits>
+<Score et="861.6">Bread FromtheSea(21) lap=2 point=1 t=56.149 et=861.560</Score>
+<TrackLimits Driver="Garfyx Bohmann" ID="25" Lap="1" WarningPoints="0" CurrentPoints="1" Resolution="7" et="864.7">No Further Action</TrackLimits>
+<Score et="864.8">kent lv(19) lap=0 point=1 t=-1.000 et=864.780</Score>
+<Sector Driver="David Vermeiren" ID="0" Sector="2" Class="GT3" et="866.4">David Vermeiren(0) set new best for sector 2</Sector>
+<Incident et="869.5">Garfyx Bohmann(25) reported contact (12.81) with Post</Incident>
+<TrackLimits Driver="Jerome Houdeville" ID="29" Lap="0" WarningPoints="0.75" CurrentPoints="0.75" Resolution="5" et="869.8">Invalid Lap Cut Track</TrackLimits>
+<Incident et="870.3">Bread FromtheSea(21) reported contact (481.36) with Immovable</Incident>
+<TrackLimits Driver="Bread FromtheSea" ID="21" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="872.2">No Further Action</TrackLimits>
+<Score et="872.3">Garfyx Bohmann(25) lap=1 point=1 t=-1.000 et=872.280</Score>
+<Score et="873.7">Pedro Navarro(24) lap=2 point=0 t=247.453 et=873.560</Score>
+<Score et="874.2">Gabin ITIER(27) lap=1 point=2 t=-1.000 et=874.119</Score>
+<Score et="874.2">Gabin ITIER(27) lap=2 point=0 t=-1.000 et=874.119</Score>
+<ChatMessage et="875.8">W Bakker: that was an absurd rejoin bohman</ChatMessage>
+<Score et="876.2">Philip Moller(7) lap=3 point=2 t=-1.000 et=876.135</Score>
+<Score et="876.2">Philip Moller(7) lap=4 point=0 t=-1.000 et=876.135</Score>
+<TrackLimits Driver="David Vermeiren" ID="0" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="877.4">No Further Action</TrackLimits>
+<Score et="879.0">Garfyx Bohmann(25) lap=1 point=2 t=-1.000 et=878.904</Score>
+<Score et="879.0">Garfyx Bohmann(25) lap=2 point=0 t=-1.000 et=878.904</Score>
+<Score et="879.2">Wouter Bakker(15) lap=2 point=1 t=-1.000 et=879.021</Score>
+<Score et="879.2">Wouter Bakker(15) lap=2 point=2 t=-1.000 et=879.021</Score>
+<Score et="879.2">Wouter Bakker(15) lap=3 point=0 t=-1.000 et=879.021</Score>
+<TrackLimits Driver="connor stallard" ID="11" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="883.2">No Further Action</TrackLimits>
+<Sector Driver="David Vermeiren" ID="0" Sector="1" Class="GT3" et="885.1">David Vermeiren(0) set new best for sector 1</Sector>
+<Sector Driver="Philip Moller" ID="7" Sector="1" Class="GT3" et="885.1">Philip Moller(7) set new best for sector 1</Sector>
+<Sector Driver="Wouter Bakker" ID="15" Sector="1" Class="GT3" et="885.1">Wouter Bakker(15) set new best for sector 1</Sector>
+<Score et="885.8">Kacper Sidor(13) lap=2 point=2 t=-1.000 et=885.825</Score>
+<Score et="886.4">Leandro Fernandes(9) lap=2 point=2 t=140.481 et=886.300</Score>
+<Incident et="886.6">Kacper Sidor(13) reported contact (77.98) with Post</Incident>
+<Incident et="887.4">Leandro Fernandes(9) reported contact (83.17) with Post</Incident>
+<Incident et="887.6">Leandro Fernandes(9) reported contact (75.83) with Post</Incident>
+<TrackLimits Driver="Kacper Sidor" ID="13" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="888.1">No Further Action</TrackLimits>
+<Incident et="888.7">Leandro Fernandes(9) reported contact (59.07) with Post</Incident>
+<TrackLimits Driver="Leandro Fernandes" ID="9" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="888.8">No Further Action</TrackLimits>
+<Score et="890.1">Pedro Navarro(24) lap=2 point=1 t=-1.000 et=889.830</Score>
+<Score et="890.1">Pedro Navarro(24) lap=2 point=2 t=-1.000 et=889.830</Score>
+<Score et="890.1">Pedro Navarro(24) lap=3 point=0 t=-1.000 et=889.830</Score>
+<Score et="894.4">Gaetan Issert(28) lap=1 point=0 t=-1.000 et=894.340</Score>
+<Score et="895.6">connor stallard(11) lap=2 point=2 t=-1.000 et=895.489</Score>
+<Score et="895.6">connor stallard(11) lap=3 point=0 t=-1.000 et=895.489</Score>
+<Score et="898.7">David Vermeiren(0) lap=3 point=0 t=-1.000 et=898.600</Score>
+<Score et="900.3">Tiago Morais(14) lap=3 point=0 t=-1.000 et=900.238</Score>
+<Score et="900.3">Tiago Morais(14) lap=3 point=1 t=-1.000 et=900.238</Score>
+<Score et="900.3">Tiago Morais(14) lap=3 point=2 t=-1.000 et=900.238</Score>
+<Score et="900.3">Tiago Morais(14) lap=4 point=0 t=-1.000 et=900.238</Score>
+<Score et="906.0">Bread FromtheSea(21) lap=2 point=2 t=-1.000 et=905.871</Score>
+<Score et="906.0">Bread FromtheSea(21) lap=3 point=0 t=-1.000 et=905.871</Score>
+<Sector Driver="David Vermeiren" ID="0" Sector="1" Class="GT3" et="908.1">David Vermeiren(0) set new best for sector 1</Sector>
+<Sector Driver="Leandro Fernandes" ID="9" Sector="3" Class="GT3" et="908.1">Leandro Fernandes(9) set new best for sector 3</Sector>
+<Score et="910.5">Vladimir Poroshin(10) lap=2 point=2 t=141.610 et=910.340</Score>
+<TrackLimits Driver="Vladimir Poroshin" ID="10" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="912.7">No Further Action</TrackLimits>
+<TrackLimits Driver="Raphael Guereschi" ID="22" Lap="3" WarningPoints="0" CurrentPoints="0" Resolution="7" et="920.8">No Further Action</TrackLimits>
+<Score et="929.5">Jerome Houdeville(29) lap=0 point=2 t=-1.000 et=929.480</Score>
+<Sector Driver="le sva" ID="26" Sector="3" Class="GT3" et="932.0">le sva(26) set new best for sector 3</Sector>
+<Score et="932.0">le sva(26) lap=2 point=0 t=244.143 et=931.900</Score>
+<TrackLimits Driver="Mark Nad" ID="12" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="932.4">No Further Action</TrackLimits>
+<Score et="933.3">Gaetan Issert(28) lap=1 point=1 t=38.905 et=933.240</Score>
+<Sector Driver="David Vermeiren" ID="0" Sector="1" Class="GT3" et="936.7">David Vermeiren(0) set new best for sector 1</Sector>
+<Score et="936.7">David Vermeiren(0) lap=3 point=1 t=38.024 et=936.620</Score>
+<TrackLimits Driver="Garfyx Bohmann" ID="25" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="942.4">No Further Action</TrackLimits>
+<TrackLimits Driver="Mark Nad" ID="12" Lap="2" WarningPoints="0" CurrentPoints="0" Resolution="7" et="943.7">No Further Action</TrackLimits>
+<Score et="943.7">Kacper Sidor(13) lap=3 point=0 t=-1.000 et=943.748</Score>
+</Stream>
+<MostLapsCompleted>3</MostLapsCompleted>
+<Driver>
+<Name>le sva</Name>
+<Connected>1</Connected>
+<VehFile>23_25_UNIT907820FF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #23:ELMS</VehName>
+<Category>ELMS 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>23</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>1</Position>
+<ClassPosition>1</ClassPosition>
+<LapRankIncludingDiscos>13</LapRankIncludingDiscos>
+<Lap num="1" p="18" et="--.---" topspeed="283.78" fuel="0.200" fuelUsed="0.517" ve="0.271" veUsed="0.729" twfl="0.945" twfr="0.961" twrl="0.910" twrr="0.965" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="1" et="687.7400" s1="38.6641" s2="96.5961" s3="108.8826" topspeed="285.13" fuel="0.137" fuelUsed="0.063" ve="0.180" veUsed="0.090" twfl="0.933" twfr="0.949" twrl="0.898" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">244.1428</Lap>
+<BestLapTime>244.1428</BestLapTime>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Leandro Fernandes</Name>
+<Connected>1</Connected>
+<VehFile>23_25_UNIT907820FF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #23:ELMS</VehName>
+<Category>ELMS 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>23</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>2</Position>
+<ClassPosition>2</ClassPosition>
+<LapRankIncludingDiscos>13</LapRankIncludingDiscos>
+<Lap num="1" p="13" et="--.---" topspeed="282.88" fuel="0.302" fuelUsed="0.415" ve="0.416" veUsed="0.584" twfl="0.988" twfr="0.988" twrl="0.992" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="1" et="491.5400" s1="39.6612" s2="97.7192" s3="116.8898" topspeed="282.88" fuel="0.239" fuelUsed="0.063" ve="0.322" veUsed="0.094" twfl="0.976" twfr="0.980" twrl="0.984" twrr="0.980" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">254.2701</Lap>
+<BestLapTime>254.2701</BestLapTime>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Raphael Guereschi</Name>
+<Connected>1</Connected>
+<VehFile>23_25_UNIT907820FF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #23:ELMS</VehName>
+<Category>ELMS 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>23</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>3</Position>
+<ClassPosition>3</ClassPosition>
+<LapRankIncludingDiscos>13</LapRankIncludingDiscos>
+<Lap num="1" p="25" et="--.---" topspeed="59.91" fuel="0.718" fuelUsed="-0.001" ve="1.000" veUsed="0.000" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="14" et="389.6382" topspeed="208.55" fuel="0.718" fuelUsed="-0.001" ve="1.000" veUsed="0.000" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="3" p="3" et="548.3579" topspeed="283.78" fuel="0.655" fuelUsed="0.063" ve="0.910" veUsed="0.090" twfl="0.969" twfr="0.965" twrl="0.941" twrr="0.953" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>David Vermeiren</Name>
+<Connected>1</Connected>
+<VehFile>59_24_UNIT78FD2ADC.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2024 #59:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>59</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>4</Position>
+<ClassPosition>4</ClassPosition>
+<LapRankIncludingDiscos>13</LapRankIncludingDiscos>
+<Lap num="1" p="5" et="--.---" topspeed="285.13" fuel="0.196" fuelUsed="0.521" ve="0.271" veUsed="0.729" twfl="0.988" twfr="0.988" twrl="0.992" twrr="0.992" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="5" et="381.8999" s1="38.6226" s2="95.3888" topspeed="285.13" fuel="0.718" fuelUsed="-0.522" ve="0.361" veUsed="-0.090" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="3" p="7" et="606.5305" topspeed="285.13" fuel="0.196" fuelUsed="0.522" ve="0.271" veUsed="0.090" twfl="0.957" twfr="0.961" twrl="0.945" twrr="0.933" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Kacper Sidor</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>59</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>5</Position>
+<ClassPosition>5</ClassPosition>
+<LapRankIncludingDiscos>13</LapRankIncludingDiscos>
+<Lap num="1" p="15" et="--.---" topspeed="285.13" fuel="0.718" fuelUsed="-0.001" ve="1.000" veUsed="0.000" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="11" et="462.6853" topspeed="285.13" fuel="0.718" fuelUsed="-0.001" ve="1.000" veUsed="0.000" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="3" p="6" et="712.8663" topspeed="284.68" fuel="0.718" fuelUsed="-0.001" ve="1.000" veUsed="0.000" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>3</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="3">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+<Swap startLap="1" endLap="1">James Cottingham</Swap>
+<Swap startLap="2" endLap="3">Kacper Sidor</Swap>
+</Driver>
+<Driver>
+<Name>Mark Nad</Name>
+<Connected>1</Connected>
+<VehFile>95_24_UNIT30DC6E36.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2024 #95:EC2</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>95</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>6</Position>
+<ClassPosition>6</ClassPosition>
+<LapRankIncludingDiscos>13</LapRankIncludingDiscos>
+<Lap num="1" p="26" et="--.---" topspeed="284.68" fuel="0.718" fuelUsed="-0.001" ve="0.820" veUsed="0.180" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="7" et="419.1047" topspeed="283.78" fuel="0.525" fuelUsed="0.192" ve="0.729" veUsed="0.090" twfl="0.984" twfr="0.984" twrl="0.980" twrr="0.984" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Vladimir Poroshin</Name>
+<Connected>1</Connected>
+<VehFile>23_25_UNIT907820FF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #23:ELMS</VehName>
+<Category>ELMS 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>23</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>7</Position>
+<ClassPosition>7</ClassPosition>
+<LapRankIncludingDiscos>13</LapRankIncludingDiscos>
+<Lap num="1" p="11" et="--.---" topspeed="281.52" fuel="0.718" fuelUsed="-0.001" ve="1.000" veUsed="0.000" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Lap num="2" p="9" et="464.2190" topspeed="280.62" fuel="0.651" fuelUsed="0.067" ve="0.906" veUsed="0.094" twfl="0.988" twfr="0.988" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>2</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Garfyx Bohmann</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>70</CarNumber>
+<TeamName>Inception Racing</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>8</Position>
+<ClassPosition>8</ClassPosition>
+<LapRankIncludingDiscos>13</LapRankIncludingDiscos>
+<Lap num="1" p="19" et="--.---" topspeed="283.33" fuel="0.655" fuelUsed="0.062" ve="0.910" veUsed="0.090" twfl="0.973" twfr="0.980" twrl="0.941" twrr="0.973" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium" pit="1">--.----</Lap>
+<Lap num="2" p="15" et="663.5801" topspeed="209.45" fuel="0.718" fuelUsed="-0.063" ve="1.000" veUsed="-0.090" twfl="1.000" twfr="1.000" twrl="1.000" twrr="1.000" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>2</Laps>
+<Pitstops>2</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="2">PlayerControl,ABS=1,Clutch,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Gaetan Issert</Name>
+<Connected>1</Connected>
+<VehFile>59_25_UNITEB30E8CF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2025 #59:LM</VehName>
+<Category>WEC 2025, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>59</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>9</Position>
+<ClassPosition>9</ClassPosition>
+<LapRankIncludingDiscos>13</LapRankIncludingDiscos>
+<Lap num="1" p="15" et="--.---" topspeed="284.68" fuel="0.651" fuelUsed="0.066" ve="0.906" veUsed="0.094" twfl="0.984" twfr="0.984" twrl="0.988" twrr="0.988" fcompound="0,Medium" rcompound="0,Medium" FL="0,Medium" FR="0,Medium" RL="0,Medium" RR="0,Medium">--.----</Lap>
+<Laps>1</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+<ControlAndAids startLap="1" endLap="1">PlayerControl,ABS=2,AutoShift=3,Clutch,AutoLift,AutoBlip</ControlAndAids>
+</Driver>
+<Driver>
+<Name>Jerome Houdeville</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>70</CarNumber>
+<TeamName>Inception Racing</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>10</Position>
+<ClassPosition>10</ClassPosition>
+<LapRankIncludingDiscos>13</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>kent lv</Name>
+<Connected>1</Connected>
+<VehFile>70_24_INCEE7C900BF.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>Inception Racing 2024 #70:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>70</CarNumber>
+<TeamName>Inception Racing</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>11</Position>
+<ClassPosition>11</ClassPosition>
+<LapRankIncludingDiscos>13</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+<Driver>
+<Name>Damien Detilleul</Name>
+<Connected>1</Connected>
+<VehFile>59_24_UNIT78FD2ADC.VEH</VehFile>
+<UpgradeCode>08210900 00000000 00000000 00000000</UpgradeCode>
+<VehName>United Autosports 2024 #59:LM</VehName>
+<Category>WEC 2024, GT3, McLaren 720S LMGT3 Evo</Category>
+<CarType>McLaren 720S LMGT3 Evo</CarType>
+<CarClass>GT3</CarClass>
+<CarNumber>59</CarNumber>
+<TeamName>United Autosports</TeamName>
+<isPlayer>1</isPlayer>
+<ServerScored>1</ServerScored>
+<Position>12</Position>
+<ClassPosition>12</ClassPosition>
+<LapRankIncludingDiscos>13</LapRankIncludingDiscos>
+<Laps>0</Laps>
+<Pitstops>0</Pitstops>
+<FinishStatus>None</FinishStatus>
+</Driver>
+</Practice1>
+</RaceResults>
+</rFactorXML>
